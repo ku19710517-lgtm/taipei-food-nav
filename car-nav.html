@@ -57,6 +57,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
 .map-tool.active{background:var(--acc);color:#0f1923;border-color:var(--acc)}
 .map-tool:active{opacity:.8}
 .car-arrow{width:26px;height:26px;position:relative;transition:transform .35s ease}
+.map-tools{flex-wrap:wrap;justify-content:flex-end;max-width:62%}
 .car-arrow svg{width:100%;height:100%;filter:drop-shadow(0 0 6px rgba(0,212,255,.9))}
 .address-bar{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid #2a3a4a;border-radius:14px;padding:12px 14px;margin-bottom:16px}
 .address-bar .ico{font-size:22px;flex:none}
@@ -101,8 +102,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
     </div>
     <div class="map-tools">
     <div class="cam-legend"><div><span class="dot d-speed"></span>測速照相</div><div><span class="dot d-red"></span>闖紅燈照相</div></div>
-      <button class="map-tool active" id="followBtn" type="button">📍 跟隨</button>
-      <button class="map-tool" id="northBtn" type="button">✋ 自由</button>
+      <button class="map-tool active" id="followBtn" type="button">🚗 車頭朝上</button>
+      <button class="map-tool" id="northBtn" type="button">🧭 正北</button>
+      <button class="map-tool" id="freeBtn" type="button">✋ 自由</button>
       <button class="map-tool" id="camToggle" type="button">📷 測速照相</button>
     </div>
   </div>
@@ -182,7 +184,8 @@ let userMarker = null;
 let accuracyCircle = null;
 let destMarker = null;
 let poiMarkers = [];
-let followMode = true;          // true = 車頭朝上, false = 正北
+let followMode = 'heading';     // 'heading' = 車頭朝上 (heading-up), 'north' = 正北, 'free' = 自由
+let mapBearing = 0;              // bearing currently applied to the map
 let lastHeading = null;
 let smoothHeading = null;          // EMA-smoothed heading actually shown
 let headingSamples = [];            // [{lat,lng,t}] movement baseline buffer
@@ -214,6 +217,7 @@ const addrSub = document.getElementById('addrSub');
 const hdVal = document.getElementById('hdVal');
 const followBtn = document.getElementById('followBtn');
 const northBtn = document.getElementById('northBtn');
+const freeBtn = document.getElementById('freeBtn');
 
 // ---- Map Init ----
 function initMap() {
@@ -381,28 +385,38 @@ function onPosition(pos) {
       headingVal.textContent = Math.round(devHdg) + '\u00b0';
     }
 
-    // Keep the car in the centre of the screen (panTo keeps zoom + bearing).
-    if (followMode) {
+    // ---- Keep the car centred AND rotate the map so the road ahead points up.
+    if (followMode !== 'free') {
       // Street names only become readable from z16 -> force at least 16 once.
       if (map.getZoom() < 16) {
         map.setView([userLat, userLng], 16, { animate: false });
       } else {
         map.panTo([userLat, userLng], { animate: false });
       }
-      // Map stays north-up; car arrow handles rotation via CSS transform.
-      if (typeof map.setBearing === 'function') {
-        map.setBearing(0);
+      applyBearing();
+    } else if (followMode === 'free') {
+      // free pan: only refresh the arrow, never touch the map orientation
+      if (userMarker) {
+        var el2 = userMarker.getElement && userMarker.getElement();
+        var arrowEl2 = el2 ? el2.querySelector('.car-arrow') : null;
+        if (arrowEl2) {
+          var h2 = (smoothHeading !== null) ? smoothHeading : (lastHeading !== null ? lastHeading : 0);
+          arrowEl2.style.transform = 'rotate(' + h2 + 'deg)';
+        }
       }
     }
 
-    // Car arrow rotates to match heading direction.
-    // Do NOT rebuild the icon here: rotating the existing node avoids flicker and
-    // keeps the CSS transition intact.
+    // Car arrow:
+    //   heading-up mode -> the MAP is rotated, so the arrow stays pointing up
+    //                      (rotating it again would cancel the map rotation).
+    //   north-up / free  -> the map is not rotated, so the arrow must show the
+    //                      true heading.
     if (userMarker) {
-      var arrowDeg = (smoothHeading !== null) ? smoothHeading : (lastHeading !== null ? lastHeading : 0);
       var el = userMarker.getElement && userMarker.getElement();
       var arrowEl = el ? el.querySelector('.car-arrow') : null;
       if (arrowEl) {
+        var trueHdg = (smoothHeading !== null) ? smoothHeading : (lastHeading !== null ? lastHeading : 0);
+        var arrowDeg = (followMode === 'heading') ? 0 : trueHdg;
         arrowEl.style.transform = 'rotate(' + arrowDeg + 'deg)';
       }
     }
@@ -544,19 +558,53 @@ function smoothTo(target) {
   smoothHeading = (smoothHeading + d * k + 360) % 360;
 }
 
-// ---- Map mode: follow position / free pan ----
-function setFollowMode(on) {
-  followMode = on;
-  followBtn.classList.toggle('active', on);
-  northBtn.classList.toggle('active', !on);
-  // Map always stays north-up; car arrow handles heading rotation.
-  if (map && typeof map.setBearing === 'function') {
+// ---- Map mode: heading-up / north-up / free pan ----
+// heading-up: the road you drive on points to the top of the screen.
+function applyBearing() {
+  if (!map || typeof map.setBearing !== 'function') return;
+  if (followMode === 'north') {
+    mapBearing = 0;
     map.setBearing(0);
+    return;
+  }
+  if (followMode === 'free') return;
+  // Heading-up. Leaflet's bearing is the compass direction that points UP on
+  // screen, so a due-north point moves RIGHT at bearing 90. To put the driving
+  // direction on top we must negate the heading.
+  const hdg = (smoothHeading !== null) ? smoothHeading : (lastHeading !== null ? lastHeading : null);
+  if (hdg === null) return;             // parked & unknown: keep current bearing
+  const target = ((-hdg) % 360 + 360) % 360;
+  // avoid pointless re-renders when the change is tiny
+  if (Math.abs(((target - mapBearing + 540) % 360) - 180) < 0.5) return;
+  mapBearing = target;
+  map.setBearing(target);
+}
+
+function setMapMode(mode) {
+  followMode = mode;
+  followBtn.classList.toggle('active', mode === 'heading');
+  northBtn.classList.toggle('active', mode === 'north');
+  if (freeBtn) freeBtn.classList.toggle('active', mode === 'free');
+  if (mode === 'north') {
+    mapBearing = 0;
+    if (map && typeof map.setBearing === 'function') map.setBearing(0);
+  } else if (mode === 'heading') {
+    applyBearing();
+  }
+  // arrow direction depends on the mode -> refresh it right away
+  if (userMarker) {
+    var el = userMarker.getElement && userMarker.getElement();
+    var arrowEl = el ? el.querySelector('.car-arrow') : null;
+    if (arrowEl) {
+      var trueHdg = (smoothHeading !== null) ? smoothHeading : (lastHeading !== null ? lastHeading : 0);
+      arrowEl.style.transform = 'rotate(' + ((mode === 'heading') ? 0 : trueHdg) + 'deg)';
+    }
   }
 }
 
-followBtn.addEventListener('click', () => setFollowMode(true));
-northBtn.addEventListener('click', () => setFollowMode(false));
+followBtn.addEventListener('click', () => setMapMode('heading'));
+northBtn.addEventListener('click', () => setMapMode('north'));
+if (freeBtn) freeBtn.addEventListener('click', () => setMapMode('free'));
 
 // ---- Haversine ----
 function haversine(lat1, lon1, lat2, lon2) {
