@@ -95,10 +95,14 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
   <!-- Map -->
   <div class="map-container">
     <div id="map"></div>
+    <div class="speed-display">
+      <div class="speed-num" id="speedNum">0</div>
+      <div class="speed-unit">km/h</div>
+    </div>
     <div class="map-tools">
     <div class="cam-legend"><div><span class="dot d-speed"></span>測速照相</div><div><span class="dot d-red"></span>闖紅燈照相</div></div>
-      <button class="map-tool active" id="followBtn" type="button">🚗 車頭朝上</button>
-      <button class="map-tool" id="northBtn" type="button">🧭 正北</button>
+      <button class="map-tool active" id="followBtn" type="button">📍 跟隨</button>
+      <button class="map-tool" id="northBtn" type="button">✋ 自由</button>
       <button class="map-tool" id="camToggle" type="button">📷 測速照相</button>
     </div>
   </div>
@@ -114,12 +118,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
       <div class="hd-val" id="hdVal">--</div>
       <div class="hd-lbl">方向</div>
     </div>
-  </div>
-
-  <!-- Speed Display -->
-  <div class="speed-display">
-    <div class="speed-num" id="speedNum">0</div>
-    <div class="speed-unit">km/h</div>
   </div>
 
   <!-- GPS Status -->
@@ -368,17 +366,19 @@ function onPosition(pos) {
       } else {
         map.panTo([userLat, userLng], { animate: false });
       }
-      if (lastHeading !== null && typeof map.setBearing === 'function') {
-        map.setBearing(lastHeading);
+      // Map stays north-up; car arrow handles rotation via CSS transform.
+      if (typeof map.setBearing === 'function') {
+        map.setBearing(0);
       }
     }
 
-    // Car arrow always points up on screen (map rotates underneath it).
+    // Car arrow rotates to match heading direction.
     if (userMarker) {
       userMarker.setLatLng([userLat, userLng]);
+      var arrowDeg = (lastHeading !== null) ? lastHeading : 0;
       userMarker.setIcon(L.divIcon({
         className: 'user-marker',
-        html: '<div class="car-arrow"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">'
+        html: '<div class="car-arrow" style="transform:rotate(' + arrowDeg + 'deg)"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">'
             + '<circle cx="12" cy="12" r="11" fill="#00d4ff" fill-opacity="0.25" stroke="#00d4ff" stroke-width="1.5"/>'
             + '<path d="M12 3 L18.5 20 L12 16.2 L5.5 20 Z" fill="#00d4ff" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/>'
             + '</svg></div>',
@@ -486,16 +486,13 @@ function fetchAddress() {
     .finally(() => { addrFetching = false; });
 }
 
-// ---- Map mode: 車頭朝上 / 正北 ----
+// ---- Map mode: follow position / free pan ----
 function setFollowMode(on) {
   followMode = on;
   followBtn.classList.toggle('active', on);
   northBtn.classList.toggle('active', !on);
-  if (on) {
-    if (lastHeading !== null && typeof map.setBearing === 'function') {
-      map.setBearing(lastHeading);
-    }
-  } else if (map && typeof map.setBearing === 'function') {
+  // Map always stays north-up; car arrow handles heading rotation.
+  if (map && typeof map.setBearing === 'function') {
     map.setBearing(0);
   }
 }
