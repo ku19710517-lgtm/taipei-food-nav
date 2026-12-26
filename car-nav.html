@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
 <meta name="theme-color" content="#0f1923">
 <title>🚗 車用導航</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <style>
 :root{--bg:#0f1923;--card:#1a2736;--card2:#243447;--tx:#e8edf2;--tx2:#8899aa;--acc:#00d4ff;--acc2:#00ff88;--warn:#ff6b6b;--safe:#4ecdc4}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -13,6 +15,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
 .header h1{font-size:20px;font-weight:700;color:var(--acc)}
 .header .status{font-size:12px;color:var(--tx2)}
 .main{padding:16px;max-width:600px;margin:0 auto}
+.map-container{width:100%;height:300px;border-radius:16px;margin-bottom:16px;overflow:hidden;border:1px solid #2a3a4a;position:relative}
+#map{width:100%;height:100%;background:var(--card2)}
 .status-card{background:var(--card);border-radius:16px;padding:20px;margin-bottom:16px;border:1px solid #2a3a4a}
 .status-card h2{font-size:16px;color:var(--acc);margin-bottom:12px;display:flex;align-items:center;gap:8px}
 .status-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #1a2736}
@@ -36,15 +40,14 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
 .btn-danger{background:var(--warn);color:#fff}
 .btn-danger:active{background:#e55a5a}
 .poi-list{margin-top:16px}
-.poi-item{background:var(--card);border-radius:12px;padding:14px;margin-bottom:8px;border:1px solid #2a3a4a;display:flex;justify-content:space-between;align-items:center}
+.poi-item{background:var(--card);border-radius:12px;padding:14px;margin-bottom:8px;border:1px solid #2a3a4a;display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.poi-item:active{background:var(--card2)}
 .poi-item .info{flex:1}
 .poi-item .name{font-weight:600;font-size:14px;margin-bottom:4px}
 .poi-item .meta{font-size:12px;color:var(--tx2)}
 .poi-item .dist{font-size:13px;color:var(--acc2);font-weight:600;white-space:nowrap;margin-left:12px}
 .nav-btn{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--acc);color:#0f1923;border:none;border-radius:50px;padding:16px 32px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 4px 20px rgba(0,212,255,.3);z-index:200;display:none}
 .nav-btn:active{background:#00b8d4}
-.map-container{width:100%;height:300px;background:var(--card2);border-radius:16px;margin-bottom:16px;overflow:hidden;border:1px solid #2a3a4a}
-.map-placeholder{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--tx2);font-size:14px}
 .hidden{display:none!important}
 .toast{position:fixed;top:80px;left:50%;transform:translateX(-50%);background:var(--card);color:var(--tx);padding:12px 20px;border-radius:8px;border:1px solid var(--acc);font-size:14px;z-index:300;opacity:0;transition:opacity .3s}
 .toast.show{opacity:1}
@@ -57,6 +60,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
 </div>
 
 <div class="main">
+  <!-- Map -->
+  <div class="map-container">
+    <div id="map"></div>
+  </div>
+
   <!-- Speed Display -->
   <div class="speed-display">
     <div class="speed-num" id="speedNum">0</div>
@@ -116,6 +124,11 @@ let userHeading = null;
 let currentSpeed = 0;
 let lastPos = null;
 let speedHistory = [];
+let map = null;
+let userMarker = null;
+let accuracyCircle = null;
+let destMarker = null;
+let poiMarkers = [];
 
 // ---- DOM ----
 const gpsStatus = document.getElementById('gpsStatus');
@@ -132,6 +145,19 @@ const floatingNav = document.getElementById('floatingNav');
 const poiList = document.getElementById('poiList');
 const poiItems = document.getElementById('poiItems');
 const toast = document.getElementById('toast');
+
+// ---- Map Init ----
+function initMap() {
+  // Default center: Taipei 101
+  map = L.map('map').setView([25.0330, 121.5654], 15);
+  
+  // Dark tile layer (CartoDB Dark Matter)
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+    subdomains: 'abcd',
+    maxZoom: 20
+  }).addTo(map);
+}
 
 // ---- Geolocation ----
 function startGPS() {
@@ -161,6 +187,50 @@ function onPosition(pos) {
   latVal.textContent = userLat.toFixed(6);
   accVal.textContent = '±' + Math.round(acc) + 'm';
   headingVal.textContent = heading !== null ? Math.round(heading) + '°' : '--';
+
+  // Update map
+  if (map) {
+    // Update or create user marker
+    if (!userMarker) {
+      userMarker = L.marker([userLat, userLng], {
+        icon: L.divIcon({
+          className: 'user-marker',
+          html: '<div style="width:20px;height:20px;background:#00d4ff;border-radius:50%;border:3px solid #fff;box-shadow:0 0 10px rgba(0,212,255,.8)"></div>',
+          iconSize: [20, 20],
+          iconAnchor: [10, 10]
+        })
+      }).addTo(map);
+    } else {
+      userMarker.setLatLng([userLat, userLng]);
+    }
+    
+    // Update accuracy circle
+    if (!accuracyCircle) {
+      accuracyCircle = L.circle([userLat, userLng], {
+        radius: acc,
+        color: '#00d4ff',
+        fillColor: '#00d4ff',
+        fillOpacity: 0.1,
+        weight: 1
+      }).addTo(map);
+    } else {
+      accuracyCircle.setLatLng([userLat, userLng]);
+      accuracyCircle.setRadius(acc);
+    }
+    
+    // Center map on user
+    map.setView([userLat, userLng], 16);
+    
+    // Rotate marker if heading available
+    if (heading !== null && userMarker) {
+      userMarker.setIcon(L.divIcon({
+        className: 'user-marker',
+        html: '<div style="width:20px;height:20px;background:#00d4ff;border-radius:50%;border:3px solid #fff;box-shadow:0 0 10px rgba(0,212,255,.8);transform:rotate(' + heading + 'deg)"><div style="position:absolute;top:-8px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid #00d4ff"></div></div>',
+        iconSize: [20, 20],
+        iconAnchor: [10, 10]
+      }));
+    }
+  }
 
   // Speed calculation
   if (speed !== null && speed >= 0) {
@@ -272,6 +342,10 @@ function displayPOIs(elements) {
     return;
   }
 
+  // Clear existing POI markers
+  poiMarkers.forEach(m => map.removeLayer(m));
+  poiMarkers = [];
+
   // Sort by distance
   const pois = elements.map(el => {
     const dist = haversine(userLat, userLng, el.lat, el.lon);
@@ -283,6 +357,26 @@ function displayPOIs(elements) {
       dist: dist
     };
   }).sort((a, b) => a.dist - b.dist).slice(0, 20);
+
+  // Add POI markers to map
+  pois.forEach(p => {
+    const marker = L.marker([p.lat, p.lng], {
+      icon: L.divIcon({
+        className: 'poi-marker',
+        html: '<div style="width:12px;height:12px;background:#00ff88;border-radius:50%;border:2px solid #fff;box-shadow:0 0 5px rgba(0,255,136,.8)"></div>',
+        iconSize: [12, 12],
+        iconAnchor: [6, 6]
+      })
+    }).addTo(map);
+    marker.bindPopup('<b>' + p.name + '</b><br>' + p.type + '<br>' + p.dist.toFixed(1) + ' km');
+    poiMarkers.push(marker);
+  });
+
+  // Fit map to show all POIs
+  if (poiMarkers.length > 0) {
+    const group = new L.featureGroup(poiMarkers);
+    map.fitBounds(group.getBounds().pad(0.1));
+  }
 
   poiItems.innerHTML = pois.map(p => `
     <div class="poi-item" onclick="navigateToCoords(${p.lat},${p.lng},'${p.name}')">
@@ -312,6 +406,7 @@ homeBtn.addEventListener('click', goHome);
 floatingNav.addEventListener('click', startNavigation);
 
 // ---- Init ----
+initMap();
 startGPS();
 </script>
 </body>
