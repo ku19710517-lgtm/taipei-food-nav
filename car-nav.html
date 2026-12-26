@@ -148,15 +148,42 @@ const toast = document.getElementById('toast');
 
 // ---- Map Init ----
 function initMap() {
-  // Default center: Taipei 101
-  map = L.map('map').setView([25.0330, 121.5654], 15);
-  
-  // Dark tile layer (CartoDB Dark Matter)
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-    subdomains: 'abcd',
-    maxZoom: 20
-  }).addTo(map);
+  try {
+    console.log('Initializing map...');
+    
+    // Check if map div exists
+    const mapDiv = document.getElementById('map');
+    if (!mapDiv) {
+      console.error('Map div not found!');
+      return;
+    }
+    console.log('Map div found:', mapDiv);
+    
+    // Check if Leaflet is loaded
+    if (typeof L === 'undefined') {
+      console.error('Leaflet not loaded!');
+      return;
+    }
+    console.log('Leaflet loaded:', typeof L);
+    
+    // Initialize map
+    console.log('Creating map...');
+    map = L.map('map').setView([25.0330, 121.5654], 15);
+    console.log('Map created:', map);
+    
+    // Add tile layer
+    console.log('Adding tile layer...');
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+      subdomains: 'abcd',
+      maxZoom: 20
+    }).addTo(map);
+    console.log('Tile layer added');
+    
+    console.log('Map initialization complete');
+  } catch (error) {
+    console.error('Error initializing map:', error);
+  }
 }
 
 // ---- Geolocation ----
