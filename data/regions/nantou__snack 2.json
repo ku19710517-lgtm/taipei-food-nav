@@ -1,0 +1,216 @@
+[
+ {
+  "name": "友德南投意麵",
+  "rating": 4.1,
+  "reviews": 2856,
+  "lat": 23.9091113,
+  "lng": 120.6856195,
+  "hex": "0x3469318ba47d2ef9:0x27162626ae229146",
+  "pid": "ChIJ-S59pIsxaTQRRpEiriYmFic",
+  "cats": [
+   "台灣餐廳",
+   "麵店"
+  ],
+  "addr": "南投縣南投市南投里中山街179號"
+ },
+ {
+  "name": "阿章意麵",
+  "rating": 4.1,
+  "reviews": 1768,
+  "lat": 23.909369299999998,
+  "lng": 120.6858008,
+  "hex": "0x3469318ba2192257:0x18bcc536f6ea9ae0",
+  "pid": "ChIJVyIZoosxaTQR4Jrq9jbFvBg",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "南投縣南投市仁和里民權街126號"
+ },
+ {
+  "name": "高家麵館",
+  "rating": 4.4,
+  "reviews": 833,
+  "lat": 23.9449565,
+  "lng": 120.69703009999999,
+  "hex": "0x346931bd5933935b:0x87288d066acc2a27",
+  "pid": "ChIJW5MzWb0xaTQRJyrMagaNKIc",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "南投縣南投市光榮里光榮西路一街13號"
+ },
+ {
+  "name": "日日春.油飯",
+  "rating": 4.6,
+  "reviews": 831,
+  "lat": 23.9058825,
+  "lng": 120.69038859999999,
+  "hex": "0x346931eb755bd131:0x1a1e4c10d4ae2a65",
+  "pid": "ChIJMdFbdesxaTQRZSqu1BBMHho",
+  "cats": [
+   "台灣餐廳",
+   "熟食店",
+   "餐廳"
+  ],
+  "addr": "南投縣南投市三和里中興路568號"
+ },
+ {
+  "name": "貳柒古早味",
+  "rating": 4.8,
+  "reviews": 319,
+  "lat": 23.9080115,
+  "lng": 120.6880448,
+  "hex": "0x3469310071d9b5ab:0x23576924fab64647",
+  "pid": "ChIJq7XZcQAxaTQRR0a2-iRpVyM",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "南投縣南投市龍泉里大同街96號"
+ },
+ {
+  "name": "包葉扣仔嗲",
+  "rating": 4.1,
+  "reviews": 1427,
+  "lat": 23.940911399999997,
+  "lng": 120.6790638,
+  "hex": "0x346931b04776e961:0xa4b608f7a3f39cf7",
+  "pid": "ChIJYel2R7AxaTQR95zzo_cItqQ",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "南投縣南投市營南里南營路717號"
+ },
+ {
+  "name": "碰ㄟ美食",
+  "rating": 4.2,
+  "reviews": 31,
+  "lat": 23.9047116,
+  "lng": 120.68394909999999,
+  "hex": "0x34693220b74cade7:0x4e64764ed50ac179",
+  "pid": "ChIJ561MtyAyaTQRecEK1U52ZE4",
+  "cats": [
+   "海鮮餐廳"
+  ],
+  "addr": "南投縣南投市三興里集賢路56號"
+ },
+ {
+  "name": "星月天空景觀餐廳",
+  "rating": 4.5,
+  "reviews": 86757,
+  "lat": 23.910555499999997,
+  "lng": 120.63052809999999,
+  "hex": "0x346933e467fd3265:0x63902fc350a77f59",
+  "pid": "ChIJZTL9Z-QzaTQRWX-nUMMvkGM",
+  "cats": [
+   "餐廳",
+   "火鍋餐廳",
+   "景點",
+   "西餐廳"
+  ],
+  "addr": "南投縣南投市福山里猴探井街 146巷200號"
+ },
+ {
+  "name": "持原味食堂",
+  "rating": 4.7,
+  "reviews": 74,
+  "lat": 23.9447504,
+  "lng": 120.6744854,
+  "hex": "0x34693108039b3b8b:0xf6ba77a34abc7035",
+  "pid": "ChIJizubAwgxaTQRNXC8SqN3uvY",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "南投縣南投市營南里營盤路151巷9號"
+ },
+ {
+  "name": "源振發麵店",
+  "rating": 4.7,
+  "reviews": 72,
+  "lat": 23.9084386,
+  "lng": 120.68562519999999,
+  "hex": "0x3469310015000367:0x300d094af8fa423c",
+  "pid": "ChIJZwMAFQAxaTQRPEL6-EoJDTA",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "南投縣南投市南投里民族路322巷2號"
+ },
+ {
+  "name": "巧味小吃",
+  "rating": 4.3,
+  "reviews": 36,
+  "lat": 23.921123299999998,
+  "lng": 120.6777542,
+  "hex": "0x3469319083a01d09:0xeb33c6559e190d95",
+  "pid": "ChIJCR2gg5AxaTQRlQ0ZnlXGM-s",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "南投縣南投市平山里彰南路二段612號"
+ },
+ {
+  "name": "大碗美食廣場",
+  "rating": 4.3,
+  "reviews": 148,
+  "lat": 23.906856899999998,
+  "lng": 120.68935739999999,
+  "hex": "0x346931548c383ff5:0xd622098763391940",
+  "pid": "ChIJ9T84jFQxaTQRQBk5Y4cJItY",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "南投縣南投市龍泉里公園街2號"
+ },
+ {
+  "name": "天香小吃部",
+  "rating": 4.5,
+  "reviews": 43,
+  "lat": 23.9103714,
+  "lng": 120.6921429,
+  "hex": "0x346931f39c405629:0x159821c89ec9837c",
+  "pid": "ChIJKVZAnPMxaTQRfIPJnsghmBU",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "南投縣南投市平和里民族路71號"
+ },
+ {
+  "name": "這一家",
+  "rating": 4.4,
+  "reviews": 32,
+  "lat": 23.916912399999998,
+  "lng": 120.6831591,
+  "hex": "0x34693191ff6dde6f:0xdec71d0579d5103e",
+  "pid": "ChIJb95t_5ExaTQRPhDVeQUdx94",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "南投縣南投市漳興里復興路583號"
+ },
+ {
+  "name": "南投肉圓、肉焿",
+  "rating": 4.2,
+  "reviews": 554,
+  "lat": 23.949199699999998,
+  "lng": 120.6601333,
+  "hex": "0x34693101566221e1:0x1102f58ad1220c76",
+  "pid": "ChIJ4SFiVgExaTQRdgwi0Yr1AhE",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "南投縣南投市福興里彰南路三段1232號"
+ },
+ {
+  "name": "擱再來南投意麵",
+  "rating": 4.2,
+  "reviews": 311,
+  "lat": 23.927926,
+  "lng": 120.69211,
+  "hex": "0x346931c1abb1c73b:0x7b534e36749f4f64",
+  "pid": "ChIJO8exq8ExaTQRZE-fdDZOU3s",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "南投縣南投市內興里中興路229-26號"
+ }
+]

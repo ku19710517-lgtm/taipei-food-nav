@@ -1,0 +1,226 @@
+[
+ {
+  "name": "瀾島 花型檸檬塔 埔里創始店",
+  "rating": 4.8,
+  "reviews": 811,
+  "lat": 23.968649799999998,
+  "lng": 120.95751299999999,
+  "hex": "0x346927f371940ea9:0x971847838bb72187",
+  "pid": "ChIJqQ6UcfMnaTQRhyG3i4NHGJc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣埔里鎮大城里中山路三段303號"
+ },
+ {
+  "name": "藍色城堡 茱諾法式甜點",
+  "rating": 4.7,
+  "reviews": 6778,
+  "lat": 23.969099399999998,
+  "lng": 120.93065949999999,
+  "hex": "0x3468d91c38b0d189:0x9c03857e8c8613ef",
+  "pid": "ChIJidGwOBzZaDQR7xOGjH6FA5w",
+  "cats": [
+   "法式糕餅店",
+   "餅店",
+   "民宿",
+   "咖啡店"
+  ],
+  "addr": "南投縣埔里鎮南村里中山路四段185號"
+ },
+ {
+  "name": "守匠日式甜點",
+  "rating": 4.9,
+  "reviews": 297,
+  "lat": 23.957604099999998,
+  "lng": 120.97496539999999,
+  "hex": "0x3468d92d0082b6a9:0x9a0b0a346baf43b7",
+  "pid": "ChIJqbaCAC3ZaDQRt0OvazQKC5o",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "芝士專賣店"
+  ],
+  "addr": "南投縣埔里鎮枇杷里慈恩街15號"
+ },
+ {
+  "name": "初之丘JOHillS ｜法式甜點 ｜生日蛋糕預訂｜",
+  "rating": 4.6,
+  "reviews": 313,
+  "lat": 23.9704321,
+  "lng": 120.975342,
+  "hex": "0x3468d903fb086a9f:0x4497ef8009865519",
+  "pid": "ChIJn2oI-wPZaDQRGVWGCYDvl0Q",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣埔里鎮北安里中山路二段61號"
+ },
+ {
+  "name": "天子舒芙蕾 埔里酒廠門市",
+  "rating": 4.9,
+  "reviews": 1024,
+  "lat": 23.969090599999998,
+  "lng": 120.959712,
+  "hex": "0x3468d9a178df6e07:0x1e84ba80b0dda2be",
+  "pid": "ChIJB27feKHZaDQRvqLdsIC6hB4",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣埔里鎮大城里中山路三段178號埔里酒廠的狀元館內"
+ },
+ {
+  "name": "香草騎士 - 香草甜點專門店",
+  "rating": 4.5,
+  "reviews": 2994,
+  "lat": 23.9776693,
+  "lng": 120.9899799,
+  "hex": "0x3468dbd82f9c6941:0x762973afbcb345fa",
+  "pid": "ChIJQWmcL9jbaDQR-kWzvK9zKXY",
+  "cats": [
+   "甜品店",
+   "巧克力咖啡館",
+   "朱古力店",
+   "咖啡店",
+   "公路休息站"
+  ],
+  "addr": "南投縣埔里鎮蜈蚣里中山路一段241-2號"
+ },
+ {
+  "name": "小舖里甜點工作室 L.Puli Patisserie",
+  "rating": 4.4,
+  "reviews": 740,
+  "lat": 23.968458599999998,
+  "lng": 120.96279,
+  "hex": "0x3468d9f83ca9d55b:0x551e82411990c142",
+  "pid": "ChIJW9WpPPjZaDQRQsGQGUGCHlU",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣埔里鎮西門里中正三路34號"
+ },
+ {
+  "name": "Buonissimo柏尼西蒙甜點工坊",
+  "rating": 4.6,
+  "reviews": 670,
+  "lat": 23.9604157,
+  "lng": 120.97752949999999,
+  "hex": "0x34692d6bdea6f1a3:0xc78e1749a63adc9e",
+  "pid": "ChIJo_Gm3mstaTQRntw6pkkXjsc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣埔里鎮枇杷里和平東路157號1樓"
+ },
+ {
+  "name": "米澄甜點工作室",
+  "rating": 4.7,
+  "reviews": 59,
+  "lat": 23.958882499999998,
+  "lng": 120.9797753,
+  "hex": "0x3468d9d57866f225:0xc16154a66e9e0b36",
+  "pid": "ChIJJfJmeNXZaDQRNguebqZUYcE",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣埔里鎮枇杷里中心路247巷6號"
+ },
+ {
+  "name": "山孩甜點工作室 SUAAN ｜露營區指定生日蛋糕請提早預訂",
+  "rating": 4.9,
+  "reviews": 71,
+  "lat": 24.0660855,
+  "lng": 120.87342559999999,
+  "hex": "0x3469211ae36fe0df:0x4adf6c719660b802",
+  "pid": "ChIJ3-Bv4xohaTQRArhglnFs30o",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "營地"
+  ],
+  "addr": "南投縣國姓鄉長流村大長路546-1號"
+ },
+ {
+  "name": "JC Cuisine ft.菊越",
+  "rating": 4.8,
+  "reviews": 44,
+  "lat": 23.9646556,
+  "lng": 120.9713074,
+  "hex": "0x3468d9dbd0c99e4f:0x11888500176b231c",
+  "pid": "ChIJT57J0NvZaDQRHCNrFwCFiBE",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣埔里鎮四維路41號"
+ },
+ {
+  "name": "時時晴",
+  "rating": 4.8,
+  "reviews": 249,
+  "lat": 23.9451817,
+  "lng": 120.95717859999999,
+  "hex": "0x3468d9b582836d63:0x509d12702515d2fd",
+  "pid": "ChIJY22DgrXZaDQR_dIVJXASnVA",
+  "cats": [
+   "法式糕餅店"
+  ],
+  "addr": "南投縣埔里鎮珠格里珠生路59號"
+ },
+ {
+  "name": "田之戀手作坊",
+  "rating": 4.9,
+  "reviews": 712,
+  "lat": 23.9636066,
+  "lng": 120.97124,
+  "hex": "0x3468d97bf9040089:0x6d0786cd8095a09a",
+  "pid": "ChIJiQAE-XvZaDQRmqCVgM2GB20",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "南投縣埔里鎮東門里忠孝路184號"
+ },
+ {
+  "name": "果丘in 手作白木耳吸凍飲專賣店",
+  "rating": 4.7,
+  "reviews": 1031,
+  "lat": 23.966870099999998,
+  "lng": 120.9583445,
+  "hex": "0x3468d990e185dc2b:0xe5428a0aaaac09e5",
+  "pid": "ChIJK9yF4ZDZaDQR5QmsqgqKQuU",
+  "cats": [
+   "甜品店",
+   "精品店",
+   "旅遊景點"
+  ],
+  "addr": "南投縣埔里鎮大城里大城路2-10號"
+ },
+ {
+  "name": "妃藏茗義式手工冰淇淋",
+  "rating": 4.8,
+  "reviews": 223,
+  "lat": 23.9604635,
+  "lng": 120.96800379999999,
+  "hex": "0x3468d95f5a70966f:0x8e0dc89654896223",
+  "pid": "ChIJb5ZwWl_ZaDQRI2KJVJbIDY4",
+  "cats": [
+   "雪糕店"
+  ],
+  "addr": "南投縣埔里鎮忠孝路1號"
+ },
+ {
+  "name": "水母吃乳酪 南投清境店｜埔里乳酪蛋糕",
+  "rating": 4.9,
+  "reviews": 1345,
+  "lat": 23.980871099999998,
+  "lng": 121.0122645,
+  "hex": "0x3468dbbfb0a55519:0x6ed03b5e3b0bde39",
+  "pid": "ChIJGVWlsL_baDQROd4LO1470G4",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "芝士專賣店",
+   "商店"
+  ],
+  "addr": "南投縣埔里鎮蜈蚣里中山路一段160號"
+ }
+]

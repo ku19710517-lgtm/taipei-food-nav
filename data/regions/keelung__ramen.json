@@ -1,0 +1,270 @@
+[
+ {
+  "name": "長生塩人 基隆",
+  "rating": 4.8,
+  "reviews": 1235,
+  "lat": 25.1270942,
+  "lng": 121.74121059999999,
+  "hex": "0x345d4feeadd99d5f:0x3f0e6933d88503c4",
+  "pid": "ChIJX53Zre5PXTQRxAOF2DNpDj8",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "基隆市仁愛區文安里仁五路17號"
+ },
+ {
+  "name": "男子漢拉麵食堂-基隆廟口店",
+  "rating": 4.6,
+  "reviews": 267,
+  "lat": 25.1289147,
+  "lng": 121.7442629,
+  "hex": "0x345d4f02ddf8ffd9:0xd477fbb195e7f0c8",
+  "pid": "ChIJ2f_43QJPXTQRyPDnlbH7d9Q",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "基隆市仁愛區玉田里仁二路217號2F"
+ },
+ {
+  "name": "羽都麵屋-ラーメン（限定商品請查看IG/FB）營業時間已改成17:00～～01:00（最後收客時間是00:30唷）（每周日公休）",
+  "rating": 4.6,
+  "reviews": 647,
+  "lat": 25.1298516,
+  "lng": 121.7414513,
+  "hex": "0x345d4f07762de15d:0x35a6d049127efbda",
+  "pid": "ChIJXeEtdgdPXTQR2vt-EknQpjU",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "基隆市仁愛區愛一路59號"
+ },
+ {
+  "name": "玉森拉麵",
+  "rating": 4.7,
+  "reviews": 348,
+  "lat": 25.128554599999998,
+  "lng": 121.76468659999999,
+  "hex": "0x345d4f0036c4afd7:0x73fc4aa3caacbe6",
+  "pid": "ChIJ16_ENgBPXTQR5suqPKrEPwc",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "基隆市信義區東光里崇法街16號"
+ },
+ {
+  "name": "阿里麵屋",
+  "rating": 4.7,
+  "reviews": 176,
+  "lat": 25.1415547,
+  "lng": 121.71037849999999,
+  "hex": "0x345d4daf1c899957:0x32a4edae778343d6",
+  "pid": "ChIJV5mJHK9NXTQR1kODd67tpDI",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "基隆市安樂區武崙里基金一路198號"
+ },
+ {
+  "name": "川崎拉麵",
+  "rating": 4.5,
+  "reviews": 932,
+  "lat": 25.1297268,
+  "lng": 121.74247439999999,
+  "hex": "0x345d4f73d86edbb9:0x4e9cd2a9248d9063",
+  "pid": "ChIJudtu2HNPXTQRY5CNJKnSnE4",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "基隆市仁愛區仁德里愛二路63號2樓"
+ },
+ {
+  "name": "月見牛麵所",
+  "rating": 4.7,
+  "reviews": 693,
+  "lat": 25.128254,
+  "lng": 121.743607,
+  "hex": "0x345d4e3e15103173:0x22e13809c87356b4",
+  "pid": "ChIJczEQFT5OXTQRtFZzyAk44SI",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "基隆市仁愛區玉田里仁三路40號2樓"
+ },
+ {
+  "name": "初拉麵製作所 B18",
+  "rating": 4.5,
+  "reviews": 464,
+  "lat": 25.1280641,
+  "lng": 121.7411609,
+  "hex": "0x3442ad208e7b6283:0x4c4408d96ebdc63b",
+  "pid": "ChIJg2J7jiCtQjQRO8a9btkIREw",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "基隆市仁愛區仁德里愛三路21號2樓"
+ },
+ {
+  "name": "鬼匠拉麵基隆廟口店",
+  "rating": 4.4,
+  "reviews": 172,
+  "lat": 25.127589399999998,
+  "lng": 121.74291699999999,
+  "hex": "0x345d4f2b0c117b77:0x655a38568693925c",
+  "pid": "ChIJd3sRDCtPXTQRXJKThlY4WmU",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "基隆市仁愛區博愛里仁四路9-1號"
+ },
+ {
+  "name": "初拉麵製作所海大店(公休日詳臉書粉專公告）",
+  "rating": 4.5,
+  "reviews": 212,
+  "lat": 25.151831899999998,
+  "lng": 121.7705307,
+  "hex": "0x345d4ff37bf0c7b9:0xce6a5d023e27e6ac",
+  "pid": "ChIJucfwe_NPXTQRrOYnPgJdas4",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "基隆市中正區正濱里中正路589號"
+ },
+ {
+  "name": "一念知味",
+  "rating": 4.1,
+  "reviews": 391,
+  "lat": 25.1314106,
+  "lng": 121.7815804,
+  "hex": "0x345d4f610e3b5e9f:0xd0db999c3adc260a",
+  "pid": "ChIJn147DmFPXTQRCibcOpyZ29A",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "基隆市信義區孝忠里深溪路27號"
+ },
+ {
+  "name": "麵匡匡拉麵食堂 基隆復興店",
+  "rating": 4.5,
+  "reviews": 158,
+  "lat": 25.1462106,
+  "lng": 121.7263457,
+  "hex": "0x345d4f1ffc261c43:0xa23479f2f6e3d3e3",
+  "pid": "ChIJQxwm_B9PXTQR49Pj9vJ5NKI",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "基隆市中山區德和里復興路187號1樓"
+ },
+ {
+  "name": "古月香熬粹牛肉麵",
+  "rating": 4.5,
+  "reviews": 5872,
+  "lat": 25.1247953,
+  "lng": 121.71939119999999,
+  "hex": "0x345d4e14885e9b11:0xb8c85b74b01f85bc",
+  "pid": "ChIJEZteiBROXTQRvIUfsHRbyLg",
+  "cats": [
+   "拉麵店",
+   "中菜館",
+   "冰品飲料店",
+   "麵店",
+   "中式麵食店",
+   "四川酒家",
+   "台灣餐廳"
+  ],
+  "addr": "基隆市安樂區三民里麥金路421巷6號"
+ },
+ {
+  "name": "九湯屋日本拉麵 基隆義三店",
+  "rating": 3.7,
+  "reviews": 298,
+  "lat": 25.130178899999997,
+  "lng": 121.7467815,
+  "hex": "0x345d4e3f3f6c008f:0xba75c423e3d562ac",
+  "pid": "ChIJjwBsPz9OXTQRrGLV4yPEdbo",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "基隆市信義區仁壽里義三路10號"
+ },
+ {
+  "name": "豚將日本拉麵",
+  "rating": 3.8,
+  "reviews": 357,
+  "lat": 25.1512042,
+  "lng": 121.7716591,
+  "hex": "0x345d4f06ba7cd283:0x4d6ee56eeed899d3",
+  "pid": "ChIJg9J8ugZPXTQR05nY7m7lbk0",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "基隆市中正區正濱里中正路808號"
+ },
+ {
+  "name": "劉一碗美味食堂",
+  "rating": 4.5,
+  "reviews": 228,
+  "lat": 25.1245767,
+  "lng": 121.7193351,
+  "hex": "0x345d4d00478ccdfd:0x8ac93182588d0260",
+  "pid": "ChIJ_c2MRwBNXTQRYAKNWIIxyYo",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "基隆市安樂區三民里麥金路421巷7號"
+ },
+ {
+  "name": "基隆媽祖廟慶安宮鮮肉湯包",
+  "rating": 4.2,
+  "reviews": 37,
+  "lat": 25.130005,
+  "lng": 121.73801599999999,
+  "hex": "0x345d4f09bb27d7d1:0xce892a11daf61dec",
+  "pid": "ChIJ0dcnuwlPXTQR7B322hEqic4",
+  "cats": [
+   "小餐館"
+  ],
+  "addr": "基隆市仁愛區明德里公園街319-4號"
+ },
+ {
+  "name": "定置漁場三代目 The Fishery 正濱漁港",
+  "rating": 4.3,
+  "reviews": 2656,
+  "lat": 25.1525335,
+  "lng": 121.76874409999999,
+  "hex": "0x345d4f36dcf835b9:0x742a1ad39448822a",
+  "pid": "ChIJuTX43DZPXTQRKoJIlNMaKnQ",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "基隆市中正區正濱里中正路541號B1"
+ },
+ {
+  "name": "好客堡牛肉麵",
+  "rating": 4.8,
+  "reviews": 398,
+  "lat": 25.126905999999998,
+  "lng": 121.7406372,
+  "hex": "0x345d4f6e6dc03281:0xde775a5ea7b4ff55",
+  "pid": "ChIJgTLAbW5PXTQRVf-0p15ad94",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "基隆市仁愛區崇安街20巷2號"
+ },
+ {
+  "name": "艸木川蔬食（公休日請看臉書）",
+  "rating": 4.7,
+  "reviews": 366,
+  "lat": 25.1278829,
+  "lng": 121.7481246,
+  "hex": "0x345d4f56ada68eeb:0xb05e57787086ea27",
+  "pid": "ChIJ646mrVZPXTQRJ-qGcHhXXrA",
+  "cats": [
+   "素食餐廳"
+  ],
+  "addr": "基隆市仁愛區和明里仁一路265巷7－1號號"
+ }
+]

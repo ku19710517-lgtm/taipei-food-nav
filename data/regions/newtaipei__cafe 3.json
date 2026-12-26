@@ -1,0 +1,253 @@
+[
+ {
+  "name": "嵐天咖啡館 ARASHI SKY COFFEE",
+  "rating": 4.6,
+  "reviews": 2430,
+  "lat": 25.1227567,
+  "lng": 121.4126426,
+  "hex": "0x3442a500353c69df:0x7a735711475734cb",
+  "pid": "ChIJ32k8NQClQjQRyzRXRxFXc3o",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市八里區荖阡坑路50號-3號"
+ },
+ {
+  "name": "COFFEE PROFILER 波凡樂咖啡",
+  "rating": 4.9,
+  "reviews": 287,
+  "lat": 25.1619872,
+  "lng": 121.4578449,
+  "hex": "0x3442af421b37b74b:0xe13917f76ff25324",
+  "pid": "ChIJS7c3G0KvQjQRJFPyb_cXOeE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市淡水區竿蓁里淡金路38巷35弄3號1樓"
+ },
+ {
+  "name": "咖啡你的",
+  "rating": 4.9,
+  "reviews": 139,
+  "lat": 25.1697869,
+  "lng": 121.44531479999999,
+  "hex": "0x3442a50017efc73b:0xc12105f346f258fb",
+  "pid": "ChIJO8fvFwClQjQR-1jyRvMFIcE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市淡水區長庚里英專路21巷3號"
+ },
+ {
+  "name": "豹豹咖啡 • 森林館",
+  "rating": 4.3,
+  "reviews": 8000,
+  "lat": 25.1293412,
+  "lng": 121.4176873,
+  "hex": "0x3442a5ce4991a37f:0x456151750300dcfd",
+  "pid": "ChIJf6ORSc6lQjQR_dwAA3VRYUU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市五股區觀音里凌雲路三段130號"
+ },
+ {
+  "name": "GARAGE Cafe'",
+  "rating": 4.6,
+  "reviews": 5190,
+  "lat": 25.129338999999998,
+  "lng": 121.4049816,
+  "hex": "0x3442a5b5dab25519:0x451c06e219192f4c",
+  "pid": "ChIJGVWy2rWlQjQRTC8ZGeIGHEU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市八里區荖阡里荖阡坑路30號"
+ },
+ {
+  "name": "Tamsui Café | 沖一杯",
+  "rating": 4.9,
+  "reviews": 28,
+  "lat": 25.200941,
+  "lng": 121.4291227,
+  "hex": "0x3442bb75cbd5271f:0xd1bb77d29a3234e7",
+  "pid": "ChIJHyfVy3W7QjQR5zQymtJ3u9E",
+  "cats": [
+   "咖啡店",
+   "啤酒專賣店",
+   "無酒精飲料店"
+  ],
+  "addr": "1樓, , No. 58號後洲路一段崁頂里淡水區新北市251"
+ },
+ {
+  "name": "海澍景觀咖啡",
+  "rating": 4.4,
+  "reviews": 1185,
+  "lat": 25.1263218,
+  "lng": 121.34727819999999,
+  "hex": "0x3442a3312efd5551:0x8f86f45884b12a71",
+  "pid": "ChIJUVX9LjGjQjQRcSqxhFj0ho8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市林口區太平里瑞平里後坑28-1號"
+ },
+ {
+  "name": "林椐咖啡-自家烘焙咖啡|商業合作|甜點|可頌(店休日依粉絲專頁公告為主)",
+  "rating": 4.7,
+  "reviews": 2846,
+  "lat": 25.022842699999998,
+  "lng": 121.4174515,
+  "hex": "0x3442a7119deb55e7:0x2d23c1777d2ab3a8",
+  "pid": "ChIJ51XrnRGnQjQRqLMqfXfBIy0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區裕民里中正路新生巷55號"
+ },
+ {
+  "name": "再再咖啡",
+  "rating": 4.6,
+  "reviews": 1176,
+  "lat": 25.1689519,
+  "lng": 121.4466155,
+  "hex": "0x3442af0029c2a53f:0xca90968ac745e24a",
+  "pid": "ChIJP6XCKQCvQjQRSuJFx4qWkMo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市淡水區幸福里中正東路35巷23號"
+ },
+ {
+  "name": "青禾山所 Qing-He｜森林系咖啡廳．簡餐．下午茶",
+  "rating": 4.4,
+  "reviews": 701,
+  "lat": 25.178317399999997,
+  "lng": 121.4291375,
+  "hex": "0x3442a50fc07fd7db:0x73cc60dd57fcef93",
+  "pid": "ChIJ29d_wA-lQjQRk-_8V91gzHM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市淡水區油車里中正路一段6巷31-1號"
+ },
+ {
+  "name": "SUMMER’S TIME",
+  "rating": 4.2,
+  "reviews": 13833,
+  "lat": 25.1327359,
+  "lng": 121.35795239999999,
+  "hex": "0x3442a59a3e70d715:0xaf42414b87999412",
+  "pid": "ChIJFddwPpqlQjQREpSZh0tBQq8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市林口區太平里太平里汕頭1之1號"
+ },
+ {
+  "name": "Longleg Coffee Roasters 長腿兒咖啡工作室",
+  "rating": 4.8,
+  "reviews": 344,
+  "lat": 25.196446899999998,
+  "lng": 121.4369823,
+  "hex": "0x3442bb171b4beac7:0x7f3f3387dbb27ef6",
+  "pid": "ChIJx-pLGxe7QjQR9n6y24czP38",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市淡水區崁頂里新市三路二段229號"
+ },
+ {
+  "name": "思咖啡",
+  "rating": 4.8,
+  "reviews": 642,
+  "lat": 25.1551531,
+  "lng": 121.4388182,
+  "hex": "0x3442a5af40e1c9ed:0x969d4e5dfdf2112d",
+  "pid": "ChIJ7cnhQK-lQjQRLRHy_V1OnZY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市八里區龍米路二段140巷6號店門口前沒有停車位"
+ },
+ {
+  "name": "Avenue M Coffee 直火烘焙咖啡",
+  "rating": 4.9,
+  "reviews": 253,
+  "lat": 25.1717104,
+  "lng": 121.4388438,
+  "hex": "0x3442a5c6491a3af9:0xd72de5ff6abd42c6",
+  "pid": "ChIJ-ToaScalQjQRxkK9av_lLdc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市淡水區三民街7號"
+ },
+ {
+  "name": "6115 Caf'e (無訂位）",
+  "rating": 4.5,
+  "reviews": 3912,
+  "lat": 25.1347664,
+  "lng": 121.36237159999999,
+  "hex": "0x3442a51e4fbf6cb7:0x8419726e93aa9298",
+  "pid": "ChIJt2y_Tx6lQjQRmJKqk25yGYQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市林口區太平里太平里汕頭18之3號"
+ },
+ {
+  "name": "納珈冰品咖啡館",
+  "rating": 4.9,
+  "reviews": 446,
+  "lat": 25.1963223,
+  "lng": 121.4249717,
+  "hex": "0x3442bb849e947d49:0xaffdfd2718889a9a",
+  "pid": "ChIJSX2UnoS7QjQRmpqIGCf9_a8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市淡水區沙崙里新市二路一段90號1樓"
+ },
+ {
+  "name": "無所事事就淡水",
+  "rating": 4.8,
+  "reviews": 1223,
+  "lat": 25.1707987,
+  "lng": 121.4396766,
+  "hex": "0x3442a5ecb409ac37:0xe082d94258a90de7",
+  "pid": "ChIJN6wJtOylQjQR5w2pWELZguA",
+  "cats": [
+   "藝廊咖啡廳",
+   "花藝設計師",
+   "文化遺產保留"
+  ],
+  "addr": "新北市淡水區民安里中正路12巷5-1號"
+ },
+ {
+  "name": "三月咖啡 【淡水下午茶必推/早午餐/開放式球場/免費停車場】",
+  "rating": 4.9,
+  "reviews": 373,
+  "lat": 25.1999624,
+  "lng": 121.4509338,
+  "hex": "0x3442bb6ca5dc4507:0xb43a57c63ddbe354",
+  "pid": "ChIJB0XcpWy7QjQRVOPbPcZXOrQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市淡水區義山里行忠路105號佑昇高爾夫練習球場內"
+ },
+ {
+  "name": "D'or Cafe",
+  "rating": 4.6,
+  "reviews": 4496,
+  "lat": 25.063651999999998,
+  "lng": 121.45837929999999,
+  "hex": "0x3442a890427a75f1:0xab44696848631db5",
+  "pid": "ChIJ8XV6QpCoQjQRtR1jSGhpRKs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區福興里五工路66號1樓"
+ }
+]

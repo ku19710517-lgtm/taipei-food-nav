@@ -1,0 +1,252 @@
+[
+ {
+  "name": "肉次方 燒肉放題 嘉義中山店",
+  "rating": 4.9,
+  "reviews": 1139,
+  "lat": 23.479810999999998,
+  "lng": 120.4466872,
+  "hex": "0x346e95dde0b4fc91:0xc4a36b3f5bbcabff",
+  "pid": "ChIJkfy04N2VbjQR_6u8Wz9ro8Q",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "嘉義市西區番社里中山路370號2樓"
+ },
+ {
+  "name": "森崎燒肉",
+  "rating": 4.7,
+  "reviews": 826,
+  "lat": 23.4819423,
+  "lng": 120.4583802,
+  "hex": "0x346e95a143f9e8ff:0x80e20745bb80d145",
+  "pid": "ChIJ_-j5Q6GVbjQRRdGAu0UH4oA",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "嘉義市東區東興里中山路83號"
+ },
+ {
+  "name": "藤燒肉",
+  "rating": 4.8,
+  "reviews": 1483,
+  "lat": 23.478860299999997,
+  "lng": 120.4340302,
+  "hex": "0x346e9751d194c585:0xaa3ecc96948495bb",
+  "pid": "ChIJhcWU0VGXbjQRu5WElJbMPqo",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "嘉義市西區友愛路83號"
+ },
+ {
+  "name": "燒肉眾精緻炭火燒肉 嘉義民生店",
+  "rating": 4.6,
+  "reviews": 1171,
+  "lat": 23.4772516,
+  "lng": 120.44631009999999,
+  "hex": "0x346e950cc88725f9:0xc8988278d0f6b2be",
+  "pid": "ChIJ-SWHyAyVbjQRvrL20HiCmMg",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "嘉義市西區西榮里民生北路139號"
+ },
+ {
+  "name": "壹心燒肉 嘉義本店",
+  "rating": 4.6,
+  "reviews": 3170,
+  "lat": 23.478073,
+  "lng": 120.444182,
+  "hex": "0x346e942f08784beb:0xaf5fdb9a098d9303",
+  "pid": "ChIJ60t4CC-UbjQRA5ONCZrbX68",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "居酒屋",
+   "餐廳"
+  ],
+  "addr": "嘉義市西區書院里新榮路289號"
+ },
+ {
+  "name": "八攻燒肉",
+  "rating": 4.8,
+  "reviews": 3447,
+  "lat": 23.4739197,
+  "lng": 120.45420109999999,
+  "hex": "0x346e95c5af9f039b:0xa774fa983f4e0b99",
+  "pid": "ChIJmwOfr8WVbjQRmQtOP5j6dKc",
+  "cats": [
+   "燒烤餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "嘉義市東區興南里垂楊路233號2樓"
+ },
+ {
+  "name": "野村燒肉-嘉義店",
+  "rating": 4.6,
+  "reviews": 3334,
+  "lat": 23.475013,
+  "lng": 120.4600279,
+  "hex": "0x346e9576df99d7a7:0xad7f9f59255274fa",
+  "pid": "ChIJp9eZ33aVbjQR-nRSJVmff60",
+  "cats": [
+   "日式燒肉餐廳",
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "嘉義市東區朝陽里垂楊路40號"
+ },
+ {
+  "name": "丸京燒肉 割烹專門店 Marukyo yakiniku (嘉義垂楊店)",
+  "rating": 4.7,
+  "reviews": 1363,
+  "lat": 23.4730271,
+  "lng": 120.4432569,
+  "hex": "0x346e95548b9b2bf9:0x78410cc5fc0b5d80",
+  "pid": "ChIJ-Subi1SVbjQRgF0L_MUMQXg",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "嘉義市西區培元里垂楊路459號"
+ },
+ {
+  "name": "焼肉スマイル（燒肉Smile）嘉義秀泰店（自助吧）",
+  "rating": 4.8,
+  "reviews": 4581,
+  "lat": 23.4853918,
+  "lng": 120.44776999999999,
+  "hex": "0x346e95b30412438b:0xacf02fb1ec644220",
+  "pid": "ChIJi0MSBLOVbjQRIEJk7LEv8Kw",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "嘉義市西區湖邊里文化路299號3樓"
+ },
+ {
+  "name": "無為燒肉",
+  "rating": 4.9,
+  "reviews": 362,
+  "lat": 23.4808128,
+  "lng": 120.4518492,
+  "hex": "0x346e950020f9eedb:0x601825a0dac4216a",
+  "pid": "ChIJ2-75IACVbjQRaiHE2qAlGGA",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "嘉義市東區中央里中山路231-1號"
+ },
+ {
+  "name": "逐鹿炭火燒肉 嘉義分會",
+  "rating": 4.4,
+  "reviews": 4835,
+  "lat": 23.477121099999998,
+  "lng": 120.4624022,
+  "hex": "0x346e944ea967eb11:0x8c3e1aa42d94ed85",
+  "pid": "ChIJEetnqU6UbjQRhe2ULaQaPow",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "嘉義市東區東川里大雅路二段808號"
+ },
+ {
+  "name": "原燒 日式燒肉 沙拉烤物放題 嘉義耐斯店",
+  "rating": 4.9,
+  "reviews": 3368,
+  "lat": 23.4965197,
+  "lng": 120.4525821,
+  "hex": "0x346e95ba891ebd47:0xedf4a37f9e4af76a",
+  "pid": "ChIJR70eibqVbjQRavdKnn-j9O0",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "嘉義市東區義教里忠孝路600號6樓"
+ },
+ {
+  "name": "燒肉觀止",
+  "rating": 4.6,
+  "reviews": 11076,
+  "lat": 23.4792809,
+  "lng": 120.42950909999999,
+  "hex": "0x346e9684accd8d6b:0x4f80b1eafdd42e96",
+  "pid": "ChIJa43NrISWbjQRli7U_eqxgE8",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "嘉義市西區福全里中興路467號"
+ },
+ {
+  "name": "好客燒肉 嘉義店",
+  "rating": 4.7,
+  "reviews": 2236,
+  "lat": 23.4728648,
+  "lng": 120.4414611,
+  "hex": "0x346e9432a42ee6db:0x3272f97217b90633",
+  "pid": "ChIJ2-YupDKUbjQRMwa5F3L5cjI",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "餐廳"
+  ],
+  "addr": "嘉義市西區垂楊里垂楊路525號2樓"
+ },
+ {
+  "name": "路易奇電力公司 嘉義日式燒肉 頂級和牛燒烤｜嘉義東區燒肉推薦・A5和牛專賣・日式燒烤首選",
+  "rating": 4.8,
+  "reviews": 1891,
+  "lat": 23.477085799999998,
+  "lng": 120.4600813,
+  "hex": "0x346e95a8810136cf:0x889010abe830d2ef",
+  "pid": "ChIJzzYBgaiVbjQR79Iw6KsQkIg",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房",
+   "居酒屋",
+   "扒房"
+  ],
+  "addr": "嘉義市東區華南里民族路80號1樓"
+ },
+ {
+  "name": "色鼎石頭燒肉-嘉義旗艦店",
+  "rating": 4.7,
+  "reviews": 4406,
+  "lat": 23.4847648,
+  "lng": 120.45051389999999,
+  "hex": "0x346e942cba84aa19:0xbb6197c74e94d449",
+  "pid": "ChIJGaqEuiyUbjQRSdSUTseXYbs",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "嘉義市東區北門里林森西路67號"
+ },
+ {
+  "name": "老乾杯 嘉義耐斯王子店",
+  "rating": 4.6,
+  "reviews": 3399,
+  "lat": 23.4966123,
+  "lng": 120.4533931,
+  "hex": "0x346e9516e7dde093:0x320fff9354b0e6e",
+  "pid": "ChIJk-Dd5xaVbjQRbg5LNfn_IAM",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "嘉義市東區義教里忠孝路600號嘉義耐斯王子大飯店17樓"
+ },
+ {
+  "name": "打爆豬韓式燒肉吃到飽大全聯嘉義店",
+  "rating": 4.6,
+  "reviews": 356,
+  "lat": 23.4780777,
+  "lng": 120.4380123,
+  "hex": "0x346e95ad13c928db:0xc4f5e5b8ff778d0a",
+  "pid": "ChIJ2yjJE62VbjQRCo13_7jl9cQ",
+  "cats": [
+   "韓式燒烤餐廳"
+  ],
+  "addr": "嘉義市西區博愛路二段281號1樓"
+ }
+]

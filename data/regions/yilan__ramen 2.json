@@ -1,0 +1,247 @@
+[
+ {
+  "name": "豬豬的拉麵屋 宜蘭店(復興路上)",
+  "rating": 4.8,
+  "reviews": 69,
+  "lat": 24.7486548,
+  "lng": 121.7503041,
+  "hex": "0x3467e50006eb48a3:0x8b81cb36f025bd32",
+  "pid": "ChIJo0jrBgDlZzQRMr0l8DbLgYs",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "宜蘭縣宜蘭市復興里復興路一段116號"
+ },
+ {
+  "name": "九湯屋日本拉麵 宜蘭復興店",
+  "rating": 4.3,
+  "reviews": 423,
+  "lat": 24.7499897,
+  "lng": 121.7552439,
+  "hex": "0x3467e4dd3df295dd:0x913e9535e4d889a6",
+  "pid": "ChIJ3ZXyPd3kZzQRponY5DWVPpE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "宜蘭縣宜蘭市神農里復興路19號"
+ },
+ {
+  "name": "樂山拉麵-宜蘭店",
+  "rating": 4.3,
+  "reviews": 550,
+  "lat": 24.7618902,
+  "lng": 121.75402389999999,
+  "hex": "0x3467e5b877bf25ef:0xd89b3b9607ed4f1e",
+  "pid": "ChIJ7yW_d7jlZzQRHk_tB5Y7m9g",
+  "cats": [
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市孝廉里中山路三段270號"
+ },
+ {
+  "name": "Ajussi -阿啾西拉麵圖書館-宜蘭神農店",
+  "rating": 4.5,
+  "reviews": 242,
+  "lat": 24.7507532,
+  "lng": 121.75094659999999,
+  "hex": "0x3467e524ce12a80f:0x1bab1296809f4c76",
+  "pid": "ChIJD6gSziTlZzQRdkyfgJYSqxs",
+  "cats": [
+   "韓國餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市民權里神農路二段40號"
+ },
+ {
+  "name": "初原麵場(宜蘭宜中店)",
+  "rating": 4.5,
+  "reviews": 495,
+  "lat": 24.750432999999997,
+  "lng": 121.74387999999999,
+  "hex": "0x3467e5cbb8b81e4f:0xa2b069348fbf3e",
+  "pid": "ChIJTx64uMvlZzQRPr-PNGmwogA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "宜蘭縣宜蘭市文化里宜中路216號"
+ },
+ {
+  "name": "ONI NOODLE 二鬼麵舖｜宜蘭",
+  "rating": 4.8,
+  "reviews": 2146,
+  "lat": 24.756295599999998,
+  "lng": 121.7577699,
+  "hex": "0x3467e54949daa697:0x5bc94ab24487fde",
+  "pid": "ChIJl6baSUnlZzQR3n9IJKuUvAU",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "宜蘭縣宜蘭市大新里新民路7號"
+ },
+ {
+  "name": "鬼匠拉麵-宜蘭總店",
+  "rating": 3.5,
+  "reviews": 389,
+  "lat": 24.7551381,
+  "lng": 121.75640569999999,
+  "hex": "0x3467e4db0f51698d:0xc94d449c667fc205",
+  "pid": "ChIJjWlRD9vkZzQRBcJ_ZpxETck",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "宜蘭縣宜蘭市大新里光復路32號"
+ },
+ {
+  "name": "木村Kimura ｜(無訂位服務）｜",
+  "rating": 4.7,
+  "reviews": 1415,
+  "lat": 24.750159999999997,
+  "lng": 121.75320199999999,
+  "hex": "0x3467e5782c843637:0xdd8f1bb8baa27a77",
+  "pid": "ChIJNzaELHjlZzQRd3qiurgbj90",
+  "cats": [
+   "麵店",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市民權里中山路二段187巷16號"
+ },
+ {
+  "name": "又見麵拉麵",
+  "rating": 4.8,
+  "reviews": 24,
+  "lat": 24.7494071,
+  "lng": 121.74700279999999,
+  "hex": "0x3467e5a0ce9369e7:0x71a4f58387dc8ace",
+  "pid": "ChIJ52mTzqDlZzQRzorch4P1pHE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "宜蘭縣宜蘭市文化里復興路二段106號"
+ },
+ {
+  "name": "拉麵諮商室",
+  "rating": 4.8,
+  "reviews": 269,
+  "lat": 24.755689399999998,
+  "lng": 121.7560331,
+  "hex": "0x3467e7dc28c55a81:0xb064b0c3940afbfb",
+  "pid": "ChIJgVrFKNznZzQR-_sKlMOwZLA",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市升平里舊城東路6號"
+ },
+ {
+  "name": "屋台拉麵",
+  "rating": 4.5,
+  "reviews": 6827,
+  "lat": 24.841925099999997,
+  "lng": 121.7913323,
+  "hex": "0x3467e7ccb1ec724f:0xccdc3cf04f577049",
+  "pid": "ChIJT3LsscznZzQRSXBXT_A83Mw",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "宜蘭縣頭城鎮二城里宜三路一段36號"
+ },
+ {
+  "name": "麵匡匡拉麵食堂 宜蘭女中店",
+  "rating": 4.7,
+  "reviews": 304,
+  "lat": 24.7477137,
+  "lng": 121.7625874,
+  "hex": "0x3467e533ecb7a15b:0x6a26a5ef551a1143",
+  "pid": "ChIJW6G37DPlZzQRQxEaVe-lJmo",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "宜蘭縣宜蘭市東村里女中路一段287號"
+ },
+ {
+  "name": "麵魂家-真。濃厚豚骨拉麵",
+  "rating": 4.3,
+  "reviews": 5690,
+  "lat": 24.673108199999998,
+  "lng": 121.76550839999999,
+  "hex": "0x3467e687f4ee7f4b:0x7631a11a6f09696a",
+  "pid": "ChIJS3_u9IfmZzQRamkJbxqhMXY",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "宜蘭縣羅東鎮漢民里南門路140號"
+ },
+ {
+  "name": "天神拉麵 羅東本店",
+  "rating": 4.8,
+  "reviews": 425,
+  "lat": 24.6799422,
+  "lng": 121.76503269999999,
+  "hex": "0x3467e79fdbd5638b:0xc55523fb6846768",
+  "pid": "ChIJi2PV25_nZzQRaGeEtj9SVQw",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "宜蘭縣羅東鎮公正里公正路286-1號"
+ },
+ {
+  "name": "墊小餓麵食堂",
+  "rating": 4.7,
+  "reviews": 244,
+  "lat": 24.747733999999998,
+  "lng": 121.7865202,
+  "hex": "0x3467e5771a9be1cf:0x4b7fbf8d6283dbd6",
+  "pid": "ChIJz-GbGnflZzQR1tuDYo2_f0s",
+  "cats": [
+   "拉麵店",
+   "餃子店",
+   "餐廳",
+   "烏冬專門店"
+  ],
+  "addr": "宜蘭縣壯圍鄉吉祥村中央路二段315號"
+ },
+ {
+  "name": "山友拉麵",
+  "rating": 4.8,
+  "reviews": 13472,
+  "lat": 24.828118699999997,
+  "lng": 121.7751323,
+  "hex": "0x3467fbcd46dc597d:0xf52edbd016d0f118",
+  "pid": "ChIJfVncRs37ZzQRGPHQFtDbLvU",
+  "cats": [
+   "拉麵店",
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣礁溪鄉德陽村中山路二段187號"
+ },
+ {
+  "name": "一心拉麵",
+  "rating": 4.3,
+  "reviews": 4573,
+  "lat": 24.6803933,
+  "lng": 121.7775674,
+  "hex": "0x3467e5160abebc1f:0xc092f854d016a5f",
+  "pid": "ChIJH7y-ChblZzQRX2oBTYUvCQw",
+  "cats": [
+   "拉麵店",
+   "日本餐廳",
+   "麵店",
+   "餐廳",
+   "小食/零食吧"
+  ],
+  "addr": "宜蘭縣羅東鎮東安里光榮路413號"
+ },
+ {
+  "name": "鬼2拉麵-宜大店",
+  "rating": 3.7,
+  "reviews": 16,
+  "lat": 24.7462202,
+  "lng": 121.7492364,
+  "hex": "0x3467e517e943001d:0xf8ddb4f6cd7014e3",
+  "pid": "ChIJHQBD6RflZzQR4xRwzfa03fg",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市復興里神農路一段68號"
+ }
+]

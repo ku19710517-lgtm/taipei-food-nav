@@ -1,0 +1,258 @@
+[
+ {
+  "name": "CA.1 Coffee",
+  "rating": 4.5,
+  "reviews": 510,
+  "lat": 25.0323383,
+  "lng": 121.43487479999999,
+  "hex": "0x3442add0f68d580f:0xa490b06258e66189",
+  "pid": "ChIJD1iN9tCtQjQRiWHmWGKwkKQ",
+  "cats": [
+   "咖啡店",
+   "早午餐餐廳",
+   "咖啡烘焙廠"
+  ],
+  "addr": "新北市新莊區福營路79號"
+ },
+ {
+  "name": "林椐咖啡-自家烘焙咖啡|商業合作|甜點|可頌(店休日依粉絲專頁公告為主)",
+  "rating": 4.7,
+  "reviews": 2846,
+  "lat": 25.022842699999998,
+  "lng": 121.4174515,
+  "hex": "0x3442a7119deb55e7:0x2d23c1777d2ab3a8",
+  "pid": "ChIJ51XrnRGnQjQRqLMqfXfBIy0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區裕民里中正路新生巷55號"
+ },
+ {
+  "name": "工寓咖啡 café industry(不提供當日訂位，公休日及內用須知請至ig確認)",
+  "rating": 4.3,
+  "reviews": 943,
+  "lat": 25.032058,
+  "lng": 121.43294379999999,
+  "hex": "0x3442a7e8bfd1dae3:0x23040753b30db0e",
+  "pid": "ChIJ49rRv-inQjQRDtswO3VAMAI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區福營里中正路593號2樓"
+ },
+ {
+  "name": "白光咖啡 White Light Coffee Roaster",
+  "rating": 4.8,
+  "reviews": 1087,
+  "lat": 25.08557,
+  "lng": 121.3852811,
+  "hex": "0x3442a7ed8828ce4d:0x2e1e11b9335cdf11",
+  "pid": "ChIJTc4oiO2nQjQREd9cM7kRHi4",
+  "cats": [
+   "咖啡店",
+   "早午餐餐廳"
+  ],
+  "addr": "新北市林口區中湖里文化一路二段299號"
+ },
+ {
+  "name": "Laifu coffee 來福咖啡//自家烘焙、咖啡豆批發、整模蛋糕4天前訂、不接待12歲以下兒童//",
+  "rating": 4.7,
+  "reviews": 1226,
+  "lat": 25.0253639,
+  "lng": 121.427533,
+  "hex": "0x3442a7ad60170a07:0x7045a458eb35949b",
+  "pid": "ChIJBwoXYK2nQjQRm5Q161ikRXA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區後港里建安街40巷22號"
+ },
+ {
+  "name": "山林咖啡Coffee Roaster ｜自家烘焙、虹吸專門、單品拿鐵 ｜",
+  "rating": 4.9,
+  "reviews": 837,
+  "lat": 25.021354,
+  "lng": 121.42779999999999,
+  "hex": "0x3442a7deee268101:0xa4b1b1caa634de96",
+  "pid": "ChIJAYEm7t6nQjQRlt40psqxsaQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區民全里民安路278號"
+ },
+ {
+  "name": "喜馬拉雅珈琲Himalaya Cafe",
+  "rating": 4.9,
+  "reviews": 438,
+  "lat": 25.075700299999998,
+  "lng": 121.366025,
+  "hex": "0x3442a7000a2cb5ff:0xa2183a299db84af4",
+  "pid": "ChIJ_7UsCgCnQjQR9Eq4nSk6GKI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市林口區南勢里民族路81號"
+ },
+ {
+  "name": "We Share Coffee分享我咖啡",
+  "rating": 4.8,
+  "reviews": 1139,
+  "lat": 25.0666182,
+  "lng": 121.4160977,
+  "hex": "0x3442a7339d278d1f:0xcbf5881d034dc5c7",
+  "pid": "ChIJH40nnTOnQjQRx8VNAx2I9cs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市泰山區黎明里泰林路三段120巷28號"
+ },
+ {
+  "name": "來臨咖啡丨複合式蔬食空間・包廂・平日內用1F・無訂位",
+  "rating": 4.8,
+  "reviews": 585,
+  "lat": 25.0471136,
+  "lng": 121.4267342,
+  "hex": "0x3442a7fc35c9f1d1:0x51fd76eeec361b3d",
+  "pid": "ChIJ0fHJNfynQjQRPRs27O52_VE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市泰山區明志路二段272號"
+ },
+ {
+  "name": "日藏咖啡 咖啡熟豆/ 手沖咖啡/手作甜點",
+  "rating": 4.9,
+  "reviews": 1001,
+  "lat": 25.073437799999997,
+  "lng": 121.37030379999999,
+  "hex": "0x3442a76080cf53ff:0x3d3c80bca8a22404",
+  "pid": "ChIJ_1PPgGCnQjQRBCSiqLyAPD0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市林口區南勢里文化二路一段341號1樓"
+ },
+ {
+  "name": "彼得好咖啡 新莊輔大店",
+  "rating": 4.5,
+  "reviews": 397,
+  "lat": 25.0308153,
+  "lng": 121.4315682,
+  "hex": "0x3442a70048336455:0xcf6bed5e917b3781",
+  "pid": "ChIJVWQzSACnQjQRgTd7kV7ta88",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區福營里福營路183號1 樓"
+ },
+ {
+  "name": "哈姆喫茶 hamu kissa -不定時公休請看IG-咖啡。甜點。輕食",
+  "rating": 4.8,
+  "reviews": 292,
+  "lat": 25.032966899999998,
+  "lng": 121.4327392,
+  "hex": "0x3442a7428462b139:0x8211d85911c948c",
+  "pid": "ChIJObFihEKnQjQRjJQckYUdIQg",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區營盤里中正路514巷25號"
+ },
+ {
+  "name": "成真咖啡 新莊迴龍店",
+  "rating": 4.8,
+  "reviews": 1018,
+  "lat": 25.0234712,
+  "lng": 121.413671,
+  "hex": "0x3442a7e45f45d709:0xdd46cb0781424b67",
+  "pid": "ChIJCddFX-SnQjQRZ0tCgQfLRt0",
+  "cats": [
+   "咖啡店",
+   "早午餐餐廳"
+  ],
+  "addr": "新北市新莊區雙鳳里新北大道七段848號"
+ },
+ {
+  "name": "朝暮豆行（咖啡、甜點、學開車）",
+  "rating": 4.8,
+  "reviews": 257,
+  "lat": 25.033039199999997,
+  "lng": 121.4361208,
+  "hex": "0x3442a7d5d2722e15:0x22b8e5e21f8f1415",
+  "pid": "ChIJFS5y0tWnQjQRFRSPH-LluCI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區中正路500號之1"
+ },
+ {
+  "name": "嵐天咖啡館 ARASHI SKY COFFEE",
+  "rating": 4.6,
+  "reviews": 2430,
+  "lat": 25.1227567,
+  "lng": 121.4126426,
+  "hex": "0x3442a500353c69df:0x7a735711475734cb",
+  "pid": "ChIJ32k8NQClQjQRyzRXRxFXc3o",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市八里區荖阡坑路50號-3號"
+ },
+ {
+  "name": "黑沐咖啡",
+  "rating": 4.6,
+  "reviews": 256,
+  "lat": 25.02658,
+  "lng": 121.427555,
+  "hex": "0x3442a7f2be501df5:0x437289cb0dae0855",
+  "pid": "ChIJ9R1QvvKnQjQRVQiuDcuJckM",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "新北市新莊區後港里後港一路90號"
+ },
+ {
+  "name": "甜心屋咖啡 Sweet Home Coffee",
+  "rating": 4.5,
+  "reviews": 264,
+  "lat": 25.0268966,
+  "lng": 121.42363929999999,
+  "hex": "0x3442a7f2bac5c7db:0x2b71fdbf9c8cac2c",
+  "pid": "ChIJ28fFuvKnQjQRLKyMnL_9cSs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區後德里民安路33號"
+ },
+ {
+  "name": "楓橋",
+  "rating": 4.6,
+  "reviews": 283,
+  "lat": 25.032978099999998,
+  "lng": 121.43607899999999,
+  "hex": "0x3442a7e7b1873c73:0x935c489ad82b0b4",
+  "pid": "ChIJczyHseenQjQRtLCCrYnENQk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區營盤里中正路496號"
+ },
+ {
+  "name": "NoVA CAFE",
+  "rating": 4.8,
+  "reviews": 589,
+  "lat": 25.0556277,
+  "lng": 121.38342899999999,
+  "hex": "0x3442a700495796d9:0x1b48ca131fb95753",
+  "pid": "ChIJ2ZZXSQCnQjQRU1e5HxPKSBs",
+  "cats": [
+   "咖啡店",
+   "早餐店",
+   "早午餐餐廳",
+   "甜品餐廳",
+   "餐廳"
+  ],
+  "addr": "桃園市龜山區長庚里樂學路590巷28號"
+ }
+]

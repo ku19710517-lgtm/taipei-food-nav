@@ -1,0 +1,243 @@
+[
+ {
+  "name": "牧羊人咖啡館",
+  "rating": 4.6,
+  "reviews": 2939,
+  "lat": 23.6034108,
+  "lng": 119.51839419999999,
+  "hex": "0x346c5bd102a0f485:0x46a45e30f99e3e71",
+  "pid": "ChIJhfSgAtFbbDQRcT6e-TBepEY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣西嶼鄉二崁村12號"
+ },
+ {
+  "name": "Bunny Café 白兔牌",
+  "rating": 4.9,
+  "reviews": 3273,
+  "lat": 23.657332399999998,
+  "lng": 119.5558281,
+  "hex": "0x346c5d0068753691:0xd4aa8ce0023af49",
+  "pid": "ChIJkTZ1aABdbDQRSa8jAM6oSg0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣白沙鄉通梁村189號"
+ },
+ {
+  "name": "Yicoffee（逸咖啡）",
+  "rating": 4.9,
+  "reviews": 501,
+  "lat": 23.572309699999998,
+  "lng": 119.5677468,
+  "hex": "0x346c5b00528eedf5:0x60bdb8c6643e15b",
+  "pid": "ChIJ9e2OUgBbbDQRW-FDZozbCwY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣馬公市光明里忠孝路42號"
+ },
+ {
+  "name": "光和咖啡",
+  "rating": 4.8,
+  "reviews": 564,
+  "lat": 23.587281299999997,
+  "lng": 119.60817829999999,
+  "hex": "0x346c5ac1ce0ef18b:0xda3be5bcb7c692e5",
+  "pid": "ChIJi_EOzsFabDQR5ZLGt7zlO9o",
+  "cats": [
+   "咖啡店",
+   "咖啡批發商"
+  ],
+  "addr": "澎湖縣湖西鄉許家村23之7號"
+ },
+ {
+  "name": "𝐧𝐢𝐤𝐨𝐧𝐢",
+  "rating": 4.9,
+  "reviews": 2107,
+  "lat": 23.5696379,
+  "lng": 119.5700959,
+  "hex": "0x346c5ba578decc7f:0xd372846d541481d6",
+  "pid": "ChIJf8zeeKVbbDQR1oEUVG2EctM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣馬公市中華路49-2號"
+ },
+ {
+  "name": "伊索拉咖啡館ISOLA COFFEE",
+  "rating": 4.7,
+  "reviews": 527,
+  "lat": 23.566458299999997,
+  "lng": 119.5684361,
+  "hex": "0x346c5af28352e173:0x3dc07c7f5b3208ca",
+  "pid": "ChIJc-FSg_JabDQRyggyW398wD0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣馬公市重慶里中興路2號"
+ },
+ {
+  "name": "M5 COFFEE 介丘咖啡-澎湖馬公門市",
+  "rating": 4.9,
+  "reviews": 488,
+  "lat": 23.566869699999998,
+  "lng": 119.56993109999999,
+  "hex": "0x346c5b25601f2c65:0x500243b875a72cb0",
+  "pid": "ChIJZSwfYCVbbDQRsCyndbhDAlA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣馬公市光復里海埔路54號"
+ },
+ {
+  "name": "蒙地卡羅咖啡館",
+  "rating": 4.7,
+  "reviews": 1882,
+  "lat": 23.567339,
+  "lng": 119.566834,
+  "hex": "0x346c5af2f43d4631:0x78a2efd634a7a94f",
+  "pid": "ChIJMUY99PJabDQRT6mnNNbvong",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣馬公市重慶里民生路17-4號"
+ },
+ {
+  "name": "及林春咖啡館",
+  "rating": 4.4,
+  "reviews": 10059,
+  "lat": 23.5594231,
+  "lng": 119.6428638,
+  "hex": "0x346c450647a9648d:0xadd03029ff70e07a",
+  "pid": "ChIJjWSpRwZFbDQReuBw_ykw0K0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣湖西鄉林投村1-3號"
+ },
+ {
+  "name": "笑ㄟCafé澎湖店",
+  "rating": 4.4,
+  "reviews": 1078,
+  "lat": 23.555883299999998,
+  "lng": 119.6390014,
+  "hex": "0x346c4500708a8fc9:0x88528647373f76f7",
+  "pid": "ChIJyY-KcABFbDQR93Y_N0eGUog",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣湖西鄉隘門村109之11號"
+ },
+ {
+  "name": "海島咖啡館｜貓咪咖啡館｜寵物友善",
+  "rating": 4.7,
+  "reviews": 1422,
+  "lat": 23.565168699999997,
+  "lng": 119.56469279999999,
+  "hex": "0x346c5af2fb29134d:0xcb1dfde249ba7252",
+  "pid": "ChIJTRMp-_JabDQRUnK6SeL9Hcs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣馬公市中央里惠民一路2號"
+ },
+ {
+  "name": "藍21咖啡輕食（最後點餐為打烊前一小時）",
+  "rating": 4.7,
+  "reviews": 774,
+  "lat": 23.5735036,
+  "lng": 119.57169499999999,
+  "hex": "0x346c5aef75efde8d:0x9f0ff1672179c504",
+  "pid": "ChIJjd7vde9abDQRBMV5IWfxD58",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣馬公市光明里陽明路115號"
+ },
+ {
+  "name": "壹咖啡(澎湖漁翁店)",
+  "rating": 4.7,
+  "reviews": 128,
+  "lat": 23.598876699999998,
+  "lng": 119.5059031,
+  "hex": "0x346c597e253977a3:0xecc122638d8a0c3a",
+  "pid": "ChIJo3c5JX5ZbDQROgyKjWMiwew",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣西嶼鄉池東村133-2號 池東零售市場2號店"
+ },
+ {
+  "name": "朵思咖啡DOORS CAFE",
+  "rating": 4.7,
+  "reviews": 414,
+  "lat": 23.564097399999998,
+  "lng": 119.5637732,
+  "hex": "0x346c5a8cbd05ec01:0x8d76e8bcce0c5c5d",
+  "pid": "ChIJAewFvYxabDQRXVwMzrzodo0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣馬公市復興里民族路15號"
+ },
+ {
+  "name": "時光夕語咖啡",
+  "rating": 4.7,
+  "reviews": 167,
+  "lat": 23.51916,
+  "lng": 119.5757903,
+  "hex": "0x346c51c9348bc06f:0xe99f27ac9300ba1f",
+  "pid": "ChIJb8CLNMlRbDQRH7oAk6wnn-k",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣馬公市井垵里1之14號井子垵1-6號對面之9"
+ },
+ {
+  "name": "映咖啡",
+  "rating": 4.8,
+  "reviews": 448,
+  "lat": 23.5848159,
+  "lng": 119.65883769999999,
+  "hex": "0x346c445cf4f76f93:0xf1b887607fea487a",
+  "pid": "ChIJk2_39FxEbDQRekjqf2CHuPE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣湖西鄉湖西村72 號"
+ },
+ {
+  "name": "友狐同饗",
+  "rating": 4.7,
+  "reviews": 253,
+  "lat": 23.574489999999997,
+  "lng": 119.573382,
+  "hex": "0x346c5be440987b0d:0x71c256ff5bff5d91",
+  "pid": "ChIJDXuYQORbbDQRkV3_W_9WwnE",
+  "cats": [
+   "咖啡店",
+   "藝廊咖啡廳",
+   "早餐店",
+   "早午餐餐廳",
+   "午餐餐廳",
+   "餐廳",
+   "沙律店"
+  ],
+  "addr": "澎湖縣馬公市光榮里光復路229-1號"
+ },
+ {
+  "name": "原豆工坊咖啡專賣店",
+  "rating": 4.8,
+  "reviews": 248,
+  "lat": 23.564091299999998,
+  "lng": 119.56508249999999,
+  "hex": "0x346c5af32efc5dcd:0x2d541a9c046a1d1a",
+  "pid": "ChIJzV38LvNabDQRGh1qBJwaVC0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣馬公市中央里惠安路2號"
+ }
+]

@@ -1,0 +1,267 @@
+[
+ {
+  "name": "双禾町鍋物-新莊店",
+  "rating": 4.8,
+  "reviews": 839,
+  "lat": 25.021096999999997,
+  "lng": 121.428046,
+  "hex": "0x3442a766e8ef1e0f:0x79fc5c36f6207139",
+  "pid": "ChIJDx7v6GanQjQROXEg9jZc_Hk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區民全里民安東路15號"
+ },
+ {
+  "name": "旬藏 海鮮鍋物",
+  "rating": 4.8,
+  "reviews": 539,
+  "lat": 25.0321289,
+  "lng": 121.4338552,
+  "hex": "0x3442a785ed14b9f1:0x2c530c8beca5252d",
+  "pid": "ChIJ8bkU7YWnQjQRLSWl7IsMUyw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區福營里建國一路1號"
+ },
+ {
+  "name": "初鍋趣-新莊後港店",
+  "rating": 4.9,
+  "reviews": 1276,
+  "lat": 25.026864999999997,
+  "lng": 121.42848699999999,
+  "hex": "0x3442a79718e5ec81:0xe44148fd8588632b",
+  "pid": "ChIJgezlGJenQjQRK2OIhf1IQeQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區後港里後港一路112號"
+ },
+ {
+  "name": "藝鍋物-新莊民安店",
+  "rating": 4.9,
+  "reviews": 967,
+  "lat": 25.021474599999998,
+  "lng": 121.4278544,
+  "hex": "0x3442a785190280fb:0x82c90757bfdfc1a1",
+  "pid": "ChIJ-4ACGYWnQjQRocHfv1cHyYI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區民全里民安路280號"
+ },
+ {
+  "name": "樂崎火鍋-新莊店",
+  "rating": 4.7,
+  "reviews": 7653,
+  "lat": 25.044399,
+  "lng": 121.444587,
+  "hex": "0x3442a7d7f182a0d1:0xcb67d733a7af997c",
+  "pid": "ChIJ0aCC8denQjQRfJmvpzPXZ8s",
+  "cats": [
+   "火鍋餐廳",
+   "壽喜燒和日式火鍋餐廳"
+  ],
+  "addr": "新北市新莊區立志里中平路 No. 49號"
+ },
+ {
+  "name": "井賀鍋物-新莊店",
+  "rating": 4.5,
+  "reviews": 523,
+  "lat": 25.0341636,
+  "lng": 121.44416249999999,
+  "hex": "0x3442a7214607af17:0xd7951c7a6cee500c",
+  "pid": "ChIJF68HRiGnQjQRDFDubHocldc",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區中正路425號"
+ },
+ {
+  "name": "沐沐鍋物 - 新莊中平店（最後收客時間21:30）",
+  "rating": 4.9,
+  "reviews": 2425,
+  "lat": 25.044441,
+  "lng": 121.444581,
+  "hex": "0x3442a75914ccf953:0xcb2a8b24f5423ad5",
+  "pid": "ChIJU_nMFFmnQjQR1TpC9SSLKss",
+  "cats": [
+   "火鍋餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "新北市新莊區立志里中平路51號"
+ },
+ {
+  "name": "鍋泰暖。泰式南洋火鍋-新北土城店 （請導航Times 土城中央路二段第2停車場，最快找到我們） ⭐️停車場資訊請點入訂位系統查看⭐️",
+  "rating": 4.5,
+  "reviews": 718,
+  "lat": 24.9791976,
+  "lng": 121.4451993,
+  "hex": "0x34681d005c09fd59:0xa96a516a2caada2a",
+  "pid": "ChIJWf0JXAAdaDQRKtqqLGpRaqk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市土城區員林里中央路二段21巷128號"
+ },
+ {
+  "name": "狂一鍋-新莊復興店",
+  "rating": 4.7,
+  "reviews": 2276,
+  "lat": 25.041602299999997,
+  "lng": 121.44562219999999,
+  "hex": "0x3442a996fc8dc051:0x55493f2edc1003b4",
+  "pid": "ChIJUcCN_JapQjQRtAMQ3C4_SVU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區立功里復興路一段1、3號1樓"
+ },
+ {
+  "name": "沐樂享鍋 精緻鍋物．蔬食無限放題 新莊中原店",
+  "rating": 4.9,
+  "reviews": 2776,
+  "lat": 25.054240399999998,
+  "lng": 121.445295,
+  "hex": "0x3442a7e9d4537ca5:0xa8af85f60a67b71d",
+  "pid": "ChIJpXxT1OmnQjQRHbdnCvaFr6g",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "新北市新莊區中原里中原路341號"
+ },
+ {
+  "name": "鼎鼎香涮涮屋-旗艦店",
+  "rating": 4.7,
+  "reviews": 1415,
+  "lat": 25.0226525,
+  "lng": 121.42548099999999,
+  "hex": "0x3442a73a743c87fd:0x2060da68c00abf7",
+  "pid": "ChIJ_Yc8dDqnQjQR96sAjKYNBgI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區八德里八德街5號"
+ },
+ {
+  "name": "喜園火鍋新莊幸福店",
+  "rating": 4.9,
+  "reviews": 4275,
+  "lat": 25.0488535,
+  "lng": 121.4462597,
+  "hex": "0x3442a7d59121451d:0x42b3c4742848cead",
+  "pid": "ChIJHUUhkdWnQjQRrc5IKHTEs0I",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "新北市新莊區立廷里幸福路801巷1號"
+ },
+ {
+  "name": "韓哥哥石頭火鍋 Brother Han Stone Hot Pot",
+  "rating": 4.8,
+  "reviews": 7204,
+  "lat": 25.043768099999998,
+  "lng": 121.4521582,
+  "hex": "0x3442a96d7d607b87:0xf50914fe4d73b368",
+  "pid": "ChIJh3tgfW2pQjQRaLNzTf4UCfU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區中和里復興路一段203號"
+ },
+ {
+  "name": "很秋鍋物-新莊店",
+  "rating": 4.8,
+  "reviews": 4774,
+  "lat": 25.048212499999998,
+  "lng": 121.44492899999999,
+  "hex": "0x3442a92ee5d05249:0xcf15048a70416475",
+  "pid": "ChIJSVLQ5S6pQjQRdWRBcIoEFc8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區立廷里中平路192號"
+ },
+ {
+  "name": "旭鍋 XU Guo-新莊店《火鍋推薦》人氣個人鍋｜特色鍋物｜平價｜熱門｜好吃｜海鮮火鍋｜聚餐鍋物",
+  "rating": 4.9,
+  "reviews": 1320,
+  "lat": 25.039122,
+  "lng": 121.4464869,
+  "hex": "0x3442a9f0da96f12d:0x6529000dc148a141",
+  "pid": "ChIJLfGW2vCpQjQRQaFIwQ0AKWU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區立言里新泰路221號"
+ },
+ {
+  "name": "聚饗幸福鍋物",
+  "rating": 4.9,
+  "reviews": 1335,
+  "lat": 25.0505285,
+  "lng": 121.45202499999999,
+  "hex": "0x3442a9c61ca08103:0xe6f9e6c570d510be",
+  "pid": "ChIJA4GgHMapQjQRvhDVcMXm-eY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區中隆里中港路509號"
+ },
+ {
+  "name": "大魔大滿足鍋物-新莊店",
+  "rating": 4.9,
+  "reviews": 3596,
+  "lat": 25.0494445,
+  "lng": 121.44488779999999,
+  "hex": "0x3442a79b5ba0b8df:0x433ad9a3c91cd37",
+  "pid": "ChIJ37igW5unQjQRN82RPJqtMwQ",
+  "cats": [
+   "火鍋餐廳",
+   "海鮮餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "新北市新莊區中平里中平路248號"
+ },
+ {
+  "name": "御鼎湯 原本鍋物 新莊幸福店",
+  "rating": 4.9,
+  "reviews": 1815,
+  "lat": 25.0475046,
+  "lng": 121.4473805,
+  "hex": "0x3442a921bfb6c86b:0x5c9b2b817ee0de3e",
+  "pid": "ChIJa8i2vyGpQjQRPt7gfoErm1w",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區中宏里中和街79號"
+ },
+ {
+  "name": "鼎鼎香涮涮屋-富國店",
+  "rating": 4.3,
+  "reviews": 1102,
+  "lat": 25.0257212,
+  "lng": 121.4211895,
+  "hex": "0x3442a76fd9e7dc85:0x7bb7c594657c3d30",
+  "pid": "ChIJhdzn2W-nQjQRMD18ZZTFt3s",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區萬安里富國路101號1樓"
+ },
+ {
+  "name": "熟度精緻鍋物-新莊昌平店",
+  "rating": 4.8,
+  "reviews": 2224,
+  "lat": 25.0520475,
+  "lng": 121.4546621,
+  "hex": "0x3442a9cde1860a5d:0xd68202675987e9af",
+  "pid": "ChIJXQqG4c2pQjQRr-mHWWcCgtY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區昌隆里昌平街33號"
+ }
+]

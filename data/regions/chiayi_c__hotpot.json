@@ -1,0 +1,270 @@
+[
+ {
+  "name": "井賀鍋物-嘉義店",
+  "rating": 4.6,
+  "reviews": 910,
+  "lat": 23.4771346,
+  "lng": 120.4422221,
+  "hex": "0x346e95001ee42d89:0xbfa7dbb97f597e8b",
+  "pid": "ChIJiS3kHgCVbjQRi35Zf7nbp78",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市西區書院里仁愛路520號"
+ },
+ {
+  "name": "燒瓶子。大肆の鍋 嘉義店",
+  "rating": 4.8,
+  "reviews": 4670,
+  "lat": 23.4828296,
+  "lng": 120.445723,
+  "hex": "0x346e95ec9afe73c5:0xd9215d6a4eeb1f2",
+  "pid": "ChIJxXP-muyVbjQR8rHupNYVkg0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市西區番社里民生北路309號"
+ },
+ {
+  "name": "野川堂秘境鍋物 嘉義店",
+  "rating": 4.8,
+  "reviews": 5000,
+  "lat": 23.4964031,
+  "lng": 120.45134669999999,
+  "hex": "0x346e95196b122c99:0xb3020a14597d6cc4",
+  "pid": "ChIJmSwSaxmVbjQRxGx9WRQKArM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市東區中庄里忠孝路499號"
+ },
+ {
+  "name": "吾將鍋物-嘉義市府店",
+  "rating": 4.9,
+  "reviews": 838,
+  "lat": 23.4838,
+  "lng": 120.4536364,
+  "hex": "0x346e95c3b1611e47:0x3d731da3b7f426d7",
+  "pid": "ChIJRx5hscOVbjQR1yb0t6Mdcz0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市東區林森里忠孝路205號"
+ },
+ {
+  "name": "嗑肉石鍋-嘉義興嘉店(二代店)",
+  "rating": 4.9,
+  "reviews": 2165,
+  "lat": 23.4691296,
+  "lng": 120.4348854,
+  "hex": "0x346e97001aa051b3:0x33d4f845467dd961",
+  "pid": "ChIJs1GgGgCXbjQRYdl9RkX41DM",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "嘉義市西區興業西路504號"
+ },
+ {
+  "name": "瀧賀鍋物專賣",
+  "rating": 4.8,
+  "reviews": 172,
+  "lat": 23.4785909,
+  "lng": 120.4439137,
+  "hex": "0x346e950a555fee9d:0x5a5cbce50303790c",
+  "pid": "ChIJne5fVQqVbjQRDHkDA-W8XFo",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市西區書院里中正路619號"
+ },
+ {
+  "name": "狂一鍋-嘉義博愛店",
+  "rating": 4.8,
+  "reviews": 1281,
+  "lat": 23.4713372,
+  "lng": 120.4317229,
+  "hex": "0x346e97b2f70cdfdf:0x1afb740274e2e862",
+  "pid": "ChIJ398M97KXbjQRYujidAJ0-xo",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市西區博愛路二段461號1樓"
+ },
+ {
+  "name": "馨月複合式餐飲",
+  "rating": 4.7,
+  "reviews": 745,
+  "lat": 23.482225,
+  "lng": 120.43654719999999,
+  "hex": "0x346e95004b03be7d:0x71e63c5c0967ce65",
+  "pid": "ChIJfb4DSwCVbjQRZc5nCVw85nE",
+  "cats": [
+   "火鍋餐廳",
+   "食堂與定食餐廳"
+  ],
+  "addr": "嘉義市西區福全里中興路157號"
+ },
+ {
+  "name": "蜀都串串火鍋-嘉義店(最後收客時間22:45)",
+  "rating": 4.9,
+  "reviews": 548,
+  "lat": 23.478732599999997,
+  "lng": 120.4458471,
+  "hex": "0x346e95b596cbb499:0x327fb477d6d00643",
+  "pid": "ChIJmbTLlrWVbjQRQwbQ1ne0fzI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市西區中正路547號"
+ },
+ {
+  "name": "鼎盛十里鍋物嘉義店",
+  "rating": 4.4,
+  "reviews": 6133,
+  "lat": 23.477408699999998,
+  "lng": 120.4691034,
+  "hex": "0x346e95f7b8f95125:0xd088bbf10ae72eb1",
+  "pid": "ChIJJVH5uPeVbjQRsS7nCvG7iNA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市東區長竹里大雅路二段563-1號"
+ },
+ {
+  "name": "橘子火鍋-嘉義店（鴛鴦共鍋/寵物友善餐廳）",
+  "rating": 4.6,
+  "reviews": 1336,
+  "lat": 23.468109,
+  "lng": 120.442532,
+  "hex": "0x346e95757eea19b9:0x8fa8e47d92a9ad19",
+  "pid": "ChIJuRnqfnWVbjQRGa2pkn3kqI8",
+  "cats": [
+   "火鍋餐廳",
+   "自助餐廳",
+   "親子餐廳",
+   "餐廳"
+  ],
+  "addr": "嘉義市西區自強里興業西路157號"
+ },
+ {
+  "name": "小旬湯-日式涮涮鍋| 成吉思汗鍋 ｜素食火鍋（晚上八點最後點餐時間）",
+  "rating": 4.8,
+  "reviews": 1965,
+  "lat": 23.477438,
+  "lng": 120.4720626,
+  "hex": "0x346e9425fa26ef71:0xb1764de7b4d04c72",
+  "pid": "ChIJce8m-iWUbjQRckzQtOdNdrE",
+  "cats": [
+   "火鍋餐廳",
+   "壽喜燒和日式火鍋餐廳"
+  ],
+  "addr": "嘉義市東區長竹里大雅路二段469號"
+ },
+ {
+  "name": "肉食主義 嘉義店",
+  "rating": 4.6,
+  "reviews": 1454,
+  "lat": 23.482072799999997,
+  "lng": 120.45703689999999,
+  "hex": "0x346e95d7f98695c5:0xd79cd1cd0f18a14e",
+  "pid": "ChIJxZWG-deVbjQRTqEYD83RnNc",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市東區中山里中山路104號"
+ },
+ {
+  "name": "聚 日式鍋物 嘉義垂楊店",
+  "rating": 4.9,
+  "reviews": 1465,
+  "lat": 23.4729954,
+  "lng": 120.44360209999999,
+  "hex": "0x346e950a61f4153d:0x8ff738a462a75d5d",
+  "pid": "ChIJPRX0YQqVbjQRXV2nYqQ4948",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市西區培元里垂楊路455號2樓"
+ },
+ {
+  "name": "佳億石頭火鍋 嘉義林森店",
+  "rating": 4.8,
+  "reviews": 79,
+  "lat": 23.487710099999997,
+  "lng": 120.46037,
+  "hex": "0x346e95001d3bbbdf:0x554abe5a759c1a81",
+  "pid": "ChIJ37s7HQCVbjQRgRqcdVq-SlU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市東區太平里林森東路161號"
+ },
+ {
+  "name": "逸小鍋 鍋の物 嘉義仁愛店",
+  "rating": 4.7,
+  "reviews": 412,
+  "lat": 23.4755154,
+  "lng": 120.4422646,
+  "hex": "0x346e95004316f7b7:0xd4423327d0c84a50",
+  "pid": "ChIJt_cWQwCVbjQRUErI0CczQtQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市西區書院里仁愛路452號"
+ },
+ {
+  "name": "火鍋世家 嘉義尊爵店",
+  "rating": 4.7,
+  "reviews": 969,
+  "lat": 23.478776,
+  "lng": 120.4340646,
+  "hex": "0x346e975ab0bc3391:0x6ca368cc0675578a",
+  "pid": "ChIJkTO8sFqXbjQRild1Bsxoo2w",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市西區福全里友愛路79號"
+ },
+ {
+  "name": "一品香火鍋嘉義店（無預約）",
+  "rating": 4.3,
+  "reviews": 1885,
+  "lat": 23.466014299999998,
+  "lng": 120.440058,
+  "hex": "0x346e941f5fb77a79:0xaad4b313ad47a9cf",
+  "pid": "ChIJeXq3Xx-UbjQRz6lHrROz1Ko",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "嘉義市西區福民里新民路613號"
+ },
+ {
+  "name": "藝鍋物 嘉義新生店",
+  "rating": 4.6,
+  "reviews": 430,
+  "lat": 23.491844399999998,
+  "lng": 120.45799369999999,
+  "hex": "0x346e9553b69618db:0xb3da694c4eef1e8a",
+  "pid": "ChIJ2xiWtlOVbjQRih7vTkxp2rM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市東區太平里新生路547號"
+ },
+ {
+  "name": "億品鍋嘉義中山店",
+  "rating": 4.6,
+  "reviews": 905,
+  "lat": 23.4819182,
+  "lng": 120.455846,
+  "hex": "0x346e951bb845ed03:0x5caea271c6fed991",
+  "pid": "ChIJA-1FuBuVbjQRkdn-xnGirlw",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "嘉義市東區中山里中山路126號"
+ }
+]

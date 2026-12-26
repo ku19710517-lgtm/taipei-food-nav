@@ -1,0 +1,237 @@
+[
+ {
+  "name": "JJ 甜點研究所（甜點店）",
+  "rating": 4.9,
+  "reviews": 572,
+  "lat": 23.975189,
+  "lng": 121.60101909999999,
+  "hex": "0x34689f006568529f:0xe13c7aa4972b8837",
+  "pid": "ChIJn1JoZQCfaDQRN4grl6R6POE",
+  "cats": [
+   "甜品店",
+   "到會服務",
+   "咖啡店",
+   "禮盒專賣店",
+   "午餐餐廳",
+   "意大利麵食店"
+  ],
+  "addr": "花蓮縣花蓮市主力里中華路251-5號"
+ },
+ {
+  "name": "歪歪歪甜點 YYY Dessert",
+  "rating": 4.3,
+  "reviews": 2579,
+  "lat": 23.9757224,
+  "lng": 121.60799779999999,
+  "hex": "0x34689f947707e2ff:0xf86cfecd001ab949",
+  "pid": "ChIJ_-IHd5SfaDQRSbkaAM3-bPg",
+  "cats": [
+   "甜品店",
+   "中式糕餅店",
+   "咖啡店",
+   "甜品餐廳",
+   "糕餅店"
+  ],
+  "addr": "花蓮縣花蓮市主商里南京街328號"
+ },
+ {
+  "name": "Lily Bake Shop ｜甜點｜烘焙｜ (公休日依粉專公告為主）",
+  "rating": 4.8,
+  "reviews": 47,
+  "lat": 23.9673855,
+  "lng": 121.598591,
+  "hex": "0x34689fa6fbd35ccb:0x4b8237849a9e9ef",
+  "pid": "ChIJy1zT-6afaDQR7-mpSXgjuAQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "花蓮縣花蓮市主農里福建街45號"
+ },
+ {
+  "name": "杜倫先生丨花蓮名產丨伴手禮｜麻糬｜甜點｜蛋糕",
+  "rating": 4.7,
+  "reviews": 2390,
+  "lat": 23.9762012,
+  "lng": 121.60934549999999,
+  "hex": "0x34689fc1c357b365:0x79e5fe69aec2b382",
+  "pid": "ChIJZbNXw8GfaDQRgrPCrmn-5Xk",
+  "cats": [
+   "甜品店",
+   "禮盒專賣店"
+  ],
+  "addr": "花蓮縣花蓮市民生里中華路23號"
+ },
+ {
+  "name": "邊境法式點心坊",
+  "rating": 4.4,
+  "reviews": 7728,
+  "lat": 23.985538,
+  "lng": 121.60461959999999,
+  "hex": "0x34689fb86f603bc7:0x9e7755e27d50e4da",
+  "pid": "ChIJxztgb7ifaDQR2uRQfeJVd54",
+  "cats": [
+   "甜品餐廳",
+   "咖啡店",
+   "餅店"
+  ],
+  "addr": "花蓮縣花蓮市國安里明智街73號"
+ },
+ {
+  "name": "花蓮甜點·巴斯克‧司康 ‧芙依瑪（預約制)",
+  "rating": 4.8,
+  "reviews": 519,
+  "lat": 23.967970899999997,
+  "lng": 121.5991579,
+  "hex": "0x34689f2ee983ccad:0x61ef25d29a73c023",
+  "pid": "ChIJrcyD6S6faDQRI8BzmtIl72E",
+  "cats": [
+   "甜品店",
+   "糕餅店"
+  ],
+  "addr": "花蓮縣花蓮市主農里福建街71巷16號"
+ },
+ {
+  "name": "日勻甜點工作室",
+  "rating": 4.9,
+  "reviews": 641,
+  "lat": 23.969981699999998,
+  "lng": 121.59613999999999,
+  "hex": "0x34689f0072180649:0x42442ac3c96e4157",
+  "pid": "ChIJSQYYcgCfaDQRV0FuycMqREI",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "花蓮縣花蓮市主農里中正路75號"
+ },
+ {
+  "name": "貝拉甜品 專賣-花蓮店",
+  "rating": 4.7,
+  "reviews": 131,
+  "lat": 23.9741005,
+  "lng": 121.57791739999999,
+  "hex": "0x34689fff7d35ff99:0x524eb33a859c9ee6",
+  "pid": "ChIJmf81ff-faDQR5p6chTqzTlI",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "花蓮縣吉安鄉吉安村中山路三段36號"
+ },
+ {
+  "name": "四分之旅甜點工作室",
+  "rating": 4.5,
+  "reviews": 391,
+  "lat": 23.9888047,
+  "lng": 121.5732738,
+  "hex": "0x34689f0dc4b6e61b:0x208c92137b0b2635",
+  "pid": "ChIJG-a2xA2faDQRNSYLexOSjCA",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "花蓮縣吉安鄉吉安路一段93號"
+ },
+ {
+  "name": "甜點騎士",
+  "rating": 4.9,
+  "reviews": 92,
+  "lat": 23.9783069,
+  "lng": 121.604946,
+  "hex": "0x34689f19319f87ef:0x746d2e23d453f4de",
+  "pid": "ChIJ74efMRmfaDQR3vRT1CMubXQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "花蓮縣花蓮市國治里民國路22號"
+ },
+ {
+  "name": "原來有點甜 // 今日甜點：杜拜巧克力、芒果鐵觀音、鳳梨巴斯克",
+  "rating": 4.9,
+  "reviews": 570,
+  "lat": 23.9098422,
+  "lng": 121.60342109999999,
+  "hex": "0x3468a1529ea11995:0xb0517c61c8fa850",
+  "pid": "ChIJlRmhnlKhaDQRUKiPHMYXBQs",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "花蓮縣壽豐鄉鹽寮村大坑39號"
+ },
+ {
+  "name": "米妞私房手作甜點",
+  "rating": 4.9,
+  "reviews": 26,
+  "lat": 23.990557199999998,
+  "lng": 121.57462749999999,
+  "hex": "0x34689fb3371f3e6b:0xa1b56a77d6e64aba",
+  "pid": "ChIJaz4fN7OfaDQRukrm1ndqtaE",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "花蓮縣吉安鄉永安村吉安路一段55-8號"
+ },
+ {
+  "name": "Légendezo傳說咖啡甜點屋",
+  "rating": 4.6,
+  "reviews": 1634,
+  "lat": 23.981227,
+  "lng": 121.6079845,
+  "hex": "0x34689f071d3d973f:0x7b11a4787ce0621e",
+  "pid": "ChIJP5c9HQefaDQRHmLgfHikEXs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "花蓮縣花蓮市國威里三民街47-1號"
+ },
+ {
+  "name": "五喵（入口在後巷北濱街58巷）",
+  "rating": 4.9,
+  "reviews": 392,
+  "lat": 23.9750747,
+  "lng": 121.61551379999999,
+  "hex": "0x34689f843e0e20cb:0xeacbfc7f217ecc4e",
+  "pid": "ChIJyyAOPoSfaDQRTsx-IX_8y-o",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "花蓮縣花蓮市光華街7號北濱街58巷入口在"
+ },
+ {
+  "name": "豆 茶寮",
+  "rating": 4.6,
+  "reviews": 8356,
+  "lat": 23.9743359,
+  "lng": 121.614308,
+  "hex": "0x34689fcf8db85fc5:0xbc92fd364e8d3112",
+  "pid": "ChIJxV-4jc-faDQREjGNTjb9krw",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "花蓮縣花蓮市民主里北濱街27-1號"
+ },
+ {
+  "name": "厚。點甜",
+  "rating": 4.9,
+  "reviews": 673,
+  "lat": 23.9741847,
+  "lng": 121.60833029999999,
+  "hex": "0x34689f567e81f975:0x573b7945ee3d616b",
+  "pid": "ChIJdfmBflafaDQRa2E97kV5O1c",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "花蓮縣花蓮市成功街300巷13之一號"
+ },
+ {
+  "name": "初衷·手作甜點",
+  "rating": 4.9,
+  "reviews": 84,
+  "lat": 23.9706399,
+  "lng": 121.5991931,
+  "hex": "0x34689f5247168cab:0xdac1a9fa68e673c5",
+  "pid": "ChIJq4wWR1KfaDQRxXPmaPqpwdo",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "花蓮縣花蓮市主安里中正路184巷17號1樓"
+ }
+]

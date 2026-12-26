@@ -1,0 +1,248 @@
+[
+ {
+  "name": "瀾島 花型檸檬塔 埔里創始店",
+  "rating": 4.8,
+  "reviews": 811,
+  "lat": 23.968649799999998,
+  "lng": 120.95751299999999,
+  "hex": "0x346927f371940ea9:0x971847838bb72187",
+  "pid": "ChIJqQ6UcfMnaTQRhyG3i4NHGJc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣埔里鎮大城里中山路三段303號"
+ },
+ {
+  "name": "Buonissimo柏尼西蒙甜點工坊",
+  "rating": 4.6,
+  "reviews": 670,
+  "lat": 23.9604157,
+  "lng": 120.97752949999999,
+  "hex": "0x34692d6bdea6f1a3:0xc78e1749a63adc9e",
+  "pid": "ChIJo_Gm3mstaTQRntw6pkkXjsc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣埔里鎮枇杷里和平東路157號1樓"
+ },
+ {
+  "name": "空中的魚乳酪蛋糕丨日月潭伴手禮",
+  "rating": 4.6,
+  "reviews": 726,
+  "lat": 23.8965812,
+  "lng": 120.9355083,
+  "hex": "0x3468d7aa83a1f9a9:0x8a4bd071b804f766",
+  "pid": "ChIJqfmhg6rXaDQRZvcEuHHQS4o",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "芝士專賣店"
+  ],
+  "addr": "南投縣魚池鄉魚池村魚池街435號"
+ },
+ {
+  "name": "天子舒芙蕾 埔里酒廠門市",
+  "rating": 4.9,
+  "reviews": 1024,
+  "lat": 23.969090599999998,
+  "lng": 120.959712,
+  "hex": "0x3468d9a178df6e07:0x1e84ba80b0dda2be",
+  "pid": "ChIJB27feKHZaDQRvqLdsIC6hB4",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣埔里鎮大城里中山路三段178號埔里酒廠的狀元館內"
+ },
+ {
+  "name": "果丘in 手作白木耳吸凍飲專賣店",
+  "rating": 4.7,
+  "reviews": 1031,
+  "lat": 23.966870099999998,
+  "lng": 120.9583445,
+  "hex": "0x3468d990e185dc2b:0xe5428a0aaaac09e5",
+  "pid": "ChIJK9yF4ZDZaDQR5QmsqgqKQuU",
+  "cats": [
+   "甜品店",
+   "精品店",
+   "旅遊景點"
+  ],
+  "addr": "南投縣埔里鎮大城里大城路2-10號"
+ },
+ {
+  "name": "埔里陳玉珍肉脯",
+  "rating": 4.3,
+  "reviews": 133,
+  "lat": 23.962644599999997,
+  "lng": 120.96709519999999,
+  "hex": "0x3468d9985a857ebf:0xf689349be81bc085",
+  "pid": "ChIJv36FWpjZaDQRhcAb6Js0ifY",
+  "cats": [
+   "加工肉品店",
+   "禮盒專賣店",
+   "精品店",
+   "肉類包裝公司"
+  ],
+  "addr": "南投縣埔里鎮南門里南盛街100號"
+ },
+ {
+  "name": "田園紅茶手工蛋捲",
+  "rating": 4.5,
+  "reviews": 295,
+  "lat": 23.8651785,
+  "lng": 120.91169579999999,
+  "hex": "0x3468d60e3c6b1761:0x29098b07dde73837",
+  "pid": "ChIJYRdrPA7WaDQRNzjn3QeLCSk",
+  "cats": [
+   "糖果糕餅店",
+   "甜品店"
+  ],
+  "addr": "南投縣魚池鄉水社村名勝街6號中興路38號附近（中興停車場入口對面"
+ },
+ {
+  "name": "麥蛋糕My Cake-埔里店［伴手禮、古早味、蛋糕、彌月、手工餅乾］",
+  "rating": 4.8,
+  "reviews": 29,
+  "lat": 23.9626651,
+  "lng": 120.96705329999999,
+  "hex": "0x3468d92868f211cb:0xa9da1521400021ea",
+  "pid": "ChIJyxHyaCjZaDQR6iEAQCEV2qk",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "南投縣埔里鎮同聲里南盛街104號"
+ },
+ {
+  "name": "香草騎士 - 香草甜點專門店",
+  "rating": 4.5,
+  "reviews": 2994,
+  "lat": 23.9776693,
+  "lng": 120.9899799,
+  "hex": "0x3468dbd82f9c6941:0x762973afbcb345fa",
+  "pid": "ChIJQWmcL9jbaDQR-kWzvK9zKXY",
+  "cats": [
+   "甜品店",
+   "巧克力咖啡館",
+   "朱古力店",
+   "咖啡店",
+   "公路休息站"
+  ],
+  "addr": "南投縣埔里鎮蜈蚣里中山路一段241-2號"
+ },
+ {
+  "name": "Darren’s Bakery 達倫老爸餅乾小舖",
+  "rating": 4.8,
+  "reviews": 214,
+  "lat": 23.9647,
+  "lng": 120.9685803,
+  "hex": "0x3468d9993c19ef97:0xed557148bf660ff5",
+  "pid": "ChIJl-8ZPJnZaDQR9Q9mv0hxVe0",
+  "cats": [
+   "曲奇餅店"
+  ],
+  "addr": "南投縣埔里鎮東門里東榮路155號"
+ },
+ {
+  "name": "Cona's妮娜巧克力 夢想城堡觀光工廠(當月壽星免費入園) 世界金牌巧克力",
+  "rating": 4.3,
+  "reviews": 55698,
+  "lat": 23.9433221,
+  "lng": 120.9295109,
+  "hex": "0x3468d9cc9a161b1d:0x7a799e2886828d7",
+  "pid": "ChIJHRsWmszZaDQR1yhoiOKZpwc",
+  "cats": [
+   "巧克力工廠",
+   "朱古力店",
+   "咖啡店",
+   "甜品店",
+   "雪糕店",
+   "午餐餐廳",
+   "研究與產品開發",
+   "旅遊景點"
+  ],
+  "addr": "南投縣埔里鎮桃米里桃米路32號"
+ },
+ {
+  "name": "梅有意思 | 日月潭特色禮品 | 在地梅酒 | 伴手禮",
+  "rating": 4.5,
+  "reviews": 30,
+  "lat": 23.8489444,
+  "lng": 120.93035189999999,
+  "hex": "0x3468d51c550c3ed5:0x9bd548baa3094f6f",
+  "pid": "ChIJ1T4MVRzVaDQRb08Jo7pI1Zs",
+  "cats": [
+   "紀念品商店"
+  ],
+  "addr": "南投縣魚池鄉日月村義勇街124號1F"
+ },
+ {
+  "name": "永利豐餅舖-南投伴手禮 冰淇淋蛋糕 埔里伴手禮 南投推薦餅店 埔里蛋糕 南投麵包蛋糕 埔里好吃麵包 南投會議餐盒 南投點心餐盒",
+  "rating": 4.9,
+  "reviews": 51,
+  "lat": 23.9655794,
+  "lng": 120.96595819999999,
+  "hex": "0x3468d998b82474e9:0xe260fe015318b9b3",
+  "pid": "ChIJ6XQkuJjZaDQRs7kYUwH-YOI",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "南投縣埔里鎮南門里西安路一段78號"
+ },
+ {
+  "name": "Feeling18生吐司門市",
+  "rating": 4.1,
+  "reviews": 2074,
+  "lat": 23.957572,
+  "lng": 120.97497089999999,
+  "hex": "0x3468d9903fd0e28d:0xd0119a1dbd818970",
+  "pid": "ChIJjeLQP5DZaDQRcImBvR2aEdA",
+  "cats": [
+   "餅店",
+   "甜品店"
+  ],
+  "addr": "南投縣埔里鎮枇杷里慈恩街17號"
+ },
+ {
+  "name": "山禮拾光｜日月潭紅茶&伴手禮｜Sun Moon Lake Tea & Gifts |",
+  "rating": 4.9,
+  "reviews": 34,
+  "lat": 23.8490997,
+  "lng": 120.9304141,
+  "hex": "0x3468d574e43e371b:0xc0213354b47eabd6",
+  "pid": "ChIJGzc-5HTVaDQR1qt-tFQzIcA",
+  "cats": [
+   "紀念品商店"
+  ],
+  "addr": "南投縣魚池鄉日月村水沙連街9號1F"
+ },
+ {
+  "name": "守匠日式甜點",
+  "rating": 4.9,
+  "reviews": 297,
+  "lat": 23.957604099999998,
+  "lng": 120.97496539999999,
+  "hex": "0x3468d92d0082b6a9:0x9a0b0a346baf43b7",
+  "pid": "ChIJqbaCAC3ZaDQRt0OvazQKC5o",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "芝士專賣店"
+  ],
+  "addr": "南投縣埔里鎮枇杷里慈恩街15號"
+ },
+ {
+  "name": "築玥紅茶蛋捲",
+  "rating": 4.8,
+  "reviews": 110,
+  "lat": 23.8648055,
+  "lng": 120.9106855,
+  "hex": "0x3468d70f6f45765f:0xfa27a69740cd93c0",
+  "pid": "ChIJX3ZFbw_XaDQRwJPNQJemJ_o",
+  "cats": [
+   "糖果糕餅店",
+   "餅店",
+   "曲奇餅店",
+   "茶葉店"
+  ],
+  "addr": "南投縣魚池鄉水社村中興路72之1號"
+ }
+]

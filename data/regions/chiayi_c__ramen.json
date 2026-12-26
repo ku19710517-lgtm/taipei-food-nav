@@ -1,0 +1,260 @@
+[
+ {
+  "name": "初八麵食堂（嘉義店）",
+  "rating": 4.7,
+  "reviews": 2439,
+  "lat": 23.4824385,
+  "lng": 120.4552392,
+  "hex": "0x346e9434e55b81bb:0x9df3f739f70d10ea",
+  "pid": "ChIJu4Fb5TSUbjQR6hAN9zn3850",
+  "cats": [
+   "拉麵店",
+   "餐廳",
+   "日式炸豬扒餐廳",
+   "素食餐廳"
+  ],
+  "addr": "嘉義市東區中山里安樂街188號"
+ },
+ {
+  "name": "山越拉麵",
+  "rating": 4.5,
+  "reviews": 4025,
+  "lat": 23.478866699999998,
+  "lng": 120.4505569,
+  "hex": "0x346e9432323802b9:0x71df486d4c2ed3f4",
+  "pid": "ChIJuQI4MjKUbjQR9NMuTG1I33E",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市東區中央里中正路349號"
+ },
+ {
+  "name": "麺屋一方 拉麵專門店",
+  "rating": 4.6,
+  "reviews": 717,
+  "lat": 23.4704502,
+  "lng": 120.4477756,
+  "hex": "0x346e95aba571fbcd:0xfb7bddfeea903938",
+  "pid": "ChIJzftxpauVbjQRODmQ6v7de_s",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市西區育英里永安街279號"
+ },
+ {
+  "name": "將屋拉麵三號店-嘉義店",
+  "rating": 4.7,
+  "reviews": 745,
+  "lat": 23.4757048,
+  "lng": 120.44799379999999,
+  "hex": "0x346e957e3391270f:0x52457e37498f7915",
+  "pid": "ChIJDyeRM36VbjQRFXmPSTd-RVI",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市西區文化里民族路523號"
+ },
+ {
+  "name": "MR豚骨拉麵",
+  "rating": 4.3,
+  "reviews": 830,
+  "lat": 23.471204999999998,
+  "lng": 120.4425212,
+  "hex": "0x346e9588ad5fcd7f:0xc2e322198b10ee4e",
+  "pid": "ChIJf81frYiVbjQRTu4Qixki48I",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市西區垂楊里仁愛路229號"
+ },
+ {
+  "name": "行助賢野ラーメン",
+  "rating": 4.9,
+  "reviews": 223,
+  "lat": 23.4542128,
+  "lng": 120.4559451,
+  "hex": "0x346e95003c54c745:0x313dbb33467f1dd8",
+  "pid": "ChIJRcdUPACVbjQR2B1_RjO7PTE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市東區興村里溪興街153巷12弄33號"
+ },
+ {
+  "name": "煙拉麵けむり",
+  "rating": 4.7,
+  "reviews": 1562,
+  "lat": 23.4769321,
+  "lng": 120.4449844,
+  "hex": "0x346e95a5c5b04bd1:0xcdfa02e3d771ffd1",
+  "pid": "ChIJ0UuwxaWVbjQR0f9x1-MC-s0",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市西區西榮里蘭井街363號"
+ },
+ {
+  "name": "瀧野拉麵",
+  "rating": 4.7,
+  "reviews": 1502,
+  "lat": 23.476574799999998,
+  "lng": 120.45438279999999,
+  "hex": "0x346e95e12545e48b:0xae07eb0b0f7ac071",
+  "pid": "ChIJi-RFJeGVbjQRccB6DwvrB64",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市東區民族里民族路262號"
+ },
+ {
+  "name": "九湯屋日本拉麵 嘉義光彩店",
+  "rating": 4.3,
+  "reviews": 621,
+  "lat": 23.4774747,
+  "lng": 120.44111439999999,
+  "hex": "0x346e94305f258093:0x340d6351cfe14029",
+  "pid": "ChIJk4AlXzCUbjQRKUDhz1FjDTQ",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市西區書院里光彩街708號600"
+ },
+ {
+  "name": "水龍拉麵",
+  "rating": 4.9,
+  "reviews": 191,
+  "lat": 23.474975999999998,
+  "lng": 120.44680989999999,
+  "hex": "0x346e95d67e212ea5:0x60684fd0d7bcf9c5",
+  "pid": "ChIJpS4hftaVbjQRxfm819BPaGA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市西區新富里民生北路38號"
+ },
+ {
+  "name": "山崎拉麵",
+  "rating": 4.4,
+  "reviews": 786,
+  "lat": 23.4819019,
+  "lng": 120.4482051,
+  "hex": "0x346e94326d3f9189:0xd7d515bbffd5c13d",
+  "pid": "ChIJiZE_bTKUbjQRPcHV_7sV1dc",
+  "cats": [
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "嘉義市西區國華里國華街248號"
+ },
+ {
+  "name": "小肉冰菓室/小肉屋台拉麵（冰品休息中、無訂位，售完為止，前來時建議撥打電話詢問）",
+  "rating": 4.9,
+  "reviews": 1780,
+  "lat": 23.476886699999998,
+  "lng": 120.4354817,
+  "hex": "0x346e97b5d7f7f3f9:0x52064964876809c3",
+  "pid": "ChIJ-fP317WXbjQRwwloh2RJBlI",
+  "cats": [
+   "拉麵店",
+   "甜品餐廳",
+   "雪糕店",
+   "日本熟食店",
+   "日本餐廳",
+   "麵店",
+   "餐廳"
+  ],
+  "addr": "嘉義市西區福全里北港路43號"
+ },
+ {
+  "name": "鬼匠拉麵2嘉義東區店",
+  "rating": 4.6,
+  "reviews": 162,
+  "lat": 23.458501899999998,
+  "lng": 120.44859869999999,
+  "hex": "0x346e95621c1e986b:0x5e1471fa9463d36b",
+  "pid": "ChIJa5geHGKVbjQRa9NjlPpxFF4",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "嘉義市東區興安里興美六路357號"
+ },
+ {
+  "name": "豚將日本拉麵 嘉義店",
+  "rating": 3.8,
+  "reviews": 491,
+  "lat": 23.483541799999998,
+  "lng": 120.4488446,
+  "hex": "0x346e9432f30c0557:0x130c55ae16453855",
+  "pid": "ChIJVwUM8zKUbjQRVThFFq5VDBM",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市東區北門里文化路284號"
+ },
+ {
+  "name": "武家-食中如一 北方麵食",
+  "rating": 4.9,
+  "reviews": 967,
+  "lat": 23.4487235,
+  "lng": 120.4406199,
+  "hex": "0x346e951eb8b0767f:0x824f262b896d0a6f",
+  "pid": "ChIJf3awuB6VbjQRbwptiSsmT4I",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "嘉義市西區湖內里湖子內路332號"
+ },
+ {
+  "name": "女巫貓葵/女巫湯麵/泰式船麵100元/雞白湯拉麵100/停車場在店對面/哥吉拉鱷魚腳拉麵/越南河粉100/西班牙燉飯/煎餃／手工水餃/午餐/晚餐/宵夜",
+  "rating": 4.8,
+  "reviews": 9072,
+  "lat": 23.498451199999998,
+  "lng": 120.4538721,
+  "hex": "0x346e95abf1323a4d:0x7feb69cf8b6d6e2b",
+  "pid": "ChIJTToy8auVbjQRK25ti89p638",
+  "cats": [
+   "亞洲菜餐廳",
+   "亞洲 Fusion 菜餐廳"
+  ],
+  "addr": "嘉義市東區義教里義教街702號2樓"
+ },
+ {
+  "name": "湯本｜TunBahn 海鮮燒鍋/拉麵/烏龍/粥品",
+  "rating": 4.8,
+  "reviews": 52,
+  "lat": 23.4688242,
+  "lng": 120.44736979999999,
+  "hex": "0x346e95628947411b:0x6081a412b236989",
+  "pid": "ChIJG0FHiWKVbjQRiWkjK0EaCAY",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "嘉義市東區育英里興業東路15號"
+ },
+ {
+  "name": "剛剛好麵舖～位置*在北榮街上，UG後面*",
+  "rating": 4.8,
+  "reviews": 359,
+  "lat": 23.4808073,
+  "lng": 120.4493019,
+  "hex": "0x346e957741217f4b:0x3bfeda829052a60c",
+  "pid": "ChIJS38hQXeVbjQRDKZSkILa_js",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "嘉義市西區國華里文化路167號"
+ },
+ {
+  "name": "麵匡匡拉麵食堂 嘉義吳鳳南店",
+  "rating": 4.4,
+  "reviews": 384,
+  "lat": 23.4569114,
+  "lng": 120.45872229999999,
+  "hex": "0x346e951759a7a3cb:0x81f6c1e5d863b859",
+  "pid": "ChIJy6OnWReVbjQRWbhj2OXB9oE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市東區興仁里吳鳳南路573號【在頂尖英文補習班旁】一樓"
+ }
+]

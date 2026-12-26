@@ -1,0 +1,270 @@
+[
+ {
+  "name": "鼎鮮四季鍋物",
+  "rating": 4.9,
+  "reviews": 142,
+  "lat": 23.4996272,
+  "lng": 120.36706489999999,
+  "hex": "0x346e97f0c582a855:0xd82cfac202c3deb7",
+  "pid": "ChIJVaiCxfCXbjQRt97DAsL6LNg",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣太保市麻寮里中山路二段254號"
+ },
+ {
+  "name": "炎鼎壽喜燒 吃到飽",
+  "rating": 4.7,
+  "reviews": 463,
+  "lat": 23.4544443,
+  "lng": 120.29094029999999,
+  "hex": "0x346e9b1f263e2529:0xae943486275523d4",
+  "pid": "ChIJKSU-Jh-bbjQR1CNVJ4Y0lK4",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣太保市安仁里棒球三街2號"
+ },
+ {
+  "name": "金沐鍋物🍲「只收現金」，不定期公休（請參閱FB或IG公告）",
+  "rating": 4.9,
+  "reviews": 251,
+  "lat": 23.454485599999998,
+  "lng": 120.29726919999999,
+  "hex": "0x346e9b0033b1b065:0x74f3051afd68cfbb",
+  "pid": "ChIJZbCxMwCbbjQRu89o_RoF83Q",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館"
+  ],
+  "addr": "嘉義縣太保市安仁里文化南街10號"
+ },
+ {
+  "name": "五鮮級2.0太保店自助吧吃到飽",
+  "rating": 4.6,
+  "reviews": 423,
+  "lat": 23.4978651,
+  "lng": 120.3757613,
+  "hex": "0x346e97ce1ddb4873:0x7a2b6852c9b2b7f1",
+  "pid": "ChIJc0jbHc6XbjQR8beyyVJoK3o",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣太保市麻寮里北港路二段232.236.238號"
+ },
+ {
+  "name": "辣二味｜朴子火鍋｜縣府店",
+  "rating": 4.6,
+  "reviews": 321,
+  "lat": 23.456261899999998,
+  "lng": 120.2866732,
+  "hex": "0x346e9b00700d9d35:0x8d1eabf4e2396c5f",
+  "pid": "ChIJNZ0NcACbbjQRX2w54vSrHo0",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館"
+  ],
+  "addr": "嘉義縣朴子市大葛里朴子五路31號"
+ },
+ {
+  "name": "五鮮級2.0自助吧吃到飽 新港登雲店",
+  "rating": 4.7,
+  "reviews": 502,
+  "lat": 23.555610599999998,
+  "lng": 120.3465621,
+  "hex": "0x346ebd405a70aafd:0xbcb2d0b81cff79de",
+  "pid": "ChIJ_apwWkC9bjQR3nn_HLjQsrw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣新港鄉宮前村登雲路91號"
+ },
+ {
+  "name": "鳥窩精緻鍋物",
+  "rating": 4.8,
+  "reviews": 55,
+  "lat": 23.4562597,
+  "lng": 120.29827789999999,
+  "hex": "0x346e9b0074768d45:0xc31ec797327fbb37",
+  "pid": "ChIJRY12dACbbjQRN7t_MpfHHsM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣太保市安仁里祥和二路東段92號"
+ },
+ {
+  "name": "巴豆夭-太保店",
+  "rating": 4.8,
+  "reviews": 300,
+  "lat": 23.453874199999998,
+  "lng": 120.29353669999999,
+  "hex": "0x346e9b004d962517:0x7fa7e6a308ae72d2",
+  "pid": "ChIJFyWWTQCbbjQR0nKuCKPmp38",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣太保市安仁里棒球三街138號"
+ },
+ {
+  "name": "一畝石鍋 朴子店",
+  "rating": 3.9,
+  "reviews": 387,
+  "lat": 23.464346,
+  "lng": 120.26534219999999,
+  "hex": "0x346e9bab7770ea57:0xaf8f45b95a7cb53a",
+  "pid": "ChIJV-pwd6ubbjQROrV8WrlFj68",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣朴子市大葛里 大槺榔1313號"
+ },
+ {
+  "name": "天香皇品(嘉義太保店)",
+  "rating": 4.6,
+  "reviews": 524,
+  "lat": 23.498407699999998,
+  "lng": 120.379678,
+  "hex": "0x346e97b3233ce00b:0x706cdf8d871002b7",
+  "pid": "ChIJC-A8I7OXbjQRtwIQh43fbHA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣太保市北新里中山路ㄧ段460號"
+ },
+ {
+  "name": "鍋坊平價精緻鍋物",
+  "rating": 4.5,
+  "reviews": 221,
+  "lat": 23.4537385,
+  "lng": 120.29395149999999,
+  "hex": "0x346e9b8af9f32cd5:0xd680df03e56f9b5b",
+  "pid": "ChIJ1Szz-YqbbjQRW5tv5QPfgNY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣太保市安仁里棒球三街152號"
+ },
+ {
+  "name": "食壹鍋（走著瞧）",
+  "rating": 4.6,
+  "reviews": 368,
+  "lat": 23.453982699999997,
+  "lng": 120.29440899999999,
+  "hex": "0x346e9bb58493d82d:0x16170ae9ced29740",
+  "pid": "ChIJLdiThLWbbjQRQJfSzukKFxY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣太保市安仁里棒球三街158之1號"
+ },
+ {
+  "name": "對馬涮涮屋朴子店",
+  "rating": 4.6,
+  "reviews": 1050,
+  "lat": 23.4661299,
+  "lng": 120.25650859999999,
+  "hex": "0x346e9b23730c996b:0x2020de9972621c50",
+  "pid": "ChIJa5kMcyObbjQRUBxicpneICA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣朴子市大鄉里253之31號"
+ },
+ {
+  "name": "五鮮級2.0朴子店自助吧吃到飽",
+  "rating": 4.4,
+  "reviews": 722,
+  "lat": 23.461662399999998,
+  "lng": 120.23803799999999,
+  "hex": "0x346e9c6ddc705561:0xab13418ae43d4e84",
+  "pid": "ChIJYVVw3G2cbjQRhE495IpBE6s",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣朴子市竹圍里大同路332號"
+ },
+ {
+  "name": "北歐工坊複合式餐廳",
+  "rating": 4.4,
+  "reviews": 4123,
+  "lat": 23.4798404,
+  "lng": 120.30014519999999,
+  "hex": "0x346e9bf421282e15:0x90d5e9236f65e293",
+  "pid": "ChIJFS4oIfSbbjQRk-JlbyPp1ZA",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "嘉義縣六腳鄉工廠村1號"
+ },
+ {
+  "name": "藝鍋物朴子店",
+  "rating": 4.6,
+  "reviews": 295,
+  "lat": 23.4636778,
+  "lng": 120.2417967,
+  "hex": "0x346e9d006c7c5c61:0x1d8fce0e71b2982c",
+  "pid": "ChIJYVx8bACdbjQRLJiycQ7Ojx0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣朴子市竹圍里海通路41-2號"
+ },
+ {
+  "name": "井賀鍋物-嘉義店",
+  "rating": 4.6,
+  "reviews": 910,
+  "lat": 23.4771346,
+  "lng": 120.4422221,
+  "hex": "0x346e95001ee42d89:0xbfa7dbb97f597e8b",
+  "pid": "ChIJiS3kHgCVbjQRi35Zf7nbp78",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義市西區書院里仁愛路520號"
+ },
+ {
+  "name": "小石鍋嘉義朴子店",
+  "rating": 4.4,
+  "reviews": 611,
+  "lat": 23.4661097,
+  "lng": 120.2517726,
+  "hex": "0x346e9b1c55071573:0xb65f990e7c9073a3",
+  "pid": "ChIJcxUHVRybbjQRo3OQfA6ZX7Y",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣朴子市安福里四維路一段11號"
+ },
+ {
+  "name": "采荷居人文茶館",
+  "rating": 4.2,
+  "reviews": 1376,
+  "lat": 23.467301,
+  "lng": 120.249107,
+  "hex": "0x346e9c0a540286df:0xbab659390e05eb1b",
+  "pid": "ChIJ34YCVAqcbjQRG-sFDjlZtro",
+  "cats": [
+   "火鍋餐廳",
+   "早餐店",
+   "早午餐餐廳",
+   "小吃店",
+   "多國菜餐廳",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "嘉義縣朴子市安福里山通路24-13號"
+ },
+ {
+  "name": "鍋聚平價精緻火鍋 - 朴子店",
+  "rating": 4.7,
+  "reviews": 276,
+  "lat": 23.468629999999997,
+  "lng": 120.2480222,
+  "hex": "0x346e9d0192f1d1ef:0xa155a97088bdcaa4",
+  "pid": "ChIJ79HxkgGdbjQRpMq9iHCpVaE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "嘉義縣朴子市安福里文明路16-3號"
+ }
+]

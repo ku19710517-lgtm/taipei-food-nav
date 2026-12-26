@@ -1,0 +1,267 @@
+[
+ {
+  "name": "淡水【淡暮ラーメン日式拉麵】 新北拉麵推薦｜新北豚骨拉麵｜淡水必吃｜淡水人氣拉麵推薦｜淡江大學美食推薦｜淡水美食推薦",
+  "rating": 4.8,
+  "reviews": 771,
+  "lat": 25.1712214,
+  "lng": 121.4389508,
+  "hex": "0x3442a527f2e53f13:0x30ece966099a286c",
+  "pid": "ChIJEz_l8ielQjQRbCiaCWbp7DA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市淡水區民安里中正路252號1樓"
+ },
+ {
+  "name": "鷄道樂",
+  "rating": 4.6,
+  "reviews": 2697,
+  "lat": 25.1689106,
+  "lng": 121.4437026,
+  "hex": "0x3442a51f8ad2c2b9:0x3ac14e93ca62dad4",
+  "pid": "ChIJucLSih-lQjQR1NpiypNOwTo",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市淡水區草東里公明街55-2號"
+ },
+ {
+  "name": "旭拉麵 雞白湯專賣所",
+  "rating": 4.9,
+  "reviews": 59,
+  "lat": 25.1738042,
+  "lng": 121.45052179999999,
+  "hex": "0x3442af00207d30f3:0x70acb54abc657aa1",
+  "pid": "ChIJ8zB9IACvQjQRoXplvEq1rHA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市淡水區學府里水源街二段48號"
+ },
+ {
+  "name": "長生塩人 淡水",
+  "rating": 4.8,
+  "reviews": 1329,
+  "lat": 25.1745491,
+  "lng": 121.441295,
+  "hex": "0x3442a515eec5c86f:0xcb0c012a5418eb0f",
+  "pid": "ChIJb8jF7hWlQjQRD-sYVCoBDMs",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市淡水區新義里重建街206號"
+ },
+ {
+  "name": "雞婆家鮮燉雞湯拉麵",
+  "rating": 4.6,
+  "reviews": 215,
+  "lat": 25.1717305,
+  "lng": 121.4387581,
+  "hex": "0x3442a900627d05f7:0x8f316a3bcf73f0bd",
+  "pid": "ChIJ9wV9YgCpQjQRvfBzzztqMY8",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市淡水區民安里三民街5號"
+ },
+ {
+  "name": "熊越岳",
+  "rating": 4.6,
+  "reviews": 9140,
+  "lat": 25.0492352,
+  "lng": 121.44780859999999,
+  "hex": "0x3442a9337a1cdf11:0x10c98e45c03aec63",
+  "pid": "ChIJEd8cejOpQjQRY-w6wEWOyRA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市新莊區幸福路736號一層號地下"
+ },
+ {
+  "name": "柑橘Shinn-小柑橘 Mikan Raman 新北新莊店",
+  "rating": 4.4,
+  "reviews": 685,
+  "lat": 25.0493036,
+  "lng": 121.4510411,
+  "hex": "0x3442a9e8e5fe82cf:0x11040ce124162da7",
+  "pid": "ChIJz4L-5eipQjQRpy0WJOEMBBE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市新莊區中港里幸福路626號1樓"
+ },
+ {
+  "name": "麵屋 敬太",
+  "rating": 4.3,
+  "reviews": 772,
+  "lat": 25.169609599999998,
+  "lng": 121.4450906,
+  "hex": "0x3442a536361e2a9b:0x23fbbf83a3d578f0",
+  "pid": "ChIJmyoeNjalQjQR8HjVo4O_-yM",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市淡水區長庚里英專路21巷11號"
+ },
+ {
+  "name": "初原麵場(淡水台北灣店)",
+  "rating": 4.6,
+  "reviews": 152,
+  "lat": 25.187054399999997,
+  "lng": 121.43016379999999,
+  "hex": "0x3442bb3126760765:0xda83cc87ab96bb2f",
+  "pid": "ChIJZQd2JjG7QjQRL7uWq4fMg9o",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市淡水區大庄里新市一路一段79號"
+ },
+ {
+  "name": "蒔桐日式拉麵館",
+  "rating": 4.4,
+  "reviews": 751,
+  "lat": 25.019607999999998,
+  "lng": 121.42056799999999,
+  "hex": "0x3442a78af010bf47:0xe8173bd876a1059e",
+  "pid": "ChIJR78Q8IqnQjQRngWhdtg7F-g",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市新莊區龍安路236號"
+ },
+ {
+  "name": "天鳥拉麵 林口店",
+  "rating": 4.7,
+  "reviews": 1669,
+  "lat": 25.0749162,
+  "lng": 121.378703,
+  "hex": "0x3442a7377e7f5fa9:0x75824ec23a79bebd",
+  "pid": "ChIJqV9_fjenQjQRvb55OsJOgnU",
+  "cats": [
+   "拉麵店",
+   "麵店"
+  ],
+  "addr": "新北市林口區西林里文化一路一段186-2號"
+ },
+ {
+  "name": "麵屋 赤天狗 豚蝦拉麵（舊名丸吉左衛門）",
+  "rating": 4.4,
+  "reviews": 479,
+  "lat": 25.0226631,
+  "lng": 121.4229622,
+  "hex": "0x3442a78b54bb7a17:0xbe83da081c614bc4",
+  "pid": "ChIJF3q7VIunQjQRxEthHAjag74",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市新莊區四維里四維路129號"
+ },
+ {
+  "name": "樂蝦拉麵 新莊宏匯店",
+  "rating": 4.8,
+  "reviews": 1211,
+  "lat": 25.0598435,
+  "lng": 121.4492614,
+  "hex": "0x3442a9002983934b:0x8b8366675f5f9f68",
+  "pid": "ChIJS5ODKQCpQjQRaJ9fX2dmg4s",
+  "cats": [
+   "亞洲菜餐廳"
+  ],
+  "addr": "新北市新莊區中原里新北大道四段3號5樓"
+ },
+ {
+  "name": "日野拉麵",
+  "rating": 4.7,
+  "reviews": 42,
+  "lat": 25.1694456,
+  "lng": 121.4464381,
+  "hex": "0x3442af00645b8387:0x8d8acfc93c8420d5",
+  "pid": "ChIJh4NbZACvQjQR1SCEPMnPio0",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "新北市淡水區博愛街37號"
+ },
+ {
+  "name": "春㐂拉麵職人",
+  "rating": 4.4,
+  "reviews": 2029,
+  "lat": 25.0275754,
+  "lng": 121.47608559999999,
+  "hex": "0x3442a9aa689f017d:0xd960e74a4012f1a5",
+  "pid": "ChIJfQGfaKqpQjQRpfESQErnYNk",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市板橋區龍翠里雙十路二段42號"
+ },
+ {
+  "name": "麵屋龍拉麵專門店",
+  "rating": 4.5,
+  "reviews": 1258,
+  "lat": 25.044019499999997,
+  "lng": 121.4480712,
+  "hex": "0x3442a87836d6febf:0x26fdd6cfe66f4b0b",
+  "pid": "ChIJv_7WNnioQjQRC0tv5s_W_SY",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市新莊區立志里中和街29號"
+ },
+ {
+  "name": "億雞拉麵",
+  "rating": 4.6,
+  "reviews": 181,
+  "lat": 25.1721976,
+  "lng": 121.44550799999999,
+  "hex": "0x3442a500449a51e5:0x5f1e639da8ac881d",
+  "pid": "ChIJ5VGaRAClQjQRHYisqJ1jHl8",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "新北市淡水區中興里水源街一段74-2號"
+ },
+ {
+  "name": "柳町家拉麵",
+  "rating": 4.8,
+  "reviews": 2035,
+  "lat": 25.0909823,
+  "lng": 121.4715674,
+  "hex": "0x3442af6e8d6de827:0xe675bff14055b12",
+  "pid": "ChIJJ-htjW6vQjQRElsFFP9bZw4",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市蘆洲區水湳里民權路188-6號1樓"
+ },
+ {
+  "name": "炊煙拉麵",
+  "rating": 4.7,
+  "reviews": 3055,
+  "lat": 25.0712869,
+  "lng": 121.496916,
+  "hex": "0x3442a91747865d33:0x9b4000f07822e17f",
+  "pid": "ChIJM12GRxepQjQRf-EiePAAQJs",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市三重區奕壽里仁愛街33號"
+ },
+ {
+  "name": "男子漢拉麵食堂-淡水竹圍店",
+  "rating": 4.7,
+  "reviews": 851,
+  "lat": 25.1357803,
+  "lng": 121.46236379999999,
+  "hex": "0x3442af7eeb9eeca3:0x315bf47bcbc67e48",
+  "pid": "ChIJo-ye636vQjQRSH7Gy3v0WzE",
+  "cats": [
+   "拉麵店",
+   "親子餐廳",
+   "日式咖哩餐廳",
+   "日本餐廳",
+   "日式炸豬扒餐廳"
+  ],
+  "addr": "新北市淡水區民族路33巷16-23號"
+ }
+]

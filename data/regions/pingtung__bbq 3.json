@@ -1,0 +1,260 @@
+[
+ {
+  "name": "燒肉販",
+  "rating": 4.4,
+  "reviews": 304,
+  "lat": 22.6120028,
+  "lng": 120.48501619999999,
+  "hex": "0x346e196c04e03799:0x1f3dfa1ff567a717",
+  "pid": "ChIJmTfgBGwZbjQRF6dn9R_6PR8",
+  "cats": [
+   "泛亞菜餐廳"
+  ],
+  "addr": "屏東縣萬丹鄉廣安村萬丹路二段491號"
+ },
+ {
+  "name": "燒肉アニキ-燒肉aniki屏東環球店",
+  "rating": 4.7,
+  "reviews": 1101,
+  "lat": 22.6729791,
+  "lng": 120.49394579999999,
+  "hex": "0x346e17beabd309e3:0x366e777f2b73d16c",
+  "pid": "ChIJ4wnTq74XbjQRbNFzK393bjY",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "屏東縣屏東市公園里仁愛路90號6樓"
+ },
+ {
+  "name": "有肉食舖-炭火燒肉 潮州店",
+  "rating": 4.7,
+  "reviews": 360,
+  "lat": 22.5607155,
+  "lng": 120.54006709999999,
+  "hex": "0x346e21c3b09dab8b:0x8b02f8dcbfd505d1",
+  "pid": "ChIJi6udsMMhbjQR0QXVv9z4Aos",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "屏東縣潮州鎮三共里重義巷35之1號潮州宵夜隔壁"
+ },
+ {
+  "name": "獨炙燒肉-屏東店(平價個人燒肉)",
+  "rating": 3.9,
+  "reviews": 103,
+  "lat": 22.6730186,
+  "lng": 120.49006399999999,
+  "hex": "0x346e177c06d18f3f:0x534537a2bcb80873",
+  "pid": "ChIJP4_RBnwXbjQRcwi4vKI3RVM",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "屏東縣屏東市大同里中華路69號"
+ },
+ {
+  "name": "蓁伙烤倆吃",
+  "rating": 4.7,
+  "reviews": 2919,
+  "lat": 22.552623999999998,
+  "lng": 120.540123,
+  "hex": "0x346e2164bf380b11:0xf02537fd27ccee1f",
+  "pid": "ChIJEQs4v2QhbjQRH-7MJ_03JfA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣潮州鎮三和里延平路39號"
+ },
+ {
+  "name": "逐鹿炭火燒肉屏東店",
+  "rating": 4.4,
+  "reviews": 1522,
+  "lat": 22.6730581,
+  "lng": 120.4859185,
+  "hex": "0x346e1760a7b3f0a3:0xb5775adc7cc7ffa8",
+  "pid": "ChIJo_Czp2AXbjQRqP_HfNxad7U",
+  "cats": [
+   "酒吧扒房",
+   "燒烤"
+  ],
+  "addr": "屏東縣屏東市大同里中山路46-2號"
+ },
+ {
+  "name": "花燒肉｜屏東日式燒肉便當專賣",
+  "rating": 4.6,
+  "reviews": 19,
+  "lat": 22.683415,
+  "lng": 120.50482819999999,
+  "hex": "0x346e1750417964e9:0xe69b3475f63ca2fa",
+  "pid": "ChIJ6WR5QVAXbjQR-qI89nU0m-Y",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "屏東縣屏東市華山里瑞光路三段13號"
+ },
+ {
+  "name": "花燒肉-個人燒肉【屏東店】",
+  "rating": 4.4,
+  "reviews": 664,
+  "lat": 22.6842056,
+  "lng": 120.50488539999999,
+  "hex": "0x346e17a5d70ccd07:0x176d519dad747762",
+  "pid": "ChIJB80M16UXbjQRYnd0rZ1RbRc",
+  "cats": [
+   "酒吧扒房",
+   "日式燒肉餐廳",
+   "日式串燒餐廳"
+  ],
+  "addr": "屏東縣屏東市華山里瑞光路三段36-1號1樓"
+ },
+ {
+  "name": "玉錢町2.0 燒烤啤酒、鮮魚湯肉燥飯",
+  "rating": 4.9,
+  "reviews": 220,
+  "lat": 22.5431894,
+  "lng": 120.5376414,
+  "hex": "0x346e21214aba88ab:0xb95ce7d72be63ba3",
+  "pid": "ChIJq4i6SiEhbjQRozvmK9fnXLk",
+  "cats": [
+   "日式串燒餐廳",
+   "啤酒館",
+   "健康食品餐廳"
+  ],
+  "addr": "屏東縣潮州鎮永春里光春路91號"
+ },
+ {
+  "name": "炙肉高手-屏東民生店",
+  "rating": 4.4,
+  "reviews": 399,
+  "lat": 22.667206099999998,
+  "lng": 120.49812899999999,
+  "hex": "0x346e17a7a9778cd9:0x5651569f596874f5",
+  "pid": "ChIJ2Yx3qacXbjQR9XRoWZ9WUVY",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "屏東縣屏東市橋南里民生路81之3號"
+ },
+ {
+  "name": "吃到飽/牛角日本燒肉專門店-屏東太平洋店/屏東燒烤/餐廳/日本料理",
+  "rating": 4.7,
+  "reviews": 1219,
+  "lat": 22.6740711,
+  "lng": 120.490687,
+  "hex": "0x346e179adf22c0ad:0x38657eaff27d4d77",
+  "pid": "ChIJrcAi35oXbjQRd0198q9-ZTg",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "屏東縣屏東市公園里中華路80號"
+ },
+ {
+  "name": "有肉食舖-炭火燒肉",
+  "rating": 4.6,
+  "reviews": 1587,
+  "lat": 22.6699915,
+  "lng": 120.4929255,
+  "hex": "0x346e170c973a3bbd:0x36088cb5070b54f6",
+  "pid": "ChIJvTs6lwwXbjQR9lQLB7WMCDY",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤"
+  ],
+  "addr": "屏東縣屏東市民生路214號"
+ },
+ {
+  "name": "岸英燒烤",
+  "rating": 4.7,
+  "reviews": 504,
+  "lat": 22.5480573,
+  "lng": 120.53650529999999,
+  "hex": "0x346e2126324c2bfb:0x7c7689e8d8519d6",
+  "pid": "ChIJ-ytMMiYhbjQR1hmFjZ5oxwc",
+  "cats": [
+   "燒烤餐廳",
+   "燒烤用品店"
+  ],
+  "addr": "屏東縣潮州鎮新榮里和平路45號"
+ },
+ {
+  "name": "大燄焼肉食べ放題 Daien Yakiniku",
+  "rating": 4.1,
+  "reviews": 1248,
+  "lat": 22.668730399999998,
+  "lng": 120.48664009999999,
+  "hex": "0x346e177da468f967:0x78e1e70649ed9cc3",
+  "pid": "ChIJZ_lopH0XbjQRw5ztSQbn4Xg",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "屏東縣屏東市建國里公勇路62號2樓"
+ },
+ {
+  "name": "秘炙燒肉屋",
+  "rating": 4.9,
+  "reviews": 1279,
+  "lat": 22.6671925,
+  "lng": 120.4893591,
+  "hex": "0x346e19859f28153b:0x29886a10fd69a861",
+  "pid": "ChIJOxUon4UZbjQRYahp_RBqiCk",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "屏東縣屏東市復興路101號"
+ },
+ {
+  "name": "明洞燒肉館",
+  "rating": 4.4,
+  "reviews": 1907,
+  "lat": 22.6740384,
+  "lng": 120.4861291,
+  "hex": "0x346e178334e7e4fd:0x3112efffb7f38e52",
+  "pid": "ChIJ_eTnNIMXbjQRUo7zt__vEjE",
+  "cats": [
+   "韓式燒烤餐廳"
+  ],
+  "addr": "屏東縣屏東市大同里忠孝路104號"
+ },
+ {
+  "name": "獨領瘋燒-屏東店",
+  "rating": 4.7,
+  "reviews": 441,
+  "lat": 22.67568,
+  "lng": 120.48804899999999,
+  "hex": "0x346e17006364ca69:0xddba2ccf3bed5f5c",
+  "pid": "ChIJacpkYwAXbjQRXF_tO88sut0",
+  "cats": [
+   "酒吧扒房",
+   "燒烤"
+  ],
+  "addr": "屏東縣屏東市大同里信義路143-8號"
+ },
+ {
+  "name": "咚豬咚豬。韓國烤肉吃到飽（屏東自由門市）",
+  "rating": 4.3,
+  "reviews": 1875,
+  "lat": 22.6688592,
+  "lng": 120.4942234,
+  "hex": "0x346e17f4f49d8b61:0xaf1b4c9f841c494f",
+  "pid": "ChIJYYud9PQXbjQRT0kchJ9MG68",
+  "cats": [
+   "韓式燒烤餐廳"
+  ],
+  "addr": "屏東縣屏東市金泉里自由路172號"
+ },
+ {
+  "name": "520燒肉飯 炭火 便當/潮州美食推薦/好吃的/在地美食/潮州牛肉",
+  "rating": 4.6,
+  "reviews": 226,
+  "lat": 22.545078,
+  "lng": 120.5396141,
+  "hex": "0x346e2100727bac1d:0x568c612327607e4e",
+  "pid": "ChIJHax7cgAhbjQRTn5gJyNhjFY",
+  "cats": [
+   "酒吧扒房",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "屏東縣潮州鎮永春里興隆路196號"
+ }
+]

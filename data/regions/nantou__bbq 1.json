@@ -1,0 +1,217 @@
+[
+ {
+  "name": "燒肉MEN埔里店 -YAKINIKU.MEN - 外帶咖哩販售中",
+  "rating": 4.8,
+  "reviews": 2088,
+  "lat": 23.970860599999998,
+  "lng": 120.9758296,
+  "hex": "0x3468d98abb7c1369:0x11cfab23bf95b1cc",
+  "pid": "ChIJaRN8u4rZaDQRzLGVvyOrzxE",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮北安里中山路二段37號"
+ },
+ {
+  "name": "聚貝鄉燒肉·鍋物埔里店",
+  "rating": 4.7,
+  "reviews": 368,
+  "lat": 23.969656699999998,
+  "lng": 120.95522079999999,
+  "hex": "0x3468d979dc9c0ce1:0x9d7032db5e8a11fc",
+  "pid": "ChIJ4Qyc3HnZaDQR_BGKXtsycJ0",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "南投縣埔里鎮大城里中山路三段384號"
+ },
+ {
+  "name": "燒肉眾精緻炭火燒肉 南投埔里店",
+  "rating": 4.2,
+  "reviews": 411,
+  "lat": 23.9715478,
+  "lng": 120.95878789999999,
+  "hex": "0x3468d9d93c1b6219:0x9271fe0153db8ec2",
+  "pid": "ChIJGWIbPNnZaDQRwo7bUwH-cZI",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "南投縣埔里鎮大城里信義路967號1樓"
+ },
+ {
+  "name": "金笠燒烤麵館",
+  "rating": 4.5,
+  "reviews": 913,
+  "lat": 23.9711028,
+  "lng": 120.975009,
+  "hex": "0x3468d99d1c0ff6a3:0x3be0038d0008b158",
+  "pid": "ChIJo_YPHJ3ZaDQRWLEIAI0D4Ds",
+  "cats": [
+   "中式麵食店",
+   "燒烤餐廳",
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮北安里明德路56號"
+ },
+ {
+  "name": "小山島 食所",
+  "rating": 4.7,
+  "reviews": 383,
+  "lat": 23.9691163,
+  "lng": 120.9693947,
+  "hex": "0x3468d9cbdcb9c92f:0x3119e7aea4e8a307",
+  "pid": "ChIJL8m53MvZaDQRB6PopK7nGTE",
+  "cats": [
+   "食堂與定食餐廳"
+  ],
+  "addr": "南投縣埔里鎮北門里北環路140號"
+ },
+ {
+  "name": "上高地精品燒肉",
+  "rating": 4.8,
+  "reviews": 5254,
+  "lat": 24.0389308,
+  "lng": 121.15477539999999,
+  "hex": "0x3468c3e2584c05cd:0xc60375ddbb2e3aef",
+  "pid": "ChIJzQVMWOLDaDQR7zouu911A8Y",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "南投縣仁愛鄉大同村榮光巷8-9號"
+ },
+ {
+  "name": "加賀屋燒肉 涮涮鍋",
+  "rating": 4.6,
+  "reviews": 918,
+  "lat": 23.965969599999998,
+  "lng": 120.9651281,
+  "hex": "0x3468d998af050883:0x9874ca2236490835",
+  "pid": "ChIJgwgFr5jZaDQRNQhJNiLKdJg",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮南門里南昌街206號"
+ },
+ {
+  "name": "愛燒烤",
+  "rating": 4.9,
+  "reviews": 128,
+  "lat": 23.971391999999998,
+  "lng": 120.9691501,
+  "hex": "0x3468d989799a1fd1:0xde6b5c0efaed1c44",
+  "pid": "ChIJ0R-aeYnZaDQRRBzt-g5ca94",
+  "cats": [
+   "酒吧扒房"
+  ],
+  "addr": "南投縣埔里鎮北安里八德路81-2號C"
+ },
+ {
+  "name": "春花炭火串燒",
+  "rating": 4.8,
+  "reviews": 1576,
+  "lat": 23.973464699999997,
+  "lng": 120.97174489999999,
+  "hex": "0x3468d976f4ab6b79:0x590ead13124719ca",
+  "pid": "ChIJeWur9HbZaDQRyhlHEhOtDlk",
+  "cats": [
+   "日式串燒餐廳",
+   "日式烤雞串餐廳"
+  ],
+  "addr": "南投縣埔里鎮北梅里信義路260號"
+ },
+ {
+  "name": "TGB很牛岩燒牛排 埔里店",
+  "rating": 4.5,
+  "reviews": 2613,
+  "lat": 23.970676899999997,
+  "lng": 120.9757475,
+  "hex": "0x3468d977f37050e1:0x801e16054c7092e7",
+  "pid": "ChIJ4VBw83fZaDQR55JwTAUWHoA",
+  "cats": [
+   "扒房",
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮中山路二段41號"
+ },
+ {
+  "name": "虎味煎餃",
+  "rating": 4.7,
+  "reviews": 1845,
+  "lat": 23.9685603,
+  "lng": 120.9737802,
+  "hex": "0x3468d99d74617697:0xa816a7b098e1367",
+  "pid": "ChIJl3ZhdJ3ZaDQRZxOOCXtqgQo",
+  "cats": [
+   "餃子店",
+   "日式咖哩餐廳"
+  ],
+  "addr": "南投縣埔里鎮北安里中華路171號"
+ },
+ {
+  "name": "夜弄.Night Alley Kitchen",
+  "rating": 4.9,
+  "reviews": 811,
+  "lat": 23.9700466,
+  "lng": 120.96471349999999,
+  "hex": "0x3468d961e1b68ffd:0xf7eeb21f42b400d9",
+  "pid": "ChIJ_Y-24WHZaDQR2QC0Qh-y7vc",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮西門里中正二路121號"
+ },
+ {
+  "name": "女神·不卡 會燒烤",
+  "rating": 4.5,
+  "reviews": 133,
+  "lat": 23.9715673,
+  "lng": 120.9679972,
+  "hex": "0x3468d9d87aeb1931:0xe538c4d7b4f6c4ec",
+  "pid": "ChIJMRnretjZaDQR7MT2tNfEOOU",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "南投縣埔里鎮西門里八德路108號"
+ },
+ {
+  "name": "唯真燒肉 南投草屯店",
+  "rating": 4.8,
+  "reviews": 1453,
+  "lat": 23.981813199999998,
+  "lng": 120.6643761,
+  "hex": "0x3469318d5ba161cf:0x5e7cfe44db85d73d",
+  "pid": "ChIJz2GhW40xaTQRPdeF20T-fF4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": ", No. 72號北投路53巷16弄北投里草屯鎮南投縣542"
+ },
+ {
+  "name": "夜炭屋｜純正炭火串燒 • 宵夜燒烤美食 • 居酒屋",
+  "rating": 4.6,
+  "reviews": 30,
+  "lat": 23.9637736,
+  "lng": 120.97038979999999,
+  "hex": "0x3468d92bc47d0a79:0x9433d87822438630",
+  "pid": "ChIJeQp9xCvZaDQRMIZDInjYM5Q",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮東門里北平街35-10號"
+ },
+ {
+  "name": "双喆燒鵝 埔里總店",
+  "rating": 4.7,
+  "reviews": 426,
+  "lat": 23.971354899999998,
+  "lng": 120.96497799999999,
+  "hex": "0x3468d9601eb1b547:0x5a77895fac06202a",
+  "pid": "ChIJR7WxHmDZaDQRKiAGrF-Jd1o",
+  "cats": [
+   "酒吧扒房",
+   "中菜館"
+  ],
+  "addr": "南投縣埔里鎮西門里八德路323號"
+ }
+]

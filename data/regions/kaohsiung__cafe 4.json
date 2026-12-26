@@ -1,0 +1,255 @@
+[
+ {
+  "name": "KaMi cafe 高雄一番街門市",
+  "rating": 4.9,
+  "reviews": 117,
+  "lat": 22.6403247,
+  "lng": 120.30261829999999,
+  "hex": "0x346e050dbd126e89:0xcaab1b9f1be496dc",
+  "pid": "ChIJiW4SvQ0FbjQR3JbkG58bq8o",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市三民區港西里建國二路320號B3北側"
+ },
+ {
+  "name": "有。咖啡",
+  "rating": 4.6,
+  "reviews": 2954,
+  "lat": 22.6310063,
+  "lng": 120.31908729999999,
+  "hex": "0x346e1b388123d5cb:0x8133cc81b46e9a71",
+  "pid": "ChIJy9UjgTgbbjQRcZputIHMM4E",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市苓雅區安祥里中正二路56巷11號"
+ },
+ {
+  "name": "續 咖啡Tsuzuki Coffee",
+  "rating": 4.6,
+  "reviews": 944,
+  "lat": 22.625710899999998,
+  "lng": 120.30196,
+  "hex": "0x346e051c97637723:0x469aa87b41aa220",
+  "pid": "ChIJI3djlxwFbjQRIKIatIeqaQQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市新興區玉衡里玉竹一街20巷9號"
+ },
+ {
+  "name": "灰。咖啡",
+  "rating": 4.5,
+  "reviews": 1717,
+  "lat": 22.629196,
+  "lng": 120.30481999999999,
+  "hex": "0x346e048ee64d785f:0x1b07f6a899183040",
+  "pid": "ChIJX3hN5o4EbjQRQDAYmaj2Bxs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市新興區蕉園里林森一路146巷2號"
+ },
+ {
+  "name": "癒見老宅咖啡",
+  "rating": 4.8,
+  "reviews": 5369,
+  "lat": 22.638161,
+  "lng": 120.295312,
+  "hex": "0x346e0555c7412cdd:0x702ca68df07ad402",
+  "pid": "ChIJ3SxBx1UFbjQRAtR68I2mLHA",
+  "cats": [
+   "咖啡店",
+   "貓咪咖啡廳"
+  ],
+  "addr": "高雄市三民區鳳北里三鳳中街38巷6號"
+ },
+ {
+  "name": "煦咖啡",
+  "rating": 4.4,
+  "reviews": 782,
+  "lat": 22.621594299999998,
+  "lng": 120.2891243,
+  "hex": "0x346e050058bb4821:0x3319211400385efb",
+  "pid": "ChIJIUi7WAAFbjQR-144ABQhGTM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市鹽埕區育仁里河西路 No. 5號"
+ },
+ {
+  "name": "啡隱咖啡Cafe Inn",
+  "rating": 4.9,
+  "reviews": 217,
+  "lat": 22.6313913,
+  "lng": 120.3129331,
+  "hex": "0x346e0500621f42b9:0xccd87bbd59eed2ba",
+  "pid": "ChIJuUIfYgAFbjQRutLuWb172Mw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市新興區興昌里民族二路65之1號"
+ },
+ {
+  "name": "koou coffee",
+  "rating": 4.6,
+  "reviews": 1830,
+  "lat": 22.6239121,
+  "lng": 120.2853059,
+  "hex": "0x346e05a19e524347:0x77527cc97fe7b871",
+  "pid": "ChIJR0NSnqEFbjQRcbjnf8l8Unc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市鹽埕區光明里新樂街117號2樓"
+ },
+ {
+  "name": "若生靜巷咖啡",
+  "rating": 4.4,
+  "reviews": 4570,
+  "lat": 22.615527699999998,
+  "lng": 120.3168688,
+  "hex": "0x346e054233511189:0x640e6c7f87c7481c",
+  "pid": "ChIJiRFRM0IFbjQRHEjHh39sDmQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市前鎮區復國里桂林街58巷8號"
+ },
+ {
+  "name": "Furu Cafe",
+  "rating": 4.8,
+  "reviews": 941,
+  "lat": 22.619178299999998,
+  "lng": 120.30061769999999,
+  "hex": "0x346e05c3aa0d2c87:0x3460e295aaba1a41",
+  "pid": "ChIJhywNqsMFbjQRQRq6qpXiYDQ",
+  "cats": [
+   "咖啡店",
+   "甜品店"
+  ],
+  "addr": "高雄市苓雅區人和里仁德街201號"
+ },
+ {
+  "name": "草圖自家烘焙咖啡館 Sketch cafe & Roastery.",
+  "rating": 4.6,
+  "reviews": 1343,
+  "lat": 22.6296751,
+  "lng": 120.2972473,
+  "hex": "0x346e04882920ce1f:0xa3ac79e6bc6ccc9b",
+  "pid": "ChIJH84gKYgEbjQRm8xsvOZ5rKM",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "咖啡批發商",
+   "甜品店"
+  ],
+  "addr": "高雄市前金區青山里中正四路111號"
+ },
+ {
+  "name": "RAN CAFÉ",
+  "rating": 4.4,
+  "reviews": 1768,
+  "lat": 22.6234049,
+  "lng": 120.2951227,
+  "hex": "0x346e05ae152445d1:0xd7bec60973cdfe6d",
+  "pid": "ChIJ0UUkFa4FbjQRbf7NcwnGvtc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市前金區社東里光復二街47號"
+ },
+ {
+  "name": "Viter Cafe 維特咖啡",
+  "rating": 4.9,
+  "reviews": 548,
+  "lat": 22.627424899999998,
+  "lng": 120.32984789999999,
+  "hex": "0x346e054cdceb1d27:0x3db05671efd1ecd2",
+  "pid": "ChIJJx3r3EwFbjQR0uzR73FWsD0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市苓雅區永康里中正一路121巷6弄54號"
+ },
+ {
+  "name": "公寓咖啡",
+  "rating": 4.2,
+  "reviews": 2091,
+  "lat": 22.620407399999998,
+  "lng": 120.30099,
+  "hex": "0x346e048124af14ab:0xbe55fdff22c0a46c",
+  "pid": "ChIJqxSvJIEEbjQRbKTAIv_9Vb4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市前金區文東里仁義街227號"
+ },
+ {
+  "name": "CAFE!N 硬咖啡 高雄至聖門市",
+  "rating": 4.7,
+  "reviews": 348,
+  "lat": 22.659495,
+  "lng": 120.30403319999999,
+  "hex": "0x346e058e5680b7e1:0x40207cb446cc2b15",
+  "pid": "ChIJ4beAVo4FbjQRFSvMRrR8IEA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市左營區至聖路295號"
+ },
+ {
+  "name": "獺咖啡 武廟店",
+  "rating": 4.8,
+  "reviews": 2680,
+  "lat": 22.631326299999998,
+  "lng": 120.32877409999999,
+  "hex": "0x346e05000379ff61:0xeb68f0110d8c17f",
+  "pid": "ChIJYf95AwAFbjQRf8HYEAGPtg4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市苓雅區正文里武廟路126巷8號"
+ },
+ {
+  "name": "Awake coffee有為咖啡館 高雄美食 聚餐好所在",
+  "rating": 4.6,
+  "reviews": 1886,
+  "lat": 22.605399,
+  "lng": 120.31007899999999,
+  "hex": "0x346e03653cae06cb:0x539ac291f2be50ff",
+  "pid": "ChIJywauPGUDbjQR_1C-8pHCmlM",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "高雄市前鎮區良和里民豐街24號"
+ },
+ {
+  "name": "日和珈琲 GoodVibe Coffee",
+  "rating": 4.6,
+  "reviews": 3558,
+  "lat": 22.669419599999998,
+  "lng": 120.30405529999999,
+  "hex": "0x346e050ac32bd465:0xf826296afd03f9ed",
+  "pid": "ChIJZdQrwwoFbjQR7fkD_WopJvg",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市左營區新下里新上街307巷2號1樓"
+ },
+ {
+  "name": "二木咖啡 FUTAGI COFFEE ROASTER",
+  "rating": 4.4,
+  "reviews": 2099,
+  "lat": 22.6428959,
+  "lng": 120.3126243,
+  "hex": "0x346e05c27eae05e3:0x17eff24ea480e847",
+  "pid": "ChIJ4wWufsIFbjQRR-iApE7y7xc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市三民區孝順街71號"
+ }
+]

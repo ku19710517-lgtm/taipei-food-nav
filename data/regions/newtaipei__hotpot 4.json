@@ -1,0 +1,267 @@
+[
+ {
+  "name": "加分100%浜中特選昆布鍋物-新北汐止店",
+  "rating": 4.8,
+  "reviews": 1978,
+  "lat": 25.0626857,
+  "lng": 121.63437449999999,
+  "hex": "0x345d5370745afded:0x160777c1a573d0a2",
+  "pid": "ChIJ7f1adHBTXTQRotBzpcF3BxY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市汐止區樟樹里中興路100號"
+ },
+ {
+  "name": "初鍋趣",
+  "rating": 4.9,
+  "reviews": 819,
+  "lat": 25.0700422,
+  "lng": 121.6309895,
+  "hex": "0x345d53b9ba7703af:0x2ea086a0ea6a9518",
+  "pid": "ChIJrwN3urlTXTQRGJVq6qCGoC4",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "新北市汐止區金龍里民族六街7巷23號1樓"
+ },
+ {
+  "name": "双禾町鍋物-新莊店",
+  "rating": 4.8,
+  "reviews": 839,
+  "lat": 25.021096999999997,
+  "lng": 121.428046,
+  "hex": "0x3442a766e8ef1e0f:0x79fc5c36f6207139",
+  "pid": "ChIJDx7v6GanQjQROXEg9jZc_Hk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區民全里民安東路15號"
+ },
+ {
+  "name": "香聚麻辣燙／個人鍋／晚餐／宵夜",
+  "rating": 4.9,
+  "reviews": 382,
+  "lat": 25.0678409,
+  "lng": 121.634605,
+  "hex": "0x345d530d8f895441:0x45f6a6a0e6b9d165",
+  "pid": "ChIJQVSJjw1TXTQRZdG55qCm9kU",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "新北市汐止區福德里福德二路30號1樓"
+ },
+ {
+  "name": "海原日式涮涮鍋汐止店",
+  "rating": 4.9,
+  "reviews": 614,
+  "lat": 25.068976799999998,
+  "lng": 121.63833229999999,
+  "hex": "0x3442a9a7858eeefb:0x1106cd1a70aa4aaf",
+  "pid": "ChIJ--6OhaepQjQRr0qqcBrNBhE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市汐止區福德一路50號1樓"
+ },
+ {
+  "name": "呷呼霸佰元鍋物-汐止店",
+  "rating": 4.6,
+  "reviews": 1677,
+  "lat": 25.062176299999997,
+  "lng": 121.6541529,
+  "hex": "0x345d536c2a928b29:0x86999ce76aca770f",
+  "pid": "ChIJKYuSKmxTXTQRD3fKauecmYY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市汐止區自強里新台五路一段156號1樓"
+ },
+ {
+  "name": "樂崎火鍋-新莊店",
+  "rating": 4.7,
+  "reviews": 7653,
+  "lat": 25.044399,
+  "lng": 121.444587,
+  "hex": "0x3442a7d7f182a0d1:0xcb67d733a7af997c",
+  "pid": "ChIJ0aCC8denQjQRfJmvpzPXZ8s",
+  "cats": [
+   "火鍋餐廳",
+   "壽喜燒和日式火鍋餐廳"
+  ],
+  "addr": "新北市新莊區立志里中平路 No. 49號"
+ },
+ {
+  "name": "魯山人和風壽喜鍋物-汐止店",
+  "rating": 4.8,
+  "reviews": 1113,
+  "lat": 25.064903599999997,
+  "lng": 121.6328872,
+  "hex": "0x345d534b9c06896b:0x5477fbb87f05147a",
+  "pid": "ChIJa4kGnEtTXTQRehQFf7j7d1Q",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市汐止區中興里中興路150巷4號"
+ },
+ {
+  "name": "一鍋日嚐 健康鍋物",
+  "rating": 4.9,
+  "reviews": 77,
+  "lat": 25.061759199999997,
+  "lng": 121.65479069999999,
+  "hex": "0x345d53c11c94740f:0xfb232a887d2a434",
+  "pid": "ChIJD3SUHMFTXTQRNKTSh6gysg8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市汐止區自強里水源路一段190巷2號之3"
+ },
+ {
+  "name": "牛羊鼎",
+  "rating": 4.7,
+  "reviews": 51,
+  "lat": 25.0678722,
+  "lng": 121.6255211,
+  "hex": "0x3442ad00103c0cb5:0x604ae2f7db46f21c",
+  "pid": "ChIJtQw8EACtQjQRHPJG2_fiSmA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市汐止區北山里明峰街297巷1號1樓"
+ },
+ {
+  "name": "竹味亭精緻火鍋 汐止",
+  "rating": 4.7,
+  "reviews": 776,
+  "lat": 25.0687964,
+  "lng": 121.63817569999999,
+  "hex": "0x345d5348c1b0b1bd:0x9e7f75445707e8bf",
+  "pid": "ChIJvbGwwUhTXTQRv-gHV0R1f54",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市汐止區康福里福德一路80號"
+ },
+ {
+  "name": "煮饗 幸福鍋物",
+  "rating": 4.9,
+  "reviews": 1226,
+  "lat": 25.0629457,
+  "lng": 121.6535349,
+  "hex": "0x345d53f41ca4e115:0x79772ad78fdff5b5",
+  "pid": "ChIJFeGkHPRTXTQRtfXfj9cqd3k",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市汐止區復興里龍安路171號"
+ },
+ {
+  "name": "PON PIO 澎湃噢。火鍋汐止店",
+  "rating": 4.8,
+  "reviews": 743,
+  "lat": 25.068199999999997,
+  "lng": 121.6627838,
+  "hex": "0x345d53209474928d:0xfed5fc1740111d00",
+  "pid": "ChIJjZJ0lCBTXTQRAB0RQBf81f4",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市汐止區新昌里新昌路56號"
+ },
+ {
+  "name": "旬藏 海鮮鍋物",
+  "rating": 4.8,
+  "reviews": 539,
+  "lat": 25.0321289,
+  "lng": 121.4338552,
+  "hex": "0x3442a785ed14b9f1:0x2c530c8beca5252d",
+  "pid": "ChIJ8bkU7YWnQjQRLSWl7IsMUyw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區福營里建國一路1號"
+ },
+ {
+  "name": "老石石頭火鍋",
+  "rating": 4.9,
+  "reviews": 256,
+  "lat": 25.0654145,
+  "lng": 121.6614019,
+  "hex": "0x345d530033069031:0x5d087528dafbaf93",
+  "pid": "ChIJMZAGMwBTXTQRk6_72ih1CF0",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新北市汐止區秀峰里新台五路二段56號"
+ },
+ {
+  "name": "雅香石頭火鍋城 (汐止店)",
+  "rating": 4.3,
+  "reviews": 963,
+  "lat": 25.067851899999997,
+  "lng": 121.6291162,
+  "hex": "0x345d53aa7120fac1:0x9dd8dbd60cb98ef",
+  "pid": "ChIJwfogcapTXTQR75jLYL2N3Qk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市汐止區北峰里康寧街383號"
+ },
+ {
+  "name": "沐沐鍋物 - 新莊中平店（最後收客時間21:30）",
+  "rating": 4.9,
+  "reviews": 2425,
+  "lat": 25.044441,
+  "lng": 121.444581,
+  "hex": "0x3442a75914ccf953:0xcb2a8b24f5423ad5",
+  "pid": "ChIJU_nMFFmnQjQR1TpC9SSLKss",
+  "cats": [
+   "火鍋餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "新北市新莊區立志里中平路51號"
+ },
+ {
+  "name": "井賀鍋物-新莊店",
+  "rating": 4.5,
+  "reviews": 523,
+  "lat": 25.0341636,
+  "lng": 121.44416249999999,
+  "hex": "0x3442a7214607af17:0xd7951c7a6cee500c",
+  "pid": "ChIJF68HRiGnQjQRDFDubHocldc",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區中正路425號"
+ },
+ {
+  "name": "水源牛肉鍋-汐止店",
+  "rating": 4.9,
+  "reviews": 246,
+  "lat": 25.0665414,
+  "lng": 121.6573612,
+  "hex": "0x345d533b64fd1331:0x8d891c8074f27d47",
+  "pid": "ChIJMRP9ZDtTXTQRR33ydIAciY0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市汐止區水源路一段27號1樓"
+ },
+ {
+  "name": "韓哥哥石頭火鍋 Brother Han Stone Hot Pot",
+  "rating": 4.8,
+  "reviews": 7204,
+  "lat": 25.043768099999998,
+  "lng": 121.4521582,
+  "hex": "0x3442a96d7d607b87:0xf50914fe4d73b368",
+  "pid": "ChIJh3tgfW2pQjQRaLNzTf4UCfU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新北市新莊區中和里復興路一段203號"
+ }
+]

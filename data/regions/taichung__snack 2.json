@@ -1,0 +1,276 @@
+[
+ {
+  "name": "粳餅商行",
+  "rating": 4.8,
+  "reviews": 2519,
+  "lat": 24.158589499999998,
+  "lng": 120.6617914,
+  "hex": "0x34693d8313261b2d:0x5d46b0ad6c17ee0a",
+  "pid": "ChIJLRsmE4M9aTQRCu4XbK2wRl0",
+  "cats": [
+   "台灣餐廳",
+   "餐廳",
+   "小食/零食吧"
+  ],
+  "addr": "臺中市西區華美西街ㄧ段163號"
+ },
+ {
+  "name": "廖記麵線老街麵線",
+  "rating": 4.5,
+  "reviews": 2307,
+  "lat": 24.138217899999997,
+  "lng": 120.6391556,
+  "hex": "0x34693dc8e44ecab5:0xe06315f980c7bf8d",
+  "pid": "ChIJtcpO5Mg9aTQRjb_HgPkVY-A",
+  "cats": [
+   "餐廳",
+   "麵店",
+   "台灣餐廳"
+  ],
+  "addr": "臺中市南屯區南屯里萬和路一段61號"
+ },
+ {
+  "name": "太原小吃",
+  "rating": 4.7,
+  "reviews": 1018,
+  "lat": 24.1630011,
+  "lng": 120.6992058,
+  "hex": "0x34691769a0d670ff:0xaa3c891503ecca0e",
+  "pid": "ChIJ_3DWoGkXaTQRDsrsAxWJPKo",
+  "cats": [
+   "早餐店",
+   "小吃攤"
+  ],
+  "addr": "臺中市北屯區北興里南京東路三段39號"
+ },
+ {
+  "name": "阿棋 三代福州意麵老店",
+  "rating": 4.1,
+  "reviews": 5131,
+  "lat": 24.1426043,
+  "lng": 120.67876199999999,
+  "hex": "0x34693d12ca939dcb:0xf2690b019c4815ce",
+  "pid": "ChIJy52TyhI9aTQRzhVInAELafI",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "臺中市中區三民路二段7號第二市場內1"
+ },
+ {
+  "name": "「傳」台中正老牌香菇肉羹 綠川店",
+  "rating": 4.1,
+  "reviews": 2625,
+  "lat": 24.1397311,
+  "lng": 120.6847423,
+  "hex": "0x34693d14eaaddd13:0x721bc7b09a13cbbd",
+  "pid": "ChIJE92t6hQ9aTQRvcsTmrDHG3I",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "臺中市中區綠川里綠川西街167號"
+ },
+ {
+  "name": "廣東小吃",
+  "rating": 4.4,
+  "reviews": 166,
+  "lat": 24.1529345,
+  "lng": 120.68879199999999,
+  "hex": "0x34693d678663f40d:0x2e9480d7fb734b9c",
+  "pid": "ChIJDfRjhmc9aTQRnEtz-9eAlC4",
+  "cats": [
+   "小食/零食吧",
+   "麵店"
+  ],
+  "addr": "臺中市北區新北里雙十路二段39-1號"
+ },
+ {
+  "name": "珍品小吃",
+  "rating": 4.2,
+  "reviews": 1423,
+  "lat": 24.148374399999998,
+  "lng": 120.6667894,
+  "hex": "0x34693d75902d0afd:0x8c2efdd791f79bd0",
+  "pid": "ChIJ_QotkHU9aTQR0Jv3kdf9Low",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "臺中市西區雙龍里模範街20-1號"
+ },
+ {
+  "name": "利居家鄉小吃",
+  "rating": 4.2,
+  "reviews": 2385,
+  "lat": 24.1670247,
+  "lng": 120.6702298,
+  "hex": "0x346917d16828f2bb:0x71f97be5ea89153b",
+  "pid": "ChIJu_IoaNEXaTQROxWJ6uV7-XE",
+  "cats": [
+   "熟食店",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "臺中市北區長青里漢口路三段139號"
+ },
+ {
+  "name": "臺中市公有第二零售市場",
+  "rating": 4.2,
+  "reviews": 35310,
+  "lat": 24.1424184,
+  "lng": 120.67875699999999,
+  "hex": "0x34693d12ca93cb15:0xbd0f6a8f559b6d54",
+  "pid": "ChIJFcuTyhI9aTQRVG2bVY9qD70",
+  "cats": [
+   "傳統市場",
+   "旅遊景點"
+  ],
+  "addr": "臺中市中區大墩里三民路二段87號"
+ },
+ {
+  "name": "6/16號開工營業 謝謝 廣日炒麵 小吃 賣完會提早休息、建議先打電話、撲空不要再罵了",
+  "rating": 4.6,
+  "reviews": 451,
+  "lat": 24.1488487,
+  "lng": 120.67243839999999,
+  "hex": "0x34693d26ed56685b:0x60f8b55a103967ba",
+  "pid": "ChIJW2hW7SY9aTQRumc5EFq1-GA",
+  "cats": [
+   "麵店",
+   "台灣餐廳"
+  ],
+  "addr": "臺中市西區和龍里臺灣大道二段56號"
+ },
+ {
+  "name": "樂意坊小吃",
+  "rating": 4.6,
+  "reviews": 447,
+  "lat": 24.1434878,
+  "lng": 120.6789685,
+  "hex": "0x34693d6d0f4b0a6d:0x246988ac00cbe4e0",
+  "pid": "ChIJbQpLD209aTQR4OTLAKyIaSQ",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "臺中市中區柳川里興中街52號"
+ },
+ {
+  "name": "鹿港扁食",
+  "rating": 4.4,
+  "reviews": 120,
+  "lat": 24.1429087,
+  "lng": 120.67885869999999,
+  "hex": "0x34693d7800e697fd:0x3eadbac4cc1ec9ff",
+  "pid": "ChIJ_ZfmAHg9aTQR_8kezMS6rT4",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺中市中區大墩里臺灣大道一段395號"
+ },
+ {
+  "name": "滬舍餘味",
+  "rating": 4.1,
+  "reviews": 6362,
+  "lat": 24.1511526,
+  "lng": 120.6357381,
+  "hex": "0x34693dc272984df5:0x491786123155f0ed",
+  "pid": "ChIJ9U2YcsI9aTQR7fBVMRKGF0k",
+  "cats": [
+   "滬菜館",
+   "亞洲菜餐廳",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "臺中市南屯區三和里公益路二段537號"
+ },
+ {
+  "name": "老蔡大麵焿",
+  "rating": 4.6,
+  "reviews": 1435,
+  "lat": 24.1468316,
+  "lng": 120.67765299999999,
+  "hex": "0x34693d6df5b473f1:0x762b66cb95d172f",
+  "pid": "ChIJ8XO09W09aTQRLxdduWy2Ygc",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "臺中市中區中華里篤行路18號"
+ },
+ {
+  "name": "經濟小吃(好記)",
+  "rating": 4.4,
+  "reviews": 166,
+  "lat": 24.145535499999998,
+  "lng": 120.66839639999999,
+  "hex": "0x34693d75249a8b23:0x64e85df3150e9852",
+  "pid": "ChIJI4uaJHU9aTQRUpgOFfNd6GQ",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "臺中市西區後龍里民生北路46號"
+ },
+ {
+  "name": "田園小吃",
+  "rating": 4.7,
+  "reviews": 248,
+  "lat": 24.1618808,
+  "lng": 120.6923065,
+  "hex": "0x346917772381fcdb:0x5811c1cfb344b3fc",
+  "pid": "ChIJ2_yBI3cXaTQR_LNEs8_BEVg",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "臺中市北屯區北京里北屯路81號"
+ },
+ {
+  "name": "傳統小吃（沒有賣炒飯、炒麵）",
+  "rating": 4.6,
+  "reviews": 331,
+  "lat": 24.1335125,
+  "lng": 120.6803142,
+  "hex": "0x34693d105619b4b3:0xf2ce05f0c5766816",
+  "pid": "ChIJs7QZVhA9aTQRFmh2xfAFzvI",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "臺中市南區長春里復興路三段435號"
+ },
+ {
+  "name": "中正小吃",
+  "rating": 4.3,
+  "reviews": 226,
+  "lat": 24.158057799999998,
+  "lng": 120.68257539999999,
+  "hex": "0x34693d63faa294d5:0x4a7d966e1605a62d",
+  "pid": "ChIJ1ZSi-mM9aTQRLaYFFm6WfUo",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺中市北區邱厝里美德街126號 號"
+ },
+ {
+  "name": "阿嬤a相思麵店-台中第二市場美食小吃",
+  "rating": 3.6,
+  "reviews": 2525,
+  "lat": 24.142169,
+  "lng": 120.67900809999999,
+  "hex": "0x34693d6eadb30b11:0xe83c6242952b4f53",
+  "pid": "ChIJEQuzrW49aTQRU08rlUJiPOg",
+  "cats": [
+   "早午餐餐廳"
+  ],
+  "addr": "臺中市中區大墩里三民路二段87號"
+ },
+ {
+  "name": "南北小吃",
+  "rating": 4.4,
+  "reviews": 1037,
+  "lat": 24.178884399999998,
+  "lng": 120.6677666,
+  "hex": "0x346917cd19c8f3cb:0xa5b9aa1df249fb6",
+  "pid": "ChIJy_PIGc0XaTQRtp8k36GaWwo",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺中市北屯區新平里中清路二段333巷3號"
+ }
+]

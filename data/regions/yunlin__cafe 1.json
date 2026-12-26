@@ -1,0 +1,283 @@
+[
+ {
+  "name": "小戶冊咖啡（公休日請看貼文哦）",
+  "rating": 4.8,
+  "reviews": 1125,
+  "lat": 23.7094442,
+  "lng": 120.54814499999999,
+  "hex": "0x346ec9462dd2c8a5:0x923b22d6c353b89a",
+  "pid": "ChIJpcjSLUbJbjQRmrhTw9YiO5I",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣斗六市忠孝里大同路216號"
+ },
+ {
+  "name": "CAFE!N Yunlin Douliu Shop",
+  "rating": 4.8,
+  "reviews": 412,
+  "lat": 23.6985015,
+  "lng": 120.52789829999999,
+  "hex": "0x346eb70000a417e9:0x39b0ebef5ee0a10e",
+  "pid": "ChIJ6RekAAC3bjQRDqHgXu_rsDk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣斗六市鎮西里公園路62號"
+ },
+ {
+  "name": "低头厝咖啡(正確營業時間以臉書&IG為主)",
+  "rating": 4.9,
+  "reviews": 1265,
+  "lat": 23.7102494,
+  "lng": 120.551362,
+  "hex": "0x346ec97d3bd72553:0x4b252ebf09ec662d",
+  "pid": "ChIJUyXXO33JbjQRLWbsCb8uJUs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣斗六市文化里文德街37號"
+ },
+ {
+  "name": "雲林100碗-怪咖咖啡",
+  "rating": 4.9,
+  "reviews": 364,
+  "lat": 23.7133796,
+  "lng": 120.4219629,
+  "hex": "0x346eb1cce65d3d29:0xadcc42585a6c7f27",
+  "pid": "ChIJKT1d5syxbjQRJ39sWlhCzK0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣虎尾鎮建國里建國一村83-6號"
+ },
+ {
+  "name": "白水咖啡。食物",
+  "rating": 4.7,
+  "reviews": 2634,
+  "lat": 23.6766513,
+  "lng": 120.28763409999999,
+  "hex": "0x346eb12e7fe2f631:0x618702005db61292",
+  "pid": "ChIJMfbify6xbjQRkhK2XQACh2E",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣元長鄉北水33號"
+ },
+ {
+  "name": "蠻香咖啡Olentia coffee",
+  "rating": 4.8,
+  "reviews": 182,
+  "lat": 23.704801,
+  "lng": 120.533552,
+  "hex": "0x346ec902380b564d:0x43bde96735b701f1",
+  "pid": "ChIJTVYLOALJbjQR8QG3NWfpvUM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣斗六市鎮西里雲林路二段110號"
+ },
+ {
+  "name": "古坑沐賞咖啡",
+  "rating": 4.8,
+  "reviews": 16,
+  "lat": 23.611788999999998,
+  "lng": 120.5930241,
+  "hex": "0x346ec6eec6b32957:0x76c9b1193265855",
+  "pid": "ChIJVymzxu7GbjQRVVgmkxGbbAc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣古坑鄉桂林村景水路11號"
+ },
+ {
+  "name": "庵古坑咖啡",
+  "rating": 4.6,
+  "reviews": 6496,
+  "lat": 23.6099893,
+  "lng": 120.56994739999999,
+  "hex": "0x346ec721f4a77a1f:0x4458a03403fb3328",
+  "pid": "ChIJH3qn9CHHbjQRKDP7AzSgWEQ",
+  "cats": [
+   "咖啡店",
+   "公路休息站",
+   "曲奇餅店",
+   "冰品飲料店",
+   "雪糕店",
+   "紀念品商店"
+  ],
+  "addr": "雲林縣古坑鄉永光村47-1號"
+ },
+ {
+  "name": "勾叄珈琲Góðan Dag Kaffi 咖啡外帶",
+  "rating": 4.7,
+  "reviews": 1324,
+  "lat": 23.703177999999998,
+  "lng": 120.5383919,
+  "hex": "0x346935a1d5262aef:0xe30ffcdc224f9d42",
+  "pid": "ChIJ7yom1aE1aTQRQp1PItz8D-M",
+  "cats": [
+   "咖啡烘焙廠",
+   "甜品店"
+  ],
+  "addr": "雲林縣斗六市中山路266巷3號"
+ },
+ {
+  "name": "丘山角珈琲室",
+  "rating": 4.8,
+  "reviews": 898,
+  "lat": 23.675991699999997,
+  "lng": 120.39108039999999,
+  "hex": "0x346ebb24edf5025b:0xa09f1869e24dc2e7",
+  "pid": "ChIJWwL17SS7bjQR58JN4mkYn6A",
+  "cats": [
+   "咖啡店",
+   "外帶咖啡專賣店",
+   "甜品店"
+  ],
+  "addr": "雲林縣土庫鎮忠正里中山路167號"
+ },
+ {
+  "name": "Mr. Lobby Coffee Company（大堂咖啡企業社）",
+  "rating": 4.8,
+  "reviews": 1133,
+  "lat": 23.7084852,
+  "lng": 120.52968179999999,
+  "hex": "0x346ec83b4a290409:0xbc5de20ba439a076",
+  "pid": "ChIJCQQpSjvIbjQRdqA5pAviXbw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣斗六市保庄里明德北路三段238號"
+ },
+ {
+  "name": "雲林100碗-AJ CAFE",
+  "rating": 4.7,
+  "reviews": 1051,
+  "lat": 23.7036026,
+  "lng": 120.43483769999999,
+  "hex": "0x346eb0aaafb87005:0xde4b448d5b8f79c9",
+  "pid": "ChIJBXC4r6qwbjQRyXmPW41ES94",
+  "cats": [
+   "咖啡店",
+   "甜品店"
+  ],
+  "addr": "雲林縣虎尾鎮安慶里民主路18-7號"
+ },
+ {
+  "name": "凹凸咖啡館",
+  "rating": 4.2,
+  "reviews": 5920,
+  "lat": 23.708240999999997,
+  "lng": 120.539667,
+  "hex": "0x346ec83b4c71931f:0xd25795a2cfc2900b",
+  "pid": "ChIJH5NxTDvIbjQRC5DCz6KVV9I",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣斗六市中和里雲中街9巷12號"
+ },
+ {
+  "name": "舒院·私宅珈琲",
+  "rating": 4.9,
+  "reviews": 429,
+  "lat": 23.693585799999997,
+  "lng": 120.5297355,
+  "hex": "0x346ec92f20ea6579:0xe900b13205c0a8e1",
+  "pid": "ChIJeWXqIC_JbjQR4ajABTKxAOk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣斗六市四維路56號"
+ },
+ {
+  "name": "Maimenla Café",
+  "rating": 4.8,
+  "reviews": 591,
+  "lat": 23.7132202,
+  "lng": 120.55304679999999,
+  "hex": "0x346ec849bb271be5:0x1aa5b086088d6a5f",
+  "pid": "ChIJ5Rsnu0nIbjQRX2qNCIawpRo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣斗六市鎮東里警民街38-1號"
+ },
+ {
+  "name": "葉月拾柒",
+  "rating": 4.7,
+  "reviews": 707,
+  "lat": 23.7292165,
+  "lng": 120.49636179999999,
+  "hex": "0x346eb7425ece2f3f:0xf07703de2f1496b",
+  "pid": "ChIJPy_OXkK3bjQRa0nx4j1wBw8",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "雲林縣虎尾鎮惠來里75之6號"
+ },
+ {
+  "name": "雲林古坑咖啡企業《TGC》",
+  "rating": 4.4,
+  "reviews": 536,
+  "lat": 23.6411172,
+  "lng": 120.59175289999999,
+  "hex": "0x346ec643f16b6933:0x608cd8500e79dc87",
+  "pid": "ChIJM2lr8UPGbjQRh9x5DlDYjGA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣古坑鄉朝陽村大埔橋66號"
+ },
+ {
+  "name": "原域咖啡-雲科二店",
+  "rating": 4.7,
+  "reviews": 1018,
+  "lat": 23.6923839,
+  "lng": 120.53136579999999,
+  "hex": "0x346ec8032e2e658b:0x604d77105476ea53",
+  "pid": "ChIJi2UuLgPIbjQRU-p2VBB3TWA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣斗六市龍潭里龍潭路3-1 號"
+ },
+ {
+  "name": "永光故事屋-隨興沖咖啡",
+  "rating": 4.4,
+  "reviews": 4302,
+  "lat": 23.6247339,
+  "lng": 120.5541172,
+  "hex": "0x346ec70d3cb64157:0xf4c210cc34765d5b",
+  "pid": "ChIJV0G2PA3HbjQRW112NMwQwvQ",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "外帶咖啡專賣店",
+   "甜品餐廳",
+   "歷史建築",
+   "公路休息站",
+   "餐廳",
+   "旅遊景點"
+  ],
+  "addr": "雲林縣古坑鄉永光村文昌路58號"
+ },
+ {
+  "name": "霍姆斯庫咖啡館",
+  "rating": 4.9,
+  "reviews": 364,
+  "lat": 23.7131458,
+  "lng": 120.54244209999999,
+  "hex": "0x346ec9950ef88b99:0x6329156cc23c36d0",
+  "pid": "ChIJmYv4DpXJbjQR0DY8wmwVKWM",
+  "cats": [
+   "咖啡店",
+   "藝廊咖啡廳",
+   "咖啡批發商",
+   "甜品店",
+   "蒸餾咖啡吧",
+   "餐廳"
+  ],
+  "addr": "雲林縣斗六市公誠里武昌路158號"
+ }
+]

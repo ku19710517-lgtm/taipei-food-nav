@@ -1,0 +1,212 @@
+[
+ {
+  "name": "樂麥咖啡 LOHAS CAFE",
+  "rating": 4.8,
+  "reviews": 747,
+  "lat": 23.7468506,
+  "lng": 120.2521855,
+  "hex": "0x346eafca508c31fb:0x875a24ebbe84cc7e",
+  "pid": "ChIJ-zGMUMqvbjQRfsyEvuskWoc",
+  "cats": [
+   "咖啡店",
+   "藝廊咖啡廳",
+   "早餐店",
+   "早午餐餐廳",
+   "餐廳",
+   "咖啡烘焙廠",
+   "外帶咖啡專賣店",
+   "漫畫咖啡館",
+   "蒸餾咖啡吧"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村新興路12號"
+ },
+ {
+  "name": "HiCo.Chiffon 海口起風【營業時間、菜單詳見IG】",
+  "rating": 4.6,
+  "reviews": 731,
+  "lat": 23.805304,
+  "lng": 120.27665289999999,
+  "hex": "0x346eaff221578451:0x128fc8c8b067a4c1",
+  "pid": "ChIJUYRXIfKvbjQRwaRnsMjIjxI",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣麥寮鄉新吉村1之3號"
+ },
+ {
+  "name": "後街咖啡",
+  "rating": 4.6,
+  "reviews": 20,
+  "lat": 23.749232499999998,
+  "lng": 120.2533306,
+  "hex": "0x346eaf53125d3d73:0xa190a039ac014a64",
+  "pid": "ChIJcz1dElOvbjQRZEoBrDmgkKE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中山路279號"
+ },
+ {
+  "name": "仁隆咖啡",
+  "rating": 4.5,
+  "reviews": 149,
+  "lat": 23.797350899999998,
+  "lng": 120.23641339999999,
+  "hex": "0x346ea918c6f4a80b:0xaaaf11e7f09a84c6",
+  "pid": "ChIJC6j0xhipbjQRxoSa8OcRr6o",
+  "cats": [
+   "咖啡店",
+   "咖啡機供應商",
+   "咖啡批發商"
+  ],
+  "addr": "雲林縣麥寮鄉中興村仁德西路二段249號"
+ },
+ {
+  "name": "韓國戀人",
+  "rating": 4.6,
+  "reviews": 1766,
+  "lat": 23.752117,
+  "lng": 120.2674158,
+  "hex": "0x346eaf206e1672ab:0x2652e003bf72b279",
+  "pid": "ChIJq3IWbiCvbjQRebJyvwPgUiY",
+  "cats": [
+   "咖啡店",
+   "韓國餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉瓦窑村霄仁路140之10號"
+ },
+ {
+  "name": "雲林崙後-龍檳榔",
+  "rating": 4.2,
+  "reviews": 4,
+  "lat": 23.776139999999998,
+  "lng": 120.2668437,
+  "hex": "0x346eaf0d98baeb1f:0x6c70efae7ec40891",
+  "pid": "ChIJH-u6mA2vbjQRkQjEfq7vcGw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣麥寮鄉西部濱海公路"
+ },
+ {
+  "name": "MR.KUO-I 憨漫先生 手作咖啡茶飲",
+  "rating": 4.8,
+  "reviews": 431,
+  "lat": 23.7507064,
+  "lng": 120.25126909999999,
+  "hex": "0x346ea97a92dacc89:0xecf8b4abed8b1ef",
+  "pid": "ChIJiczaknqpbjQR77HYvkqLzw4",
+  "cats": [
+   "咖啡店",
+   "冰品飲料店"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中興路21號"
+ },
+ {
+  "name": "Starbucks星巴克 雲林麥寮門市",
+  "rating": 4.4,
+  "reviews": 1053,
+  "lat": 23.7467713,
+  "lng": 120.2557968,
+  "hex": "0x346eaf6fb8dbffa1:0x83a61c209db16e3f",
+  "pid": "ChIJof_buG-vbjQRP26xnSAcpoM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村光復路3號"
+ },
+ {
+  "name": "禾初早午餐店",
+  "rating": 4.6,
+  "reviews": 134,
+  "lat": 23.750642199999998,
+  "lng": 120.24717179999999,
+  "hex": "0x346eaf006ffb861f:0x7c334d38a6f044f8",
+  "pid": "ChIJH4b7bwCvbjQR-ETwpjhNM3w",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中山路435號之19號"
+ },
+ {
+  "name": "雲林縣麥寮鄉後安村",
+  "rating": 4.7,
+  "reviews": 2,
+  "lat": 23.7907235,
+  "lng": 120.23715849999999,
+  "hex": "0x346ea9421426175b:0x8f897d9eb6476e82",
+  "pid": "ChIJWxcmFEKpbjQRgm5Htp59iY8",
+  "cats": [
+   "早餐店"
+  ],
+  "addr": "113號"
+ },
+ {
+  "name": "凱撒one咖啡烘培坊",
+  "rating": 4.1,
+  "reviews": 2,
+  "lat": 23.7975052,
+  "lng": 120.2250535,
+  "hex": "0x346ea918c6f4a80b:0x9834c7238953708a",
+  "pid": "ChIJC6j0xhipbjQRinBTiSPHNJg",
+  "cats": [
+   "早餐店"
+  ],
+  "addr": "雲林縣麥寮鄉中興村仁德西路二段567之7號"
+ },
+ {
+  "name": "丘山角珈琲室",
+  "rating": 4.8,
+  "reviews": 898,
+  "lat": 23.675991699999997,
+  "lng": 120.39108039999999,
+  "hex": "0x346ebb24edf5025b:0xa09f1869e24dc2e7",
+  "pid": "ChIJWwL17SS7bjQR58JN4mkYn6A",
+  "cats": [
+   "咖啡店",
+   "外帶咖啡專賣店",
+   "甜品店"
+  ],
+  "addr": "雲林縣土庫鎮忠正里中山路167號"
+ },
+ {
+  "name": "古早厝餐廳",
+  "rating": 4.6,
+  "reviews": 192,
+  "lat": 23.7506001,
+  "lng": 120.25298679999999,
+  "hex": "0x346eaf8ec2615a47:0x13ce66c409ef11b2",
+  "pid": "ChIJR1phwo6vbjQRshHvCcRmzhM",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中山路344巷26號"
+ },
+ {
+  "name": "麥仔簝獨立書店",
+  "rating": 4.6,
+  "reviews": 46,
+  "lat": 23.748583999999997,
+  "lng": 120.25358999999999,
+  "hex": "0x346eaf537198dbf3:0x545621d863bc026d",
+  "pid": "ChIJ89uYcVOvbjQRbQK8Y9ghVlQ",
+  "cats": [
+   "書店",
+   "商店"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村中正路89號"
+ },
+ {
+  "name": "白水咖啡。食物",
+  "rating": 4.7,
+  "reviews": 2634,
+  "lat": 23.6766513,
+  "lng": 120.28763409999999,
+  "hex": "0x346eb12e7fe2f631:0x618702005db61292",
+  "pid": "ChIJMfbify6xbjQRkhK2XQACh2E",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣元長鄉北水33號"
+ }
+]

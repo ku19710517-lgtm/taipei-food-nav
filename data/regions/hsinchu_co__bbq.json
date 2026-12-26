@@ -1,0 +1,279 @@
+[
+ {
+  "name": "老井極上燒肉-竹北店",
+  "rating": 4.9,
+  "reviews": 25530,
+  "lat": 24.812824,
+  "lng": 121.0244695,
+  "hex": "0x346837b1c74c5069:0x9e6d59b0b8f041ea",
+  "pid": "ChIJaVBMx7E3aDQR6kHwuLBZbZ4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新竹縣竹北市鹿場里文興路一段31號"
+ },
+ {
+  "name": "吃肉肉CHIH ROU ROU燒肉専門店-竹北店",
+  "rating": 4.5,
+  "reviews": 2969,
+  "lat": 24.8291006,
+  "lng": 121.01740849999999,
+  "hex": "0x3468373a15a2c75f:0x169d628f5c102ffa",
+  "pid": "ChIJX8eiFTo3aDQR-i8QXI9inRY",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新竹縣竹北市興安里縣政二路462號"
+ },
+ {
+  "name": "嶼燒燒肉",
+  "rating": 4.8,
+  "reviews": 2811,
+  "lat": 24.824088399999997,
+  "lng": 121.0309211,
+  "hex": "0x3468376a4fbc6d67:0x61c86f664418ce46",
+  "pid": "ChIJZ228T2o3aDQRRs4YRGZvyGE",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新竹縣竹北市北興里勝利八街一段405號2樓"
+ },
+ {
+  "name": "山究燒肉-日式燒肉專門店（湖口店）",
+  "rating": 4.8,
+  "reviews": 826,
+  "lat": 24.8949489,
+  "lng": 121.042975,
+  "hex": "0x3468310026a01c4b:0x4abbb21ebb30dcc9",
+  "pid": "ChIJSxygJgAxaDQRydwwux6yu0o",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "新竹縣湖口鄉中正村中正七街183號2 樓"
+ },
+ {
+  "name": "火山岩燒肉-竹北旗艦店",
+  "rating": 4.7,
+  "reviews": 5663,
+  "lat": 24.824050099999997,
+  "lng": 121.0320596,
+  "hex": "0x346837a9a19369b3:0xae708daf85b929f1",
+  "pid": "ChIJs2mToak3aDQR8Sm5ha-NcK4",
+  "cats": [
+   "燒烤",
+   "酒吧扒房",
+   "燒烤用品店",
+   "日式串燒餐廳"
+  ],
+  "addr": "新竹縣竹北市自強北路230號"
+ },
+ {
+  "name": "食石燒肉 竹北縣政店（原食在燒）",
+  "rating": 4.8,
+  "reviews": 696,
+  "lat": 24.8276865,
+  "lng": 121.01679,
+  "hex": "0x3468375665b2c391:0xbddbe7823e77f06a",
+  "pid": "ChIJkcOyZVY3aDQRavB3PoLn270",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新竹縣竹北市興安里縣政二路394巷1號"
+ },
+ {
+  "name": "炙在燒肉｜ZHIZAI YAKINIKU",
+  "rating": 4.2,
+  "reviews": 439,
+  "lat": 24.829418699999998,
+  "lng": 121.01745129999999,
+  "hex": "0x34683787f1ba4a59:0x70d433994f9cabc2",
+  "pid": "ChIJWUq68Yc3aDQRwqucT5kz1HA",
+  "cats": [
+   "燒烤"
+  ],
+  "addr": "新竹縣竹北市縣政二路470號"
+ },
+ {
+  "name": "泉燒肉IzumiYakiniku",
+  "rating": 4.9,
+  "reviews": 768,
+  "lat": 24.826304699999998,
+  "lng": 121.0302736,
+  "hex": "0x346837003e147b41:0x43eb98aaea048f81",
+  "pid": "ChIJQXsUPgA3aDQRgY8E6qqY60M",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧"
+  ],
+  "addr": "新竹縣竹北市北興里勝利十一路153號"
+ },
+ {
+  "name": "朝一燒肉",
+  "rating": 4.8,
+  "reviews": 1140,
+  "lat": 24.8319728,
+  "lng": 121.01016419999999,
+  "hex": "0x34683737e7f8634d:0xeebbdc56574e8298",
+  "pid": "ChIJTWP45zc3aDQRmIJOV1bcu-4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新竹縣竹北市文化里光明一路480號"
+ },
+ {
+  "name": "隱焱匠｜日式燒肉",
+  "rating": 4.9,
+  "reviews": 2386,
+  "lat": 24.8247242,
+  "lng": 121.0303182,
+  "hex": "0x346837fa4fa76a9f:0x790da2e4099d16b7",
+  "pid": "ChIJn2qnT_o3aDQRtxadCeSiDXk",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新竹縣竹北市莊敬七街45號1樓"
+ },
+ {
+  "name": "夯下去和牛燒肉放題-新竹經國店",
+  "rating": 4.4,
+  "reviews": 1696,
+  "lat": 24.813608799999997,
+  "lng": 120.96849619999999,
+  "hex": "0x346835bc6e2683bb:0x4877364a286d1841",
+  "pid": "ChIJu4Mmbrw1aDQRQRhtKEo2d0g",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "高級餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹市北區光田里經國路一段673號"
+ },
+ {
+  "name": "食石燒肉-新竹竹中店",
+  "rating": 4.8,
+  "reviews": 477,
+  "lat": 24.779718499999998,
+  "lng": 121.02845099999999,
+  "hex": "0x3468377104fb1a7b:0x14e2eacb81415db3",
+  "pid": "ChIJexr7BHE3aDQRs11Bgcvq4hQ",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新竹縣竹東鎮柯湖里中興路四段1001號"
+ },
+ {
+  "name": "吽home炭火燒肉",
+  "rating": 4.5,
+  "reviews": 1403,
+  "lat": 24.831073699999997,
+  "lng": 121.0122299,
+  "hex": "0x346836eb67d85f47:0x46f0a1dbe3bb3f3d",
+  "pid": "ChIJR1_YZ-s2aDQRPT-749uh8EY",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "新竹縣竹北市文化里光明一路400號"
+ },
+ {
+  "name": "和岩 炭火燒肉串酒館 ［預約制］⋯ 新竹燒肉推薦｜和牛｜包場推薦｜寵物友善",
+  "rating": 4.8,
+  "reviews": 982,
+  "lat": 24.818987099999998,
+  "lng": 121.024057,
+  "hex": "0x3468372dda1bf0bd:0x16fcc9a92f7c6e0d",
+  "pid": "ChIJvfAb2i03aDQRDW58L6nJ_BY",
+  "cats": [
+   "日式燒肉餐廳",
+   "現代居酒屋",
+   "餐廳",
+   "日式烤雞串餐廳"
+  ],
+  "addr": "新竹縣竹北市鹿場里成功三路88號"
+ },
+ {
+  "name": "森森燒肉 新竹清大店",
+  "rating": 4.9,
+  "reviews": 7084,
+  "lat": 24.7980508,
+  "lng": 120.9944424,
+  "hex": "0x3468374abfbeeb39:0x3604b5cc9d9aab9",
+  "pid": "ChIJOeu-v0o3aDQRuarZyVxLYAM",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "新竹市東區光明里光復路二段151號"
+ },
+ {
+  "name": "大股 熟成燒肉專門 竹北店",
+  "rating": 4.7,
+  "reviews": 3538,
+  "lat": 24.8307376,
+  "lng": 121.01429399999999,
+  "hex": "0x3468379d2159cb41:0xdb44eef5ba8720eb",
+  "pid": "ChIJQctZIZ03aDQR6yCHuvXuRNs",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房",
+   "餐廳"
+  ],
+  "addr": "新竹縣竹北市文化里光明一路276號"
+ },
+ {
+  "name": "焼肉スマイル（燒肉Smile）竹北享平方店",
+  "rating": 4.8,
+  "reviews": 12693,
+  "lat": 24.8190174,
+  "lng": 121.02680199999999,
+  "hex": "0x3468375cac47f0c9:0xee2079cc37291982",
+  "pid": "ChIJyfBHrFw3aDQRghkpN8x5IO4",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "餐廳"
+  ],
+  "addr": "新竹縣竹北市鹿場里自強南路36號1樓"
+ },
+ {
+  "name": "森森燒肉 竹北莊敬店",
+  "rating": 4.9,
+  "reviews": 18224,
+  "lat": 24.8192603,
+  "lng": 121.02166,
+  "hex": "0x3468370cc76b339b:0xb779bcb66d7a4b92",
+  "pid": "ChIJmzNrxww3aDQRkkt6bba8ebc",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "新竹縣竹北市鹿場里莊敬南路29號2樓"
+ },
+ {
+  "name": "川阜 和牛燒肉",
+  "rating": 4.9,
+  "reviews": 3165,
+  "lat": 24.829753399999998,
+  "lng": 121.0184178,
+  "hex": "0x34683733f5c8a3f7:0xf85ddf405c01f5f9",
+  "pid": "ChIJ96PI9TM3aDQR-fUBXEDfXfg",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新竹縣竹北市光明一路80號"
+ },
+ {
+  "name": "樂軒 鮨X和牛",
+  "rating": 4.6,
+  "reviews": 1796,
+  "lat": 24.8162959,
+  "lng": 121.02141669999999,
+  "hex": "0x34683723d6f37969:0x5c8b21f0b6e1bec3",
+  "pid": "ChIJaXnz1iM3aDQRw77htvAhi1w",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新竹縣竹北市鹿場里成功八路262號"
+ }
+]

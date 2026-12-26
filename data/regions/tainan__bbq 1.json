@@ -1,0 +1,268 @@
+[
+ {
+  "name": "秋敘苑 燒肉 開山總店",
+  "rating": 4.9,
+  "reviews": 4258,
+  "lat": 22.9918114,
+  "lng": 120.2061241,
+  "hex": "0x346e77f6bf04dc9f:0xee4c2b9ee32df0bf",
+  "pid": "ChIJn9wEv_Z3bjQRv_At454rTO4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺南市中西區開山路29巷5號"
+ },
+ {
+  "name": "肉次方 燒肉放題 台南府前店",
+  "rating": 4.9,
+  "reviews": 12028,
+  "lat": 22.9929405,
+  "lng": 120.1864882,
+  "hex": "0x346e774a3352a605:0xd8ac10f78317bcfe",
+  "pid": "ChIJBaZSM0p3bjQR_rwXg_cQrNg",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺南市安平區建平里府前路二段500號2F-1"
+ },
+ {
+  "name": "焼肉ショジョ",
+  "rating": 4.8,
+  "reviews": 5948,
+  "lat": 22.9919658,
+  "lng": 120.21441589999999,
+  "hex": "0x346e768e5b26a247:0xc08f615b15fdc68",
+  "pid": "ChIJR6ImW452bjQRaNxfsRX2CAw",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺南市東區育樂街250號1樓"
+ },
+ {
+  "name": "燒究日式燒肉-台南西門店",
+  "rating": 4.8,
+  "reviews": 1661,
+  "lat": 23.014768,
+  "lng": 120.2093843,
+  "hex": "0x346e77093be060e9:0xc4deacae39d53d20",
+  "pid": "ChIJ6WDgOwl3bjQRID3VOa6s3sQ",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺南市北區福德里西門路四段331號後棟"
+ },
+ {
+  "name": "㕩肉舖Pankoko x 燒肉專門店",
+  "rating": 4.7,
+  "reviews": 6868,
+  "lat": 22.9958764,
+  "lng": 120.2024869,
+  "hex": "0x346e76622be2b73d:0xb5942247f47f7633",
+  "pid": "ChIJPbfiK2J2bjQRM3Z_9EcilLU",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺南市中西區南美里民族路二段317巷36號"
+ },
+ {
+  "name": "箱舟燒肉",
+  "rating": 4.9,
+  "reviews": 3253,
+  "lat": 22.9929429,
+  "lng": 120.18040979999999,
+  "hex": "0x346e77487ec646e5:0xe206c1bdc4cf2bab",
+  "pid": "ChIJ5UbGfkh3bjQRqyvPxL3BBuI",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺南市安平區建平里怡平路97號"
+ },
+ {
+  "name": "燒肉PLUS Yakiniku plus",
+  "rating": 4.9,
+  "reviews": 1466,
+  "lat": 22.99605,
+  "lng": 120.20176599999999,
+  "hex": "0x346e77c9fb78ad49:0x36e9e39f73750987",
+  "pid": "ChIJSa14-8l3bjQRhwl1c5_j6TY",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "臺南市中西區赤嵌里永福路二段205號"
+ },
+ {
+  "name": "Oh ! Yaki 精緻燒肉吃到飽-台南店",
+  "rating": 4.5,
+  "reviews": 1131,
+  "lat": 22.994927099999998,
+  "lng": 120.1969357,
+  "hex": "0x346e773ce9446981:0x23361189ba62d117",
+  "pid": "ChIJgWlE6Tx3bjQRF9FiuokRNiM",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺南市中西區淺草里民生路二段87號1樓"
+ },
+ {
+  "name": "肉吧·燒肉專門店",
+  "rating": 4.7,
+  "reviews": 2819,
+  "lat": 22.995555,
+  "lng": 120.193496,
+  "hex": "0x346e77603438b40d:0xc0db9e8a533d8d84",
+  "pid": "ChIJDbQ4NGB3bjQRhI09U4qe28A",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺南市中西區淺草里金華路三段255號"
+ },
+ {
+  "name": "初樂燒肉-台南東區文化中心店",
+  "rating": 4.9,
+  "reviews": 2597,
+  "lat": 22.9740778,
+  "lng": 120.2230443,
+  "hex": "0x346e7536609d3351:0xd07940139b2e90b5",
+  "pid": "ChIJUTOdYDZ1bjQRtZAumxNAedA",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "臺南市東區崇明里中華東路三段325號"
+ },
+ {
+  "name": "燒肉Smile-台南中華店",
+  "rating": 4.8,
+  "reviews": 9133,
+  "lat": 23.004808999999998,
+  "lng": 120.23521559999999,
+  "hex": "0x346e770066f55e73:0xe110079426c1bfc3",
+  "pid": "ChIJc171ZgB3bjQRw7_BJpQHEOE",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺南市永康區勝利里中華路201-1號1F"
+ },
+ {
+  "name": "燒肉擔當 台南 Yakiniku PIC Tainan",
+  "rating": 4.8,
+  "reviews": 1357,
+  "lat": 22.9932493,
+  "lng": 120.1934019,
+  "hex": "0x346e773f8f8ba5b9:0x2513c9a02d7799bc",
+  "pid": "ChIJuaWLjz93bjQRvJl3LaDJEyU",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺南市中西區府前里金華路三段172號"
+ },
+ {
+  "name": "茶六燒肉堂 安平永華店",
+  "rating": 4.8,
+  "reviews": 15347,
+  "lat": 22.989991,
+  "lng": 120.17745,
+  "hex": "0x346e770062660a2b:0x554328a9ab10b525",
+  "pid": "ChIJKwpmYgB3bjQRJbUQq6koQ1U",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺南市安平區國平里永華路二段551號"
+ },
+ {
+  "name": "焼肉ショジョ |台南安平店",
+  "rating": 4.8,
+  "reviews": 5754,
+  "lat": 22.992583999999997,
+  "lng": 120.1829181,
+  "hex": "0x346e77366511f265:0xc812416fab7d2fe0",
+  "pid": "ChIJZfIRZTZ3bjQR4C99q29BEsg",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "臺南市安平區建平里怡平路1號"
+ },
+ {
+  "name": "花燒肉·台南",
+  "rating": 4.6,
+  "reviews": 2258,
+  "lat": 23.011022,
+  "lng": 120.23205109999999,
+  "hex": "0x346e77b83ee9f115:0xe1283ea0282a0cda",
+  "pid": "ChIJFfHpPrh3bjQR2gwqKKA-KOE",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺南市永康區六合里中華路463號"
+ },
+ {
+  "name": "慕十里韓式燒肉 台南總店",
+  "rating": 4.8,
+  "reviews": 6108,
+  "lat": 22.9902513,
+  "lng": 120.2466077,
+  "hex": "0x346e7743586f6b2b:0xd97dcc77839d21c0",
+  "pid": "ChIJK2tvWEN3bjQRwCGdg3fMfdk",
+  "cats": [
+   "韓式燒烤餐廳"
+  ],
+  "addr": "臺南市東區南聖里裕農路1036號"
+ },
+ {
+  "name": "逐鹿炭火燒肉",
+  "rating": 4.3,
+  "reviews": 6483,
+  "lat": 22.9947713,
+  "lng": 120.19261689999999,
+  "hex": "0x346e766feb30f21d:0xe5cafae404689de4",
+  "pid": "ChIJHfIw6292bjQR5J1oBOT6yuU",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "臺南市中西區淺草里環河街92號"
+ },
+ {
+  "name": "碳佐麻里精品燒肉 台南新興店",
+  "rating": 4.7,
+  "reviews": 29889,
+  "lat": 22.9734135,
+  "lng": 120.1848342,
+  "hex": "0x346e7672eacec435:0x98309e6dd400b108",
+  "pid": "ChIJNcTO6nJ2bjQRCLEA1G2eMJg",
+  "cats": [
+   "日式燒肉餐廳",
+   "日式串燒餐廳",
+   "餐廳"
+  ],
+  "addr": "臺南市南區彰南里新興路555號"
+ },
+ {
+  "name": "黑瓶子燒肉｜臺灣牛火鍋",
+  "rating": 4.7,
+  "reviews": 2208,
+  "lat": 22.9965677,
+  "lng": 120.20362689999999,
+  "hex": "0x346e771611b37e51:0x7ade85d7d5b4602b",
+  "pid": "ChIJUX6zERZ3bjQRK2C01deF3no",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "臺南市中西區赤嵌里民族路二段180號"
+ },
+ {
+  "name": "知火熟成燒肉 Joyful yakiniku",
+  "rating": 4.6,
+  "reviews": 1879,
+  "lat": 22.9946002,
+  "lng": 120.2297127,
+  "hex": "0x346e7752faf396b9:0xba5fe93c9c4be356",
+  "pid": "ChIJuZbz-lJ3bjQRVuNLnDzpX7o",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧",
+   "餐廳"
+  ],
+  "addr": "臺南市東區東光里東興路232號"
+ }
+]

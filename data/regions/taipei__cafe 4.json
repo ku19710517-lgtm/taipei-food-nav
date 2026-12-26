@@ -1,0 +1,273 @@
+[
+ {
+  "name": "齊文藝室共享辦公咖啡廳-The Singularity Co-Working Cafe",
+  "rating": 4.9,
+  "reviews": 5182,
+  "lat": 25.044253899999998,
+  "lng": 121.51602749999999,
+  "hex": "0x3442a95ac3df03ff:0x20835f64ff69c95f",
+  "pid": "ChIJ_wPfw1qpQjQRX8lp_2RfgyA",
+  "cats": [
+   "咖啡店",
+   "俱樂部",
+   "共同工作空間",
+   "多功能室設施"
+  ],
+  "addr": "臺北市中正區黎明里南陽街32號"
+ },
+ {
+  "name": "興波咖啡 華山旗艦店",
+  "rating": 4.4,
+  "reviews": 26113,
+  "lat": 25.043903099999998,
+  "lng": 121.5276904,
+  "hex": "0x3442a99acedd2139:0x399d47f8bf77d87a",
+  "pid": "ChIJOSHdzpqpQjQReth3v_hHnTk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中正區梅花里忠孝東路二段27號"
+ },
+ {
+  "name": "RUFOUS COFFEE ROASTERS",
+  "rating": 4.6,
+  "reviews": 3986,
+  "lat": 25.0235003,
+  "lng": 121.5436548,
+  "hex": "0x3442aa2edbd94d5b:0x65fa77a1ba9e8790",
+  "pid": "ChIJW03Z2y6qQjQRkIeeuqF3-mU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市大安區臥龍里復興南路二段339號"
+ },
+ {
+  "name": "啡卡咖啡",
+  "rating": 4.4,
+  "reviews": 9490,
+  "lat": 25.0504557,
+  "lng": 121.53527869999999,
+  "hex": "0x3442a961961efb11:0x9e0483daf98a26ef",
+  "pid": "ChIJEfselmGpQjQR7yaK-dqDBJ4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中山區朱園里伊通街33號"
+ },
+ {
+  "name": "Coffee sind",
+  "rating": 4.7,
+  "reviews": 2943,
+  "lat": 25.041085799999998,
+  "lng": 121.53214039999999,
+  "hex": "0x3442abd2477456f1:0x491fe9519d0d2004",
+  "pid": "ChIJ8VZ0R9KrQjQRBCANnVHpH0k",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中正區幸市里新生南路一段56巷8號"
+ },
+ {
+  "name": "THE WHO CAFE 框影咖啡",
+  "rating": 4.7,
+  "reviews": 4264,
+  "lat": 25.0334991,
+  "lng": 121.5291221,
+  "hex": "0x3442a982501f5321:0xe1669f80fa86f7a3",
+  "pid": "ChIJIVMfUIKpQjQRo_eG-oCfZuE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市大安區麗水街2-1號2樓"
+ },
+ {
+  "name": "4F劇場咖啡",
+  "rating": 4.5,
+  "reviews": 3668,
+  "lat": 25.0429975,
+  "lng": 121.5101957,
+  "hex": "0x3442a90bbfc240a1:0xb02302a258025478",
+  "pid": "ChIJoUDCvwupQjQReFQCWKICI7A",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中正區光復里延平南路98號4樓"
+ },
+ {
+  "name": "TWATUTIAN Coffee & Co.",
+  "rating": 4.5,
+  "reviews": 1500,
+  "lat": 25.050943699999998,
+  "lng": 121.536383,
+  "hex": "0x3442a9c148d1fecd:0x843c06e6944d8e1e",
+  "pid": "ChIJzf7RSMGpQjQRHo5NlOYGPIQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中山區朱園里建國北路一段136號"
+ },
+ {
+  "name": "秘氏珈琲（台北店）",
+  "rating": 4.6,
+  "reviews": 2579,
+  "lat": 25.0245288,
+  "lng": 121.52544789999999,
+  "hex": "0x3442a990022d7e65:0x6c54786da01217a2",
+  "pid": "ChIJZX4tApCpQjQRohcSoG14VGw",
+  "cats": [
+   "咖啡店",
+   "雞尾酒酒吧"
+  ],
+  "addr": "臺北市大安區古莊里浦城街4巷30號"
+ },
+ {
+  "name": "附近咖啡",
+  "rating": 4.2,
+  "reviews": 1114,
+  "lat": 25.0497072,
+  "lng": 121.51939759999999,
+  "hex": "0x3442a93582a57f51:0x24da884ae182533b",
+  "pid": "ChIJUX-lgjWpQjQRO1OC4UqI2iQ",
+  "cats": [
+   "咖啡店",
+   "啤酒館"
+  ],
+  "addr": "臺北市大同區建明里長安西路78巷3弄4-1號"
+ },
+ {
+  "name": "Coffee Underwater",
+  "rating": 4.7,
+  "reviews": 1938,
+  "lat": 25.0527704,
+  "lng": 121.540137,
+  "hex": "0x3442abfd4c2ffefd:0x6f897d2b3b805b4",
+  "pid": "ChIJ_f4vTP2rQjQRtAW4s9KX-AY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中山區復華里龍江路106巷4號"
+ },
+ {
+  "name": "二會咖啡廳",
+  "rating": 4.5,
+  "reviews": 4228,
+  "lat": 25.0492816,
+  "lng": 121.5199959,
+  "hex": "0x3442a988845097ef:0x6583b233cbca644d",
+  "pid": "ChIJ75dQhIipQjQRTWTKyzOyg2U",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中山區民安里華陰街21號2樓"
+ },
+ {
+  "name": "RUFOUS COFFEE ROASTERS 2",
+  "rating": 4.7,
+  "reviews": 2649,
+  "lat": 25.0614924,
+  "lng": 121.5422936,
+  "hex": "0x3442ab04d10ceabf:0x717415a87fa16402",
+  "pid": "ChIJv-oM0QSrQjQRAmShf6gVdHE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中山區民權東路三段60巷12號"
+ },
+ {
+  "name": "COMPOSE COFFEE台北信陽店",
+  "rating": 4.9,
+  "reviews": 341,
+  "lat": 25.0445031,
+  "lng": 121.51566059999999,
+  "hex": "0x3442a96d69c7166b:0xd62cc7cbc7eab375",
+  "pid": "ChIJaxbHaW2pQjQRdbPqx8vHLNY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中正區信陽街18號"
+ },
+ {
+  "name": "Uranium Cafe 鈾咖啡餐酒館",
+  "rating": 4.6,
+  "reviews": 4635,
+  "lat": 25.036700399999997,
+  "lng": 121.5450891,
+  "hex": "0x3442abd17ba55aab:0x994b55a06d2abe5a",
+  "pid": "ChIJq1qle9GrQjQRWr4qbaBVS5k",
+  "cats": [
+   "咖啡店",
+   "藝廊咖啡廳",
+   "小餐館",
+   "餐廳",
+   "酒吧"
+  ],
+  "addr": "臺北市大安區復興南路一段253巷32號1樓"
+ },
+ {
+  "name": "我不渣 咖啡渣 Coffee Geek Bistro /台北西門町店",
+  "rating": 4.9,
+  "reviews": 407,
+  "lat": 25.0458455,
+  "lng": 121.5043109,
+  "hex": "0x3442a9ea3f27b143:0xca9dd103f2ccfd46",
+  "pid": "ChIJQ7EnP-qpQjQRRv3M8gPRnco",
+  "cats": [
+   "咖啡店",
+   "調酒服務"
+  ],
+  "addr": "臺北市萬華區萬壽里漢口街二段90巷11號"
+ },
+ {
+  "name": "台北大安有kaffe冇 咖啡廳",
+  "rating": 4.6,
+  "reviews": 2002,
+  "lat": 25.0371253,
+  "lng": 121.54104099999999,
+  "hex": "0x3442abd4209bf46f:0xf1d86fe0852f86e4",
+  "pid": "ChIJb_SbINSrQjQR5IYvheBv2PE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市大安區和安里信義路三段147巷36弄24號"
+ },
+ {
+  "name": "Block & Cafe. 町咖啡",
+  "rating": 4.6,
+  "reviews": 5526,
+  "lat": 25.0508535,
+  "lng": 121.5152487,
+  "hex": "0x3442a985d8fc30af:0x5cddd5df3a0d49f",
+  "pid": "ChIJrzD82IWpQjQRn9Sg813dzQU",
+  "cats": [
+   "咖啡店",
+   "商業中心"
+  ],
+  "addr": "臺北市大同區建明里太原路50號2樓"
+ },
+ {
+  "name": "木咖 Horoka",
+  "rating": 4.7,
+  "reviews": 3831,
+  "lat": 25.0391461,
+  "lng": 121.5049593,
+  "hex": "0x3442a9dee9123cf3:0x9118f3aceb583586",
+  "pid": "ChIJ8zwS6d6pQjQRhjVY66zzGJE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市萬華區仁德里貴陽街二段40巷6號"
+ },
+ {
+  "name": "Homey's cafe",
+  "rating": 4.3,
+  "reviews": 1691,
+  "lat": 25.0405136,
+  "lng": 121.5464707,
+  "hex": "0x3442abd06e2f88b1:0x6414376b1f3e1b9f",
+  "pid": "ChIJsYgvbtCrQjQRnxs-H2s3FGQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市大安區仁愛里敦化南路一段236巷36號2樓"
+ }
+]

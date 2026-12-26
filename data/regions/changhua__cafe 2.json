@@ -1,0 +1,233 @@
+[
+ {
+  "name": "彼嚐咖啡",
+  "rating": 4.9,
+  "reviews": 145,
+  "lat": 24.054256,
+  "lng": 120.444015,
+  "hex": "0x34694700ebd28ded:0xd4028d6cf579e827",
+  "pid": "ChIJ7Y3S6wBHaTQRJ-h59WyNAtQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣鹿港鎮鹿東里鹿興路88之11號籃球場旁"
+ },
+ {
+  "name": "東北季風咖啡 monsoon coffee（無預約服務）",
+  "rating": 4.7,
+  "reviews": 1199,
+  "lat": 24.0535833,
+  "lng": 120.43560219999999,
+  "hex": "0x3469451e5e3c9783:0xc366934b3b4c0a22",
+  "pid": "ChIJg5c8Xh5FaTQRIgpMO0uTZsM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣鹿港鎮泰興里中山路144號"
+ },
+ {
+  "name": "小巷七貳 | ALLEY 72 手作甜點 咖啡烘焙",
+  "rating": 4.5,
+  "reviews": 2022,
+  "lat": 24.058021699999998,
+  "lng": 120.4318545,
+  "hex": "0x346945b7e56276bb:0xe9465f103e809961",
+  "pid": "ChIJu3Zi5bdFaTQRYZmAPhBfRuk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣鹿港鎮洛津里後車巷72號"
+ },
+ {
+  "name": "清泉咖啡",
+  "rating": 4.8,
+  "reviews": 1826,
+  "lat": 24.0574645,
+  "lng": 120.4336625,
+  "hex": "0x3469454494e8b4cd:0x422531505bdbb0c2",
+  "pid": "ChIJzbTolERFaTQRwrDbW1AxJUI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣鹿港鎮順興里介壽路三段35號"
+ },
+ {
+  "name": "美人魚咖啡",
+  "rating": 4.9,
+  "reviews": 158,
+  "lat": 24.1101209,
+  "lng": 120.5007861,
+  "hex": "0x346947d7d077e58f:0x411d618a73658003",
+  "pid": "ChIJj-V30NdHaTQRA4Blc4phHUE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣和美鎮和東里彰美路五段266號"
+ },
+ {
+  "name": "洛津有夢 Lo̍k-tin Ū-bāng Café(feat.瘦子咖啡•鹿港大街)",
+  "rating": 4.7,
+  "reviews": 2213,
+  "lat": 24.053865899999998,
+  "lng": 120.435155,
+  "hex": "0x346945603d9f61b7:0x3cb3c9c1de436fb9",
+  "pid": "ChIJt2GfPWBFaTQRuW9D3sHJszw",
+  "cats": [
+   "咖啡店",
+   "外帶咖啡專賣店"
+  ],
+  "addr": "彰化縣鹿港鎮長興里中山路163號"
+ },
+ {
+  "name": "弎茶 san cha",
+  "rating": 4.3,
+  "reviews": 653,
+  "lat": 24.0528381,
+  "lng": 120.4370125,
+  "hex": "0x346947957b151ad3:0x1591274f4a1cb68c",
+  "pid": "ChIJ0xoVe5VHaTQRjLYcSk8nkRU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣鹿港鎮泰興里中山路74巷38號"
+ },
+ {
+  "name": "ELLEN鐵馬咖啡",
+  "rating": 4.9,
+  "reviews": 482,
+  "lat": 24.0564137,
+  "lng": 120.43201289999999,
+  "hex": "0x346945fcc47d2fa1:0x6d6dfd06e129ec3",
+  "pid": "ChIJoS99xPxFaTQRw54SbtDf1gY",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "外帶咖啡專賣店",
+   "咖啡批發商"
+  ],
+  "addr": "彰化縣鹿港鎮洛津里成功路58號"
+ },
+ {
+  "name": "日日製造 Daily coffee",
+  "rating": 4.8,
+  "reviews": 450,
+  "lat": 24.030535699999998,
+  "lng": 120.4981195,
+  "hex": "0x34694993320935c7:0x441501747fdb46d7",
+  "pid": "ChIJxzUJMpNJaTQR10bbf3QBFUQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣秀水鄉福安村復新街20號貨櫃屋"
+ },
+ {
+  "name": "榯玖珈琲所 |彰化咖啡廳 咖啡外帶 手沖咖啡 彰化甜點 彰化下午茶推薦 19NINETEEN COFFEE |",
+  "rating": 4.9,
+  "reviews": 642,
+  "lat": 24.0775445,
+  "lng": 120.541299,
+  "hex": "0x3469393f1ec229a1:0xacfcf08afdfdf7f1",
+  "pid": "ChIJoSnCHj85aTQR8ff9_Yrw_Kw",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "彰化縣彰化市大同里太平街118號"
+ },
+ {
+  "name": "尚隼咖啡 Sunsoon Coffee Roasters (歡迎自帶鹿港美食 海鮮不行)",
+  "rating": 4.9,
+  "reviews": 926,
+  "lat": 24.058847099999998,
+  "lng": 120.43222159999999,
+  "hex": "0x346945bd93caa033:0x5ff06c79bedbd585",
+  "pid": "ChIJM6DKk71FaTQRhdXbvnls8F8",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "彰化縣鹿港鎮宮後巷10號介壽路三段天緣素食旁巷內"
+ },
+ {
+  "name": "仨田力Café",
+  "rating": 4.9,
+  "reviews": 262,
+  "lat": 24.0530665,
+  "lng": 120.436607,
+  "hex": "0x3469478d6c20176f:0xd4a0745f5d7fad40",
+  "pid": "ChIJbxcgbI1HaTQRQK1_XV90oNQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣鹿港鎮泰興里中山路108-8號"
+ },
+ {
+  "name": "吉米好站 JimStudio",
+  "rating": 4.5,
+  "reviews": 20858,
+  "lat": 24.081094999999998,
+  "lng": 120.513487,
+  "hex": "0x34694770348cef5b:0xa113dd1b1487844d",
+  "pid": "ChIJW--MNHBHaTQRTYSHFBvdE6E",
+  "cats": [
+   "咖啡店",
+   "藝廊咖啡廳",
+   "藝術中心",
+   "餅店",
+   "到會服務",
+   "曲奇餅店",
+   "表演場地",
+   "餐廳",
+   "輕食餐廳"
+  ],
+  "addr": "彰化縣彰化市磚磘里彰草路783號"
+ },
+ {
+  "name": "沐光樹Sunnytree",
+  "rating": 4.2,
+  "reviews": 1628,
+  "lat": 24.033319499999998,
+  "lng": 120.4972804,
+  "hex": "0x346947d19d708075:0x5f31b877a4a5ee89",
+  "pid": "ChIJdYBwndFHaTQRie6lpHe4MV8",
+  "cats": [
+   "咖啡店",
+   "藝術中心",
+   "餅店",
+   "社區中心"
+  ],
+  "addr": "彰化縣秀水鄉福安村中山路400號"
+ },
+ {
+  "name": "Daily Sweet Thing 恬事",
+  "rating": 4.9,
+  "reviews": 651,
+  "lat": 24.051719799999997,
+  "lng": 120.432245,
+  "hex": "0x346945ab0b0307fb:0x3fc0a3dc07b61a91",
+  "pid": "ChIJ-wcDC6tFaTQRkRq2B9yjwD8",
+  "cats": [
+   "咖啡店",
+   "書店",
+   "精品店",
+   "甜品店",
+   "法式餐廳"
+  ],
+  "addr": "彰化縣鹿港鎮菜園里菜園路38號"
+ },
+ {
+  "name": "老二咖啡",
+  "rating": 4.9,
+  "reviews": 56,
+  "lat": 24.0872291,
+  "lng": 120.4468655,
+  "hex": "0x346947f3d925c249:0xc61e36ac2abcb858",
+  "pid": "ChIJScIl2fNHaTQRWLi8Kqw2HsY",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "咖啡批發商"
+  ],
+  "addr": "彰化縣鹿港鎮海埔里鹿草路二段1080號"
+ }
+]

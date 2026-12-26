@@ -1,0 +1,271 @@
+[
+ {
+  "name": "豚嶼拉麵",
+  "rating": 4.7,
+  "reviews": 1532,
+  "lat": 25.0146598,
+  "lng": 121.30412009999999,
+  "hex": "0x34681f143da17029:0xd55aa8cd0169d445",
+  "pid": "ChIJKXChPRQfaDQRRdRpAc2oWtU",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "桃園市桃園區經國里同安街182號"
+ },
+ {
+  "name": "俺ん家ラーメン(湯賣完先關門～）",
+  "rating": 4.7,
+  "reviews": 1181,
+  "lat": 25.0117837,
+  "lng": 121.29647609999999,
+  "hex": "0x34681f007b5465d9:0x1dd975367f42698c",
+  "pid": "ChIJ2WVUewAfaDQRjGlCfzZ12R0",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "桃園市桃園區中寧里中埔一街27號1樓"
+ },
+ {
+  "name": "北海道鴨白湯拉麵-桃園店",
+  "rating": 4.4,
+  "reviews": 1102,
+  "lat": 25.015495599999998,
+  "lng": 121.308731,
+  "hex": "0x34681f453737b43b:0xc2a393c05597bbe4",
+  "pid": "ChIJO7Q3N0UfaDQR5LuXVcCTo8I",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "桃園市桃園區春日里大興西路一段6號"
+ },
+ {
+  "name": "豚戈屋台拉麵-桃園夜市店",
+  "rating": 4.7,
+  "reviews": 605,
+  "lat": 25.002281,
+  "lng": 121.3083606,
+  "hex": "0x34681f9e3cd69c6d:0xfd8a6d91f8ac3667",
+  "pid": "ChIJbZzWPJ4faDQRZzas-JFtiv0",
+  "cats": [
+   "拉麵店",
+   "小吃攤"
+  ],
+  "addr": "桃園市桃園區東埔里正康二街80號"
+ },
+ {
+  "name": "鬼匠拉麵-桃園中正店",
+  "rating": 4.7,
+  "reviews": 213,
+  "lat": 25.0043808,
+  "lng": 121.30510989999999,
+  "hex": "0x34681f0060e8f87f:0x89410a5e66745a1b",
+  "pid": "ChIJf_joYAAfaDQRG1p0Zl4KQYk",
+  "cats": [
+   "拉麵店",
+   "日本餐廳"
+  ],
+  "addr": "桃園市桃園區東埔里中正路590號"
+ },
+ {
+  "name": "麵匡匡拉麵食堂 桃園寶山店",
+  "rating": 4.8,
+  "reviews": 1231,
+  "lat": 25.0114415,
+  "lng": 121.31417769999999,
+  "hex": "0x34681f188a08f861:0x8ccb8186d80d5b7f",
+  "pid": "ChIJYfgIihgfaDQRf1sN2IaBy4w",
+  "cats": [
+   "拉麵店",
+   "日本餐廳"
+  ],
+  "addr": "桃園市桃園區寶山街263號1樓"
+ },
+ {
+  "name": "森mori拉麵ラーメン",
+  "rating": 4.7,
+  "reviews": 1175,
+  "lat": 24.9889179,
+  "lng": 121.28707899999999,
+  "hex": "0x34681f1b7bce107b:0xa60db3dfa8a25bc4",
+  "pid": "ChIJexDOexsfaDQRxFuiqN-zDaY",
+  "cats": [
+   "拉麵店",
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "桃園市桃園區中聖里中山路853號1 樓"
+ },
+ {
+  "name": "中華大橋拉麵專門店 桃園店",
+  "rating": 4.4,
+  "reviews": 25,
+  "lat": 25.0004453,
+  "lng": 121.3075818,
+  "hex": "0x34681f2c3ba975d1:0xa9e3b74fa2381549",
+  "pid": "ChIJ0XWpOywfaDQRSRU4ok-346k",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "桃園市桃園區中正路426號"
+ },
+ {
+  "name": "韓熙恩無人拉麵店-桃園站前店",
+  "rating": 4.6,
+  "reviews": 393,
+  "lat": 24.989126799999998,
+  "lng": 121.3106624,
+  "hex": "0x34681f54c951174f:0xbf970f9394f8e6e",
+  "pid": "ChIJTxdRyVQfaDQRbo5POflw-Qs",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "桃園市桃園區文化里大同路94號1樓"
+ },
+ {
+  "name": "石田一龍 拉麵-台灣貳號店",
+  "rating": 4.1,
+  "reviews": 426,
+  "lat": 24.9893744,
+  "lng": 121.3120682,
+  "hex": "0x34681f4504594539:0x5e5a0cfe1a975373",
+  "pid": "ChIJOUVZBEUfaDQRc1OXGv4MWl4",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "桃園市桃園區武陵里大同路57號"
+ },
+ {
+  "name": "桂田拉麵",
+  "rating": 4.9,
+  "reviews": 593,
+  "lat": 24.9900465,
+  "lng": 121.3077321,
+  "hex": "0x34681f003d2f051f:0x8192958c80c82693",
+  "pid": "ChIJHwUvPQAfaDQRkybIgIyVkoE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "桃園市桃園區南華里中華路136-1號"
+ },
+ {
+  "name": "俺の拉麵",
+  "rating": 3.8,
+  "reviews": 2042,
+  "lat": 24.99098,
+  "lng": 121.31062779999999,
+  "hex": "0x34681f13177283ef:0xf515f7a928c54e8b",
+  "pid": "ChIJ74NyFxMfaDQRi07FKKn3FfU",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "桃園市桃園區文化里中華路40號"
+ },
+ {
+  "name": "麵屋虎千代",
+  "rating": 4.6,
+  "reviews": 1865,
+  "lat": 24.991158799999997,
+  "lng": 121.3132409,
+  "hex": "0x34681fe77ae49075:0x951362c795654593",
+  "pid": "ChIJdZDkeucfaDQRk0VllcdiE5U",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "桃園市桃園區武陵里中正路48巷3號"
+ },
+ {
+  "name": "百本拉麵",
+  "rating": 4.9,
+  "reviews": 100,
+  "lat": 24.991624599999998,
+  "lng": 121.34336139999999,
+  "hex": "0x34681fbc05863d6d:0x32ca5d21a885a66b",
+  "pid": "ChIJbT2GBbwfaDQRa6aFqCFdyjI",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "桃園市龜山區大同里大同路166號"
+ },
+ {
+  "name": "石田一龍 拉麵-台灣初號店",
+  "rating": 4.4,
+  "reviews": 2740,
+  "lat": 25.0114555,
+  "lng": 121.2941743,
+  "hex": "0x34681fa4354cbf2d:0xa7155eb667d751da",
+  "pid": "ChIJLb9MNaQfaDQR2lHXZ7ZeFac",
+  "cats": [
+   "拉麵店",
+   "麵店"
+  ],
+  "addr": "桃園市桃園區寶慶路92號"
+ },
+ {
+  "name": "許諺屋拉麵",
+  "rating": 4.4,
+  "reviews": 1952,
+  "lat": 24.9746621,
+  "lng": 121.3230004,
+  "hex": "0x34681ec259e16677:0x2a3acc8329441ff4",
+  "pid": "ChIJd2bhWcIeaDQR9B9EKYPMOio",
+  "cats": [
+   "拉麵店",
+   "日本餐廳"
+  ],
+  "addr": "桃園市桃園區大林里樹仁三街23號"
+ },
+ {
+  "name": "豚戈屋台拉麵 濃厚豚骨&生薑醬油專門店",
+  "rating": 4.2,
+  "reviews": 2107,
+  "lat": 24.9639635,
+  "lng": 121.29403749999999,
+  "hex": "0x346818cec2df99f3:0xc6ff2ca678a62ca",
+  "pid": "ChIJ85nfws4YaDQRymKKZ8rybww",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "桃園市桃園區中德里國際路一段98巷52號"
+ },
+ {
+  "name": "隱宅天然豚骨拉麵店",
+  "rating": 4.8,
+  "reviews": 499,
+  "lat": 24.9484386,
+  "lng": 121.2979936,
+  "hex": "0x346819000931b641:0xb84028968a057806",
+  "pid": "ChIJQbYxCQAZaDQRBngFipYoQLg",
+  "cats": [
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "桃園市八德區大華里介壽路二段343號"
+ },
+ {
+  "name": "蘭亭食堂（日式拉麵專賣）",
+  "rating": 4.8,
+  "reviews": 509,
+  "lat": 24.9943052,
+  "lng": 121.3418645,
+  "hex": "0x34681ff2cc7c39fb:0x4c30ffc0e52b1036",
+  "pid": "ChIJ-zl8zPIfaDQRNhAr5cD_MEw",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "桃園市龜山區大同里自強東路25號"
+ },
+ {
+  "name": "神川慕府拉麵館",
+  "rating": 4.4,
+  "reviews": 561,
+  "lat": 25.0065869,
+  "lng": 121.3033904,
+  "hex": "0x34681f4750f94257:0xe13e1903fc7a4533",
+  "pid": "ChIJV0L5UEcfaDQRM0V6_AMZPuE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "桃園市桃園區長德里中正路691號"
+ }
+]

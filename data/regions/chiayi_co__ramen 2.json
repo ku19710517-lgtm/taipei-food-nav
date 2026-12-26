@@ -1,0 +1,240 @@
+[
+ {
+  "name": "初八拉麵 朴子店",
+  "rating": 4.8,
+  "reviews": 1332,
+  "lat": 23.4642348,
+  "lng": 120.24528129999999,
+  "hex": "0x346e9d36b5830867:0x3bb15cbb6d9d0602",
+  "pid": "ChIJZwiDtTadbjQRAgadbbtcsTs",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義縣朴子市市西路4號"
+ },
+ {
+  "name": "將屋拉麵三號店-嘉義店",
+  "rating": 4.7,
+  "reviews": 745,
+  "lat": 23.4757048,
+  "lng": 120.44799379999999,
+  "hex": "0x346e957e3391270f:0x52457e37498f7915",
+  "pid": "ChIJDyeRM36VbjQRFXmPSTd-RVI",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市西區文化里民族路523號"
+ },
+ {
+  "name": "岩葉拉麵 朴子店 （公休時間請看fb粉專）",
+  "rating": 4.3,
+  "reviews": 309,
+  "lat": 23.4613709,
+  "lng": 120.2378777,
+  "hex": "0x346e9c6dd925908f:0xfca4565d8d0384f1",
+  "pid": "ChIJj5Al2W2cbjQR8YQDjV1WpPw",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義縣朴子市竹圍里大同路271號"
+ },
+ {
+  "name": "豚將拉麵-縣府店",
+  "rating": 4.1,
+  "reviews": 229,
+  "lat": 23.4538457,
+  "lng": 120.2937702,
+  "hex": "0x346e9b9ad29d9adb:0x5baa668dead7418c",
+  "pid": "ChIJ25qd0pqbbjQRjEHX6o1mqls",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "嘉義縣太保市安仁里棒球三街150號"
+ },
+ {
+  "name": "嘉義加麵食堂",
+  "rating": 4.3,
+  "reviews": 82,
+  "lat": 23.499136399999998,
+  "lng": 120.3726045,
+  "hex": "0x346e97097ea42939:0xa4af51b5b0e15f7e",
+  "pid": "ChIJOSmkfgmXbjQRfl_hsLVRr6Q",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "嘉義縣太保市麻寮里中山路二段59-2號"
+ },
+ {
+  "name": "麺屋一方 拉麵專門店",
+  "rating": 4.6,
+  "reviews": 717,
+  "lat": 23.4704502,
+  "lng": 120.4477756,
+  "hex": "0x346e95aba571fbcd:0xfb7bddfeea903938",
+  "pid": "ChIJzftxpauVbjQRODmQ6v7de_s",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市西區育英里永安街279號"
+ },
+ {
+  "name": "煙拉麵けむり",
+  "rating": 4.7,
+  "reviews": 1562,
+  "lat": 23.4769321,
+  "lng": 120.4449844,
+  "hex": "0x346e95a5c5b04bd1:0xcdfa02e3d771ffd1",
+  "pid": "ChIJ0UuwxaWVbjQR0f9x1-MC-s0",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市西區西榮里蘭井街363號"
+ },
+ {
+  "name": "瀧野拉麵",
+  "rating": 4.7,
+  "reviews": 1502,
+  "lat": 23.476574799999998,
+  "lng": 120.45438279999999,
+  "hex": "0x346e95e12545e48b:0xae07eb0b0f7ac071",
+  "pid": "ChIJi-RFJeGVbjQRccB6DwvrB64",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市東區民族里民族路262號"
+ },
+ {
+  "name": "築日食堂",
+  "rating": 4.8,
+  "reviews": 3735,
+  "lat": 23.4688107,
+  "lng": 120.2934808,
+  "hex": "0x346e9bb23cc2247b:0x2575b95bca4c82e4",
+  "pid": "ChIJeyTCPLKbbjQR5IJMylu5dSU",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "嘉義縣太保市東勢里故宮大道785號"
+ },
+ {
+  "name": "山越拉麵",
+  "rating": 4.5,
+  "reviews": 4025,
+  "lat": 23.478866699999998,
+  "lng": 120.4505569,
+  "hex": "0x346e9432323802b9:0x71df486d4c2ed3f4",
+  "pid": "ChIJuQI4MjKUbjQR9NMuTG1I33E",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市東區中央里中正路349號"
+ },
+ {
+  "name": "倉賀野くらがの 日式食屋",
+  "rating": 4.7,
+  "reviews": 103,
+  "lat": 23.4555445,
+  "lng": 120.29523169999999,
+  "hex": "0x346e9ba4e55bc9a9:0x8b178e015dfd4f3",
+  "pid": "ChIJqclb5aSbbjQR89TfFeB4sQg",
+  "cats": [
+   "外賣自取餐廳"
+  ],
+  "addr": "嘉義縣太保市太保二路119號"
+ },
+ {
+  "name": "行助賢野ラーメン",
+  "rating": 4.9,
+  "reviews": 223,
+  "lat": 23.4542128,
+  "lng": 120.4559451,
+  "hex": "0x346e95003c54c745:0x313dbb33467f1dd8",
+  "pid": "ChIJRcdUPACVbjQR2B1_RjO7PTE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義市東區興村里溪興街153巷12弄33號"
+ },
+ {
+  "name": "初八麵食堂（嘉義店）",
+  "rating": 4.7,
+  "reviews": 2439,
+  "lat": 23.4824385,
+  "lng": 120.4552392,
+  "hex": "0x346e9434e55b81bb:0x9df3f739f70d10ea",
+  "pid": "ChIJu4Fb5TSUbjQR6hAN9zn3850",
+  "cats": [
+   "拉麵店",
+   "餐廳",
+   "日式炸豬扒餐廳",
+   "素食餐廳"
+  ],
+  "addr": "嘉義市東區中山里安樂街188號"
+ },
+ {
+  "name": "智取麵24h無人拉麵店-嘉義中埔店",
+  "rating": 4.9,
+  "reviews": 39,
+  "lat": 23.4547168,
+  "lng": 120.4758495,
+  "hex": "0x346e957655740e75:0xa302d650c134eb1f",
+  "pid": "ChIJdQ50VXaVbjQRH-s0wVDWAqM",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義縣中埔鄉和美村大義路261號"
+ },
+ {
+  "name": "布袋傳統手拉麵線",
+  "rating": 4.8,
+  "reviews": 18,
+  "lat": 23.451055999999998,
+  "lng": 120.20428109999999,
+  "hex": "0x346e9d0017a34a9d:0x9eeacde76f79e8c4",
+  "pid": "ChIJnUqjFwCdbjQRxOh5b-fN6p4",
+  "cats": [
+   "超級市場"
+  ],
+  "addr": "嘉義縣布袋鎮貴舍里半月95-3號"
+ },
+ {
+  "name": "初八拉麵-民雄店",
+  "rating": 4.7,
+  "reviews": 3188,
+  "lat": 23.553623599999998,
+  "lng": 120.43423729999999,
+  "hex": "0x346ebd0269fabacd:0x5cb5816710795d12",
+  "pid": "ChIJzbr6aQK9bjQREl15EGeBtVw",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "嘉義縣民雄鄉東湖村建國路二段488-1號"
+ },
+ {
+  "name": "嚕嚕咪湯包麵館",
+  "rating": 4.1,
+  "reviews": 953,
+  "lat": 23.4594296,
+  "lng": 120.29603689999999,
+  "hex": "0x346e9a3324c73411:0xdd4ae51d7972cd7f",
+  "pid": "ChIJETTHJDOabjQRf81yeR3lSt0",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "嘉義縣太保市安仁里太保二路9號1樓"
+ },
+ {
+  "name": "豚將日本拉麵 民雄店",
+  "rating": 4.4,
+  "reviews": 674,
+  "lat": 23.5551614,
+  "lng": 120.4257478,
+  "hex": "0x346ebddd603754b5:0xc9581cff77a303f8",
+  "pid": "ChIJtVQ3YN29bjQR-AOjd_8cWMk",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "No, No. 86-1號安和路民雄鄉嘉義縣621"
+ }
+]

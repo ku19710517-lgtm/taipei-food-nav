@@ -1,0 +1,271 @@
+[
+ {
+  "name": "日日好農脆蛋捲 垂楊店",
+  "rating": 4.9,
+  "reviews": 451,
+  "lat": 23.474824899999998,
+  "lng": 120.4581659,
+  "hex": "0x346e9449a7009473:0x551379936e4388ac",
+  "pid": "ChIJc5QAp0mUbjQRrIhDbpN5E1U",
+  "cats": [
+   "曲奇餅店",
+   "果乾店",
+   "農產品批發商"
+  ],
+  "addr": "嘉義市東區朝陽里垂楊路120號"
+ },
+ {
+  "name": "日日好農脆蛋捲 文化店",
+  "rating": 4.9,
+  "reviews": 500,
+  "lat": 23.4790098,
+  "lng": 120.4503287,
+  "hex": "0x346e95e79c61d5bf:0x3a930c76bb2a8bb6",
+  "pid": "ChIJv9VhnOeVbjQRtosqu3YMkzo",
+  "cats": [
+   "曲奇餅店",
+   "果乾店",
+   "農產品批發商"
+  ],
+  "addr": "嘉義市東區中央里中正路392號"
+ },
+ {
+  "name": "CUBE方塊土司",
+  "rating": 4.1,
+  "reviews": 1204,
+  "lat": 23.4787729,
+  "lng": 120.45013979999999,
+  "hex": "0x346e9431a0034329:0xba02a1b344e2106c",
+  "pid": "ChIJKUMDoDGUbjQRbBDiRLOhAro",
+  "cats": [
+   "餅店",
+   "曲奇餅店",
+   "甜品店"
+  ],
+  "addr": "嘉義市東區中央里中正路365號"
+ },
+ {
+  "name": "手信坊嘉義店",
+  "rating": 4.8,
+  "reviews": 81,
+  "lat": 23.475835,
+  "lng": 120.449446,
+  "hex": "0x346e95202485cd29:0xaaf039024d57e2c2",
+  "pid": "ChIJKc2FJCCVbjQRwuJXTQI58Ko",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "嘉義市西區文化里民族路473號"
+ },
+ {
+  "name": "桃城東門真情味肉乾肉鬆",
+  "rating": 4.5,
+  "reviews": 770,
+  "lat": 23.479875999999997,
+  "lng": 120.45536,
+  "hex": "0x346e94343055f1a5:0x7a1701b0c5b1805b",
+  "pid": "ChIJpfFVMDSUbjQRW4CxxbABF3o",
+  "cats": [
+   "商店",
+   "甜品店",
+   "禮盒專賣店",
+   "精品店",
+   "景點",
+   "餐廳"
+  ],
+  "addr": "嘉義市東區東興里共和路93號"
+ },
+ {
+  "name": "新台灣餅舖",
+  "rating": 4.2,
+  "reviews": 434,
+  "lat": 23.4800757,
+  "lng": 120.44931009999999,
+  "hex": "0x346e94318f21b775:0xa8c9f0d300e87518",
+  "pid": "ChIJdbchjzGUbjQRGHXoANPwyag",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "嘉義市西區國華里中山路294號"
+ },
+ {
+  "name": "Mai Mian 麥麵",
+  "rating": 4.7,
+  "reviews": 96,
+  "lat": 23.4755307,
+  "lng": 120.4459261,
+  "hex": "0x346e9425617afbdd:0x3bbf90d51adb62ca",
+  "pid": "ChIJ3ft6YSWUbjQRymLbGtWQvzs",
+  "cats": [
+   "商店"
+  ],
+  "addr": "嘉義市西區西榮里民族路593號"
+ },
+ {
+  "name": "福義軒-成功門市",
+  "rating": 3.9,
+  "reviews": 3883,
+  "lat": 23.4722229,
+  "lng": 120.4435202,
+  "hex": "0x346e94246821512b:0x5b7552955cbc7b32",
+  "pid": "ChIJK1EhaCSUbjQRMnu8XJVSdVs",
+  "cats": [
+   "曲奇餅店"
+  ],
+  "addr": "嘉義市西區培元里成功街98號"
+ },
+ {
+  "name": "老楊方塊酥 | 嘉義中山直營門市",
+  "rating": 4.7,
+  "reviews": 146,
+  "lat": 23.4805335,
+  "lng": 120.4513939,
+  "hex": "0x346e9433dcd016fd:0xcf7accc12a831142",
+  "pid": "ChIJ_RbQ3DOUbjQRQhGDKsHMes8",
+  "cats": [
+   "精品店",
+   "曲奇餅店"
+  ],
+  "addr": "嘉義市東區中央里中山路249號"
+ },
+ {
+  "name": "溢香手作蛋捲",
+  "rating": 4.4,
+  "reviews": 318,
+  "lat": 23.466364,
+  "lng": 120.44208789999999,
+  "hex": "0x346e9421f880f825:0x758079e813393a74",
+  "pid": "ChIJJfiA-CGUbjQRdDo5E-h5gHU",
+  "cats": [
+   "餅店",
+   "商店"
+  ],
+  "addr": "嘉義市西區自強里仁愛路130號"
+ },
+ {
+  "name": "南馨食品店",
+  "rating": 4.4,
+  "reviews": 265,
+  "lat": 23.4851667,
+  "lng": 120.4523174,
+  "hex": "0x346e95ccb27a18f5:0xc6ee1ccb7e4205df",
+  "pid": "ChIJ9Rh6ssyVbjQR3wVCfssc7sY",
+  "cats": [
+   "糕餅店",
+   "餅店"
+  ],
+  "addr": "嘉義市東區北門里吳鳳北路358號"
+ },
+ {
+  "name": "黃金客蛋捲",
+  "rating": 4.9,
+  "reviews": 84,
+  "lat": 23.4958022,
+  "lng": 120.454453,
+  "hex": "0x346e95c6189b2693:0x213a2a923462d207",
+  "pid": "ChIJkyabGMaVbjQRB9JiNJIqOiE",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "嘉義市東區仁義里新生路741號"
+ },
+ {
+  "name": "阿潘肉包｜創始-文化店",
+  "rating": 4.7,
+  "reviews": 1678,
+  "lat": 23.4905887,
+  "lng": 120.4454983,
+  "hex": "0x346e95d106138633:0xf121698b324ebbcf",
+  "pid": "ChIJM4YTBtGVbjQRz7tOMotpIfE",
+  "cats": [
+   "中式包點店",
+   "中式糕餅店",
+   "禮盒專賣店",
+   "餡餅店",
+   "餐廳"
+  ],
+  "addr": "嘉義市西區湖邊里文化路473號"
+ },
+ {
+  "name": "福義軒-中山門市(伴手禮)",
+  "rating": 4.1,
+  "reviews": 1947,
+  "lat": 23.4820824,
+  "lng": 120.4573746,
+  "hex": "0x346e943503c0d461:0x1ec094bc89e52497",
+  "pid": "ChIJYdTAAzWUbjQRlyTlibyUwB4",
+  "cats": [
+   "曲奇餅店"
+  ],
+  "addr": "嘉義市東區中山里中山路98號"
+ },
+ {
+  "name": "錦記麻糬",
+  "rating": 4.5,
+  "reviews": 734,
+  "lat": 23.4764067,
+  "lng": 120.4583296,
+  "hex": "0x346e944a69e61e05:0x395dc90510c57a25",
+  "pid": "ChIJBR7maUqUbjQRJXrFEAXJXTk",
+  "cats": [
+   "中式糕餅店"
+  ],
+  "addr": "嘉義市東區朝陽里安和街49號"
+ },
+ {
+  "name": "湯城鵝行-檜意店（鵝油專賣、嘉義必買伴手禮）",
+  "rating": 4.9,
+  "reviews": 543,
+  "lat": 23.4860421,
+  "lng": 120.4553839,
+  "hex": "0x346e95341d704cf1:0x63fdcaddea2fa31d",
+  "pid": "ChIJ8UxwHTSVbjQRHaMv6t3K_WM",
+  "cats": [
+   "精品店",
+   "輕食餐廳"
+  ],
+  "addr": "嘉義市東區林森里共和路378巷1號"
+ },
+ {
+  "name": "恩典酥本舖",
+  "rating": 4.2,
+  "reviews": 357,
+  "lat": 23.480908499999998,
+  "lng": 120.45213469999999,
+  "hex": "0x346e944ac3833b25:0xe80da50c4df6f85d",
+  "pid": "ChIJJTuDw0qUbjQRXfj2TQylDeg",
+  "cats": [
+   "精品店",
+   "糖果糕餅店",
+   "餐廳"
+  ],
+  "addr": "嘉義市東區中山路221號"
+ },
+ {
+  "name": "上紅丸梅製禮品專賣",
+  "rating": 4.8,
+  "reviews": 334,
+  "lat": 23.4797606,
+  "lng": 120.4492753,
+  "hex": "0x346e94318fce7f4d:0x9db51c0f268972ff",
+  "pid": "ChIJTX_OjzGUbjQR_3KJJg8ctZ0",
+  "cats": [
+   "商店",
+   "禮盒專賣店"
+  ],
+  "addr": "嘉義市西區文化里中山路323號"
+ },
+ {
+  "name": "明成軒",
+  "rating": 4.4,
+  "reviews": 26,
+  "lat": 23.473490299999998,
+  "lng": 120.42655119999999,
+  "hex": "0x346e9699999079d3:0x4b46df0b8eea6b46",
+  "pid": "ChIJ03mQmZmWbjQRRmvqjgvfRks",
+  "cats": [
+   "精品店"
+  ],
+  "addr": "嘉義市西區磚磘里玉山路186巷52號"
+ }
+]

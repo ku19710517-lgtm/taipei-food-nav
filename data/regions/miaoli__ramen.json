@@ -1,0 +1,239 @@
+[
+ {
+  "name": "原味優品拉麵店",
+  "rating": 4.3,
+  "reviews": 889,
+  "lat": 24.5632399,
+  "lng": 120.8195811,
+  "hex": "0x3469ac091089c075:0xc2029d5b6ce7cffa",
+  "pid": "ChIJdcCJEAmsaTQR-s_nbFudAsI",
+  "cats": [
+   "拉麵店",
+   "日本地方料理餐廳",
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "苗栗縣苗栗市建功里民族路52號"
+ },
+ {
+  "name": "九湯屋日本拉麵 苗栗府前店",
+  "rating": 3.9,
+  "reviews": 220,
+  "lat": 24.5612052,
+  "lng": 120.8191099,
+  "hex": "0x3469ac09b9c7400b:0x9a733abff0974181",
+  "pid": "ChIJC0DHuQmsaTQRgUGX8L86c5o",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "苗栗縣苗栗市建功里府前路105號"
+ },
+ {
+  "name": "鋒聲水起。先鋒麵食",
+  "rating": 4.4,
+  "reviews": 383,
+  "lat": 24.564909099999998,
+  "lng": 120.82376699999999,
+  "hex": "0x3469addf32690c15:0xda7f9e670eae2dd7",
+  "pid": "ChIJFQxpMt-taTQR1y2uDmeef9o",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "苗栗縣苗栗市建功里新倉街四號"
+ },
+ {
+  "name": "一山烏龍麵",
+  "rating": 4.4,
+  "reviews": 1282,
+  "lat": 24.5643688,
+  "lng": 120.8214349,
+  "hex": "0x3469adaf26d64443:0xda3fb2bf996b0c2c",
+  "pid": "ChIJQ0TWJq-taTQRLAxrmb-yP9o",
+  "cats": [
+   "烏冬專門店"
+  ],
+  "addr": "苗栗縣苗栗市建功里縣府路88號"
+ },
+ {
+  "name": "老和庄私廚料理",
+  "rating": 4.9,
+  "reviews": 1873,
+  "lat": 24.5662712,
+  "lng": 120.82121319999999,
+  "hex": "0x3469ad10d0a89cd3:0xab56bc3660cbee5e",
+  "pid": "ChIJ05yo0BCtaTQRXu7LYDa8Vqs",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "苗栗縣苗栗市北苗里英才路30號"
+ },
+ {
+  "name": "台南牛肉拉麵",
+  "rating": 4.1,
+  "reviews": 243,
+  "lat": 24.574531099999998,
+  "lng": 120.82491239999999,
+  "hex": "0x3469ac149d076911:0x4adead81c48e9df4",
+  "pid": "ChIJEWkHnRSsaTQR9J2OxIGt3ko",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "苗栗縣苗栗市北苗里中華路168號"
+ },
+ {
+  "name": "幸福小城-中山店《拉麵.燴飯》",
+  "rating": 4.3,
+  "reviews": 494,
+  "lat": 24.6142486,
+  "lng": 120.79042,
+  "hex": "0x3469afd25bea0597:0x1acd62aee6532195",
+  "pid": "ChIJlwXqW9KvaTQRlSFT5q5izRo",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "苗栗縣後龍鎮大庄里中山路93號"
+ },
+ {
+  "name": "雪之庵-札幌味噌拉麵專門店",
+  "rating": 4.7,
+  "reviews": 601,
+  "lat": 24.694250999999998,
+  "lng": 120.90598419999999,
+  "hex": "0x34684d9c59e742ad:0x7845aa177ad08649",
+  "pid": "ChIJrULnWZxNaDQRSYbQeheqRXg",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "苗栗縣頭份市中興里信東路322號"
+ },
+ {
+  "name": "一隻小牛 牛腩麵食鋪",
+  "rating": 4.6,
+  "reviews": 463,
+  "lat": 24.58431,
+  "lng": 120.82521299999999,
+  "hex": "0x3469ad10e0c9c89f:0x66750dfe384e37e2",
+  "pid": "ChIJn8jJ4BCtaTQR4jdOOP4NdWY",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "苗栗縣苗栗市福安里中華路524號"
+ },
+ {
+  "name": "水姐小吃",
+  "rating": 4.6,
+  "reviews": 120,
+  "lat": 24.5839322,
+  "lng": 120.8153691,
+  "hex": "0x3469ad2301b0ba6d:0x3d426e298b299fc1",
+  "pid": "ChIJbbqwASOtaTQRwZ8piyluQj0",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "苗栗縣苗栗市文聖里文發路792號"
+ },
+ {
+  "name": "南大門無人拉麵機",
+  "rating": 3.4,
+  "reviews": 43,
+  "lat": 24.5498327,
+  "lng": 120.8160247,
+  "hex": "0x3469abb2171b70cd:0x50f70c454b14d335",
+  "pid": "ChIJzXAbF7KraTQRNdMUS0UM91A",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "苗栗縣苗栗市勝利里中正路997號"
+ },
+ {
+  "name": "曾健康麵食坊",
+  "rating": 4.5,
+  "reviews": 103,
+  "lat": 24.5640777,
+  "lng": 120.8239035,
+  "hex": "0x3469ac0c7f09b63d:0xfc73380e237452c",
+  "pid": "ChIJPbYJfwysaTQRLEU34oAzxw8",
+  "cats": [
+   "健康食品餐廳"
+  ],
+  "addr": "苗栗縣苗栗市建功里中正路256號"
+ },
+ {
+  "name": "舒喜食堂",
+  "rating": 4.8,
+  "reviews": 211,
+  "lat": 24.557791599999998,
+  "lng": 120.8186968,
+  "hex": "0x3469ab04e2800a01:0x697cc399ae3dfef1",
+  "pid": "ChIJAQqA4gSraTQR8f49rpnDfGk",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "苗栗縣苗栗市青苗里至公路66號"
+ },
+ {
+  "name": "猫狸村Miaoli Village",
+  "rating": 4.7,
+  "reviews": 4534,
+  "lat": 24.5623982,
+  "lng": 120.82014099999999,
+  "hex": "0x3469adcb7ddd7d53:0x408d67a474350442",
+  "pid": "ChIJU33dfcutaTQRQgQ1dKRnjUA",
+  "cats": [
+   "亞洲 Fusion 菜餐廳"
+  ],
+  "addr": "苗栗縣苗栗市建功里府前路43號"
+ },
+ {
+  "name": "大滷鼎滷味",
+  "rating": 4.8,
+  "reviews": 280,
+  "lat": 24.5559485,
+  "lng": 120.8163855,
+  "hex": "0x3469ab205858d347:0x70a14b5fda598ef",
+  "pid": "ChIJR9NYWCCraTQR75il_bUUCgc",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "苗栗縣苗栗市玉苗里光復路168號"
+ },
+ {
+  "name": "鳳娘小食堂_正宗馬來西亞料理_苗栗美食_頭屋美食_叻沙麵_椰漿飯_苗栗必吃_頭屋交流道附近美食",
+  "rating": 4.8,
+  "reviews": 1304,
+  "lat": 24.5751381,
+  "lng": 120.8523422,
+  "hex": "0x3469adf9b47bda1b:0xf34c52ad8dd5f74d",
+  "pid": "ChIJG9p7tPmtaTQRTffVja1STPM",
+  "cats": [
+   "亞洲菜餐廳"
+  ],
+  "addr": "苗栗縣頭屋鄉頭屋村中華街70號"
+ },
+ {
+  "name": "戴師父牛肉麵",
+  "rating": 4.6,
+  "reviews": 349,
+  "lat": 24.5687987,
+  "lng": 120.82372679999999,
+  "hex": "0x3469ad8fab0fbe43:0xa44ba0a73c448650",
+  "pid": "ChIJQ74Pq4-taTQRUIZEPKegS6Q",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "苗栗縣苗栗市上苗里中山路49-2號"
+ },
+ {
+  "name": "苗栗麵館",
+  "rating": 4.4,
+  "reviews": 65,
+  "lat": 24.5663654,
+  "lng": 120.8179323,
+  "hex": "0x3469addc945b9cd7:0x2fcbd2ec5c253650",
+  "pid": "ChIJ15xblNytaTQRUDYlXOzSyy8",
+  "cats": [
+   "什錦麵館"
+  ],
+  "addr": "苗栗縣苗栗市北苗里自治路172號"
+ }
+]

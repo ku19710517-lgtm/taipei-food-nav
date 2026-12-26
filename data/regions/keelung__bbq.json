@@ -1,0 +1,229 @@
+[
+ {
+  "name": "銘 燒肉 （深溪店）",
+  "rating": 4.9,
+  "reviews": 1165,
+  "lat": 25.1341497,
+  "lng": 121.7826714,
+  "hex": "0x345d4f761b2fcfd3:0x6060308cb2f71b26",
+  "pid": "ChIJ088vG3ZPXTQRJhv3sowwYGA",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "基隆市信義區孝忠里深溪路152號"
+ },
+ {
+  "name": "熊一頂級燒肉-基隆東岸店(海景景觀店)",
+  "rating": 4.7,
+  "reviews": 3512,
+  "lat": 25.13047,
+  "lng": 121.74340459999999,
+  "hex": "0x345d4f00a1b70547:0x5776c78edc328d31",
+  "pid": "ChIJRwW3oQBPXTQRMY0y3I7Hdlc",
+  "cats": [
+   "日式串燒餐廳"
+  ],
+  "addr": "基隆市仁愛區仁德里仁二路236號東岸商場 E-Square3樓"
+ },
+ {
+  "name": "神來一爐燒肉基隆店",
+  "rating": 4.7,
+  "reviews": 131,
+  "lat": 25.129903199999998,
+  "lng": 121.7424803,
+  "hex": "0x345d4f56aed5d8e9:0xbe5c755a39114920",
+  "pid": "ChIJ6djVrlZPXTQRIEkROVp1XL4",
+  "cats": [
+   "日本餐廳",
+   "燒烤",
+   "酒吧扒房"
+  ],
+  "addr": "基隆市仁愛區仁二路257號2樓"
+ },
+ {
+  "name": "赤富士日式燒肉鍋物-基隆店(信二停車場隔壁)-基隆廟口燒肉|基隆中正燒肉推薦|基隆廟口必吃燒肉|聚會餐廳|燒肉首選|熱門餐廳|熱門燒肉|人氣燒肉",
+  "rating": 4.9,
+  "reviews": 1234,
+  "lat": 25.1309284,
+  "lng": 121.74575709999999,
+  "hex": "0x345d4f0077ccf1eb:0xd3f24a4d59904e68",
+  "pid": "ChIJ6_HMdwBPXTQRaE6QWU1K8tM",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "基隆市中正區德義里義二路2巷23號"
+ },
+ {
+  "name": "狸小路燒肉專賣店基隆廟口店",
+  "rating": 4.5,
+  "reviews": 2208,
+  "lat": 25.1291615,
+  "lng": 121.74202,
+  "hex": "0x345d4e3ee30d0441:0xb27d5bde880768c2",
+  "pid": "ChIJQQQN4z5OXTQRwmgHiN5bfbI",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "基隆市仁愛區忠勇里愛二路43號1樓"
+ },
+ {
+  "name": "樂天燒肉",
+  "rating": 4.4,
+  "reviews": 859,
+  "lat": 25.1323743,
+  "lng": 121.74585909999999,
+  "hex": "0x345d4e4088b7c023:0x9842b1b92cd4b09f",
+  "pid": "ChIJI8C3iEBOXTQRn7DULLmxQpg",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "基隆市中正區港通里信三路7號"
+ },
+ {
+  "name": "滿滿燒肉(電子點單)",
+  "rating": 4.4,
+  "reviews": 894,
+  "lat": 25.1286111,
+  "lng": 121.7416667,
+  "hex": "0x345d4e15f290fb73:0x9dbaca02c7487a4",
+  "pid": "ChIJc_uQ8hVOXTQRpId0LKCs2wk",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "基隆市仁愛區博愛里愛二路23號"
+ },
+ {
+  "name": "老莫燒肉",
+  "rating": 4.4,
+  "reviews": 87,
+  "lat": 25.129267,
+  "lng": 121.75045709999999,
+  "hex": "0x345d4f0038e4c2c7:0x9e29be0ca99f5139",
+  "pid": "ChIJx8LkOABPXTQROVGfqQy-KZ4",
+  "cats": [
+   "日式燒肉餐廳",
+   "日本餐廳"
+  ],
+  "addr": "基隆市信義區仁義里信一路96巷13號1樓"
+ },
+ {
+  "name": "打爆豬韓式燒肉吃到飽基隆店",
+  "rating": 4.4,
+  "reviews": 1433,
+  "lat": 25.1308519,
+  "lng": 121.7448057,
+  "hex": "0x345d4f56e308aa7b:0x4f2fbd865b3cfb1c",
+  "pid": "ChIJe6oI41ZPXTQRHPs8W4a9L08",
+  "cats": [
+   "韓式燒烤餐廳"
+  ],
+  "addr": "基隆市中正區港通里信一路177號5 樓"
+ },
+ {
+  "name": "焼肉スマイル（燒肉Smile）基隆潮境公園店",
+  "rating": 4.9,
+  "reviews": 14863,
+  "lat": 25.1448841,
+  "lng": 121.80379479999999,
+  "hex": "0x345d4f383561c98f:0xea6aa05ef32bc28a",
+  "pid": "ChIJj8lhNThPXTQRisIr816gauo",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "餐廳"
+  ],
+  "addr": "基隆市中正區北寧路369巷61號2樓"
+ },
+ {
+  "name": "金大鋤壽喜燒-基隆店",
+  "rating": 4.5,
+  "reviews": 546,
+  "lat": 25.130814299999997,
+  "lng": 121.7447729,
+  "hex": "0x345d4fb58db32853:0xa1fb7ec60df6b68",
+  "pid": "ChIJUyizjbVPXTQRaGvfYOy3Hwo",
+  "cats": [
+   "壽喜燒餐廳"
+  ],
+  "addr": "基隆市中正區港通里信一路177號32樓"
+ },
+ {
+  "name": "柒77",
+  "rating": 4.8,
+  "reviews": 346,
+  "lat": 25.1277418,
+  "lng": 121.74729939999999,
+  "hex": "0x345d4fcf6115acc5:0xacb933d510a124b5",
+  "pid": "ChIJxawVYc9PXTQRtSShENUzuaw",
+  "cats": [
+   "中東烤肉店"
+  ],
+  "addr": "基隆市仁愛區和明里愛六路11號"
+ },
+ {
+  "name": "甲賀牛肉麵",
+  "rating": 4.2,
+  "reviews": 364,
+  "lat": 25.1309592,
+  "lng": 121.7815146,
+  "hex": "0x345d4fdd89438567:0x80ac57ea9044c01",
+  "pid": "ChIJZ4VDid1PXTQRAUwEqX7FCgg",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "基隆市信義區孝忠里深溪路22號"
+ },
+ {
+  "name": "古灶煨 烤肉飯",
+  "rating": 4.5,
+  "reviews": 213,
+  "lat": 25.130068899999998,
+  "lng": 121.7474463,
+  "hex": "0x345d4fddf34064c7:0x2d7bbbfbdac36005",
+  "pid": "ChIJx2RA891PXTQRBWDD2vu7ey0",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "基隆市信義區仁壽里信一路141巷21號"
+ },
+ {
+  "name": "金串香燒烤",
+  "rating": 4.6,
+  "reviews": 105,
+  "lat": 25.1236012,
+  "lng": 121.74308309999999,
+  "hex": "0x345d4f9e35ebceab:0x39467cc2b5dd2997",
+  "pid": "ChIJq87rNZ5PXTQRlyndtcJ8Rjk",
+  "cats": [
+   "中東烤肉店",
+   "炸物串與串炸餐廳"
+  ],
+  "addr": "基隆市仁愛區吉仁里南榮路189號"
+ },
+ {
+  "name": "烤問串烤-基隆平價烤物(每月不定時公休，公休將另公告)",
+  "rating": 4.6,
+  "reviews": 126,
+  "lat": 25.128147799999997,
+  "lng": 121.7445846,
+  "hex": "0x345d4f3555cf5cab:0x49a467119d396d9",
+  "pid": "ChIJq1zPVTVPXTQR2ZbTGXFGmgQ",
+  "cats": [
+   "中東烤肉店"
+  ],
+  "addr": "基隆市仁愛區忠勇里仁三路18號"
+ },
+ {
+  "name": "聚。韓句",
+  "rating": 4.5,
+  "reviews": 707,
+  "lat": 25.1302086,
+  "lng": 121.74127929999999,
+  "hex": "0x345d4ffed378ae9d:0x8e6b84042a6f1df8",
+  "pid": "ChIJna540_5PXTQR-B1vKgSEa44",
+  "cats": [
+   "韓式燒烤餐廳"
+  ],
+  "addr": "基隆市仁愛區新店里孝一路60號1樓"
+ }
+]

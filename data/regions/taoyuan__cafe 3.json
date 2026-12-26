@@ -1,0 +1,285 @@
+[
+ {
+  "name": "HAKKAFE'哈嘎廢",
+  "rating": 4.4,
+  "reviews": 4381,
+  "lat": 24.896186999999998,
+  "lng": 121.2258767,
+  "hex": "0x34682324323ab7e7:0xedb3f3a4cbd7ae76",
+  "pid": "ChIJ57c6MiQjaDQRdq7Xy6Tzs-0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市平鎮區福林里福龍路一段560巷16號"
+ },
+ {
+  "name": "嚴咖啡 a yen cafe",
+  "rating": 4.8,
+  "reviews": 1342,
+  "lat": 24.8229275,
+  "lng": 121.34378729999999,
+  "hex": "0x34681777441baaa1:0xefc91535715e11c0",
+  "pid": "ChIJoaobRHcXaDQRwBFecTUVye8",
+  "cats": [
+   "咖啡店",
+   "動物咖啡廳",
+   "植物園",
+   "外帶咖啡專賣店",
+   "甜品店",
+   "雪糕店",
+   "班戟店",
+   "餐廳",
+   "景點"
+  ],
+  "addr": "桃園市復興區三民里丸山3之16號"
+ },
+ {
+  "name": "隱花園景觀咖啡餐廳",
+  "rating": 4.7,
+  "reviews": 3783,
+  "lat": 24.879512899999998,
+  "lng": 121.2876903,
+  "hex": "0x34681913f6687cf5:0x1727e6df0b3fc68",
+  "pid": "ChIJ9Xxo9hMZaDQRaPyz8G1-cgE",
+  "cats": [
+   "咖啡店",
+   "餐廳",
+   "景點"
+  ],
+  "addr": "桃園市大溪區中央路41號"
+ },
+ {
+  "name": "鹿途咖啡",
+  "rating": 4.6,
+  "reviews": 1547,
+  "lat": 24.861435099999998,
+  "lng": 121.2196752,
+  "hex": "0x3468235d617c5cff:0x455d0248b8f6f7c7",
+  "pid": "ChIJ_1x8YV0jaDQRx_f2uEgCXUU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市龍潭區龍星里大同路171號"
+ },
+ {
+  "name": "成真咖啡 桃園藝文町",
+  "rating": 4.6,
+  "reviews": 7448,
+  "lat": 24.9918043,
+  "lng": 121.3112554,
+  "hex": "0x34681f140ee76eab:0x5b9baa0f13d3e1ef",
+  "pid": "ChIJq27nDhQfaDQR7-HTEw-qm1s",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市桃園區武陵里中正路77巷20號"
+ },
+ {
+  "name": "鹿點咖啡 Luna桃園店",
+  "rating": 4.5,
+  "reviews": 6413,
+  "lat": 25.0043665,
+  "lng": 121.3245165,
+  "hex": "0x34681e5b94994bbf:0xbfa41e3da7d1c123",
+  "pid": "ChIJv0uZlFseaDQRI8HRpz0epL8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市桃園區三元里成功路三段175號"
+ },
+ {
+  "name": "默野森林咖啡（假日無開放訂位）",
+  "rating": 4.5,
+  "reviews": 2752,
+  "lat": 24.9262648,
+  "lng": 121.25511309999999,
+  "hex": "0x3468239fda375de1:0x1bc2bcb4fe88fa13",
+  "pid": "ChIJ4V032p8jaDQRE_qI_rS8whs",
+  "cats": [
+   "咖啡店",
+   "小餐館",
+   "早餐店",
+   "早午餐餐廳",
+   "餐廳",
+   "甜品餐廳",
+   "甜品店"
+  ],
+  "addr": "桃園市平鎮區中正里中正一路24號"
+ },
+ {
+  "name": "鹿點咖啡千瀑店",
+  "rating": 4.5,
+  "reviews": 2476,
+  "lat": 24.829722699999998,
+  "lng": 121.2420882,
+  "hex": "0x34683df0bed0f04b:0x6e2636b1aec662af",
+  "pid": "ChIJS_DQvvA9aDQRr2LGrrE2Jm4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市龍潭區三林里中正路大平段"
+ },
+ {
+  "name": "丸山咖啡",
+  "rating": 4.3,
+  "reviews": 15651,
+  "lat": 24.8255253,
+  "lng": 121.34407929999999,
+  "hex": "0x346817288a9be88d:0xa05dd7a580ecb9bc",
+  "pid": "ChIJjeibiigXaDQRvLnsgKXXXaA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市復興區丸山2鄰8之1號"
+ },
+ {
+  "name": "環湖咖啡。好食",
+  "rating": 4.4,
+  "reviews": 12742,
+  "lat": 24.8202732,
+  "lng": 121.2870385,
+  "hex": "0x3468178c97c2c98f:0x34d36abf28845845",
+  "pid": "ChIJj8nCl4wXaDQRRViEKL9q0zQ",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "桃園市大溪區復興里環湖路二段68號1樓"
+ },
+ {
+  "name": "CAFE!N 硬咖啡 桃園總廠門市 (咖啡觀光工廠 )",
+  "rating": 4.4,
+  "reviews": 7331,
+  "lat": 24.9022945,
+  "lng": 121.1979934,
+  "hex": "0x346823345e139085:0x2140ed8d21023d10",
+  "pid": "ChIJhZATXjQjaDQRED0CIY3tQCE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市平鎮區湧豐里工業五路8號"
+ },
+ {
+  "name": "尼爾瓦特 NEAR WATER café",
+  "rating": 4.3,
+  "reviews": 4646,
+  "lat": 24.824434999999998,
+  "lng": 121.24966699999999,
+  "hex": "0x34683dd09c923f8d:0x63454c717e207e08",
+  "pid": "ChIJjT-SnNA9aDQRCH4gfnFMRWM",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "桃園市龍潭區龍源路大平段690巷105號"
+ },
+ {
+  "name": "卡法．日常 淺焙咖啡店",
+  "rating": 4.9,
+  "reviews": 329,
+  "lat": 24.8770492,
+  "lng": 121.2323564,
+  "hex": "0x34683da5abdfe115:0xd02faebfd040d6e6",
+  "pid": "ChIJFeHfq6U9aDQR5tZA0L-uL9A",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "桃園市龍潭區中興里中興路336巷140弄2號"
+ },
+ {
+  "name": "七葑咖啡廳",
+  "rating": 4.3,
+  "reviews": 1586,
+  "lat": 24.9456699,
+  "lng": 121.20614959999999,
+  "hex": "0x346823659110a695:0xe3035bc9b491b2f3",
+  "pid": "ChIJlaYQkWUjaDQR87KRtMlbA-M",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市平鎮區義民里延平路二段430巷58號1 樓"
+ },
+ {
+  "name": "一山景觀咖啡",
+  "rating": 4.5,
+  "reviews": 1767,
+  "lat": 24.828130599999998,
+  "lng": 121.34759299999999,
+  "hex": "0x34681793258031ab:0xd38ed9bb33a9b869",
+  "pid": "ChIJqzGAJZMXaDQRabipM7vZjtM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市復興區三民里三鄰丸山21之5號"
+ },
+ {
+  "name": "森鄰水岸景觀咖啡館",
+  "rating": 4.2,
+  "reviews": 17498,
+  "lat": 24.8138927,
+  "lng": 121.3461986,
+  "hex": "0x3468160a666e91df:0xd2eced96336eb17a",
+  "pid": "ChIJ35FuZgoWaDQRerFuM5bt7NI",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "桃園市復興區澤仁里澤仁里溪口台2號"
+ },
+ {
+  "name": "等等Bar-有瀏海的咖啡廳（晚上九點後要來請來電）",
+  "rating": 4.8,
+  "reviews": 783,
+  "lat": 24.820846099999997,
+  "lng": 121.2373076,
+  "hex": "0x34683dc22ec27233:0xd4b0a8bbea09861f",
+  "pid": "ChIJM3LCLsI9aDQRH4YJ6ruosNQ",
+  "cats": [
+   "咖啡店",
+   "早午餐餐廳",
+   "酒吧",
+   "素食餐廳"
+  ],
+  "addr": "桃園市龍潭區大平里民治路367號"
+ },
+ {
+  "name": "丑咖啡BU SU Cafe在巷弄裡",
+  "rating": 4.4,
+  "reviews": 4123,
+  "lat": 24.885721099999998,
+  "lng": 121.28810139999999,
+  "hex": "0x34683d4df8a82e93:0xd566e442591854f2",
+  "pid": "ChIJky6o-E09aDQR8lQYWULkZtU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市大溪區后尾一橫巷4號"
+ },
+ {
+  "name": "宏豆咖啡 Red Cafeto",
+  "rating": 4.9,
+  "reviews": 825,
+  "lat": 24.909319099999998,
+  "lng": 121.28136629999999,
+  "hex": "0x346819824d97e3ff:0xbf15daa9a1693bca",
+  "pid": "ChIJ_-OXTYIZaDQRyjtpoanaFb8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市大溪區仁善里仁善二街13號"
+ },
+ {
+  "name": "CAFE STAY",
+  "rating": 4.3,
+  "reviews": 2664,
+  "lat": 24.9984555,
+  "lng": 121.29418849999999,
+  "hex": "0x34681faa9e5d70e9:0xcf610b844e142292",
+  "pid": "ChIJ6XBdnqofaDQRkiIUToQLYc8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市桃園區文中里力行路550巷9號"
+ }
+]

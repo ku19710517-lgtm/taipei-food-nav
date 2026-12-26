@@ -1,0 +1,222 @@
+[
+ {
+  "name": "龍情花生 龍潭交流道旗艦店(桃園伴手禮/遊覽車休息站)",
+  "rating": 4.6,
+  "reviews": 1251,
+  "lat": 24.863664699999998,
+  "lng": 121.2225479,
+  "hex": "0x34683d1c1077a4c1:0x8d97883b385fc111",
+  "pid": "ChIJwaR3EBw9aDQREcFfODuIl40",
+  "cats": [
+   "禮盒專賣店",
+   "甜品店",
+   "餐廳"
+  ],
+  "addr": "桃園市龍潭區九龍里大昌路二段210號"
+ },
+ {
+  "name": "Soyue層玥 千層酥燒菓子大溪伴手禮盒專賣店",
+  "rating": 4.9,
+  "reviews": 161,
+  "lat": 24.8445897,
+  "lng": 121.28611719999999,
+  "hex": "0x3468175d05f6e88d:0xb0c8cb67832ca7cd",
+  "pid": "ChIJjej2BV0XaDQRzacsg2fLyLA",
+  "cats": [
+   "禮盒專賣店"
+  ],
+  "addr": "桃園市大溪區福安里復興路一段945號"
+ },
+ {
+  "name": "大溪拿破崙派",
+  "rating": 4.4,
+  "reviews": 521,
+  "lat": 24.885683,
+  "lng": 121.28683799999999,
+  "hex": "0x346818226a5d89f7:0x754dd465d61c6aa6",
+  "pid": "ChIJ94ldaiIYaDQRpmoc1mXUTXU",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "桃園市大溪區福仁里和平路94號"
+ },
+ {
+  "name": "知味花生軟糖(大溪店)",
+  "rating": 4.5,
+  "reviews": 35,
+  "lat": 24.897111,
+  "lng": 121.2787118,
+  "hex": "0x34681813e148b2bf:0x948cb971b015a135",
+  "pid": "ChIJv7JI4RMYaDQRNaEVsHG5jJQ",
+  "cats": [
+   "禮盒專賣店",
+   "糖果糕餅批發商"
+  ],
+  "addr": "桃園市大溪區仁和里員林路一段156之2號"
+ },
+ {
+  "name": "杏芳食品",
+  "rating": 4.1,
+  "reviews": 462,
+  "lat": 24.8822853,
+  "lng": 121.2873999,
+  "hex": "0x34681821b89a2753:0xd86a598280228d8a",
+  "pid": "ChIJUyeauCEYaDQRio0igIJZatg",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "桃園市大溪區興和里中央路127號"
+ },
+ {
+  "name": "大房豆干（食品股份有限公司）（本舖）",
+  "rating": 3.7,
+  "reviews": 360,
+  "lat": 24.882970999999998,
+  "lng": 121.2865752,
+  "hex": "0x34681821ea30b105:0x3ed5d62bff493ba9",
+  "pid": "ChIJBbEw6iEYaDQRqTtJ_yvW1T4",
+  "cats": [
+   "食品供應商",
+   "食品製造供應",
+   "天然食品店",
+   "有機食品店"
+  ],
+  "addr": "桃園市大溪區興和里中正路46號"
+ },
+ {
+  "name": "全冠麥芽花生糖/大溪老街伴手禮/小吃/美食",
+  "rating": 4.6,
+  "reviews": 493,
+  "lat": 24.884936999999997,
+  "lng": 121.2880838,
+  "hex": "0x3468191b1c62ef8d:0x43311735095be5c1",
+  "pid": "ChIJje9iHBsZaDQRweVbCTUXMUM",
+  "cats": [
+   "糖果糕餅店"
+  ],
+  "addr": "桃園市大溪區福仁里和平路36號"
+ },
+ {
+  "name": "知味花生軟糖(龍福店)",
+  "rating": 4.8,
+  "reviews": 39,
+  "lat": 24.865002999999998,
+  "lng": 121.2228183,
+  "hex": "0x34683d1b87c8ea45:0xfc2c9985f3983ebb",
+  "pid": "ChIJRerIhxs9aDQRuz6Y84WZLPw",
+  "cats": [
+   "禮盒專賣店",
+   "糖果糕餅店"
+  ],
+  "addr": "桃園市龍潭區九龍里大昌路二段167之2號"
+ },
+ {
+  "name": "陳媽媽月光餅",
+  "rating": 3.7,
+  "reviews": 115,
+  "lat": 24.8854978,
+  "lng": 121.2868297,
+  "hex": "0x346818226adefc0f:0xafd8e2e52a22284c",
+  "pid": "ChIJD_zeaiIYaDQRTCgiKuXi2K8",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "桃園市大溪區福仁里和平路87號"
+ },
+ {
+  "name": "龍情花生糖 龍潭總店",
+  "rating": 4.2,
+  "reviews": 813,
+  "lat": 24.8638488,
+  "lng": 121.20938799999999,
+  "hex": "0x34683cfb3c2f1fd1:0xfb46e46f79e8441a",
+  "pid": "ChIJ0R8vPPs8aDQRGkToeW_kRvs",
+  "cats": [
+   "禮盒專賣店",
+   "糖果糕餅店",
+   "甜品店"
+  ],
+  "addr": "桃園市龍潭區龍元路164號"
+ },
+ {
+  "name": "迪爾森戀人",
+  "rating": 4.9,
+  "reviews": 203,
+  "lat": 24.8803029,
+  "lng": 121.24260249999999,
+  "hex": "0x34683d41bf7861e9:0xd191b79741965aa5",
+  "pid": "ChIJ6WF4v0E9aDQRpVqWQZe3kdE",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "桃園市龍潭區民豐一街99號"
+ },
+ {
+  "name": "木匠手作",
+  "rating": 4.3,
+  "reviews": 611,
+  "lat": 25.0100192,
+  "lng": 121.3106033,
+  "hex": "0x34681e52f286b1eb:0xe227967dd562dcfd",
+  "pid": "ChIJ67GG8lIeaDQR_dxi1X2WJ-I",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "桃園市桃園區大興里春日路945號"
+ },
+ {
+  "name": "林記蔴粩",
+  "rating": 3.7,
+  "reviews": 146,
+  "lat": 24.8859738,
+  "lng": 121.28587139999999,
+  "hex": "0x346818226ba7311d:0x650e6834f40edf4e",
+  "pid": "ChIJHTGnayIYaDQRTt8O9DRoDmU",
+  "cats": [
+   "中式糕餅店",
+   "餅店"
+  ],
+  "addr": "桃園市大溪區福仁里和平路115號"
+ },
+ {
+  "name": "布丁叔叔的美味甜點",
+  "rating": 4.6,
+  "reviews": 247,
+  "lat": 24.8829145,
+  "lng": 121.28718479999999,
+  "hex": "0x346818223312466f:0x89ad74375945b827",
+  "pid": "ChIJb0YSMyIYaDQRJ7hFWTd0rYk",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市大溪區興和里中正路26號"
+ },
+ {
+  "name": "知味花生軟糖大昌店(總店)",
+  "rating": 4.5,
+  "reviews": 75,
+  "lat": 24.864898999999998,
+  "lng": 121.22243069999999,
+  "hex": "0x34683d1c8174c9ed:0xeb4493099fb3fac4",
+  "pid": "ChIJ7cl0gRw9aDQRxPqznwmTROs",
+  "cats": [
+   "禮盒專賣店",
+   "糖果糕餅批發商"
+  ],
+  "addr": "桃園市龍潭區九龍里大昌路二段100-1號"
+ },
+ {
+  "name": "老味鋪卡哩卡哩",
+  "rating": 4.3,
+  "reviews": 367,
+  "lat": 24.8842319,
+  "lng": 121.2877721,
+  "hex": "0x346818226ba7311d:0x312dca287c15576",
+  "pid": "ChIJHTGnayIYaDQRdlXBh6LcEgM",
+  "cats": [
+   "中式糕餅店"
+  ],
+  "addr": "桃園市大溪區中央路看臺下30號"
+ }
+]

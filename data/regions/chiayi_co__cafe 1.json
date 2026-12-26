@@ -1,0 +1,261 @@
+[
+ {
+  "name": "幕後咖啡 Coffee Behind The Scenes",
+  "rating": 4.8,
+  "reviews": 1278,
+  "lat": 23.4129379,
+  "lng": 120.3084138,
+  "hex": "0x346e9530bfab0f47:0x34b18d9f30dcb1a5",
+  "pid": "ChIJRw-rvzCVbjQRpbHcMJ-NsTQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": ", No. 322號安和街鹿草村鹿草鄉嘉義縣611003"
+ },
+ {
+  "name": "春葵 書 咖啡",
+  "rating": 4.9,
+  "reviews": 1000,
+  "lat": 23.491450099999998,
+  "lng": 120.29215789999999,
+  "hex": "0x346e993877d3c779:0x161a9b6d829a5393",
+  "pid": "ChIJecfTdziZbjQRk1Oagm2bGhY",
+  "cats": [
+   "藝廊咖啡廳"
+  ],
+  "addr": "嘉義縣六腳鄉蒜頭村南宮路428號原140號"
+ },
+ {
+  "name": "穩咖啡",
+  "rating": 4.7,
+  "reviews": 738,
+  "lat": 23.4818788,
+  "lng": 120.2797897,
+  "hex": "0x346e99ed4aca2e57:0xe8e162cc08390914",
+  "pid": "ChIJVy7KSu2ZbjQRFAk5CMxi4eg",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣朴子市溪口里215號附1號"
+ },
+ {
+  "name": "鉛花咖啡工作室（不安靜的咖啡廳）",
+  "rating": 4.9,
+  "reviews": 390,
+  "lat": 23.519588,
+  "lng": 120.2867246,
+  "hex": "0x621e922043ab7ff:0x7ae110c1090cd2d1",
+  "pid": "ChIJ_7c6BCLpIQYR0dIMCcEQ4Xo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣六腳鄉三義村58-8號"
+ },
+ {
+  "name": "裕森咖啡",
+  "rating": 4.8,
+  "reviews": 601,
+  "lat": 23.553779199999997,
+  "lng": 120.35495879999999,
+  "hex": "0x34693d8b43ac1087:0x59def9c0dd76280d",
+  "pid": "ChIJhxCsQ4s9aTQRDSh23cD53lk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣新港鄉宮前村新民路254之50號"
+ },
+ {
+  "name": "未嚐甜點咖啡廳",
+  "rating": 4.7,
+  "reviews": 329,
+  "lat": 23.4685171,
+  "lng": 120.2973332,
+  "hex": "0x346e9b006cf3abbd:0x51b4574cb901c058",
+  "pid": "ChIJvavzbACbbjQRWMABuUxXtFE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣太保市東勢里故宮大道713號"
+ },
+ {
+  "name": "矮子咖啡 shorty kaffe （每月公休日不定，請看IG）",
+  "rating": 4.7,
+  "reviews": 511,
+  "lat": 23.4574486,
+  "lng": 120.297879,
+  "hex": "0x346e9b0023d46e09:0x672f046ea293acbb",
+  "pid": "ChIJCW7UIwCbbjQRu6yTom4EL2c",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣太保市安仁里文化北街30號"
+ },
+ {
+  "name": "清木屋せいもくや",
+  "rating": 4.7,
+  "reviews": 8176,
+  "lat": 23.465537899999998,
+  "lng": 120.2454344,
+  "hex": "0x346e9c0b567356b5:0x4869ee54be9c83a6",
+  "pid": "ChIJtVZzVgucbjQRpoOcvlTuaUg",
+  "cats": [
+   "咖啡店",
+   "文化地標",
+   "甜品店",
+   "景點"
+  ],
+  "addr": "嘉義縣朴子市平和里市東路40號"
+ },
+ {
+  "name": "山鳩咖啡",
+  "rating": 4.8,
+  "reviews": 500,
+  "lat": 23.557242199999997,
+  "lng": 120.34775429999999,
+  "hex": "0x346ebd0055dbe369:0xbc128e8ade2b690e",
+  "pid": "ChIJaePbVQC9bjQRDmkr3oqOErw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣新港鄉大興村大興路39號"
+ },
+ {
+  "name": "Tinco 庭口金工 朴子店",
+  "rating": 4.8,
+  "reviews": 1700,
+  "lat": 23.467663299999998,
+  "lng": 120.24977469999999,
+  "hex": "0x346e9be9fc4dafed:0xf07f6f82fcc1b385",
+  "pid": "ChIJ7a9N_OmbbjQRhbPB_IJvf_A",
+  "cats": [
+   "咖啡店",
+   "甜品店",
+   "珠寶店"
+  ],
+  "addr": "嘉義縣朴子市大鄉里山通路8號"
+ },
+ {
+  "name": "沐品軒-咖啡、茶飲",
+  "rating": 4.9,
+  "reviews": 49,
+  "lat": 23.4985233,
+  "lng": 120.37917809999999,
+  "hex": "0x346e97a5df7a7d67:0x183ad94b9f1f9188",
+  "pid": "ChIJZ31636WXbjQRiJEfn0vZOhg",
+  "cats": [
+   "無酒精飲料店",
+   "咖啡店"
+  ],
+  "addr": "嘉義縣太保市北新里中山路一段480號"
+ },
+ {
+  "name": "順風咖啡",
+  "rating": 4.8,
+  "reviews": 493,
+  "lat": 23.556222299999998,
+  "lng": 120.3496569,
+  "hex": "0x346ebd5eea876759:0x8944763443ff64ba",
+  "pid": "ChIJWWeH6l69bjQRumT_QzR2RIk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣新港鄉宮前村新民路132號"
+ },
+ {
+  "name": "翌莎咖啡 水道頭店 ISA COFFEE｜北歐式淺焙．阿里山咖啡（週二公休）",
+  "rating": 4.7,
+  "reviews": 361,
+  "lat": 23.4679848,
+  "lng": 120.2491515,
+  "hex": "0x346e9d2e7b945cb1:0xf5e7d01993140e13",
+  "pid": "ChIJsVyUey6dbjQREw4UkxnQ5_U",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "嘉義縣朴子市安福里中正路17號"
+ },
+ {
+  "name": "荳鄉咖啡農園",
+  "rating": 4.7,
+  "reviews": 64,
+  "lat": 23.494615,
+  "lng": 120.2795235,
+  "hex": "0x346e99d439f6c0a3:0xff5ac5ca7654b27c",
+  "pid": "ChIJo8D2OdSZbjQRfLJUdsrFWv8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣六腳鄉溪厝村第3鄰溪墘厝25之10"
+ },
+ {
+  "name": "品皇咖啡觀光工廠",
+  "rating": 4.4,
+  "reviews": 19600,
+  "lat": 23.4469395,
+  "lng": 120.3575498,
+  "hex": "0x346e90bb8e556a63:0xc2c81aed79368d42",
+  "pid": "ChIJY2pVjruQbjQRQo02ee0ayMI",
+  "cats": [
+   "旅遊景點",
+   "咖啡烘焙廠"
+  ],
+  "addr": "嘉義縣水上鄉大崙村155號"
+ },
+ {
+  "name": "興厝咖啡 ShīngTsuò",
+  "rating": 4.9,
+  "reviews": 51,
+  "lat": 23.4912557,
+  "lng": 120.2902675,
+  "hex": "0x346e9963268e7419:0x35050ad2215735b2",
+  "pid": "ChIJGXSOJmOZbjQRsjVXIdIKBTU",
+  "cats": [
+   "咖啡店",
+   "共同工作空間",
+   "冰品飲料店",
+   "自造者空間",
+   "餐廳"
+  ],
+  "addr": "嘉義縣六腳鄉蒜南村373號"
+ },
+ {
+  "name": "咖啡語",
+  "rating": 4.7,
+  "reviews": 132,
+  "lat": 23.4572075,
+  "lng": 120.2450549,
+  "hex": "0x346e9c7159f4f931:0xb44f45329d510df9",
+  "pid": "ChIJMfn0WXGcbjQR-Q1RnTJFT7Q",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣朴子市竹圍里光復新路67號"
+ },
+ {
+  "name": "說說咖啡-烏克蘭料理",
+  "rating": 4.6,
+  "reviews": 1570,
+  "lat": 23.556427499999998,
+  "lng": 120.29662809999999,
+  "hex": "0x346e99f3756ae00b:0x7f6994560de38d22",
+  "pid": "ChIJC-BqdfOZbjQRIo3jDVaUaX8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣六腳鄉蘇厝村蘇厝寮145-31號"
+ },
+ {
+  "name": "1935玉勝巷",
+  "rating": 4.8,
+  "reviews": 142,
+  "lat": 23.4672602,
+  "lng": 120.2437362,
+  "hex": "0x346e9d53c420eac7:0xd7faed599d403db5",
+  "pid": "ChIJx-ogxFOdbjQRtT1AnVnt-tc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣朴子市順天里黎明路51號"
+ }
+]

@@ -1,0 +1,280 @@
+[
+ {
+  "name": "栄次郎個人燒肉-澎湖馬公店",
+  "rating": 4.7,
+  "reviews": 692,
+  "lat": 23.5676386,
+  "lng": 119.5727434,
+  "hex": "0x346c5b8031a11a11:0xb28a520982009995",
+  "pid": "ChIJERqhMYBbbDQRlZkAgglSirI",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "澎湖縣馬公市光復里同和路158號B1"
+ },
+ {
+  "name": "澎湖享燒烤 Enjoy BBQ｜冷氣開放｜澎湖鮮蚵｜無煙燒烤吃到飽｜可線上訂位｜All-you-can-eat BBQ buffet restaurant",
+  "rating": 4.7,
+  "reviews": 699,
+  "lat": 23.5631777,
+  "lng": 119.5864364,
+  "hex": "0x346c5b3af2f49697:0x8b5fb889ca53fe67",
+  "pid": "ChIJl5b08jpbbDQRZ_5Tyom4X4s",
+  "cats": [
+   "餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "自助餐廳"
+  ],
+  "addr": "澎湖縣馬公市東文里9之53號"
+ },
+ {
+  "name": "澎湖老鐵自助燒烤／開放式空間",
+  "rating": 4.5,
+  "reviews": 258,
+  "lat": 23.5331537,
+  "lng": 119.5979196,
+  "hex": "0x346c51e7d16d0bb5:0xc3e349c92404df8",
+  "pid": "ChIJtQtt0edRbDQR-E1Akpw0Pgw",
+  "cats": [
+   "燒烤"
+  ],
+  "addr": "澎湖縣馬公市鐵線里14－17號"
+ },
+ {
+  "name": "友先燒烤｜海陸自助式室內冷氣燒烤｜澎湖牡蠣供應中｜下午茶烤蚵專場｜restaurants",
+  "rating": 4.6,
+  "reviews": 1351,
+  "lat": 23.5649317,
+  "lng": 119.58091789999999,
+  "hex": "0x346c5be295674e1b:0xf5980856e1d043ff",
+  "pid": "ChIJG05nleJbbDQR_0PQ4VYImPU",
+  "cats": [
+   "酒吧扒房",
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市西文里新明路106號"
+ },
+ {
+  "name": "OK燒烤",
+  "rating": 4.3,
+  "reviews": 433,
+  "lat": 23.5614761,
+  "lng": 119.5944773,
+  "hex": "0x346c5be8f6f81959:0x45bcb3e8013c6c94",
+  "pid": "ChIJWRn49uhbbDQRlGw8AeizvEU",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市石泉里石泉1-707號"
+ },
+ {
+  "name": "澎湖山水夏日碳烤｜堅持木炭・當日海鮮直送",
+  "rating": 4.4,
+  "reviews": 2600,
+  "lat": 23.513465,
+  "lng": 119.5943325,
+  "hex": "0x346c503d2fcee971:0x4ef79b692731e168",
+  "pid": "ChIJcenOLz1QbDQRaOExJ2mb904",
+  "cats": [
+   "燒烤"
+  ],
+  "addr": "澎湖縣馬公市山水里1-15號 山水里1-15號"
+ },
+ {
+  "name": "燒ZONE不精緻烤物",
+  "rating": 4.7,
+  "reviews": 589,
+  "lat": 23.568992299999998,
+  "lng": 119.57293689999999,
+  "hex": "0x346c5b49572f8a7f:0x90c51e7a79dca8b9",
+  "pid": "ChIJf4ovV0lbbDQRuajceXoexZA",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市西文里陽明里海埔路89號"
+ },
+ {
+  "name": "澎湖瘋燒烤",
+  "rating": 4.1,
+  "reviews": 1652,
+  "lat": 23.5288267,
+  "lng": 119.6008348,
+  "hex": "0x346c518d013cbac3:0x7718ebbfb793e586",
+  "pid": "ChIJw7o8AY1RbDQRhuWTt7_rGHc",
+  "cats": [
+   "酒吧扒房"
+  ],
+  "addr": "澎湖縣馬公市鎖管港吉港路25號"
+ },
+ {
+  "name": "澎湖呷飽飽燒烤屋",
+  "rating": 4.5,
+  "reviews": 1166,
+  "lat": 23.5756163,
+  "lng": 119.5803359,
+  "hex": "0x346c5bfd27283647:0xdf77ec02dd3cc7f4",
+  "pid": "ChIJRzYoJ_1bbDQR9Mc83QLsd98",
+  "cats": [
+   "燒烤",
+   "酒吧扒房",
+   "燒烤餐廳",
+   "燒烤用品店",
+   "中東烤肉店",
+   "餐廳",
+   "日式烤雞串餐廳"
+  ],
+  "addr": "澎湖縣馬公市朝陽里四維路13號"
+ },
+ {
+  "name": "澎島之星海景燒烤吃到飽",
+  "rating": 4.6,
+  "reviews": 862,
+  "lat": 23.56599,
+  "lng": 119.56969099999999,
+  "hex": "0x346c5b15c53333cf:0x78025bf53c31bfa5",
+  "pid": "ChIJzzMzxRVbbDQRpb8xPPVbAng",
+  "cats": [
+   "日式串燒餐廳"
+  ],
+  "addr": "澎湖縣馬公市光復里漁隆路50號3樓"
+ },
+ {
+  "name": "獨領瘋燒-澎湖馬公店",
+  "rating": 4.5,
+  "reviews": 452,
+  "lat": 23.5681419,
+  "lng": 119.56754649999999,
+  "hex": "0x346c5b19dafd9123:0xc83235d0b1f1bc0f",
+  "pid": "ChIJI5H92hlbbDQRD7zxsdA1Msg",
+  "cats": [
+   "燒烤餐廳",
+   "日式烤雞串餐廳"
+  ],
+  "addr": "澎湖縣馬公市中興里文化路14號"
+ },
+ {
+  "name": "一品無煙燒烤（牡蠣200吃到飽）",
+  "rating": 4.1,
+  "reviews": 926,
+  "lat": 23.5742635,
+  "lng": 119.5680392,
+  "hex": "0x346c5b1ff7a50b3b:0x9abbab866fb01f95",
+  "pid": "ChIJOwul9x9bbDQRlR-wb4aru5o",
+  "cats": [
+   "酒吧扒房"
+  ],
+  "addr": "澎湖縣馬公市光明里忠孝路136號"
+ },
+ {
+  "name": "幀記碳烤",
+  "rating": 4.5,
+  "reviews": 368,
+  "lat": 23.5692123,
+  "lng": 119.5707812,
+  "hex": "0x346c5aedd9651729:0x1a9e2770acaca262",
+  "pid": "ChIJKRdl2e1abDQRYqKsrHAnnho",
+  "cats": [
+   "日式串燒餐廳"
+  ],
+  "addr": "澎湖縣馬公市光復里新村路10號"
+ },
+ {
+  "name": "車站燒烤",
+  "rating": 3.4,
+  "reviews": 62,
+  "lat": 23.5668147,
+  "lng": 119.5636249,
+  "hex": "0x346c5b0059fcbfcd:0x93713fa3861d5556",
+  "pid": "ChIJzb_8WQBbbDQRVlUdhqM_cZM",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "澎湖縣馬公市復興里"
+ },
+ {
+  "name": "野饗飯盒-澎湖燒肉便當|馬公烤肉便當|燒肉飯|烤肉飯|平價午餐|必吃便當|特色便當|在地推薦餐盒",
+  "rating": 4.9,
+  "reviews": 50,
+  "lat": 23.573697799999998,
+  "lng": 119.57622549999999,
+  "hex": "0x346c5bcf97dfe079:0xbac23f638a0c6dbc",
+  "pid": "ChIJeeDfl89bbDQRvG0MimM_wro",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市朝陽里朝陽路104號"
+ },
+ {
+  "name": "澎湖Ocean御專燒烤-到府燒烤",
+  "rating": 4.6,
+  "reviews": 190,
+  "lat": 23.5755685,
+  "lng": 119.58031969999999,
+  "hex": "0x346c5b1756baba0d:0x9e327b68bcc535b6",
+  "pid": "ChIJDbq6VhdbbDQRtjXFvGh7Mp4",
+  "cats": [
+   "酒吧扒房",
+   "燒烤",
+   "中東烤肉店"
+  ],
+  "addr": "澎湖縣馬公市朝陽里四維路１３號２Ｆ"
+ },
+ {
+  "name": "烤部亭 日式炭火串燒居酒屋",
+  "rating": 4.7,
+  "reviews": 668,
+  "lat": 23.5670046,
+  "lng": 119.5643932,
+  "hex": "0x346c5b5fa562244d:0x7df615a5bb2a9714",
+  "pid": "ChIJTSRipV9bbDQRFJcqu6UV9n0",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "澎湖縣馬公市長安里中興路77號"
+ },
+ {
+  "name": "369 BBQ 露天啤酒 Bar - 澎湖自助碳烤",
+  "rating": 4.4,
+  "reviews": 832,
+  "lat": 23.5343622,
+  "lng": 119.61073529999999,
+  "hex": "0x346c4ff89fab53ed:0xcb3967d02aeac493",
+  "pid": "ChIJ7VOrn_hPbDQRk8TqKtBnOcs",
+  "cats": [
+   "燒烤餐廳",
+   "酒吧扒房",
+   "燒烤場",
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市興仁里里吉海路917巷3號"
+ },
+ {
+  "name": "澎湖太子碳烤",
+  "rating": 4.1,
+  "reviews": 621,
+  "lat": 23.567524499999998,
+  "lng": 119.56731719999999,
+  "hex": "0x346c503d5d7711db:0x7a42a05faff28aca",
+  "pid": "ChIJ2xF3XT1QbDQRyoryr1-gQno",
+  "cats": [
+   "酒吧扒房",
+   "燒烤"
+  ],
+  "addr": "澎湖縣馬公市文化路 中心巷2號"
+ },
+ {
+  "name": "澎湖阿霞燒肉飯",
+  "rating": 4.2,
+  "reviews": 958,
+  "lat": 23.568248999999998,
+  "lng": 119.5672127,
+  "hex": "0x346c5af312572d7f:0xd45dc458ac78fa2c",
+  "pid": "ChIJfy1XEvNabDQRLPp4rFjEXdQ",
+  "cats": [
+   "外送速遞餐廳",
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市中興里文康街36號"
+ }
+]

@@ -1,0 +1,186 @@
+[
+ {
+  "name": "初原麵場(金門金寧店)",
+  "rating": 4.9,
+  "reviews": 562,
+  "lat": 24.440274199999998,
+  "lng": 118.33790239999999,
+  "hex": "0x3414a34a43ec3b41:0xcd8f40e1fdc5d7a8",
+  "pid": "ChIJQTvsQ0qjFDQRqNfF_eFAj80",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "金門縣金寧鄉盤山村伯玉路二段223-2號"
+ },
+ {
+  "name": "源烹制所",
+  "rating": 4.5,
+  "reviews": 504,
+  "lat": 24.4430732,
+  "lng": 118.32513229999999,
+  "hex": "0x3414a37549fa0e51:0xb2262d06eb6d5b3",
+  "pid": "ChIJUQ76SXWjFDQRs9W2btBiIgs",
+  "cats": [
+   "小食/零食吧",
+   "拉麵店"
+  ],
+  "addr": "金門縣金城鎮西門里環島北路一段126號"
+ },
+ {
+  "name": "麵匡匡拉麵食堂 金門金城店",
+  "rating": 4.4,
+  "reviews": 143,
+  "lat": 24.4330777,
+  "lng": 118.3152957,
+  "hex": "0x3414a3544b3ba4f9:0xf8ac2e3208cfb3a2",
+  "pid": "ChIJ-aQ7S1SjFDQRorPPCDIurPg",
+  "cats": [
+   "食堂與定食餐廳"
+  ],
+  "addr": "金門縣金城鎮西門里光前路72-3號1樓"
+ },
+ {
+  "name": "這一家麵館",
+  "rating": 4.9,
+  "reviews": 46,
+  "lat": 24.4324059,
+  "lng": 118.31786869999999,
+  "hex": "0x3414a31db1b90101:0xb65ce50a13a4b0dd",
+  "pid": "ChIJAQG5sR2jFDQR3bCkEwrlXLY",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "金門縣金城鎮北門里浯江街36號"
+ },
+ {
+  "name": "芃芃麵｜金門牛肉麵（營業資訊請看Instagram）",
+  "rating": 4.8,
+  "reviews": 544,
+  "lat": 24.4332419,
+  "lng": 118.31778349999999,
+  "hex": "0x3414a386a222df53:0xe60710e904b7b9fb",
+  "pid": "ChIJU98iooajFDQR-7m3BOkQB-Y",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金城鎮中興路86號"
+ },
+ {
+  "name": "浯倆牛肉麵",
+  "rating": 4.7,
+  "reviews": 721,
+  "lat": 24.4327383,
+  "lng": 118.3167754,
+  "hex": "0x3414a31d8e71d50b:0xe72eb53a8ce0aa8f",
+  "pid": "ChIJC9Vxjh2jFDQRj6rgjDq1Luc",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金城鎮西門里莒光路115號"
+ },
+ {
+  "name": "金拌麵",
+  "rating": 4.6,
+  "reviews": 1617,
+  "lat": 24.448573099999997,
+  "lng": 118.38417779999999,
+  "hex": "0x3414a361ec622941:0xe5d6cae2bbd890d1",
+  "pid": "ChIJQSli7GGjFDQR0ZDYu-LK1uU",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金湖鎮瓊林里瓊徑路17號"
+ },
+ {
+  "name": "辛味屋 金門店",
+  "rating": 4.5,
+  "reviews": 87,
+  "lat": 24.434302,
+  "lng": 118.3159247,
+  "hex": "0x3414a38a25a9d29b:0x7769ce2825ea380e",
+  "pid": "ChIJm9KpJYqjFDQRDjjqJSjOaXc",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金城鎮西門里民權路121號"
+ },
+ {
+  "name": "五花馬水餃館金門民權店",
+  "rating": 4.6,
+  "reviews": 278,
+  "lat": 24.432678,
+  "lng": 118.3142858,
+  "hex": "0x3414a3325ecf6a7d:0x435aad4482c36bf0",
+  "pid": "ChIJfWrPXjKjFDQR8GvDgkStWkM",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金城鎮南門里民權路69號"
+ },
+ {
+  "name": "早到晚到-金門店",
+  "rating": 4.7,
+  "reviews": 523,
+  "lat": 24.4421482,
+  "lng": 118.3273509,
+  "hex": "0x3414a339a65bf1b3:0xc1fcdd6053f2fc16",
+  "pid": "ChIJs_FbpjmjFDQRFvzyU2Dd_ME",
+  "cats": [
+   "餐廳",
+   "外送速遞餐廳"
+  ],
+  "addr": "金門縣金寧鄉金城鎮林湖路69號"
+ },
+ {
+  "name": "甘泉魚麵(金門店)",
+  "rating": 4.2,
+  "reviews": 113,
+  "lat": 24.440241699999998,
+  "lng": 118.311664,
+  "hex": "0x3414a26a5bb296e1:0xb62a99c04489a3c6",
+  "pid": "ChIJ4ZayW2qiFDQRxqOJRMCZKrY",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "金門縣金寧鄉湖埔村慈湖路一段60號1樓"
+ },
+ {
+  "name": "麵家二眷-金門店",
+  "rating": 4.5,
+  "reviews": 248,
+  "lat": 24.441077,
+  "lng": 118.3222,
+  "hex": "0x3414a30656552be1:0xa11351fa8437e922",
+  "pid": "ChIJ4StVVgajFDQRIuk3hPpRE6E",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "金門縣金城鎮西門里環島北路一段17號"
+ },
+ {
+  "name": "酒讚拉麵",
+  "rating": 3.9,
+  "reviews": 96,
+  "lat": 24.4417676,
+  "lng": 118.31996629999999,
+  "hex": "0x3414a28ee81886eb:0xd5b31e02a3e9efe2",
+  "pid": "ChIJ64YY6I6iFDQR4u_powIes9U",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "金門縣金寧鄉湖埔村環島西路二段46 號"
+ },
+ {
+  "name": "豚將日本拉麵（金門店）",
+  "rating": 4.3,
+  "reviews": 217,
+  "lat": 24.4329611,
+  "lng": 118.3155919,
+  "hex": "0x3414a355cbdaea59:0x8a8c6468102394b5",
+  "pid": "ChIJWeray1WjFDQRtZQjEGhkjIo",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "金門縣金城鎮西門里光前路60號"
+ }
+]

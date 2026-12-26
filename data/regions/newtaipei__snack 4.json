@@ -1,0 +1,243 @@
+[
+ {
+  "name": "東引小吃店-汐止店",
+  "rating": 4.6,
+  "reviews": 881,
+  "lat": 25.066634699999998,
+  "lng": 121.6308442,
+  "hex": "0x345d53002992432d:0x5946c8bb6bc525ea",
+  "pid": "ChIJLUOSKQBTXTQR6iXFa7vIRlk",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "新北市汐止區中興里中興路224號"
+ },
+ {
+  "name": "弘道街小吃",
+  "rating": 4.6,
+  "reviews": 206,
+  "lat": 25.048641399999998,
+  "lng": 121.6180813,
+  "hex": "0x3442ab070665e573:0x7cc140665440be7e",
+  "pid": "ChIJc-VlBgerQjQRfr5AVGZAwXw",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "新北市汐止區橫科里弘道街43號"
+ },
+ {
+  "name": "好好吃大餛飩",
+  "rating": 4.7,
+  "reviews": 233,
+  "lat": 25.0619454,
+  "lng": 121.64807529999999,
+  "hex": "0x345d534303d5e45f:0xca0b9eb5dece9a22",
+  "pid": "ChIJX-TVA0NTXTQRIprO3rWeC8o",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "新北市汐止區文化里新台五路一段93號"
+ },
+ {
+  "name": "巷仔口",
+  "rating": 4.2,
+  "reviews": 405,
+  "lat": 25.0692857,
+  "lng": 121.66119049999999,
+  "hex": "0x345d53128b4d8e69:0xfd85bf8720ffb401",
+  "pid": "ChIJaY5NixJTXTQRAbT_IIe_hf0",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "新北市汐止區中正路93號"
+ },
+ {
+  "name": "豆輔庄 經典台味小吃 新莊總店",
+  "rating": 4.7,
+  "reviews": 224,
+  "lat": 25.0342584,
+  "lng": 121.4529292,
+  "hex": "0x3442a9303f15b9ed:0xc8618c9fb346afb2",
+  "pid": "ChIJ7bkVPzCpQjQRsq9Gs5-MYcg",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "新北市新莊區新莊路315號"
+ },
+ {
+  "name": "心意食堂",
+  "rating": 4.8,
+  "reviews": 100,
+  "lat": 25.0619044,
+  "lng": 121.65372029999999,
+  "hex": "0x345d532178a3576d:0x3ecf8a5176a2c71a",
+  "pid": "ChIJbVejeCFTXTQRGseidlGKzz4",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "新北市汐止區文化里連興街126號1樓"
+ },
+ {
+  "name": "好先生美食汐止店(觀光夜市)",
+  "rating": 4.7,
+  "reviews": 634,
+  "lat": 25.065828399999997,
+  "lng": 121.6577597,
+  "hex": "0x345d5345044c4723:0x23ba27d08efa4c5f",
+  "pid": "ChIJI0dMBEVTXTQRX0z6jtAnuiM",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新北市汐止區禮門里觀光夜市90號攤位號"
+ },
+ {
+  "name": "金如意小吃（汐止樟樹店）",
+  "rating": 4.7,
+  "reviews": 37,
+  "lat": 25.062796,
+  "lng": 121.64182819999999,
+  "hex": "0x345d530044abe12b:0xeacb3237fcf39e7",
+  "pid": "ChIJK-GrRABTXTQR5znPfyOzrA4",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "新北市汐止區忠孝里樟樹一路34號"
+ },
+ {
+  "name": "阿蓮小吃",
+  "rating": 4.4,
+  "reviews": 161,
+  "lat": 25.046093,
+  "lng": 121.58711,
+  "hex": "0x3442ab746b1785ff:0x4a9acde39968b2f5",
+  "pid": "ChIJ_4UXa3SrQjQR9bJomePNmko",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺北市南港區成福里東新街80巷3之1號"
+ },
+ {
+  "name": "低調十三香專業牛肉麵",
+  "rating": 4.9,
+  "reviews": 3739,
+  "lat": 25.0644885,
+  "lng": 121.6270421,
+  "hex": "0x3442ad6ad29001b5:0xd19197c74e80333a",
+  "pid": "ChIJtQGQ0mqtQjQROjOATseXkdE",
+  "cats": [
+   "中式麵食店",
+   "麵店"
+  ],
+  "addr": "新北市汐止區福德二路229號"
+ },
+ {
+  "name": "新莊夜市台南美食澎湖小吃",
+  "rating": 4.4,
+  "reviews": 119,
+  "lat": 25.019192,
+  "lng": 121.423407,
+  "hex": "0x3442a96f463fd8f3:0x98179f0cec10974e",
+  "pid": "ChIJ89g_Rm-pQjQRTpcQ7AyfF5g",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新北市新莊區成德里八德街163號"
+ },
+ {
+  "name": "汐止街仔內米粉湯",
+  "rating": 4.2,
+  "reviews": 2422,
+  "lat": 25.068543,
+  "lng": 121.66032279999999,
+  "hex": "0x345d5313aaaaaaab:0x2940566068290bc8",
+  "pid": "ChIJq6qqqhNTXTQRyAspaGBWQCk",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "新北市汐止區義民里光明街25號"
+ },
+ {
+  "name": "汐止張家鹹湯圓",
+  "rating": 4.7,
+  "reviews": 220,
+  "lat": 25.069589099999998,
+  "lng": 121.66079889999999,
+  "hex": "0x345d53b74c878a8d:0x948ebbab964b1dc6",
+  "pid": "ChIJjYqHTLdTXTQRxh1Llqu7jpQ",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新北市汐止區義民里中正路106號 號旁"
+ },
+ {
+  "name": "楊家意麵.油飯.扁食",
+  "rating": 4.3,
+  "reviews": 610,
+  "lat": 25.069112399999998,
+  "lng": 121.62712739999999,
+  "hex": "0x345d534caeebc231:0x16ee649a7534174b",
+  "pid": "ChIJMcLrrkxTXTQRSxc0dZpk7hY",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新北市汐止區北峰里明峰街216號"
+ },
+ {
+  "name": "水米粉湯",
+  "rating": 4.7,
+  "reviews": 270,
+  "lat": 25.071065299999997,
+  "lng": 121.63078829999999,
+  "hex": "0x345d530b1aebedeb:0xbf145547b7ff6767",
+  "pid": "ChIJ6-3rGgtTXTQRZ2f_t0dVFL8",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新北市汐止區金龍里明峰街125號之一"
+ },
+ {
+  "name": "汐止老街傳統美食金豊八寶冬粉",
+  "rating": 4.1,
+  "reviews": 1471,
+  "lat": 25.069383499999997,
+  "lng": 121.66133389999999,
+  "hex": "0x345d53128c796f95:0x9e31316bd9728eb2",
+  "pid": "ChIJlW95jBJTXTQRso5y2WsxMZ4",
+  "cats": [
+   "台灣餐廳",
+   "早午餐餐廳",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "新北市汐止區信望里中正路83號"
+ },
+ {
+  "name": "京拾叁涼皮肉夾饃",
+  "rating": 4.1,
+  "reviews": 664,
+  "lat": 25.0708153,
+  "lng": 121.6297551,
+  "hex": "0x345d5363850240b5:0x105286bea0d21b06",
+  "pid": "ChIJtUAChWNTXTQRBhvSoL6GUhA",
+  "cats": [
+   "中式麵食店",
+   "麵店"
+  ],
+  "addr": "新北市汐止區金龍里明峰街139號"
+ },
+ {
+  "name": "將軍麵線 汐止必吃/麵線/傳統美食/汐止必吃/汐止美食/汐止麵線/大腸麵線/蚵仔麵線/汐止夜市美食/汐止夜市/汐止車站美食/汐止車站麵線/汐止推薦/評論",
+  "rating": 4.5,
+  "reviews": 144,
+  "lat": 25.0644806,
+  "lng": 121.65635639999999,
+  "hex": "0x345d5388760e1863:0x563cfbe608dd842",
+  "pid": "ChIJYxgOdohTXTQRQtiNYL7PYwU",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "新北市汐止區復興里新興路22號"
+ }
+]

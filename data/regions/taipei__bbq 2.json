@@ -1,0 +1,281 @@
+[
+ {
+  "name": "老井極上燒肉 台北信義店",
+  "rating": 4.9,
+  "reviews": 15757,
+  "lat": 25.0362324,
+  "lng": 121.5691896,
+  "hex": "0x3442ab003d3a180d:0x2109ef3f41019517",
+  "pid": "ChIJDRg6PQCrQjQRF5UBQT_vCSE",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "臺北市信義區安康里松仁路101號B1"
+ },
+ {
+  "name": "忠孝｜燒肉政宗 YAKINIKU MASAMUNE",
+  "rating": 4.8,
+  "reviews": 2560,
+  "lat": 25.0420989,
+  "lng": 121.5481839,
+  "hex": "0x3442ab1529691d35:0x6e061324a1559c74",
+  "pid": "ChIJNR1pKRWrQjQRdJxVoSQTBm4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺北市大安區忠孝東路四段101巷7號"
+ },
+ {
+  "name": "初樂燒肉",
+  "rating": 4.9,
+  "reviews": 8882,
+  "lat": 25.0425672,
+  "lng": 121.546893,
+  "hex": "0x3442abba5dd3889b:0xd16567e2257333c7",
+  "pid": "ChIJm4jTXbqrQjQRxzNzJeJnZdE",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "燒烤用品店",
+   "日式串燒餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市大安區光武里敦化南路一段190巷42號"
+ },
+ {
+  "name": "三柒燒肉專門店-大安敦化店",
+  "rating": 4.8,
+  "reviews": 1495,
+  "lat": 25.0437019,
+  "lng": 121.5475062,
+  "hex": "0x3442abf133876c2b:0x24676214d97f4b26",
+  "pid": "ChIJK2yHM_GrQjQRJkt_2RRiZyQ",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺北市大安區光武里敦化南路一段160巷23號"
+ },
+ {
+  "name": "双円燒肉•板前 HYOTAN 台北",
+  "rating": 4.9,
+  "reviews": 2748,
+  "lat": 25.0435248,
+  "lng": 121.54674179999999,
+  "hex": "0x3442ab005e5c3069:0x9048e488dc6111a0",
+  "pid": "ChIJaTBcXgCrQjQRoBFh3IjkSJA",
+  "cats": [
+   "日式燒肉餐廳",
+   "雞尾酒酒吧"
+  ],
+  "addr": "臺北市大安區光武里敦化南路一段160巷56號"
+ },
+ {
+  "name": "肉你好燒肉-延吉店",
+  "rating": 4.9,
+  "reviews": 12917,
+  "lat": 25.039284799999997,
+  "lng": 121.5541476,
+  "hex": "0x3442ab83e2b192ab:0xf486e7f5c23f2e3",
+  "pid": "ChIJq5Kx4oOrQjQR4_IjXH9uSA8",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺北市大安區車層里延吉街160巷11號1樓"
+ },
+ {
+  "name": "上吉燒肉",
+  "rating": 4.8,
+  "reviews": 9457,
+  "lat": 25.0429578,
+  "lng": 121.5558226,
+  "hex": "0x3442ab688e78eb07:0x4300f1c25d6d807e",
+  "pid": "ChIJB-t4jmirQjQRfoBtXcLxAEM",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺北市大安區華聲里延吉街131巷41號"
+ },
+ {
+  "name": "青杉燒肉",
+  "rating": 4.9,
+  "reviews": 5705,
+  "lat": 25.0388703,
+  "lng": 121.5535962,
+  "hex": "0x3442ab36431e3ed1:0x6a2b25a77533be83",
+  "pid": "ChIJ0T4eQzarQjQRg74zdaclK2o",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺北市大安區車層里仁愛路四段345巷4弄8號"
+ },
+ {
+  "name": "禧太炭火燒肉店-台北推薦燒肉 東區烤肉",
+  "rating": 4.7,
+  "reviews": 6558,
+  "lat": 25.043415,
+  "lng": 121.55496049999999,
+  "hex": "0x3442abc6bc919af5:0x66faa185a1ea62cc",
+  "pid": "ChIJ9ZqRvMarQjQRzGLqoYWh-mY",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺北市大安區華聲里延吉街131巷1弄50號"
+ },
+ {
+  "name": "發肉燒肉餐酒敦北一店",
+  "rating": 4.9,
+  "reviews": 8213,
+  "lat": 25.0502917,
+  "lng": 121.54483119999999,
+  "hex": "0x3442ab2361d0381f:0xde471f56d68b936",
+  "pid": "ChIJHzjQYSOrQjQRNrlobfVx5A0",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺北市松山區中正里敦化北路4巷56號"
+ },
+ {
+  "name": "板前中山｜台北信義",
+  "rating": 4.8,
+  "reviews": 2210,
+  "lat": 25.0396219,
+  "lng": 121.567641,
+  "hex": "0x3442ab5ec2d2d3a3:0xd28109f6e197a1f7",
+  "pid": "ChIJo9PSwl6rQjQR96GX4fYJgdI",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺北市信義區興雅里松仁路28號B2"
+ },
+ {
+  "name": "阿叔燒肉 台北店",
+  "rating": 4.9,
+  "reviews": 1816,
+  "lat": 25.0396869,
+  "lng": 121.55614729999999,
+  "hex": "0x3442ab83703f82ad:0xb1566c34cfdd4e80",
+  "pid": "ChIJrYI_cIOrQjQRgE7dzzRsVrE",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺北市大安區正聲里光復南路280巷29號1樓"
+ },
+ {
+  "name": "燒肉Smile 台北內湖店",
+  "rating": 4.8,
+  "reviews": 6979,
+  "lat": 25.0815289,
+  "lng": 121.5697476,
+  "hex": "0x3442adda4f302a5f:0x2610621c6af9946e",
+  "pid": "ChIJXyowT9qtQjQRbpT5ahxiECY",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "餐廳"
+  ],
+  "addr": "臺北市內湖區西湖里內湖路一段320號"
+ },
+ {
+  "name": "無上炭火燒肉專門店",
+  "rating": 4.6,
+  "reviews": 2257,
+  "lat": 25.0446802,
+  "lng": 121.5518767,
+  "hex": "0x3442abc470f6db19:0x2907ec900c184524",
+  "pid": "ChIJGdv2cMSrQjQRJEUYDJDsByk",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "餐廳"
+  ],
+  "addr": "臺北市松山區敦化里市民大道四段183號"
+ },
+ {
+  "name": "三樵炭火燒肉",
+  "rating": 4.5,
+  "reviews": 2640,
+  "lat": 25.043692099999998,
+  "lng": 121.5477413,
+  "hex": "0x3442ab2b45d19215:0x3cc33cd59fe2a6b5",
+  "pid": "ChIJFZLRRSurQjQRtabin9U8wzw",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺北市大安區光武里敦化南路一段160巷15號"
+ },
+ {
+  "name": "燒肉擔當本店 Yakiniku PIC",
+  "rating": 4.6,
+  "reviews": 2568,
+  "lat": 25.0433825,
+  "lng": 121.5516073,
+  "hex": "0x3442ab836c9ed527:0xbea66ca1a2a399bf",
+  "pid": "ChIJJ9WebIOrQjQRv5mjoqFspr4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺北市大安區建安里敦化南路一段161巷52號"
+ },
+ {
+  "name": "大阪燒肉 燒魂Yakikon大安本店",
+  "rating": 4.9,
+  "reviews": 5688,
+  "lat": 25.044570699999998,
+  "lng": 121.5465208,
+  "hex": "0x3442abda5b697fd1:0x70bac647a180c555",
+  "pid": "ChIJ0X9pW9qrQjQRVcWAoUfGunA",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺北市大安區光武里大安路一段19巷3號"
+ },
+ {
+  "name": "本家韓式燒肉 敦南店",
+  "rating": 4.8,
+  "reviews": 9862,
+  "lat": 25.044463,
+  "lng": 121.5499789,
+  "hex": "0x3442ab0779763169:0x584a72379db46e23",
+  "pid": "ChIJaTF2eQerQjQRI260nTdySlg",
+  "cats": [
+   "韓式燒烤餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市大安區建安里市民大道四段102號"
+ },
+ {
+  "name": "燔之亭 燒肉場",
+  "rating": 4.7,
+  "reviews": 965,
+  "lat": 25.0463263,
+  "lng": 121.5531826,
+  "hex": "0x3442a9791c602d27:0xa0d20dd92bedb60f",
+  "pid": "ChIJJy1gHHmpQjQRD7btK9kN0qA",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "小餐館",
+   "雞肉料理餐廳",
+   "居酒屋",
+   "日式牛舌餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市松山區延吉街30巷4號"
+ },
+ {
+  "name": "久碳吉炭火燒肉（延吉店）",
+  "rating": 4.7,
+  "reviews": 790,
+  "lat": 25.0424147,
+  "lng": 121.55404639999999,
+  "hex": "0x3442abc625efb15d:0xc5371d085e712b46",
+  "pid": "ChIJXbHvJcarQjQRRitxXggdN8U",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺北市大安區車層里延吉街72-8號"
+ }
+]

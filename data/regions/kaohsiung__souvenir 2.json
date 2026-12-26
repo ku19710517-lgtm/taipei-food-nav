@@ -1,0 +1,215 @@
+[
+ {
+  "name": "阿綿 Shining 來自陽光的伴手禮",
+  "rating": 4.3,
+  "reviews": 3127,
+  "lat": 22.6258128,
+  "lng": 120.2825371,
+  "hex": "0x346e04712ef81a95:0xb543a4067541aa05",
+  "pid": "ChIJlRr4LnEEbjQRBapBdQakQ7U",
+  "cats": [
+   "甜品店",
+   "精品店"
+  ],
+  "addr": "高雄市鹽埕區中原里新樂街198之27號"
+ },
+ {
+  "name": "瑪莉食品行",
+  "rating": 4.9,
+  "reviews": 921,
+  "lat": 22.620997,
+  "lng": 120.288326,
+  "hex": "0x346e0478515fab45:0xd8dc9594c389d89f",
+  "pid": "ChIJRatfUXgEbjQRn9iJw5SV3Ng",
+  "cats": [
+   "精品店",
+   "商店"
+  ],
+  "addr": "高雄市鹽埕區沙地里五福四路25號"
+ },
+ {
+  "name": "味芝坊",
+  "rating": 4.9,
+  "reviews": 388,
+  "lat": 22.630969699999998,
+  "lng": 120.3053879,
+  "hex": "0x346e0489bbf14591:0xab56d2408d65465d",
+  "pid": "ChIJkUXxu4kEbjQRXUZljUDSVqs",
+  "cats": [
+   "精品店",
+   "商店"
+  ],
+  "addr": "高雄市新興區蕉園里中正三路123號"
+ },
+ {
+  "name": "中村文御手作_明誠創始店",
+  "rating": 4.4,
+  "reviews": 314,
+  "lat": 22.6601282,
+  "lng": 120.33003099999999,
+  "hex": "0x346e04d82526f439:0x1a258389fae36753",
+  "pid": "ChIJOfQmJdgEbjQRU2fj-omDJRo",
+  "cats": [
+   "曲奇餅店"
+  ],
+  "addr": "高雄市三民區鼎金里明誠一路80號"
+ },
+ {
+  "name": "元祖食品(高雄門市)",
+  "rating": 4.7,
+  "reviews": 167,
+  "lat": 22.640630299999998,
+  "lng": 120.314386,
+  "hex": "0x346e04eeadda239f:0x5765621493431d02",
+  "pid": "ChIJnyPare4EbjQRAh1DkxRiZVc",
+  "cats": [
+   "精品店",
+   "糕餅店"
+  ],
+  "addr": "高雄市三民區安吉里民族一路34號"
+ },
+ {
+  "name": "火星糖伴手禮 鳥松球場店",
+  "rating": 4.2,
+  "reviews": 392,
+  "lat": 22.6560699,
+  "lng": 120.3368043,
+  "hex": "0x346e052944f80fd9:0x59ff410efb4ce59",
+  "pid": "ChIJ2Q_4RCkFbjQRWc607xD0nwU",
+  "cats": [
+   "禮盒專賣店",
+   "餅店",
+   "糖果店",
+   "甜品店",
+   "美食廣場",
+   "精品店",
+   "雪糕店",
+   "堅果店",
+   "紀念品商店",
+   "商店"
+  ],
+  "addr": "高雄市鳥松區大華里球場路63號"
+ },
+ {
+  "name": "巴堂蜂蜜蛋糕",
+  "rating": 4.3,
+  "reviews": 1890,
+  "lat": 22.6258382,
+  "lng": 120.284886,
+  "hex": "0x346e0470bc1f2d77:0xdea3802652f00d0c",
+  "pid": "ChIJdy0fvHAEbjQRDA3wUiaAo94",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "高雄市鹽埕區瀨南里大勇路127號"
+ },
+ {
+  "name": "似錦堂手工蛋捲-高雄鹽埕智服店",
+  "rating": 4.9,
+  "reviews": 85,
+  "lat": 22.624678799999998,
+  "lng": 120.28417979999999,
+  "hex": "0x346e95d9e9e46a69:0x3bc8c154fd71edcc",
+  "pid": "ChIJaWrk6dmVbjQRzO1x_VTByDs",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "高雄市鹽埕區新樂里大勇路89號"
+ },
+ {
+  "name": "Home磨坊",
+  "rating": 4.5,
+  "reviews": 264,
+  "lat": 22.667114599999998,
+  "lng": 120.3054018,
+  "hex": "0x346e0505a49e4b51:0xed99c28b4e9df6f3",
+  "pid": "ChIJUUuepAUFbjQR8_adTovCme0",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "高雄市左營區新下里富民路415號"
+ },
+ {
+  "name": "蘿芙甜點",
+  "rating": 4.3,
+  "reviews": 2181,
+  "lat": 22.6629173,
+  "lng": 120.2972192,
+  "hex": "0x346e045068994ca3:0x18a7bdcf848b7bff",
+  "pid": "ChIJo0yZaFAEbjQR_3uLhM-9pxg",
+  "cats": [
+   "甜品店",
+   "禮盒專賣店"
+  ],
+  "addr": "高雄市鼓山區明誠里華榮路72號"
+ },
+ {
+  "name": "打狗餅舖伴手禮五福愛河店高雄市政推薦禮品",
+  "rating": 4.6,
+  "reviews": 55,
+  "lat": 22.6204422,
+  "lng": 120.2929133,
+  "hex": "0x346e05426e76bfff:0xc0031a6c4880e02",
+  "pid": "ChIJ_792bkIFbjQRAg6IxKYxAAw",
+  "cats": [
+   "精品店"
+  ],
+  "addr": "高雄市苓雅區博仁里五福三路145號"
+ },
+ {
+  "name": "樂芯Do烘焙伴手禮-前金店",
+  "rating": 4.9,
+  "reviews": 303,
+  "lat": 22.6276735,
+  "lng": 120.2945359,
+  "hex": "0x346e05f5f66fff5f:0x4092ebfcd80bb4ef",
+  "pid": "ChIJX_9v9vUFbjQR77QL2PzrkkA",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "甜品餐廳"
+  ],
+  "addr": "高雄市前金區民生里自強二路168號1F"
+ },
+ {
+  "name": "子時烘焙 Nibaker(電話預約取貨)｜ 高雄伴手禮｜高雄土鳳梨酥｜中秋月餅｜企業送禮｜春節禮盒",
+  "rating": 4.1,
+  "reviews": 32,
+  "lat": 22.650732599999998,
+  "lng": 120.3314094,
+  "hex": "0x346e0d3f030ad63b:0x95aeb621b6078ecf",
+  "pid": "ChIJO9YKAz8NbjQRz44HtiG2rpU",
+  "cats": [
+   "婚禮糕餅店"
+  ],
+  "addr": "高雄市三民區本武里大昌二路466號之2"
+ },
+ {
+  "name": "如邑堂餅家－高雄博愛店",
+  "rating": 4.6,
+  "reviews": 528,
+  "lat": 22.6421964,
+  "lng": 120.3025483,
+  "hex": "0x346e051542ffd29f:0xf29d2c9a2c0db49c",
+  "pid": "ChIJn9L_QhUFbjQRnLQNLJosnfI",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "高雄市三民區精華里博愛一路27號"
+ },
+ {
+  "name": "高雄林記餅舖",
+  "rating": 4.9,
+  "reviews": 339,
+  "lat": 22.6414139,
+  "lng": 120.3165739,
+  "hex": "0x346e04e9113a5d17:0xd5fe5e58937f5bae",
+  "pid": "ChIJF106EekEbjQRrlt_k1he_tU",
+  "cats": [
+   "中式糕餅店",
+   "餅店",
+   "麵包批發商"
+  ],
+  "addr": "高雄市三民區安吉里堯山街36號"
+ }
+]

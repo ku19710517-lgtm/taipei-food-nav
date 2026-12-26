@@ -1,0 +1,212 @@
+[
+ {
+  "name": "木匠手作",
+  "rating": 4.3,
+  "reviews": 611,
+  "lat": 25.0100192,
+  "lng": 121.3106033,
+  "hex": "0x34681e52f286b1eb:0xe227967dd562dcfd",
+  "pid": "ChIJ67GG8lIeaDQR_dxi1X2WJ-I",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "桃園市桃園區大興里春日路945號"
+ },
+ {
+  "name": "佳樂精緻蛋糕專賣店",
+  "rating": 4.4,
+  "reviews": 2048,
+  "lat": 24.992342999999998,
+  "lng": 121.313999,
+  "hex": "0x34681efc7f9d1b9b:0x2eecb037407ed5b6",
+  "pid": "ChIJmxudf_weaDQRttV-QDew7C4",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "桃園市桃園區武陵里民生路124號"
+ },
+ {
+  "name": "春好芯",
+  "rating": 4.8,
+  "reviews": 258,
+  "lat": 25.0057369,
+  "lng": 121.3136983,
+  "hex": "0x34681e52e2d0708d:0x742afa8781445922",
+  "pid": "ChIJjXDQ4lIeaDQRIllEgYf6KnQ",
+  "cats": [
+   "健康食品店",
+   "禮盒專賣店",
+   "小販中心",
+   "展廳"
+  ],
+  "addr": "桃園市桃園區青溪里中央街505號"
+ },
+ {
+  "name": "龍情花生 桃園中正店",
+  "rating": 4.9,
+  "reviews": 903,
+  "lat": 24.9986625,
+  "lng": 121.30871839999999,
+  "hex": "0x34681ee35227f121:0x696352eeba436e3c",
+  "pid": "ChIJIfEnUuMeaDQRPG5Duu5SY2k",
+  "cats": [
+   "禮盒專賣店",
+   "糖果糕餅店",
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區中和里中正路364號"
+ },
+ {
+  "name": "福隆製菓-福隆(麻)粩",
+  "rating": 4.2,
+  "reviews": 447,
+  "lat": 24.988059,
+  "lng": 121.29941629999999,
+  "hex": "0x34681f1a2e6460cb:0x3952ac37139d9f21",
+  "pid": "ChIJy2BkLhofaDQRIZ-dEzesUjk",
+  "cats": [
+   "食品製造供應"
+  ],
+  "addr": "桃園市桃園區泰山里潮洲街74號"
+ },
+ {
+  "name": "郭記名點禮盒有限公司",
+  "rating": 4.1,
+  "reviews": 307,
+  "lat": 24.994917899999997,
+  "lng": 121.2999918,
+  "hex": "0x34681f04fc49cd59:0xbbed16c86c0d580d",
+  "pid": "ChIJWc1J_AQfaDQRDVgNbMgW7bs",
+  "cats": [
+   "中式糕餅店"
+  ],
+  "addr": "桃園市桃園區光興里民安路140號"
+ },
+ {
+  "name": "郭元益 桃園門市",
+  "rating": 4.7,
+  "reviews": 101,
+  "lat": 24.9941803,
+  "lng": 121.3101099,
+  "hex": "0x34681efdcc13be59:0x5c7d105096447a72",
+  "pid": "ChIJWb4TzP0eaDQRcnpEllAQfVw",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "桃園市桃園區中山路110號1樓"
+ },
+ {
+  "name": "金格食品桃園店",
+  "rating": 4.5,
+  "reviews": 72,
+  "lat": 24.994193,
+  "lng": 121.3101269,
+  "hex": "0x34681efc5ab65285:0x10fd560b12c73ab5",
+  "pid": "ChIJhVK2WvweaDQRtTrHEgtW_RA",
+  "cats": [
+   "禮盒專賣店"
+  ],
+  "addr": "桃園市桃園區長美里中山路108號"
+ },
+ {
+  "name": "知味花生軟糖(桃園店)",
+  "rating": 4.5,
+  "reviews": 23,
+  "lat": 24.997052,
+  "lng": 121.3060105,
+  "hex": "0x34681f0185bfa111:0x3a512d96310b523",
+  "pid": "ChIJEaG_hQEfaDQRI7UQY9kSpQM",
+  "cats": [
+   "禮盒專賣店",
+   "糖果糕餅店"
+  ],
+  "addr": "桃園市桃園區永安路129號"
+ },
+ {
+  "name": "阿仁牛軋餅 桃園八德店 Rren Nougat Taoyuan Bade Store",
+  "rating": 4.6,
+  "reviews": 301,
+  "lat": 24.9639489,
+  "lng": 121.30262669999999,
+  "hex": "0x34681fb0c597b463:0x125b55c39160446f",
+  "pid": "ChIJY7SXxbAfaDQRb0RgkcNVWxI",
+  "cats": [
+   "曲奇餅店"
+  ],
+  "addr": "桃園市八德區大義里義勇街65號"
+ },
+ {
+  "name": "日子裡的·甜點工作室(售完提早打烊）",
+  "rating": 4.9,
+  "reviews": 338,
+  "lat": 24.9945719,
+  "lng": 121.2962249,
+  "hex": "0x34681f527bc4aabf:0xf48d844ca9ce86af",
+  "pid": "ChIJv6rEe1IfaDQRr4bOqUyEjfQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區中正里廈門街136號"
+ },
+ {
+  "name": "貝禮芙法式手工甜點 Belles Vacances",
+  "rating": 4.9,
+  "reviews": 235,
+  "lat": 24.993775,
+  "lng": 121.287156,
+  "hex": "0x34681ffbb200be09:0xfd682da3867fb9e",
+  "pid": "ChIJCb4AsvsfaDQRnvtnONqC1g8",
+  "cats": [
+   "曲奇餅店",
+   "餅店",
+   "到會服務",
+   "甜品店",
+   "禮盒專賣店",
+   "婚禮服務"
+  ],
+  "addr": "桃園市桃園區中信里逸林街101巷3號1樓"
+ },
+ {
+  "name": "一番糖伴手禮烘焙坊",
+  "rating": 4.6,
+  "reviews": 155,
+  "lat": 24.9609044,
+  "lng": 121.22629049999999,
+  "hex": "0x346822373cf6685f:0x270339e294f44de9",
+  "pid": "ChIJX2j2PDciaDQR6U30lOI5Ayc",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "桃園市中壢區新街里延平路285號"
+ },
+ {
+  "name": "Le Bonheur 樂本甜-蛋糕捲、生日蛋糕、彌月禮盒、喜餅、伴手禮",
+  "rating": 4.6,
+  "reviews": 117,
+  "lat": 24.9914967,
+  "lng": 121.2951047,
+  "hex": "0x34429f0ebe9c75b3:0x9b037e64f8e406c5",
+  "pid": "ChIJs3Wcvg6fQjQRxQbk-GR-A5s",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "禮盒專賣店"
+  ],
+  "addr": "桃園市桃園區中正里正光路6號"
+ },
+ {
+  "name": "美德糕餅舖",
+  "rating": 4.1,
+  "reviews": 784,
+  "lat": 24.965031,
+  "lng": 121.306564,
+  "hex": "0x34681f2847db3a1b:0x39eca89328d182d9",
+  "pid": "ChIJGzrbRygfaDQR2YLRKJOo7Dk",
+  "cats": [
+   "餅店",
+   "甜品店"
+  ],
+  "addr": "桃園市八德區大勇里東勇北路578號"
+ }
+]

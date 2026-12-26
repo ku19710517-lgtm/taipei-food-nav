@@ -1,0 +1,276 @@
+[
+ {
+  "name": "一畝石鍋 埔里店",
+  "rating": 4.6,
+  "reviews": 1130,
+  "lat": 23.9702384,
+  "lng": 120.9547515,
+  "hex": "0x3468d9dcee27e125:0xbcaf345d4845de41",
+  "pid": "ChIJJeEn7tzZaDQRQd5FSF00r7w",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣埔里鎮大城里信義路1097號"
+ },
+ {
+  "name": "喫鍋·龜隱田園｜美味火鍋｜日式咖喱飯｜黑漢堡|附近有收費停車場🅿️｜埔里必吃美食｜早午餐（晚上最後收客20:30）",
+  "rating": 4.5,
+  "reviews": 966,
+  "lat": 23.9609114,
+  "lng": 120.9683458,
+  "hex": "0x3468d9eeb534949b:0xdfe682c150acd7a8",
+  "pid": "ChIJm5Q0te7ZaDQRqNesUMGC5t8",
+  "cats": [
+   "火鍋餐廳",
+   "早午餐餐廳",
+   "漢堡包餐廳",
+   "日式咖哩餐廳",
+   "餐廳",
+   "日式炸豬扒餐廳"
+  ],
+  "addr": "南投縣埔里鎮同聲里忠孝路12號"
+ },
+ {
+  "name": "渡之島日高鍋物-日式火鍋、日式料理餐廳 puli hidaka hotpot restaurant",
+  "rating": 4.7,
+  "reviews": 2903,
+  "lat": 23.957837599999998,
+  "lng": 120.97465419999999,
+  "hex": "0x3468d99041adb5ed:0x6a08989cad7e8e54",
+  "pid": "ChIJ7bWtQZDZaDQRVI5-rZyYCGo",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳",
+   "正宗日式料理餐廳"
+  ],
+  "addr": "南投縣埔里鎮枇杷里東興一街252號"
+ },
+ {
+  "name": "拾六.八鍋物",
+  "rating": 4.9,
+  "reviews": 408,
+  "lat": 23.9638353,
+  "lng": 120.9685866,
+  "hex": "0x3468d91f75aea017:0x68bc02395942001d",
+  "pid": "ChIJF6CudR_ZaDQRHQBCWTkCvGg",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮東門里中正路355號"
+ },
+ {
+  "name": "千葉火鍋- 埔里尊爵館（吃到飽火鍋好吃好吃好吃）",
+  "rating": 4.7,
+  "reviews": 2862,
+  "lat": 23.9718594,
+  "lng": 120.96742169999999,
+  "hex": "0x3468d975783bd23d:0x46091f103850b60d",
+  "pid": "ChIJPdI7eHXZaDQRDbZQOBAfCUY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣埔里鎮西門里仁愛路476號"
+ },
+ {
+  "name": "小鼎火鍋",
+  "rating": 4.8,
+  "reviews": 623,
+  "lat": 23.965515699999997,
+  "lng": 120.9677892,
+  "hex": "0x3468d998dc3ecead:0x1e67c4184a46e23f",
+  "pid": "ChIJrc4-3JjZaDQRP-JGShjEZx4",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣埔里鎮北門里中山路二段289號3樓"
+ },
+ {
+  "name": "億品鍋-南投埔里店",
+  "rating": 4.6,
+  "reviews": 351,
+  "lat": 23.9734597,
+  "lng": 120.9723855,
+  "hex": "0x3468d9000c92b40d:0xf2f098b0a4494244",
+  "pid": "ChIJDbSSDADZaDQRREJJpLCY8PI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣埔里鎮北梅里信義路238號"
+ },
+ {
+  "name": "五鮮級2.0自助吧 埔里旗艦店",
+  "rating": 4.4,
+  "reviews": 632,
+  "lat": 23.9681586,
+  "lng": 120.97011169999999,
+  "hex": "0x3468d98391ef3f8d:0xb014b334d1020f3b",
+  "pid": "ChIJjT_vkYPZaDQROw8C0TSzFLA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣埔里鎮北門里北環路107號"
+ },
+ {
+  "name": "唻一鍋埔里店",
+  "rating": 4.2,
+  "reviews": 137,
+  "lat": 23.974276699999997,
+  "lng": 120.9792078,
+  "hex": "0x3468d900555715a9:0xfda03244f6fb135b",
+  "pid": "ChIJqRVXVQDZaDQRWxP79kQyoP0",
+  "cats": [
+   "火鍋餐廳",
+   "自助餐餐廳"
+  ],
+  "addr": "南投縣埔里鎮大湳里信義路12號"
+ },
+ {
+  "name": "敝姓鍋 - 南投日月潭店",
+  "rating": 4.6,
+  "reviews": 1018,
+  "lat": 23.8664463,
+  "lng": 120.91105449999999,
+  "hex": "0x3468d72673da9e85:0x9b500d9716fcb56c",
+  "pid": "ChIJhZ7acybXaDQRbLX8FpcNUJs",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣魚池鄉水社村中山路163號3樓"
+ },
+ {
+  "name": "六扇門時尚湯鍋-埔里八德店",
+  "rating": 4.3,
+  "reviews": 913,
+  "lat": 23.9715235,
+  "lng": 120.9716237,
+  "hex": "0x3468d941af988bfb:0x6ec9979a3ce8553f",
+  "pid": "ChIJ-4uYr0HZaDQRP1XoPJqXyW4",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮北梅里八德路2號"
+ },
+ {
+  "name": "鬲饕火鍋店",
+  "rating": 4.7,
+  "reviews": 536,
+  "lat": 23.9667756,
+  "lng": 120.9636025,
+  "hex": "0x3468d9a1df2b31a5:0xcb9a1b0a7856e31c",
+  "pid": "ChIJpTEr36HZaDQRHONWeAobmss",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣埔里鎮薰化里西寧路52號"
+ },
+ {
+  "name": "春大地火鍋城",
+  "rating": 4.7,
+  "reviews": 2651,
+  "lat": 24.0382511,
+  "lng": 121.15837719999999,
+  "hex": "0x3468c21779c18721:0x1ce2d6a913db9893",
+  "pid": "ChIJIYfBeRfCaDQRk5jbE6nW4hw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣仁愛鄉大同村壽亭巷20-1號"
+ },
+ {
+  "name": "食午弎 火鍋外送專賣(無內用) - 埔里鍋物",
+  "rating": 4.9,
+  "reviews": 87,
+  "lat": 23.968056999999998,
+  "lng": 120.951697,
+  "hex": "0x3468d94c372c02c1:0x32e0e9259193281a",
+  "pid": "ChIJwQIsN0zZaDQRGiiTkSXp4DI",
+  "cats": [
+   "火鍋餐廳",
+   "外送速遞餐廳",
+   "午餐餐廳",
+   "外賣自取餐廳",
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮安七街80巷58號"
+ },
+ {
+  "name": "石二鍋 埔里萬家福店",
+  "rating": 4.8,
+  "reviews": 389,
+  "lat": 23.9708173,
+  "lng": 120.95712309999999,
+  "hex": "0x3468d92d12ea3e87:0xdcf36a4707c28aef",
+  "pid": "ChIJhz7qEi3ZaDQR74rCB0dq89w",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣埔里鎮大城里信義路1029號2F"
+ },
+ {
+  "name": "聚貝鄉燒肉·鍋物埔里店",
+  "rating": 4.7,
+  "reviews": 368,
+  "lat": 23.969656699999998,
+  "lng": 120.95522079999999,
+  "hex": "0x3468d979dc9c0ce1:0x9d7032db5e8a11fc",
+  "pid": "ChIJ4Qyc3HnZaDQR_BGKXtsycJ0",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "南投縣埔里鎮大城里中山路三段384號"
+ },
+ {
+  "name": "埔里來自牛眠汕頭火鍋",
+  "rating": 4.6,
+  "reviews": 776,
+  "lat": 23.995741799999998,
+  "lng": 120.97083529999999,
+  "hex": "0x3468d9f36e7b0b99:0x7760c1a88b25301d",
+  "pid": "ChIJmQt7bvPZaDQRHTAli6jBYHc",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣埔里鎮西安路二段286-8號"
+ },
+ {
+  "name": "一畝石鍋 南投店",
+  "rating": 4.8,
+  "reviews": 622,
+  "lat": 23.905300999999998,
+  "lng": 120.68545739999999,
+  "hex": "0x34693337f1145c8f:0xe07a577e61a2e3",
+  "pid": "ChIJj1wU8TczaTQR46Jhfld64AA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣南投市彰南路一段1046號"
+ },
+ {
+  "name": "惹鍋 -南投店",
+  "rating": 4.7,
+  "reviews": 1625,
+  "lat": 23.9038012,
+  "lng": 120.68268359999999,
+  "hex": "0x346933aa8a71b8bb:0x365f24ea0965c513",
+  "pid": "ChIJu7hxiqozaTQRE8VlCeokXzY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣南投市三興里集賢路123-1號"
+ },
+ {
+  "name": "橋涮涮鍋（養生小火鍋）",
+  "rating": 4.5,
+  "reviews": 1313,
+  "lat": 23.907636,
+  "lng": 120.923863,
+  "hex": "0x3468d7ac74c86e6b:0xebe4caecbda8ce34",
+  "pid": "ChIJa27IdKzXaDQRNM6ovezK5Os",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣魚池鄉新城村通文巷25-1號"
+ }
+]

@@ -1,0 +1,270 @@
+[
+ {
+  "name": "SENSMO咖啡感獸",
+  "rating": 4.7,
+  "reviews": 693,
+  "lat": 23.4731161,
+  "lng": 120.4441478,
+  "hex": "0x346e9504eddf9a7d:0xd0a9d5d9222f976b",
+  "pid": "ChIJfZrf7QSVbjQRa5cvItnVqdA",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "外帶咖啡專賣店"
+  ],
+  "addr": "嘉義市西區培元里垂楊路429號"
+ },
+ {
+  "name": "IN COFFEE",
+  "rating": 4.7,
+  "reviews": 4707,
+  "lat": 23.4768875,
+  "lng": 120.4476871,
+  "hex": "0x346e95e56d479093:0xdfb81b75903d13bd",
+  "pid": "ChIJk5BHbeWVbjQRvRM9kHUbuN8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市西區忠義街50號"
+ },
+ {
+  "name": "民生咖啡嘉義",
+  "rating": 4.7,
+  "reviews": 2344,
+  "lat": 23.482648899999997,
+  "lng": 120.4450392,
+  "hex": "0x346e95eb573fc2e3:0x3445e91fb567406e",
+  "pid": "ChIJ48I_V-uVbjQRbkBntR_pRTQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市西區番社里林森西路340號"
+ },
+ {
+  "name": "里響咖啡 RESHOCK COFFEE",
+  "rating": 4.8,
+  "reviews": 365,
+  "lat": 23.478840599999998,
+  "lng": 120.45045169999999,
+  "hex": "0x346e95f872346177:0xb8f0b68c94b2112c",
+  "pid": "ChIJd2E0cviVbjQRLBGylIy28Lg",
+  "cats": [
+   "咖啡店",
+   "外帶咖啡專賣店",
+   "禮盒專賣店",
+   "餐廳"
+  ],
+  "addr": "嘉義市東區中央里中正路355號"
+ },
+ {
+  "name": "睦嶋咖啡 island coffee",
+  "rating": 4.7,
+  "reviews": 887,
+  "lat": 23.4838864,
+  "lng": 120.4532507,
+  "hex": "0x346e959869b71319:0xf30703d669d926af",
+  "pid": "ChIJGRO3aZiVbjQRrybZadYDB_M",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市東區北門里長榮街151號"
+ },
+ {
+  "name": "Morikoohii 森 咖啡",
+  "rating": 4.5,
+  "reviews": 5364,
+  "lat": 23.485956299999998,
+  "lng": 120.45435499999999,
+  "hex": "0x346e95cb41fe5b75:0x33a6fb0782851c81",
+  "pid": "ChIJdVv-QcuVbjQRgRyFggf7pjM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市東區林森里共和路199巷1號"
+ },
+ {
+  "name": "往前咖啡製作所 / Forward roasters",
+  "rating": 4.5,
+  "reviews": 3835,
+  "lat": 23.4841147,
+  "lng": 120.44968689999999,
+  "hex": "0x346e9432e6b4a153:0xed63b4573587582a",
+  "pid": "ChIJU6G05jKUbjQRKliHNVe0Y-0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市東區北門里興中街205號"
+ },
+ {
+  "name": "HERMIT & Co.",
+  "rating": 4.6,
+  "reviews": 3312,
+  "lat": 23.4814011,
+  "lng": 120.4517276,
+  "hex": "0x346e950e9ed87071:0x6a02dc8c0c659d9b",
+  "pid": "ChIJcXDYng6VbjQRm51lDIzcAmo",
+  "cats": [
+   "咖啡店",
+   "甜品店",
+   "雪糕店"
+  ],
+  "addr": "嘉義市東區成仁街209號"
+ },
+ {
+  "name": "Hit Cat Café 打貓咖啡",
+  "rating": 4.7,
+  "reviews": 799,
+  "lat": 23.4853216,
+  "lng": 120.4543834,
+  "hex": "0x346e9596ba55674d:0x8fa79bc5ee3786eb",
+  "pid": "ChIJTWdVupaVbjQR64Y37sWbp48",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市東區林森里共和路191巷3號"
+ },
+ {
+  "name": "小口品s",
+  "rating": 4.9,
+  "reviews": 1704,
+  "lat": 23.477730299999997,
+  "lng": 120.4470138,
+  "hex": "0x346e942fd586f82f:0x455e68a95e02c609",
+  "pid": "ChIJL_iG1S-UbjQRCcYCXqloXkU",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "嘉義市西區西榮里光彩街453號"
+ },
+ {
+  "name": "藏.咖啡 嘉義中山店",
+  "rating": 4.5,
+  "reviews": 1758,
+  "lat": 23.4807566,
+  "lng": 120.45181629999999,
+  "hex": "0x346e9433e99ff80d:0x1d594e9c6a39756e",
+  "pid": "ChIJDfif6TOUbjQRbnU5apxOWR0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市東區中山路233號"
+ },
+ {
+  "name": "嚮日咖啡",
+  "rating": 4.8,
+  "reviews": 663,
+  "lat": 23.470864499999998,
+  "lng": 120.4508994,
+  "hex": "0x346e95403781d6e1:0xb318e48488a2c382",
+  "pid": "ChIJ4daBN0CVbjQRgsOiiITkGLM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市西區育英里永安街55號"
+ },
+ {
+  "name": "霜空珈琲",
+  "rating": 4.4,
+  "reviews": 8152,
+  "lat": 23.4778818,
+  "lng": 120.4487353,
+  "hex": "0x346e955a183f2a91:0x4f3244281f5ee92e",
+  "pid": "ChIJkSo_GFqVbjQRLuleHyhEMk8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市西區文化里國華街132號"
+ },
+ {
+  "name": "解圖咖啡 -手沖咖啡＆手揉麵包＆手作蛋糕＆手工餅乾＆下午茶&輕食",
+  "rating": 4.9,
+  "reviews": 346,
+  "lat": 23.465416599999998,
+  "lng": 120.4636877,
+  "hex": "0x346e95e64f0f74b5:0x31b98da9d2b469bb",
+  "pid": "ChIJtXQPT-aVbjQRu2m00qmNuTE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市東區芳草里宣信街64號"
+ },
+ {
+  "name": "玖CAFÉ",
+  "rating": 4.4,
+  "reviews": 1921,
+  "lat": 23.469827199999997,
+  "lng": 120.4585252,
+  "hex": "0x346e9438838d001b:0x91ff993ffeee3f69",
+  "pid": "ChIJGwCNgziUbjQRaT_u_j-Z_5E",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市東區芳安里興業東路387號"
+ },
+ {
+  "name": "Coffee Soulution 珈琲解方",
+  "rating": 4.8,
+  "reviews": 721,
+  "lat": 23.4831851,
+  "lng": 120.46117799999999,
+  "hex": "0x346e954841983fd3:0x88cd5200f44bd3c9",
+  "pid": "ChIJ0z-YQUiVbjQRydNL9ABSzYg",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市東區安樂街62號"
+ },
+ {
+  "name": "嘉義-秘氏咖啡(手沖咖啡、日式抹茶專賣）",
+  "rating": 4.7,
+  "reviews": 1908,
+  "lat": 23.4767054,
+  "lng": 120.448291,
+  "hex": "0x346e94303dc8e8e1:0x8e8cc8cd09584e80",
+  "pid": "ChIJ4ejIPTCUbjQRgE5YCc3IjI4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市西區延平街288號"
+ },
+ {
+  "name": "木商珈琲",
+  "rating": 4.7,
+  "reviews": 2603,
+  "lat": 23.4780789,
+  "lng": 120.4549084,
+  "hex": "0x346e95ed2da139b5:0x2423b8f0ed5f2f94",
+  "pid": "ChIJtTmhLe2VbjQRlC9f7fC4IyQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市東區民族里蘭井街78號"
+ },
+ {
+  "name": "咖啡一派 the coffee folks",
+  "rating": 4.7,
+  "reviews": 1210,
+  "lat": 23.4757994,
+  "lng": 120.4434168,
+  "hex": "0x346e95331dbb958b:0xea986b3b60e1d712",
+  "pid": "ChIJi5W7HTOVbjQREtfhYDtrmOo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市西區書院里西門街152號"
+ },
+ {
+  "name": "仨丘珈琲 Sachuu cafe",
+  "rating": 4.7,
+  "reviews": 887,
+  "lat": 23.4666224,
+  "lng": 120.44442509999999,
+  "hex": "0x346e951aa61109b5:0x154dc40cb117cc29",
+  "pid": "ChIJtQkRphqVbjQRKcwXsQzETRU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市西區美源里杭州三街45號"
+ }
+]

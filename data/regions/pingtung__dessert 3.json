@@ -1,0 +1,245 @@
+[
+ {
+  "name": "蘇間甜事·手作甜點（預訂制）",
+  "rating": 4.9,
+  "reviews": 19,
+  "lat": 22.581172799999997,
+  "lng": 120.48896459999999,
+  "hex": "0x346e194dc5279537:0x99b7e8fa550c5572",
+  "pid": "ChIJN5UnxU0ZbjQRclUMVfrot5k",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣萬丹鄉寶厝村萬新路1409巷8號"
+ },
+ {
+  "name": "走走甜點",
+  "rating": 4.8,
+  "reviews": 432,
+  "lat": 22.588448399999997,
+  "lng": 120.48843889999999,
+  "hex": "0x346e18da10fdc7bb:0xf6fe851453c9e888",
+  "pid": "ChIJu8f9ENoYbjQRiOjJUxSF_vY",
+  "cats": [
+   "甜品店",
+   "外帶咖啡專賣店"
+  ],
+  "addr": ", No. 63號和平西路萬後村萬丹鄉屏東縣913"
+ },
+ {
+  "name": "嘶內嗑布丁",
+  "rating": 4.9,
+  "reviews": 80,
+  "lat": 22.5747127,
+  "lng": 120.5245101,
+  "hex": "0x346e19a4972a0ef9:0x60e803038e292010",
+  "pid": "ChIJ-Q4ql6QZbjQRECApjgMD6GA",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣竹田鄉洲中路42-1號"
+ },
+ {
+  "name": "沒有名字的甜點工作室",
+  "rating": 4.9,
+  "reviews": 316,
+  "lat": 22.5477946,
+  "lng": 120.5370076,
+  "hex": "0x346e21006a032de3:0x6e01bf01daf2bbaa",
+  "pid": "ChIJ4y0DagAhbjQRqrvy2gG_AW4",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣潮州鎮新榮里昌明路41號"
+ },
+ {
+  "name": "心之和乳酪",
+  "rating": 4.3,
+  "reviews": 13648,
+  "lat": 22.5345698,
+  "lng": 120.5521351,
+  "hex": "0x346e21b88e621aeb:0x7b7ca6c39096349f",
+  "pid": "ChIJ6xpijrghbjQRnzSWkMOmfHs",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣潮州鎮彭城里彭城路108號"
+ },
+ {
+  "name": "胡仔妹蛋糕咖啡之家",
+  "rating": 4.8,
+  "reviews": 267,
+  "lat": 22.588046799999997,
+  "lng": 120.48825819999999,
+  "hex": "0x346e192fffffffff:0x3a9423b63ae67197",
+  "pid": "ChIJ_____y8ZbjQRl3HmOrYjlDo",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "屏東縣萬丹鄉萬後村惠安路155巷78號"
+ },
+ {
+  "name": "深秋食甜",
+  "rating": 4.5,
+  "reviews": 264,
+  "lat": 22.5460811,
+  "lng": 120.5325805,
+  "hex": "0x346e218797647a17:0x8a4b79a57f85eab7",
+  "pid": "ChIJF3pkl4chbjQRt-qFf6V5S4o",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣潮州鎮永春里萬年路206號"
+ },
+ {
+  "name": "于寧手作烘焙坊",
+  "rating": 4.8,
+  "reviews": 72,
+  "lat": 22.620059299999998,
+  "lng": 120.4717999,
+  "hex": "0x346e19fe0a22893f:0x49f2c37a3de5090c",
+  "pid": "ChIJP4kiCv4ZbjQRDAnlPXrD8kk",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣萬丹鄉社中村社皮路三段271號"
+ },
+ {
+  "name": "好時丰農巧客禮-台灣屏東可可巧克力中西式點心禮盒",
+  "rating": 4.9,
+  "reviews": 35,
+  "lat": 22.6303858,
+  "lng": 120.5431601,
+  "hex": "0x346e23516b335b07:0xbeabbf6e27a48e38",
+  "pid": "ChIJB1sza1EjbjQROI6kJ26_q74",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "中式糕餅店",
+   "朱古力店",
+   "曲奇餅店",
+   "節慶",
+   "禮盒專賣店"
+  ],
+  "addr": "屏東縣內埔鄉豐田村和平路9號"
+ },
+ {
+  "name": "蒔初冰菓室",
+  "rating": 4.8,
+  "reviews": 33,
+  "lat": 22.608932199999998,
+  "lng": 120.5645079,
+  "hex": "0x346e23003df7f543:0xff34ad824cdf3863",
+  "pid": "ChIJQ_X3PQAjbjQRYzjfTIKtNP8",
+  "cats": [
+   "雪糕店"
+  ],
+  "addr": "屏東縣內埔鄉內田村永光路6號"
+ },
+ {
+  "name": "驛前大和頓物所",
+  "rating": 4.2,
+  "reviews": 12099,
+  "lat": 22.586586399999998,
+  "lng": 120.5402123,
+  "hex": "0x346e2212bb9477e9:0x14cb9469e87c8380",
+  "pid": "ChIJ6XeUuxIibjQRgIN86GmUyxQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣竹田鄉履豐村豐明路26號"
+ },
+ {
+  "name": "哩來咖啡甜點",
+  "rating": 4.9,
+  "reviews": 280,
+  "lat": 22.544008899999998,
+  "lng": 120.53878809999999,
+  "hex": "0x346e21002aece2a9:0xfaaae968797a8ba8",
+  "pid": "ChIJqeLsKgAhbjQRqIt6eWjpqvo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣潮州鎮永春里永華街68號"
+ },
+ {
+  "name": "台北時睦/減糖減澱粉水果鮮奶慶祝蛋糕/減糖減澱粉輕重乳酪/6到8吋冰淇淋蛋糕/星座蛋糕/繪圖蛋糕/減糖減澱粉甜點/伴手禮/彌月/美食/長條蛋糕",
+  "rating": 4.8,
+  "reviews": 1128,
+  "lat": 22.5522819,
+  "lng": 120.5432847,
+  "hex": "0x346e21399df35a41:0x24bf5b16e0632df4",
+  "pid": "ChIJQVrznTkhbjQR9C1j4BZbvyQ",
+  "cats": [
+   "甜品店",
+   "餅店"
+  ],
+  "addr": "屏東縣潮州鎮三共里進化路17號"
+ },
+ {
+  "name": "瑪瑪瞇亞現烤甜甜圈&零壹伍手作奶酪",
+  "rating": 4.8,
+  "reviews": 34,
+  "lat": 22.5489021,
+  "lng": 120.5402982,
+  "hex": "0x346e213a4fe38639:0xce8978a7113afb92",
+  "pid": "ChIJOYbjTzohbjQRkvs6Ead4ic4",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣潮州鎮同榮里清水南路2-8號"
+ },
+ {
+  "name": "綠謐Reme Coffee",
+  "rating": 4.9,
+  "reviews": 334,
+  "lat": 22.6205468,
+  "lng": 120.5646555,
+  "hex": "0x346e23c48b9f98bb:0x1b7ed7e7de02807b",
+  "pid": "ChIJu5ifi8QjbjQRe4AC3ufXfhs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣內埔鄉東寧村勝利路310號"
+ },
+ {
+  "name": "甜海子（枂可甜點）",
+  "rating": 4.9,
+  "reviews": 462,
+  "lat": 22.661952199999998,
+  "lng": 120.513593,
+  "hex": "0x346e17bfcb7758c1:0x208c77e0a3af9684",
+  "pid": "ChIJwVh3y78XbjQRhJavo-B3jCA",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市瑞光里安心四橫巷117號"
+ },
+ {
+  "name": "糖巢龍鬚糖-目前僅供線上訂購(無現場販售)",
+  "rating": 4.6,
+  "reviews": 112,
+  "lat": 22.612652999999998,
+  "lng": 120.56857,
+  "hex": "0x346e236b4ffdd4e1:0x97709b8e67199bdc",
+  "pid": "ChIJ4dT9T2sjbjQR3JsZZ46bcJc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣內埔鄉內埔村清華路36號"
+ },
+ {
+  "name": "休假中0302開工///噗噗甜食 移動甜食｜泡芙專門店/❶ ❺潮州夜市忠義祠❸東港夜市➍長治夜市 ⑥㊐無固定～IG 限動公告",
+  "rating": 4.9,
+  "reviews": 30,
+  "lat": 22.551577899999998,
+  "lng": 120.5436166,
+  "hex": "0x346e218c8d7db7e5:0xf2ca7183e5fb4102",
+  "pid": "ChIJ5bd9jYwhbjQRAkH75YNxyvI",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣潮州鎮力行巷22號"
+ }
+]

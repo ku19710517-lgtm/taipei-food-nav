@@ -1,0 +1,214 @@
+[
+ {
+  "name": "哈拉麵",
+  "rating": 4.7,
+  "reviews": 1963,
+  "lat": 22.750577999999997,
+  "lng": 121.1506766,
+  "hex": "0x346fb93db5e682bf:0x1d3a9fbf5170f678",
+  "pid": "ChIJv4LmtT25bzQRePZwUb-fOh0",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺東縣臺東市中山里福建路285號"
+ },
+ {
+  "name": "長生塩人 台東",
+  "rating": 4.9,
+  "reviews": 3289,
+  "lat": 22.7556451,
+  "lng": 121.1545496,
+  "hex": "0x346fb92844017a35:0xbce08595b82e3de9",
+  "pid": "ChIJNXoBRCi5bzQR6T0uuJWF4Lw",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺東縣臺東市台東市中華路一段279號"
+ },
+ {
+  "name": "曙 拉麵（台式拉麵）",
+  "rating": 4.3,
+  "reviews": 1065,
+  "lat": 22.766916,
+  "lng": 121.1491559,
+  "hex": "0x346fb96bc1942393:0x750d3940a38d3c0b",
+  "pid": "ChIJkyOUwWu5bzQRCzyNo0A5DXU",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺東縣臺東市新生里仁二街1號"
+ },
+ {
+  "name": "哩麵.",
+  "rating": 4.2,
+  "reviews": 732,
+  "lat": 22.758031199999998,
+  "lng": 121.14956799999999,
+  "hex": "0x346fb9f84b812c51:0x276053d821552e56",
+  "pid": "ChIJUSyBS_i5bzQRVi5VIdhTYCc",
+  "cats": [
+   "拉麵店",
+   "日式咖哩餐廳",
+   "麵店"
+  ],
+  "addr": "臺東縣臺東市台東市博愛路239號"
+ },
+ {
+  "name": "九條牛牛肉麵/鬼匠拉麵-台東傳廣店",
+  "rating": 4.6,
+  "reviews": 379,
+  "lat": 22.7632437,
+  "lng": 121.14400219999999,
+  "hex": "0x346fb9b4a462cfd1:0x92636eed9edb63fb",
+  "pid": "ChIJ0c9ipLS5bzQR-2Pbnu1uY5I",
+  "cats": [
+   "拉麵店",
+   "麵店"
+  ],
+  "addr": "臺東縣臺東市民生里傳廣路272號"
+ },
+ {
+  "name": "十六夜",
+  "rating": 4.7,
+  "reviews": 60,
+  "lat": 22.763386699999998,
+  "lng": 121.1409273,
+  "hex": "0x346fb90004253ef7:0x1e62eece1d3776d6",
+  "pid": "ChIJ9z4lBAC5bzQR1nY3Hc7uYh4",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺東縣臺東市新生里更生路457號"
+ },
+ {
+  "name": "九湯屋日本拉麵 台東中華店",
+  "rating": 3.8,
+  "reviews": 312,
+  "lat": 22.751368199999998,
+  "lng": 121.15005079999999,
+  "hex": "0x346fb93dc45c8833:0x3beb5ea6caa5b5eb",
+  "pid": "ChIJM4hcxD25bzQR67WlyqZe6zs",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺東縣臺東市中山里中華路一段536號"
+ },
+ {
+  "name": "東鼎牛肉麵館",
+  "rating": 4.3,
+  "reviews": 3720,
+  "lat": 22.755704299999998,
+  "lng": 121.1524226,
+  "hex": "0x346fb93f3f70b933:0xbcdd68f4f9d78298",
+  "pid": "ChIJM7lwPz-5bzQRmILX-fRo3bw",
+  "cats": [
+   "中式麵食店",
+   "台灣餐廳"
+  ],
+  "addr": "臺東縣臺東市中正里光明路107號"
+ },
+ {
+  "name": "本味麵店",
+  "rating": 4.8,
+  "reviews": 24,
+  "lat": 22.7429645,
+  "lng": 121.13670859999999,
+  "hex": "0x346fb9a320b6e749:0x17cabeea0b170e4d",
+  "pid": "ChIJSee2IKO5bzQRTQ4XC-q-yhc",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "臺東縣臺東市豐榮里漢陽南路36號"
+ },
+ {
+  "name": "牛匠太郎x直火炙燒丼飯-台東店",
+  "rating": 4.7,
+  "reviews": 1551,
+  "lat": 22.7590543,
+  "lng": 121.1489306,
+  "hex": "0x346fb957bb8369f9:0x7dff8f06b5170b08",
+  "pid": "ChIJ-WmDu1e5bzQRCAsXtQaP_30",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "臺東縣臺東市民生里更生路148巷33號"
+ },
+ {
+  "name": "陳家牛肉麵「台東創始店2024年12月」",
+  "rating": 4.8,
+  "reviews": 187,
+  "lat": 22.754947599999998,
+  "lng": 121.1536323,
+  "hex": "0x346fb99c0ff65a63:0x341051e22d1f38f1",
+  "pid": "ChIJY1r2D5y5bzQR8TgfLeJREDQ",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "臺東縣臺東市中正里中華路一段340號1樓"
+ },
+ {
+  "name": "九州拉麵",
+  "rating": 3.9,
+  "reviews": 243,
+  "lat": 22.754376399999998,
+  "lng": 121.15306199999999,
+  "hex": "0x346fb93f2880b1a7:0xadc5a3ffd8d54450",
+  "pid": "ChIJp7GAKD-5bzQRUETV2P-jxa0",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "臺東縣臺東市中正里中華路一段382號"
+ },
+ {
+  "name": "小陳麵鋪Chin San Noodle Lab",
+  "rating": 4.7,
+  "reviews": 423,
+  "lat": 22.755494199999998,
+  "lng": 121.14936139999999,
+  "hex": "0x346fb95ad7c09ed9:0x29d4df8870ec0245",
+  "pid": "ChIJ2Z7A11q5bzQRRQLscIjf1Ck",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "臺東縣臺東市文化里中山路296巷19號一樓"
+ },
+ {
+  "name": "愛吃麵",
+  "rating": 4.8,
+  "reviews": 202,
+  "lat": 22.751967999999998,
+  "lng": 121.15252509999999,
+  "hex": "0x346fb9462b6f6b4f:0xb48674e99ee07823",
+  "pid": "ChIJT2tvK0a5bzQRI3jgnul0hrQ",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "臺東縣臺東市台東市正氣路122-1號"
+ },
+ {
+  "name": "豐里食堂",
+  "rating": 4.5,
+  "reviews": 778,
+  "lat": 22.7331753,
+  "lng": 121.1154146,
+  "hex": "0x346fb96fccc72955:0x59929fcf336ebf1a",
+  "pid": "ChIJVSnHzG-5bzQRGr9uM8-fklk",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "臺東縣臺東市豐里里中華路四段71號"
+ },
+ {
+  "name": "松日式食堂",
+  "rating": 4.6,
+  "reviews": 265,
+  "lat": 22.763524099999998,
+  "lng": 121.1451318,
+  "hex": "0x346fb96c6b389c1f:0xa6373a026628e593",
+  "pid": "ChIJH5w4a2y5bzQRk-UoZgI6N6Y",
+  "cats": [
+   "食堂與定食餐廳"
+  ],
+  "addr": "臺東縣臺東市民生里開封街373號"
+ }
+]

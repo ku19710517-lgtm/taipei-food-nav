@@ -1,0 +1,271 @@
+[
+ {
+  "name": "香香小吃",
+  "rating": 4.9,
+  "reviews": 826,
+  "lat": 25.0886802,
+  "lng": 121.5269996,
+  "hex": "0x3442aeaff4690ca9:0xc62cab62485bb31e",
+  "pid": "ChIJqQxp9K-uQjQRHrNbSGKrLMY",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺北市士林區仁勇里文林路144巷7號"
+ },
+ {
+  "name": "臺灣味 魯肉飯 米粉湯 士林華齡街37號",
+  "rating": 4.3,
+  "reviews": 568,
+  "lat": 25.0837881,
+  "lng": 121.51932959999999,
+  "hex": "0x3442afbff8b428f1:0xdfef6188ca695c97",
+  "pid": "ChIJ8Si0-L-vQjQRl1xpyohh798",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "臺北市士林區福華里華齡街37號"
+ },
+ {
+  "name": "阿亮小吃 (必吃宵夜美食、平價麵館 滷味小吃、人氣銅板料理)",
+  "rating": 4.7,
+  "reviews": 951,
+  "lat": 25.11195,
+  "lng": 121.510303,
+  "hex": "0x3442aeed008dc33f:0x6f92f5e8664539b5",
+  "pid": "ChIJP8ONAO2uQjQRtTlFZuj1km8",
+  "cats": [
+   "小餐館",
+   "中菜館",
+   "小食/零食吧"
+  ],
+  "addr": "臺北市北投區福興里承德路七段98號"
+ },
+ {
+  "name": "阿國仔傳統切仔麵",
+  "rating": 4.1,
+  "reviews": 889,
+  "lat": 25.0800356,
+  "lng": 121.5483699,
+  "hex": "0x3442ac0f7e44f9ad:0x23094ec99382bda6",
+  "pid": "ChIJrflEfg-sQjQRpr2Ck8lOCSM",
+  "cats": [
+   "擔擔麵專門店"
+  ],
+  "addr": "臺北市中山區永安里北安路554巷9號"
+ },
+ {
+  "name": "傳統美食",
+  "rating": 4.5,
+  "reviews": 226,
+  "lat": 25.103088099999997,
+  "lng": 121.5214573,
+  "hex": "0x3442afb6d0d21331:0x1f432a7dc2c56da3",
+  "pid": "ChIJMRPS0LavQjQRo23Fwn0qQx8",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "臺北市士林區德華里福華路147巷15號"
+ },
+ {
+  "name": "吉軒台灣小吃",
+  "rating": 4.4,
+  "reviews": 419,
+  "lat": 25.082867399999998,
+  "lng": 121.51958219999999,
+  "hex": "0x3442af76b3e0d8d5:0xccbf94dcbc0f5d21",
+  "pid": "ChIJ1djgs3avQjQRIV0PvNyUv8w",
+  "cats": [
+   "熟食店",
+   "餐廳"
+  ],
+  "addr": "臺北市士林區百齡里華齡街10號1樓"
+ },
+ {
+  "name": "24小吃店",
+  "rating": 3.9,
+  "reviews": 3230,
+  "lat": 25.136229999999998,
+  "lng": 121.503818,
+  "hex": "0x3442ae454cbdc1b1:0x9bdbe67ed0f02c3e",
+  "pid": "ChIJscG9TEWuQjQRPizw0H7m25s",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "臺北市北投區長安里光明路213號"
+ },
+ {
+  "name": "感恩麵店",
+  "rating": 4.2,
+  "reviews": 1084,
+  "lat": 25.1375466,
+  "lng": 121.54204879999999,
+  "hex": "0x3442adde02d8bee7:0x68430cdc72bcb3a6",
+  "pid": "ChIJ577YAt6tQjQRprO8ctwMQ2g",
+  "cats": [
+   "中式麵食店",
+   "麵店",
+   "餐廳"
+  ],
+  "addr": "臺北市士林區陽明里光華路26巷2弄4號"
+ },
+ {
+  "name": "社子古早味豆花",
+  "rating": 4.5,
+  "reviews": 1679,
+  "lat": 25.0888213,
+  "lng": 121.50880219999999,
+  "hex": "0x3442aec934098a77:0x35cd7eee810f38f",
+  "pid": "ChIJd4oJNMmuQjQRj_MQ6O7XXAM",
+  "cats": [
+   "餐廳",
+   "甜品店"
+  ],
+  "addr": "臺北市士林區社子里社正路5號"
+ },
+ {
+  "name": "越南祥記美食",
+  "rating": 4.1,
+  "reviews": 1763,
+  "lat": 25.089202099999998,
+  "lng": 121.52624809999999,
+  "hex": "0x3442aea54f83ad95:0xf01f97170e04fd6d",
+  "pid": "ChIJla2DT6WuQjQRbf0EDheXH_A",
+  "cats": [
+   "越南餐廳"
+  ],
+  "addr": "臺北市士林區仁勇里小東街26號"
+ },
+ {
+  "name": "闔家小吃",
+  "rating": 3.7,
+  "reviews": 525,
+  "lat": 25.0835477,
+  "lng": 121.51933509999999,
+  "hex": "0x3442aeb6848fbbbf:0xc3cc3c342e9ad2f2",
+  "pid": "ChIJv7uPhLauQjQR8tKaLjQ8zMM",
+  "cats": [
+   "熟食店",
+   "中菜館",
+   "食品和飲品"
+  ],
+  "addr": "臺北市士林區百齡里華齡街29號"
+ },
+ {
+  "name": "文昌小吃",
+  "rating": 3.8,
+  "reviews": 237,
+  "lat": 25.0971427,
+  "lng": 121.51932199999999,
+  "hex": "0x3442aebe9bb5196d:0x74f9b858abf95e1a",
+  "pid": "ChIJbRm1m76uQjQRGl75q1i4-XQ",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺北市士林區福佳里美崙街152巷4號"
+ },
+ {
+  "name": "沈嬤古早味美食",
+  "rating": 4.6,
+  "reviews": 218,
+  "lat": 25.0816923,
+  "lng": 121.5908286,
+  "hex": "0x3442ad59c69b1f35:0x2a4f36bfa05e9bf3",
+  "pid": "ChIJNR-bxlmtQjQR85teoL82Tyo",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "臺北市內湖區內湖里成功路三段174巷33弄5號"
+ },
+ {
+  "name": "良益碗粿小食館",
+  "rating": 4.3,
+  "reviews": 299,
+  "lat": 25.0884894,
+  "lng": 121.51817869999999,
+  "hex": "0x3442aeb716de17ad:0x84818495ee29bd4",
+  "pid": "ChIJrRfeFreuQjQR1JviXkkYSAg",
+  "cats": [
+   "熟食店",
+   "餐廳"
+  ],
+  "addr": "臺北市士林區福中里福港街109號"
+ },
+ {
+  "name": "阮Q臭豆腐",
+  "rating": 4.5,
+  "reviews": 544,
+  "lat": 25.120441,
+  "lng": 121.466932,
+  "hex": "0x3442af6ce71935ef:0x1204635fa0241cc9",
+  "pid": "ChIJ7zUZ52yvQjQRyRwkoF9jBBI",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺北市北投區知行路235巷2號"
+ },
+ {
+  "name": "阿壽小吃",
+  "rating": 4.7,
+  "reviews": 6,
+  "lat": 25.0895159,
+  "lng": 121.5157698,
+  "hex": "0x3442af00704cb2df:0x5f72f26e29a66f92",
+  "pid": "ChIJ37JMcACvQjQRkm-mKW7ycl8",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "臺北市士林區後港里大南路398號"
+ },
+ {
+  "name": "鍾原上海生煎包",
+  "rating": 4.2,
+  "reviews": 2304,
+  "lat": 25.089445299999998,
+  "lng": 121.5263425,
+  "hex": "0x3442aea55067404f:0xfda54eb0d1955640",
+  "pid": "ChIJT0BnUKWuQjQRQFaV0bBOpf0",
+  "cats": [
+   "中式包點店"
+  ],
+  "addr": "臺北市士林區仁勇里小東街38號"
+ },
+ {
+  "name": "東森廣場-臺北榮總二門診美食廣場",
+  "rating": 4.9,
+  "reviews": 78,
+  "lat": 25.1197625,
+  "lng": 121.5183565,
+  "hex": "0x3442af36898f7905:0xcb68706a96411116",
+  "pid": "ChIJBXmPiTavQjQRFhFBlmpwaMs",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "臺北市北投區永欣里石牌路二段201號"
+ },
+ {
+  "name": "丰清揚小吃店",
+  "rating": 4.3,
+  "reviews": 3590,
+  "lat": 25.1416459,
+  "lng": 121.499038,
+  "hex": "0x3442af28b3bbd18d:0x827fcc452b07d00d",
+  "pid": "ChIJjdG7syivQjQRDdAHK0XMf4I",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "臺北市北投區中和里中和街355號"
+ },
+ {
+  "name": "山農小吃",
+  "rating": 4.4,
+  "reviews": 895,
+  "lat": 25.135931199999998,
+  "lng": 121.59472699999999,
+  "hex": "0x3442ad90c07063f1:0x198e3e69fe0ada2b",
+  "pid": "ChIJ8WNwwJCtQjQRK9oK_mk-jhk",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "臺北市士林區溪山里至善路三段336巷61之一號"
+ }
+]

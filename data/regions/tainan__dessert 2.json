@@ -1,0 +1,299 @@
+[
+ {
+  "name": "c.t.dessert－台南甜點專賣",
+  "rating": 4.9,
+  "reviews": 470,
+  "lat": 22.986020399999997,
+  "lng": 120.21709589999999,
+  "hex": "0x346e779d70cac229:0x58aef6868ba2d006",
+  "pid": "ChIJKcLKcJ13bjQRBtCii4b2rlg",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "餅店",
+   "糕餅店"
+  ],
+  "addr": "臺南市東區龍山里府連路425號"
+ },
+ {
+  "name": "烏木甜點",
+  "rating": 4.6,
+  "reviews": 2041,
+  "lat": 22.983804799999998,
+  "lng": 120.2056449,
+  "hex": "0x346e771160a60d63:0x9040f5bf11cf72e6",
+  "pid": "ChIJYw2mYBF3bjQR5nLPEb_1QJA",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "臺南市中西區郡王里慶中街132號"
+ },
+ {
+  "name": "派星堂PALAXY台南旗艦店",
+  "rating": 4.9,
+  "reviews": 1180,
+  "lat": 22.990192,
+  "lng": 120.2461905,
+  "hex": "0x346e77d8b2f497d3:0x20a36688d50c526e",
+  "pid": "ChIJ05f0sth3bjQRblIM1YhmoyA",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "甜品餐廳",
+   "高級食材店",
+   "冰品飲料店",
+   "餐廳",
+   "餐廳用品店"
+  ],
+  "addr": "臺南市東區南聖里裕農路1016號"
+ },
+ {
+  "name": "El.Olor法式甜點-文成門市",
+  "rating": 4.9,
+  "reviews": 1252,
+  "lat": 23.014891799999997,
+  "lng": 120.2059295,
+  "hex": "0x346dd95d8b47a9a5:0xb7dbb9d0b4d1eb2b",
+  "pid": "ChIJpalHi13ZbTQRK-vRtNC527c",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "臺南市北區福德里文成二路93號"
+ },
+ {
+  "name": "KADOYA喫茶店",
+  "rating": 4.3,
+  "reviews": 7459,
+  "lat": 22.985813399999998,
+  "lng": 120.216032,
+  "hex": "0x346e7685cd3d5519:0x9cbea25abc76c86e",
+  "pid": "ChIJGVU9zYV2bjQRbsh2vFqivpw",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "臺南市東區大同里樹林街一段36號"
+ },
+ {
+  "name": "綠町抹茶甜點專門店",
+  "rating": 4.5,
+  "reviews": 6093,
+  "lat": 22.9905221,
+  "lng": 120.207059,
+  "hex": "0x346e7688715e110f:0x85f50a5e0d607557",
+  "pid": "ChIJDxFecYh2bjQRV3VgDV4K9YU",
+  "cats": [
+   "甜品店",
+   "甜品自助餐",
+   "冰品飲料店"
+  ],
+  "addr": "臺南市中西區永華里府中街58號1樓"
+ },
+ {
+  "name": "O'Paris Patisserie",
+  "rating": 4.5,
+  "reviews": 1271,
+  "lat": 22.9922482,
+  "lng": 120.2211358,
+  "hex": "0x346e776ef71e1c93:0x881ead2d8e51b6ee",
+  "pid": "ChIJkxwe9253bjQR7rZRji2tHog",
+  "cats": [
+   "法式糕餅店",
+   "甜品店"
+  ],
+  "addr": "臺南市東區大學里東寧路37號"
+ },
+ {
+  "name": "KAKES Pâtisserie",
+  "rating": 4.9,
+  "reviews": 803,
+  "lat": 22.9744752,
+  "lng": 120.2175674,
+  "hex": "0x346e75135bdcbda3:0x4d287d1cc508d0aa",
+  "pid": "ChIJo73cWxN1bjQRqtAIxRx9KE0",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺南市東區忠孝里榮譽街84巷7號"
+ },
+ {
+  "name": "Sisbro希絲柏甜食所 ｜早午餐｜舒芙蕾鬆餅｜千層蛋糕｜義大利麵｜",
+  "rating": 4.8,
+  "reviews": 3910,
+  "lat": 22.9846525,
+  "lng": 120.2165034,
+  "hex": "0x346e7684d2a10425:0x88f57f6aad0bca8b",
+  "pid": "ChIJJQSh0oR2bjQRi8oLrWp_9Yg",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "早午餐餐廳",
+   "意大利餐廳",
+   "班戟店",
+   "意大利麵食店",
+   "餐廳"
+  ],
+  "addr": "臺南市東區泉南里府連路368號"
+ },
+ {
+  "name": "ChuChu Pâtisserie 啾啾法式甜點｜派塔｜馬卡龍｜瑪德蓮｜費南雪｜4吋生日蛋糕",
+  "rating": 4.4,
+  "reviews": 1588,
+  "lat": 22.9901008,
+  "lng": 120.2174781,
+  "hex": "0x346e7690323d6b85:0xf14a5c9902b1b435",
+  "pid": "ChIJhWs9MpB2bjQRNbSxAplcSvE",
+  "cats": [
+   "法式糕餅店",
+   "餅店",
+   "外帶咖啡專賣店",
+   "咖啡店",
+   "曲奇餅店",
+   "甜品店"
+  ],
+  "addr": "臺南市東區勝利路51號"
+ },
+ {
+  "name": "De Canelé 露露麗麗",
+  "rating": 4.5,
+  "reviews": 1199,
+  "lat": 22.982837399999998,
+  "lng": 120.2099726,
+  "hex": "0x346e76816a4818db:0x10d973cdc9d97c08",
+  "pid": "ChIJ2xhIaoF2bjQRCHzZyc1z2RA",
+  "cats": [
+   "糕餅店",
+   "餐廳"
+  ],
+  "addr": "臺南市中西區法華里府連路38號"
+ },
+ {
+  "name": "名坂奇洋菓子",
+  "rating": 4.6,
+  "reviews": 8160,
+  "lat": 22.9799743,
+  "lng": 120.2452684,
+  "hex": "0x346e76b3d5f539fd:0xb703dde2cc800628",
+  "pid": "ChIJ_Tn11bN2bjQRKAaAzOLdA7c",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺南市東區南聖里裕信路321號"
+ },
+ {
+  "name": "奶油小聲 Butter in Whisper（喜餅/彌月禮盒、甜點外帶店)",
+  "rating": 4.4,
+  "reviews": 1483,
+  "lat": 23.0092257,
+  "lng": 120.2084575,
+  "hex": "0x346e77db1dfc9d5d:0x7360fccc862ed7f3",
+  "pid": "ChIJXZ38Hdt3bjQR89cuhsz8YHM",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "臺南市北區公園路451巷65號"
+ },
+ {
+  "name": "森海手作甜點 3/11開始營業｜可麗露｜｜磅蛋糕｜彌月蛋糕｜",
+  "rating": 4.5,
+  "reviews": 463,
+  "lat": 22.991246999999998,
+  "lng": 120.19989229999999,
+  "hex": "0x346e77ddbb48abc9:0x3061313521f6ed6",
+  "pid": "ChIJyatIu913bjQR1m4fUhMTBgM",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺南市中西區南美里友愛街105號"
+ },
+ {
+  "name": "蘇格蕾手工甜點｜法式喜餅",
+  "rating": 4.5,
+  "reviews": 1793,
+  "lat": 22.9967948,
+  "lng": 120.20594949999999,
+  "hex": "0x346e768a0b3b5739:0xb2ce989955984aee",
+  "pid": "ChIJOVc7C4p2bjQR7kqYVZmYzrI",
+  "cats": [
+   "甜品店",
+   "曲奇餅店",
+   "婚禮糕餅店"
+  ],
+  "addr": "臺南市中西區慈音街20號"
+ },
+ {
+  "name": "千森製菓",
+  "rating": 4.4,
+  "reviews": 3711,
+  "lat": 22.995633599999998,
+  "lng": 120.2006117,
+  "hex": "0x346e7733063936ef:0x57c02800bb366cf4",
+  "pid": "ChIJ7zY5BjN3bjQR9Gw2uwAowFc",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "臺南市中西區南美里新美街90號"
+ },
+ {
+  "name": "美格瑪乳酪專賣店",
+  "rating": 4.8,
+  "reviews": 2895,
+  "lat": 22.9972758,
+  "lng": 120.2007905,
+  "hex": "0x346e766176dce433:0x74ee4cf5aa4c1d63",
+  "pid": "ChIJM-TcdmF2bjQRYx1MqvVM7nQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺南市中西區赤嵌里民族路二段413號"
+ },
+ {
+  "name": "說說甜點",
+  "rating": 4.7,
+  "reviews": 1119,
+  "lat": 22.985871799999998,
+  "lng": 120.21399249999999,
+  "hex": "0x346e771e523634eb:0xfe2a9f0d713573d6",
+  "pid": "ChIJ6zQ2Uh53bjQR1nM1cQ2fKv4",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "臺南市東區泉南里光華街229巷28弄9號"
+ },
+ {
+  "name": "晞果甜點",
+  "rating": 4.6,
+  "reviews": 878,
+  "lat": 23.013203999999998,
+  "lng": 120.2229582,
+  "hex": "0x346e76e6adb7dc3f:0x828635814c4a0be8",
+  "pid": "ChIJP9y3reZ2bjQR6AtKTIE1hoI",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "曲奇餅店"
+  ],
+  "addr": "臺南市北區元寶里北園街116號"
+ },
+ {
+  "name": "吻鑽糖半熟乳酪塔專門店",
+  "rating": 4.9,
+  "reviews": 1266,
+  "lat": 22.9943775,
+  "lng": 120.1977751,
+  "hex": "0x346e7664f4f0e60f:0x19b66e999d7ad629",
+  "pid": "ChIJD-bw9GR2bjQRKdZ6nZluthk",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺南市中西區淺草里國華街三段48號"
+ }
+]

@@ -1,0 +1,288 @@
+[
+ {
+  "name": "After Coffee",
+  "rating": 4.8,
+  "reviews": 1111,
+  "lat": 24.7305627,
+  "lng": 121.782761,
+  "hex": "0x3467e52310558569:0x1791b48fbed8893f",
+  "pid": "ChIJaYVVECPlZzQRP4nYvo-0kRc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣壯圍鄉美福村美福路三段48-42號"
+ },
+ {
+  "name": "雨山咖啡",
+  "rating": 4.9,
+  "reviews": 1427,
+  "lat": 24.7265867,
+  "lng": 121.7570403,
+  "hex": "0x3467e5cc1959d10d:0xcf2810c49765bddc",
+  "pid": "ChIJDdFZGczlZzQR3L1ll8QQKM8",
+  "cats": [
+   "咖啡店",
+   "甜品店"
+  ],
+  "addr": "宜蘭縣宜蘭市建業路87號"
+ },
+ {
+  "name": "真島洋食 Majima Cafe 沒有貓咪了",
+  "rating": 4.8,
+  "reviews": 1668,
+  "lat": 24.7599523,
+  "lng": 121.75561359999999,
+  "hex": "0x3467e52e4a8b6eb5:0x44c450dea60c58eb",
+  "pid": "ChIJtW6LSi7lZzQR61gMpt5QxEQ",
+  "cats": [
+   "咖啡店",
+   "午餐餐廳",
+   "意大利麵食店",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市菜園里吉祥路91號"
+ },
+ {
+  "name": "橡子咖啡 Nuts Cafe",
+  "rating": 4.8,
+  "reviews": 888,
+  "lat": 24.746423,
+  "lng": 121.7520579,
+  "hex": "0x3467e5234bb466d7:0x11365d88bc80bbb7",
+  "pid": "ChIJ12a0SyPlZzQRt7uAvIhdNhE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣宜蘭市復興里健康路二段24巷3號"
+ },
+ {
+  "name": "Gather食聚咖啡",
+  "rating": 4.3,
+  "reviews": 12490,
+  "lat": 24.7159928,
+  "lng": 121.7278666,
+  "hex": "0x3467eff986096427:0xd1dee77532ff1ee9",
+  "pid": "ChIJJ2QJhvnvZzQR6R7_MnXn3tE",
+  "cats": [
+   "咖啡店",
+   "餅店",
+   "甜品店"
+  ],
+  "addr": "宜蘭縣員山鄉七賢村尚深路60巷29號"
+ },
+ {
+  "name": "田中268 Café(店内資訊請參考FB公告)",
+  "rating": 4.5,
+  "reviews": 1565,
+  "lat": 24.7110421,
+  "lng": 121.77746189999999,
+  "hex": "0x3467e54d4336397d:0x1bfdb61af5b254a7",
+  "pid": "ChIJfTk2Q03lZzQRp1Sy9Rq2_Rs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣五結鄉三興村復興五路268號"
+ },
+ {
+  "name": "佛光大學雲起咖啡 l 宜蘭景觀咖啡館l宜蘭夜景咖啡店 - 下午茶 - 寵物友善",
+  "rating": 4.8,
+  "reviews": 1228,
+  "lat": 24.8143156,
+  "lng": 121.7244463,
+  "hex": "0x3467fb0beffb4599:0xe5c88bb7ee6202e1",
+  "pid": "ChIJmUX77wv7ZzQR4QJi7reLyOU",
+  "cats": [
+   "咖啡店",
+   "美式餐廳",
+   "兒童咖啡廳",
+   "外帶咖啡專賣店",
+   "狗兒咖啡館"
+  ],
+  "addr": "宜蘭縣礁溪鄉林美村林尾路160號"
+ },
+ {
+  "name": "麋境咖啡",
+  "rating": 4.4,
+  "reviews": 2893,
+  "lat": 24.766950599999998,
+  "lng": 121.77960909999999,
+  "hex": "0x3467fb5bb9d5ba39:0x2293ccdaa90c4a0d",
+  "pid": "ChIJObrVuVv7ZzQRDUoMqdrMkyI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣壯圍鄉功勞村美功路一段41巷18號"
+ },
+ {
+  "name": "逸境咖啡(採預約制/免費停車)",
+  "rating": 4.9,
+  "reviews": 775,
+  "lat": 24.758908599999998,
+  "lng": 121.7828303,
+  "hex": "0x3467e53474011d09:0xca07bea817688e5b",
+  "pid": "ChIJCR0BdDTlZzQRW45oF6i-B8o",
+  "cats": [
+   "咖啡店",
+   "咖啡機供應商",
+   "咖啡烘焙廠",
+   "外帶咖啡專賣店",
+   "甜品店",
+   "無酒精飲料店",
+   "茶藝館"
+  ],
+  "addr": "宜蘭縣宜蘭市七張里七張路117號"
+ },
+ {
+  "name": "山色有無中咖啡(縣政1號店)",
+  "rating": 4.9,
+  "reviews": 243,
+  "lat": 24.7285303,
+  "lng": 121.7647885,
+  "hex": "0x3467e5006995a511:0x9f74f905c4fad30b",
+  "pid": "ChIJEaWVaQDlZzQRC9P6xAX5dJ8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣宜蘭市南津里縣政一街1號"
+ },
+ {
+  "name": "M² COFFEE",
+  "rating": 4.7,
+  "reviews": 274,
+  "lat": 24.754287299999998,
+  "lng": 121.7436309,
+  "hex": "0x3467e5005a61d01d:0x66041c04c9091d96",
+  "pid": "ChIJHdBhWgDlZzQRlh0JyQQcBGY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣宜蘭市負郭里泰山路96-3號"
+ },
+ {
+  "name": "一弄咖啡",
+  "rating": 4.6,
+  "reviews": 1248,
+  "lat": 24.7440462,
+  "lng": 121.74740609999999,
+  "hex": "0x3467e4ec05678bef:0x649c64a755b2c72d",
+  "pid": "ChIJ74tnBezkZzQRLceyVadknGQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣宜蘭市進士里進士路二段387巷2弄49號"
+ },
+ {
+  "name": "虎咖啡",
+  "rating": 4.7,
+  "reviews": 3196,
+  "lat": 24.7531389,
+  "lng": 121.7470312,
+  "hex": "0x3467e4c1710659fb:0x8dca35df8b9f4e94",
+  "pid": "ChIJ-1kGccHkZzQRlE6fi981yo0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣宜蘭市民族里國榮路 104號"
+ },
+ {
+  "name": "Inner Child 陶焙咖啡 (空間小品項少，一人小店，主賣咖啡）",
+  "rating": 4.9,
+  "reviews": 478,
+  "lat": 24.7398864,
+  "lng": 121.7219391,
+  "hex": "0x3467e5a8ae7e2ecf:0x6aaf1ceeb1dda287",
+  "pid": "ChIJzy5-rqjlZzQRh6Ldse4cr2o",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣員山鄉尚德村賢德路二段317號"
+ },
+ {
+  "name": "吸貓咖啡館",
+  "rating": 4.9,
+  "reviews": 3850,
+  "lat": 24.8035572,
+  "lng": 121.7914582,
+  "hex": "0x3467fbb2376e1de9:0xdb3bcbd9c7505124",
+  "pid": "ChIJ6R1uN7L7ZzQRJFFQx9nLO9s",
+  "cats": [
+   "咖啡店",
+   "早午餐餐廳",
+   "甜品店",
+   "狗兒咖啡館",
+   "冰品飲料店",
+   "午餐餐廳",
+   "景點",
+   "無酒精飲料店"
+  ],
+  "addr": "宜蘭縣礁溪鄉玉田村三路113號"
+ },
+ {
+  "name": "田塬藝文咖啡館/台灣唸歌館",
+  "rating": 4.9,
+  "reviews": 2253,
+  "lat": 24.787756599999998,
+  "lng": 121.75924889999999,
+  "hex": "0x3467f742cc1ab3d7:0x9f79b1c4f8409401",
+  "pid": "ChIJ17MazEL3ZzQRAZRA-MSxeZ8",
+  "cats": [
+   "咖啡店",
+   "藝術工作室",
+   "藝術家"
+  ],
+  "addr": "宜蘭縣礁溪鄉吳沙村城內巷14號"
+ },
+ {
+  "name": "光宅（營業時間請至IG及FB粉絲頁查詢）",
+  "rating": 4.1,
+  "reviews": 5831,
+  "lat": 24.7207676,
+  "lng": 121.7508829,
+  "hex": "0x3467e4c027521951:0x3e3f424e6062b274",
+  "pid": "ChIJURlSJ8DkZzQRdLJiYE5CPz4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣員山鄉七賢村溪洲路140巷32號"
+ },
+ {
+  "name": "北后寺・聽水(營業時間以IG公告為主)",
+  "rating": 4.4,
+  "reviews": 2161,
+  "lat": 24.727385599999998,
+  "lng": 121.71150399999999,
+  "hex": "0x3467e3fc1559c81b:0xc09fdcd689f7d1fa",
+  "pid": "ChIJG8hZFfzjZzQR-tH3idbcn8A",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣員山鄉尚德村八甲路4號"
+ },
+ {
+  "name": "Riparo BD Coffee 咖啡/甜點/早午餐/宜蘭咖啡廳/寵物友善",
+  "rating": 4.8,
+  "reviews": 1454,
+  "lat": 24.7574957,
+  "lng": 121.75463649999999,
+  "hex": "0x3467e59e6f5f8045:0xd2b7dce6b76ba5a1",
+  "pid": "ChIJRYBfb57lZzQRoaVrt-bct9I",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣宜蘭市東門里新民路138-2號"
+ },
+ {
+  "name": "Coffee hooliu 泥鰍",
+  "rating": 4.5,
+  "reviews": 2139,
+  "lat": 24.747499599999998,
+  "lng": 121.75304209999999,
+  "hex": "0x3467e57f23165d45:0x720a9913ac4ffaeb",
+  "pid": "ChIJRV0WI3_lZzQR6_pPrBOZCnI",
+  "cats": [
+   "咖啡店",
+   "外帶咖啡專賣店"
+  ],
+  "addr": "宜蘭縣宜蘭市復興里農權路118號"
+ }
+]

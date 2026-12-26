@@ -1,0 +1,162 @@
+[
+ {
+  "name": "弘太郎 食堂",
+  "rating": 4.8,
+  "reviews": 340,
+  "lat": 23.9057718,
+  "lng": 120.6853258,
+  "hex": "0x346931fe562bc3bb:0x2c672965d81f152f",
+  "pid": "ChIJu8MrVv4xaTQRLxUf2GUpZyw",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "南投縣南投市崇文里彰南路一段1068號"
+ },
+ {
+  "name": "清拉麵",
+  "rating": 4.7,
+  "reviews": 389,
+  "lat": 23.9596964,
+  "lng": 120.6850406,
+  "hex": "0x3469317fb60c2ebd:0xad17d8cb4d51afe",
+  "pid": "ChIJvS4Mtn8xaTQR_hrVtIx90Qo",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "南投縣草屯鎮山腳里虎山路93號"
+ },
+ {
+  "name": "月見町拉麵-南投店",
+  "rating": 3.5,
+  "reviews": 170,
+  "lat": 23.9080941,
+  "lng": 120.684845,
+  "hex": "0x346931f74be91b0f:0x11176bb5bf2ca627",
+  "pid": "ChIJDxvpS_cxaTQRJ6Ysv7VrFxE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "南投縣南投市南投里民族路346號"
+ },
+ {
+  "name": "九湯屋日本拉麵-中興新村店",
+  "rating": 4.7,
+  "reviews": 259,
+  "lat": 23.9503904,
+  "lng": 120.6932641,
+  "hex": "0x346931001647e749:0xe1659afc972480be",
+  "pid": "ChIJSedHFgAxaTQRvoAkl_yaZeE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "南投縣南投市光華里光華路90號"
+ },
+ {
+  "name": "鶴居拉麵（每日限量約50碗，售完即早打烊）",
+  "rating": 4.5,
+  "reviews": 96,
+  "lat": 23.912523999999998,
+  "lng": 120.692048,
+  "hex": "0x346931b7729faa31:0xa3cd95ef2742876c",
+  "pid": "ChIJMaqfcrcxaTQRbIdCJ--VzaM",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "南投縣南投市平和里育樂路79號一樓"
+ },
+ {
+  "name": "麵屋豚道 草屯",
+  "rating": 4.6,
+  "reviews": 2513,
+  "lat": 23.976189599999998,
+  "lng": 120.68274389999999,
+  "hex": "0x34693d9fbaab05b3:0x155f2ecdd948ff33",
+  "pid": "ChIJswWrup89aTQRM_9I2c0uXxU",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "南投縣草屯鎮中山街124號"
+ },
+ {
+  "name": "梵天雲龍-濃厚豚骨拉麵",
+  "rating": 4.4,
+  "reviews": 29,
+  "lat": 23.9066127,
+  "lng": 120.6943482,
+  "hex": "0x346931d7c2e7fbd3:0x4b91e57a962eacd",
+  "pid": "ChIJ0_vnwtcxaTQRzepiqVceuQQ",
+  "cats": [
+   "行動餐車"
+  ],
+  "addr": "南投縣南投市振興里芳美路216號"
+ },
+ {
+  "name": "埔里橫濱拉麵",
+  "rating": 4.5,
+  "reviews": 12118,
+  "lat": 23.955978899999998,
+  "lng": 120.9761513,
+  "hex": "0x3468d999588b5a5d:0x343e11663121fa5e",
+  "pid": "ChIJXVqLWJnZaDQRXvohMWYRPjQ",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮枇杷里慈恩街92號"
+ },
+ {
+  "name": "麵匡匡拉麵食堂 草屯碧山店",
+  "rating": 4.7,
+  "reviews": 306,
+  "lat": 23.9777934,
+  "lng": 120.68480539999999,
+  "hex": "0x3469318fae24d699:0x7dcd3a8c87bd2f38",
+  "pid": "ChIJmdYkro8xaTQROC-9h4w6zX0",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "南投縣草屯鎮和平里碧山路85號"
+ },
+ {
+  "name": "麵五三屋台ラーメン",
+  "rating": 4.4,
+  "reviews": 11553,
+  "lat": 23.9889488,
+  "lng": 120.66239139999999,
+  "hex": "0x34693086e503399f:0xb90026e4a03cdda9",
+  "pid": "ChIJnzkD5YYwaTQRqd08oOQmALk",
+  "cats": [
+   "拉麵店",
+   "薄餅餐廳",
+   "薄餅外賣自取",
+   "餐廳"
+  ],
+  "addr": "南投縣草屯鎮新庄里史館路397巷53號"
+ },
+ {
+  "name": "星嵐拉麵",
+  "rating": 4.7,
+  "reviews": 4595,
+  "lat": 24.036009099999998,
+  "lng": 121.14990949999999,
+  "hex": "0x3468c329d0517a4d:0x2b99c6bbd6ce3b8d",
+  "pid": "ChIJTXpR0CnDaDQRjTvO1rvGmSs",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "南投縣仁愛鄉大同村榮光巷40之1號"
+ },
+ {
+  "name": "九湯屋日本拉麵 南投草屯店",
+  "rating": 4.3,
+  "reviews": 511,
+  "lat": 23.978016999999998,
+  "lng": 120.68564719999999,
+  "hex": "0x3469306dae9cf8ef:0x69d0aaafab5d6b48",
+  "pid": "ChIJ7_icrm0waTQRSGtdq6-q0Gk",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "南投縣草屯鎮碧山路60號"
+ }
+]

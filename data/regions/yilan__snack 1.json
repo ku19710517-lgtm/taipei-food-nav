@@ -1,0 +1,277 @@
+[
+ {
+  "name": "正好鮮肉小籠包",
+  "rating": 4.3,
+  "reviews": 6046,
+  "lat": 24.754359299999997,
+  "lng": 121.7474673,
+  "hex": "0x3467e4c15a2d8303:0x38996f22613da3d7",
+  "pid": "ChIJA4MtWsHkZzQR16M9YSJvmTg",
+  "cats": [
+   "中式包點店"
+  ],
+  "addr": "宜蘭縣宜蘭市民族里泰山路25-1號"
+ },
+ {
+  "name": "宜蘭口福 小籠湯包 宜蘭在地美食",
+  "rating": 4.6,
+  "reviews": 541,
+  "lat": 24.7488063,
+  "lng": 121.74873149999999,
+  "hex": "0x3467e53ff720da15:0x597ffe522dabd2dd",
+  "pid": "ChIJFdog9z_lZzQR3dKrLVL-f1k",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "宜蘭縣宜蘭市復興路二段42號全聯旁邊"
+ },
+ {
+  "name": "宜蘭北門傳承蒜味肉羹在地小吃",
+  "rating": 4.1,
+  "reviews": 4003,
+  "lat": 24.7605571,
+  "lng": 121.7520978,
+  "hex": "0x3467e4ea9b33a061:0x1d04c0d40a8c4557",
+  "pid": "ChIJYaAzm-rkZzQRV0WMCtTABB0",
+  "cats": [
+   "台灣餐廳",
+   "中菜館",
+   "餐廳",
+   "小食/零食吧"
+  ],
+  "addr": "宜蘭縣宜蘭市西門里舊城北路148號"
+ },
+ {
+  "name": "台妹炸雞翅-宜蘭北門總店-宜蘭北門美食|炸物推薦|在地小吃|美食炸雞|人氣雞排|必吃炸雞翅|必吃炸雞|特色小吃",
+  "rating": 4.8,
+  "reviews": 287,
+  "lat": 24.760037399999998,
+  "lng": 121.75425589999999,
+  "hex": "0x3467e5dd054060e9:0xb2f691989c80cfa4",
+  "pid": "ChIJ6WBABd3lZzQRpM-AnJiR9rI",
+  "cats": [
+   "炸雞外帶"
+  ],
+  "addr": "宜蘭縣宜蘭市東門里舊城北路119號"
+ },
+ {
+  "name": "宜蘭順順鵝肉大王 美食餐廳",
+  "rating": 3.6,
+  "reviews": 2551,
+  "lat": 24.758708,
+  "lng": 121.75667229999999,
+  "hex": "0x3467e4d080b84187:0x66f3eab48308720c",
+  "pid": "ChIJh0G4gNDkZzQRDHIIg7Tq82Y",
+  "cats": [
+   "餐廳",
+   "小吃店"
+  ],
+  "addr": "宜蘭縣宜蘭市菜園里小東路1號"
+ },
+ {
+  "name": "金澤魯肉飯",
+  "rating": 4.2,
+  "reviews": 6021,
+  "lat": 24.7603922,
+  "lng": 121.7524821,
+  "hex": "0x3467e4cfecda42f9:0x54a3362603af9731",
+  "pid": "ChIJ-ULa7M_kZzQRMZevAyY2o1Q",
+  "cats": [
+   "熟食店",
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市中山里西後街140號"
+ },
+ {
+  "name": "阿皃傳承美食",
+  "rating": 4.2,
+  "reviews": 257,
+  "lat": 24.7578198,
+  "lng": 121.7521051,
+  "hex": "0x3467e4c515cdf8fb:0x9040e2c2fbca8198",
+  "pid": "ChIJ-_jNFcXkZzQRmIHK-8LiQJA",
+  "cats": [
+   "小吃店",
+   "麵店",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市南門里文昌路13號"
+ },
+ {
+  "name": "沙縣小吃",
+  "rating": 4.3,
+  "reviews": 623,
+  "lat": 24.7513121,
+  "lng": 121.7623541,
+  "hex": "0x3467e4ea9a561b51:0x7c5c32667bfcf7e5",
+  "pid": "ChIJURtWmurkZzQR5ff8e2YyXHw",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "宜蘭縣宜蘭市東村里校舍路45號"
+ },
+ {
+  "name": "四海居小吃部",
+  "rating": 4.1,
+  "reviews": 2259,
+  "lat": 24.7561805,
+  "lng": 121.7530709,
+  "hex": "0x3467e4c4d0d2a189:0x31523d52d964ebcc",
+  "pid": "ChIJiaHS0MTkZzQRzOtk2VI9UjE",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市新民里康樂路137巷9號"
+ },
+ {
+  "name": "上品佑食堂",
+  "rating": 4.4,
+  "reviews": 2910,
+  "lat": 24.6878611,
+  "lng": 121.76579059999999,
+  "hex": "0x3467e55c8275026f:0x83ac67f9562cb487",
+  "pid": "ChIJbwJ1glzlZzQRh7QsVvlnrIM",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣羅東鎮竹林里復興路二段111號"
+ },
+ {
+  "name": "宜蘭廟口紅糟魷魚",
+  "rating": 4.1,
+  "reviews": 2386,
+  "lat": 24.7594778,
+  "lng": 121.75287429999999,
+  "hex": "0x3467e4cff7a7154f:0x4bb951e37801a9d6",
+  "pid": "ChIJTxWn98_kZzQR1qkBeONRuUs",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市中山里中山路三段153號"
+ },
+ {
+  "name": "道地福州扁食丸｜宜蘭必吃美食 ｜",
+  "rating": 4.8,
+  "reviews": 245,
+  "lat": 24.7587156,
+  "lng": 121.75557239999999,
+  "hex": "0x3467e4da9d0698fd:0xefcf4a883039b4a7",
+  "pid": "ChIJ_ZgGndrkZzQRp7Q5MIhKz-8",
+  "cats": [
+   "麵店",
+   "小吃店",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市東門里聖後街116號"
+ },
+ {
+  "name": "阿茂米粉羹",
+  "rating": 4.1,
+  "reviews": 606,
+  "lat": 24.758461999999998,
+  "lng": 121.7557635,
+  "hex": "0x3467e4da9d1a313f:0x7f4233f45d4383fa",
+  "pid": "ChIJPzEandrkZzQR-oNDXfQzQn8",
+  "cats": [
+   "熟食店",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市東門里聖後街95號"
+ },
+ {
+  "name": "五結美食—隆哥蚵仔煎 ｜宜蘭五結在地小吃 ｜宜蘭銅板美食｜宜蘭下午茶",
+  "rating": 4.4,
+  "reviews": 164,
+  "lat": 24.6846167,
+  "lng": 121.7968878,
+  "hex": "0x3467e5004bc6d09f:0x1fd338b4f6eb8da3",
+  "pid": "ChIJn9DGSwDlZzQRo43r9rQ40x8",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "宜蘭縣五結鄉五結村五結路二段391號"
+ },
+ {
+  "name": "阿爹的灶腳宜蘭美食小吃餐廳",
+  "rating": 4.2,
+  "reviews": 1682,
+  "lat": 24.7733098,
+  "lng": 121.749136,
+  "hex": "0x3467fb3376b53ec1:0x27e833cc9995704f",
+  "pid": "ChIJwT61djP7ZzQRT3CVmcwz6Cc",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市北津里大坡路一段281號"
+ },
+ {
+  "name": "伍柒-海鮮手作料理 宜蘭美食海鮮餐廳",
+  "rating": 4.4,
+  "reviews": 2001,
+  "lat": 24.7469157,
+  "lng": 121.76115929999999,
+  "hex": "0x3467e55bf33b3655:0x5938870ac1a2a760",
+  "pid": "ChIJVTY781vlZzQRYKeiwQqHOFk",
+  "cats": [
+   "海鮮餐廳",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市陽明路165號1樓"
+ },
+ {
+  "name": "吃個小東西",
+  "rating": 4.8,
+  "reviews": 464,
+  "lat": 24.7582776,
+  "lng": 121.76130119999999,
+  "hex": "0x3467e5d17aca0359:0x5084caf30a96ec7c",
+  "pid": "ChIJWQPKetHlZzQRfOyWCvPKhFA",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市慈安路臨62號"
+ },
+ {
+  "name": "宜蘭農權路炸醬麵",
+  "rating": 4.5,
+  "reviews": 2553,
+  "lat": 24.746904699999998,
+  "lng": 121.7497192,
+  "hex": "0x3467e4e9a0d1c337:0xb0be70f23e46f7fb",
+  "pid": "ChIJN8PRoOnkZzQR-_dGPvJwvrA",
+  "cats": [
+   "麵店",
+   "中式麵食店"
+  ],
+  "addr": "宜蘭縣宜蘭市復興里農權路252號"
+ },
+ {
+  "name": "順安阿至~米粉羹.春捲.蝦餅+( 宜蘭道地小吃)",
+  "rating": 4.8,
+  "reviews": 268,
+  "lat": 24.6551643,
+  "lng": 121.7640565,
+  "hex": "0x3467e7c373615f35:0xe3098aef2d8aa5f8",
+  "pid": "ChIJNV9hc8PnZzQR-KWKLe-KCeM",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "宜蘭縣冬山鄉順安村義成路三段1號"
+ },
+ {
+  "name": "好吃嘴川味小吃",
+  "rating": 4.5,
+  "reviews": 940,
+  "lat": 24.7591119,
+  "lng": 121.75175209999999,
+  "hex": "0x3467e59db558bd91:0xd132a0ed56c1fc21",
+  "pid": "ChIJkb1YtZ3lZzQRIfzBVu2gMtE",
+  "cats": [
+   "熟食店",
+   "四川酒家"
+  ],
+  "addr": "宜蘭縣宜蘭市中山里城隍街43號"
+ }
+]

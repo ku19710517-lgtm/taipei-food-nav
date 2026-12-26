@@ -1,0 +1,243 @@
+[
+ {
+  "name": "千巧谷烘焙工場(麥寮店)",
+  "rating": 4.4,
+  "reviews": 817,
+  "lat": 23.7493309,
+  "lng": 120.2538046,
+  "hex": "0x346eaf530912f747:0xb38ad055ab98e1e0",
+  "pid": "ChIJR_cSCVOvbjQR4OGYq1XQirM",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中山路272號"
+ },
+ {
+  "name": "虎珍堂本舖｜雲林地瓜糕點專賣店",
+  "rating": 4.1,
+  "reviews": 1581,
+  "lat": 23.7063554,
+  "lng": 120.4250977,
+  "hex": "0x346eb0a8122f976d:0x311ac46354c1aa89",
+  "pid": "ChIJbZcvEqiwbjQRiarBVGPEGjE",
+  "cats": [
+   "精品店",
+   "甜品店",
+   "糕餅店",
+   "景點"
+  ],
+  "addr": "雲林縣虎尾鎮立仁里自強街147號"
+ },
+ {
+  "name": "四代目莊德堂（裝滿糖）斗六伴手禮",
+  "rating": 4.5,
+  "reviews": 6658,
+  "lat": 23.7088936,
+  "lng": 120.5421504,
+  "hex": "0x346ec98c01ad7d39:0x971982c65880d62b",
+  "pid": "ChIJOX2tAYzJbjQRK9aAWMaCGZc",
+  "cats": [
+   "冰品飲料店",
+   "糖果糕餅店"
+  ],
+  "addr": "雲林縣斗六市四維里太平路101號"
+ },
+ {
+  "name": "雲林台西玉津烘焙坊 名產伴手禮",
+  "rating": 4.7,
+  "reviews": 135,
+  "lat": 23.7002773,
+  "lng": 120.19907239999999,
+  "hex": "0x346ea71b2c392b29:0xdded7fc77b12bb57",
+  "pid": "ChIJKSs5LBunbjQRV7sSe8d_7d0",
+  "cats": [
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "雲林縣臺西鄉台西村民族路1號"
+ },
+ {
+  "name": "明星珍餅舖",
+  "rating": 4.5,
+  "reviews": 404,
+  "lat": 23.748218599999998,
+  "lng": 120.25377929999999,
+  "hex": "0x346eafa754d3a451:0xb3e479886a5b15d7",
+  "pid": "ChIJUaTTVKevbjQR1xVbaoh55LM",
+  "cats": [
+   "食品製造供應"
+  ],
+  "addr": "雲林縣麥寮鄉中正路83巷25號"
+ },
+ {
+  "name": "臻狀元囍餅.伴手禮 旗艦總店",
+  "rating": 4.9,
+  "reviews": 600,
+  "lat": 23.5657841,
+  "lng": 120.3043367,
+  "hex": "0x346ea3f4c8f6b693:0x235c3df7016c81a3",
+  "pid": "ChIJk7b2yPSjbjQRo4FsAfc9XCM",
+  "cats": [
+   "婚禮糕餅店",
+   "中式糕餅店",
+   "精品店",
+   "糕餅店",
+   "餐廳",
+   "紀念品商店",
+   "婚禮用品店"
+  ],
+  "addr": "雲林縣北港鎮東陽里中山路72號"
+ },
+ {
+  "name": "虎珍堂 菓寮店",
+  "rating": 4.2,
+  "reviews": 7593,
+  "lat": 23.705695,
+  "lng": 120.43539919999999,
+  "hex": "0x346eb1e3d3df6b1d:0x180ca56be17ccf84",
+  "pid": "ChIJHWvf0-OxbjQRhM984WulDBg",
+  "cats": [
+   "甜品店",
+   "精品店",
+   "糕餅店",
+   "景點"
+  ],
+  "addr": "雲林縣虎尾鎮中山路13號"
+ },
+ {
+  "name": "千巧谷牛樂園牧場",
+  "rating": 4.3,
+  "reviews": 81441,
+  "lat": 23.761147599999997,
+  "lng": 120.3655914,
+  "hex": "0x346eb0354dc75f0d:0x328da53a5e8cc49e",
+  "pid": "ChIJDV_HTTWwbjQRnsSMXjqljTI",
+  "cats": [
+   "旅遊景點",
+   "餅店",
+   "觀光農場",
+   "家禽養殖場"
+  ],
+  "addr": "雲林縣崙背鄉羅厝村東興路182之32號"
+ },
+ {
+  "name": "新玉珍餅舖- 雲林伴手禮 雲林名產 北港伴手禮 北港名產 雲林喜餅 北港大餅 中式喜餅 附近美食",
+  "rating": 4.6,
+  "reviews": 222,
+  "lat": 23.565093899999997,
+  "lng": 120.3039864,
+  "hex": "0x346ea283f7c34661:0x265010c3d2cbe84a",
+  "pid": "ChIJYUbD94OibjQRSujL0sMQUCY",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "雲林縣北港鎮南安里中山路25號"
+ },
+ {
+  "name": "雲林元長-蘇記花生糖(雲林伴手禮首選)",
+  "rating": 4.5,
+  "reviews": 6,
+  "lat": 23.6542608,
+  "lng": 120.2953842,
+  "hex": "0x346ea5ac2e74e71b:0xf9a0ad63a3a821ea",
+  "pid": "ChIJG-d0LqylbjQR6iGoo2OtoPk",
+  "cats": [
+   "食品批發店"
+  ],
+  "addr": "雲林縣元長鄉合和村南和路32之1號"
+ },
+ {
+  "name": "千巧谷烘焙工場(崙背店)",
+  "rating": 4.2,
+  "reviews": 1198,
+  "lat": 23.759727599999998,
+  "lng": 120.35444489999999,
+  "hex": "0x346eb02d8d9033dd:0x4676cd83bbf01ce7",
+  "pid": "ChIJ3TOQjS2wbjQR5xzwu4PNdkY",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "雲林縣崙背鄉南陽村建國路28號"
+ },
+ {
+  "name": "高香珍本店",
+  "rating": 4.5,
+  "reviews": 487,
+  "lat": 23.757963999999998,
+  "lng": 120.5001329,
+  "hex": "0x346eb66bee159985:0x2d46d55c1a8d5e75",
+  "pid": "ChIJhZkV7mu2bjQRdV6NGlzVRi0",
+  "cats": [
+   "中式糕餅店"
+  ],
+  "addr": "雲林縣莿桐鄉莿桐村中山路130號"
+ },
+ {
+  "name": "老吳佬花生糖",
+  "rating": 4.9,
+  "reviews": 10,
+  "lat": 23.751452,
+  "lng": 120.2569822,
+  "hex": "0x346eafbeb3eb953d:0xa34dbfa2ef48949f",
+  "pid": "ChIJPZXrs76vbjQRn5RI76K_TaM",
+  "cats": [
+   "糖果糕餅店"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村泰順路223號"
+ },
+ {
+  "name": "福榮喜餅 （創立於1952年）",
+  "rating": 4.4,
+  "reviews": 285,
+  "lat": 23.7092493,
+  "lng": 120.43456019999999,
+  "hex": "0x346eb0aca33294e7:0xb1d4f812e2cc4fb0",
+  "pid": "ChIJ55Qyo6ywbjQRsE_M4hL41LE",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "雲林縣虎尾鎮中山里新興路75號"
+ },
+ {
+  "name": "雲林100碗-洽源馨、重乳酪、鳥仔餅（雲林100碗）",
+  "rating": 4.4,
+  "reviews": 275,
+  "lat": 23.6454867,
+  "lng": 120.4292146,
+  "hex": "0x346ebbdbf7e16207:0xff3d0b8221dba811",
+  "pid": "ChIJB2Lh99u7bjQREajbIYILPf8",
+  "cats": [
+   "甜品餐廳",
+   "餅店",
+   "美食廣場"
+  ],
+  "addr": "雲林縣大埤鄉南門街18號"
+ },
+ {
+  "name": "豐樺水產行/豐盛年樺企業社",
+  "rating": 4.8,
+  "reviews": 286,
+  "lat": 23.5611757,
+  "lng": 120.1703544,
+  "hex": "0x346e9fc34f23bab7:0x47ef5a828ab70d59",
+  "pid": "ChIJt7ojT8OfbjQRWQ23ioJa70c",
+  "cats": [
+   "精品店",
+   "水產養殖場"
+  ],
+  "addr": "雲林縣口湖鄉成龍村250號"
+ },
+ {
+  "name": "福味馨(福味香食品行)",
+  "rating": 4.7,
+  "reviews": 36,
+  "lat": 23.7090253,
+  "lng": 120.43702259999999,
+  "hex": "0x346eb75344ef83f7:0x37fbf32a1d507a7",
+  "pid": "ChIJ94PvRFO3bjQRpwfVoTK_fwM",
+  "cats": [
+   "精品店"
+  ],
+  "addr": "雲林縣虎尾鎮新興里和平路61號"
+ }
+]

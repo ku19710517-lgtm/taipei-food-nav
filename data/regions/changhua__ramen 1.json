@@ -1,0 +1,266 @@
+[
+ {
+  "name": "麵匡匡拉麵食堂 彰化曉陽店",
+  "rating": 4.8,
+  "reviews": 734,
+  "lat": 24.0731117,
+  "lng": 120.53685189999999,
+  "hex": "0x3469390014e77bb7:0x697cb920837bb889",
+  "pid": "ChIJt3vnFAA5aTQRibh7gyC5fGk",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "彰化縣彰化市西安里曉陽路218號"
+ },
+ {
+  "name": "雁歸_雞湯拉麵店",
+  "rating": 4.4,
+  "reviews": 996,
+  "lat": 24.077161,
+  "lng": 120.5392273,
+  "hex": "0x346939e988478743:0x217430e27ed4ac19",
+  "pid": "ChIJQ4dHiOk5aTQRGazUfuIwdCE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "彰化縣彰化市富貴里永樂街187號1樓"
+ },
+ {
+  "name": "拉麵小徑",
+  "rating": 4.7,
+  "reviews": 210,
+  "lat": 24.077433,
+  "lng": 120.53849679999999,
+  "hex": "0x34693900001f91ef:0x7f41b95cfe5995f7",
+  "pid": "ChIJ75EfAAA5aTQR95VZ_ly5QX8",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "彰化縣彰化市富貴里永樂街227號"
+ },
+ {
+  "name": "嵐田拉麵",
+  "rating": 4.4,
+  "reviews": 2100,
+  "lat": 24.068355699999998,
+  "lng": 120.5424994,
+  "hex": "0x346938890190ae6d:0xf120e1311de41c4d",
+  "pid": "ChIJba6QAYk4aTQRTRzkHTHhIPE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "彰化縣彰化市成功里大埔路691號"
+ },
+ {
+  "name": "十夜_海味拉麵",
+  "rating": 4.8,
+  "reviews": 374,
+  "lat": 24.0759865,
+  "lng": 120.5416351,
+  "hex": "0x34693993b6adf2b1:0xd7331f16beaa6e19",
+  "pid": "ChIJsfKttpM5aTQRGW6qvhYfM9c",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "彰化縣彰化市永生里成功路36號1樓"
+ },
+ {
+  "name": "丸盛拉麵彰化屋台店 「限量蝦湯拉麵」平日中午在萬豚拉麵營業；可外帶湯麵分裝",
+  "rating": 4.8,
+  "reviews": 513,
+  "lat": 24.075846,
+  "lng": 120.548356,
+  "hex": "0x3469398085462293:0xf51e251f5041d51e",
+  "pid": "ChIJkyJGhYA5aTQRHtVBUB8lHvU",
+  "cats": [
+   "拉麵店",
+   "日本餐廳"
+  ],
+  "addr": "彰化縣彰化市卦山里公園路一段167號"
+ },
+ {
+  "name": "麵屋昕",
+  "rating": 4.8,
+  "reviews": 294,
+  "lat": 24.077309699999997,
+  "lng": 120.54204849999999,
+  "hex": "0x34693953fc2f10a5:0xdf9566e8887bbbc3",
+  "pid": "ChIJpRAv_FM5aTQRw7t7iOhmld8",
+  "cats": [
+   "拉麵店",
+   "日本餐廳"
+  ],
+  "addr": "彰化縣彰化市大同里太平街81號"
+ },
+ {
+  "name": "幸花鷄白湯拉麵 (彰化和美店)",
+  "rating": 4.6,
+  "reviews": 104,
+  "lat": 24.1079661,
+  "lng": 120.4974022,
+  "hex": "0x34694714aa452035:0xe651ba74cc38c2cc",
+  "pid": "ChIJNSBFqhRHaTQRzMI4zHS6UeY",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "彰化縣和美鎮山犁里愛華路312號"
+ },
+ {
+  "name": "神山拉麵",
+  "rating": 4.1,
+  "reviews": 583,
+  "lat": 24.0681366,
+  "lng": 120.53511789999999,
+  "hex": "0x346938875d6aa449:0xc2fd9705a7463a33",
+  "pid": "ChIJSaRqXYc4aTQRMzpGpwWX_cI",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "彰化縣彰化市南瑤里中正路二段652號"
+ },
+ {
+  "name": "麵屋三金",
+  "rating": 4.6,
+  "reviews": 1608,
+  "lat": 24.0728734,
+  "lng": 120.54849809999999,
+  "hex": "0x3469388d0fc84737:0x9bdc2f159d359b43",
+  "pid": "ChIJN0fID404aTQRQ5s1nRUv3Js",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "彰化縣彰化市華陽里介壽北路247號"
+ },
+ {
+  "name": "幸花鷄白湯拉麵 (彰化彰基店)",
+  "rating": 4.4,
+  "reviews": 410,
+  "lat": 24.072274,
+  "lng": 120.5449194,
+  "hex": "0x346939aa70495d8b:0x1b5c91d61b6b3cc8",
+  "pid": "ChIJi11JcKo5aTQRyDxrG9aRXBs",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "彰化縣彰化市華北里博愛街104-1號"
+ },
+ {
+  "name": "九湯屋日本拉麵 彰化彰基店",
+  "rating": 4.4,
+  "reviews": 224,
+  "lat": 24.0697141,
+  "lng": 120.5428792,
+  "hex": "0x346939ea2417c46d:0x6d8f991e1ed26504",
+  "pid": "ChIJbcQXJOo5aTQRBGXSHh6Zj20",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "彰化縣彰化市光南里中興路219號"
+ },
+ {
+  "name": "賞口 拉麵",
+  "rating": 4.6,
+  "reviews": 80,
+  "lat": 24.0834197,
+  "lng": 120.55701889999999,
+  "hex": "0x3469399ef1286779:0xcfbe696fbbb24a7e",
+  "pid": "ChIJeWco8Z45aTQRfkqyu29pvs8",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "彰化縣彰化市復興里實踐路152號"
+ },
+ {
+  "name": "原山拉麵",
+  "rating": 4.6,
+  "reviews": 1071,
+  "lat": 24.0741497,
+  "lng": 120.5483883,
+  "hex": "0x346939ad279d6519:0xc5b0a1a6a482584b",
+  "pid": "ChIJGWWdJ605aTQRS1iCpKahsMU",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "彰化縣彰化市東興里南郭路一段173號"
+ },
+ {
+  "name": "博多拉麵-師範店",
+  "rating": 4.2,
+  "reviews": 85,
+  "lat": 24.0836071,
+  "lng": 120.5576115,
+  "hex": "0x346939df451b43d9:0xe0a6fb90e196c655",
+  "pid": "ChIJ2UMbRd85aTQRVcaW4ZD7puA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "彰化縣彰化市復興里實踐路175號"
+ },
+ {
+  "name": "月見町拉麵-彰化分店",
+  "rating": 3.9,
+  "reviews": 386,
+  "lat": 24.0595188,
+  "lng": 120.534945,
+  "hex": "0x346939d241686fd3:0x97b079463a3e16bc",
+  "pid": "ChIJ029oQdI5aTQRvBY-OkZ5sJc",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "彰化縣彰化市延和里中山路一段288號"
+ },
+ {
+  "name": "宮本武丼 | 直火燒肉丼 x 拉麵專門店 | 彰化市彰美店",
+  "rating": 4.6,
+  "reviews": 155,
+  "lat": 24.089735599999997,
+  "lng": 120.5368122,
+  "hex": "0x3469399ac2bba7fb:0xbb8a1764bc180ad9",
+  "pid": "ChIJ-6e7wpo5aTQR2QoYvGQXirs",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "彰化縣彰化市新興里彰美路一段246號"
+ },
+ {
+  "name": "日出MAX拉麵－旭光總店",
+  "rating": 4.7,
+  "reviews": 1459,
+  "lat": 24.071515599999998,
+  "lng": 120.5459839,
+  "hex": "0x34693991bcac7bdb:0x29bc46cd93bb690d",
+  "pid": "ChIJ23usvJE5aTQRDWm7k81GvCk",
+  "cats": [
+   "拉麵店",
+   "日本地方料理餐廳"
+  ],
+  "addr": "彰化縣彰化市光南里旭光路209號"
+ },
+ {
+  "name": "千菊丸拉麵",
+  "rating": 4.4,
+  "reviews": 343,
+  "lat": 24.06739,
+  "lng": 120.538513,
+  "hex": "0x3469388f75ce4a29:0x523853e73eda473f",
+  "pid": "ChIJKUrOdY84aTQRP0faPudTOFI",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "彰化縣彰化市南瑤里南瑤路33號"
+ },
+ {
+  "name": "名賀野拉麵(有素食)",
+  "rating": 4.8,
+  "reviews": 132,
+  "lat": 24.089349799999997,
+  "lng": 120.544078,
+  "hex": "0x346939813a3bc5f5:0x1dc57404afc97456",
+  "pid": "ChIJ9cU7OoE5aTQRVnTJrwR0xR0",
+  "cats": [
+   "食堂與定食餐廳"
+  ],
+  "addr": "彰化縣彰化市永安街264號"
+ }
+]

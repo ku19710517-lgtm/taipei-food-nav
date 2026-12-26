@@ -1,0 +1,267 @@
+[
+ {
+  "name": "富盛號",
+  "rating": 4.1,
+  "reviews": 10063,
+  "lat": 22.997550399999998,
+  "lng": 120.199,
+  "hex": "0x346e77ca0bb0307b:0x94c9fffaa462db0d",
+  "pid": "ChIJezCwC8p3bjQRDdtipPr_yZQ",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "臺南市中西區五條港里國華街三段184號民族路3段11號"
+ },
+ {
+  "name": "福生小食店",
+  "rating": 4.1,
+  "reviews": 3610,
+  "lat": 22.9895572,
+  "lng": 120.19545959999999,
+  "hex": "0x346e767a58c7b235:0x20b4544152ebca6b",
+  "pid": "ChIJNbLHWHp2bjQRa8rrUkFUtCA",
+  "cats": [
+   "熟食店",
+   "台灣餐廳"
+  ],
+  "addr": "臺南市中西區南廠里海安路一段100號"
+ },
+ {
+  "name": "下大道蘭米糕",
+  "rating": 4.2,
+  "reviews": 3231,
+  "lat": 22.9898958,
+  "lng": 120.19393389999999,
+  "hex": "0x346e767a7e69ce1d:0x2ad2c29ac6c7a4a0",
+  "pid": "ChIJHc5pfnp2bjQRoKTHxprC0io",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺南市中西區南廠里康樂街6號"
+ },
+ {
+  "name": "無名米糕",
+  "rating": 4.2,
+  "reviews": 9195,
+  "lat": 22.992695299999998,
+  "lng": 120.2059917,
+  "hex": "0x346e768832a345f5:0x3054493bc30f84f5",
+  "pid": "ChIJ9UWjMoh2bjQR9YQPwztJVDA",
+  "cats": [
+   "熟食店",
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "臺南市中西區城隍里中山路8巷5號"
+ },
+ {
+  "name": "阿鳳浮水虱目魚羹",
+  "rating": 4.3,
+  "reviews": 4794,
+  "lat": 22.990284199999998,
+  "lng": 120.19628929999999,
+  "hex": "0x346e767ae3119a0f:0x731a7105dc82f2c9",
+  "pid": "ChIJD5oR43p2bjQRyfKC3AVxGnM",
+  "cats": [
+   "熟食店",
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "臺南市中西區南廠里保安路59號"
+ },
+ {
+  "name": "上富小吃店",
+  "rating": 4.2,
+  "reviews": 1272,
+  "lat": 22.9842861,
+  "lng": 120.21105829999999,
+  "hex": "0x346e7684033d04c9:0xb85d48012821dece",
+  "pid": "ChIJyQQ9A4R2bjQRzt4hKAFIXbg",
+  "cats": [
+   "熟食店",
+   "餐廳",
+   "台灣餐廳"
+  ],
+  "addr": "臺南市中西區法華里大同路一段142號"
+ },
+ {
+  "name": "阿輝黑輪",
+  "rating": 4.5,
+  "reviews": 4888,
+  "lat": 22.9753561,
+  "lng": 120.2111632,
+  "hex": "0x346e7429626a1e1d:0x17d156c1203cb67e",
+  "pid": "ChIJHR5qYil0bjQRfrY8IMFW0Rc",
+  "cats": [
+   "熟食店",
+   "關東煮餐廳"
+  ],
+  "addr": "臺南市南區大林里大林路121號"
+ },
+ {
+  "name": "保安路米糕",
+  "rating": 4.3,
+  "reviews": 3603,
+  "lat": 22.9902938,
+  "lng": 120.19721589999999,
+  "hex": "0x346e767b1a077129:0xf4ccd49d650852a1",
+  "pid": "ChIJKXEHGnt2bjQRoVIIZZ3UzPQ",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺南市中西區府前里保安路16號"
+ },
+ {
+  "name": "香香小吃",
+  "rating": 4.4,
+  "reviews": 858,
+  "lat": 22.9907221,
+  "lng": 120.2227173,
+  "hex": "0x346e7696b48a34b7:0xaa8ef45656dd147c",
+  "pid": "ChIJtzSKtJZ2bjQRfBTdVlb0jqo",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "臺南市東區中西里東寧路134巷4-4號"
+ },
+ {
+  "name": "落成米糕",
+  "rating": 4.2,
+  "reviews": 3049,
+  "lat": 22.9959727,
+  "lng": 120.2046874,
+  "hex": "0x346e7661fbd979cb:0x4fda0108ce58fa01",
+  "pid": "ChIJy3nZ-2F2bjQRAfpYzggB2k8",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺南市中西區赤嵌里民族路二段241號"
+ },
+ {
+  "name": "台南一味品碗粿魚羹",
+  "rating": 4.4,
+  "reviews": 5718,
+  "lat": 22.997551299999998,
+  "lng": 120.1988988,
+  "hex": "0x346e7666ae3aab3d:0x244e09eae45183f",
+  "pid": "ChIJPas6rmZ2bjQRPxhFrp7gRAI",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺南市中西區國華街三段177號"
+ },
+ {
+  "name": "上舜碗粿",
+  "rating": 4.6,
+  "reviews": 1303,
+  "lat": 22.991882999999998,
+  "lng": 120.2058041,
+  "hex": "0x346e768813a216d1:0x2a40b40b3611e696",
+  "pid": "ChIJ0RaiE4h2bjQRluYRNgu0QCo",
+  "cats": [
+   "熟食店",
+   "食品和飲品"
+  ],
+  "addr": "臺南市中西區永華里開山路9號"
+ },
+ {
+  "name": "老友小吃",
+  "rating": 3.9,
+  "reviews": 3317,
+  "lat": 22.9843562,
+  "lng": 120.1974779,
+  "hex": "0x346e76ee504ccf45:0xc1b90f18a515915",
+  "pid": "ChIJRc9MUO52bjQRFVlRivGQGww",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "臺南市南區新昌里西門路一段571號"
+ },
+ {
+  "name": "台南小南碗粿",
+  "rating": 4.3,
+  "reviews": 811,
+  "lat": 22.9913262,
+  "lng": 120.1945009,
+  "hex": "0x346e767abd11168f:0x10860ccef4308931",
+  "pid": "ChIJjxYRvXp2bjQRMYkw9M4MhhA",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺南市中西區府前里府前路二段140號"
+ },
+ {
+  "name": "羊城小食店",
+  "rating": 4.1,
+  "reviews": 2481,
+  "lat": 22.9925629,
+  "lng": 120.19794259999999,
+  "hex": "0x346e7686332e0171:0xd9b556f8783984dd",
+  "pid": "ChIJcQEuM4Z2bjQR3YQ5ePhWtdk",
+  "cats": [
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "臺南市中西區府前里中正路199巷5號"
+ },
+ {
+  "name": "古城豆花庄",
+  "rating": 4.5,
+  "reviews": 3644,
+  "lat": 23.0126122,
+  "lng": 120.2315177,
+  "hex": "0x346e76de8c1e6bf9:0x9510e6cc1a870ce5",
+  "pid": "ChIJ-WsejN52bjQR5QyHGszmEJU",
+  "cats": [
+   "台灣餐廳",
+   "甜品餐廳",
+   "冰品供應商",
+   "酒店",
+   "冰品飲料店",
+   "午餐餐廳",
+   "餐廳",
+   "批發商"
+  ],
+  "addr": "臺南市永康區五王里中華路530號"
+ },
+ {
+  "name": "阿松割包",
+  "rating": 4.1,
+  "reviews": 3381,
+  "lat": 22.9975643,
+  "lng": 120.1989031,
+  "hex": "0x346e7666b1e5cac1:0xe128e33bec7924b9",
+  "pid": "ChIJwcrlsWZ2bjQRuSR57DvjKOE",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺南市中西區五條港里國華街三段181號"
+ },
+ {
+  "name": "喫麵館（秀英小吃店）",
+  "rating": 4.7,
+  "reviews": 170,
+  "lat": 22.9911076,
+  "lng": 120.202805,
+  "hex": "0x346e77c67297f3d5:0xed9e8054318fa720",
+  "pid": "ChIJ1fOXcsZ3bjQRIKePMVSAnu0",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "臺南市中西區永福里忠義路二段10號"
+ },
+ {
+  "name": "福昇小食鱔魚意麵",
+  "rating": 4.3,
+  "reviews": 4866,
+  "lat": 22.997281299999997,
+  "lng": 120.19877439999999,
+  "hex": "0x346e7666a895aebb:0x46cfd32b28d7f2cc",
+  "pid": "ChIJu66VqGZ2bjQRzPLXKCvTz0Y",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺南市中西區五條港里國華街三段161號"
+ }
+]

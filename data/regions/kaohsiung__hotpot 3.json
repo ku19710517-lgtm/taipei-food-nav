@@ -1,0 +1,274 @@
+[
+ {
+  "name": "汕頭泉成沙茶火鍋(高雄美麗島中山總店)",
+  "rating": 4.7,
+  "reviews": 16670,
+  "lat": 22.6319059,
+  "lng": 120.3012799,
+  "hex": "0x346e0489624b10d7:0x2fc3ff60b42dff35",
+  "pid": "ChIJ1xBLYokEbjQRNf8ttGD_wy8",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館"
+  ],
+  "addr": "高雄市新興區中山橫路7號"
+ },
+ {
+  "name": "饗湯鍋物 高雄店",
+  "rating": 4.8,
+  "reviews": 1199,
+  "lat": 22.6102767,
+  "lng": 120.3123358,
+  "hex": "0x346e03426fa7a18f:0xf0b70aa3c2940013",
+  "pid": "ChIJj6Gnb0IDbjQREwCUwqMKt_A",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "高雄市前鎮區西山里一心二路13號1樓"
+ },
+ {
+  "name": "王宮火鍋",
+  "rating": 4.9,
+  "reviews": 1259,
+  "lat": 22.6239839,
+  "lng": 120.30526019999999,
+  "hex": "0x346e056a7f00c93b:0x4aa1db93306c54c7",
+  "pid": "ChIJO8kAf2oFbjQRx1RsMJPboUo",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "高雄市新興區林森一路10號"
+ },
+ {
+  "name": "小洞天經典石頭火鍋(高雄鐵道園區店)",
+  "rating": 4.6,
+  "reviews": 562,
+  "lat": 22.6343462,
+  "lng": 120.3439446,
+  "hex": "0x346e1bab1bf67731:0x2b5706c5dd46c1d9",
+  "pid": "ChIJMXf2G6sbbjQR2cFG3cUGVys",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "高雄市三民區寶民里鐵道街298號"
+ },
+ {
+  "name": "天天泰 泰式火鍋",
+  "rating": 4.7,
+  "reviews": 3760,
+  "lat": 22.620684,
+  "lng": 120.292132,
+  "hex": "0x346e053fcf649577:0xb5cd664536aa30b3",
+  "pid": "ChIJd5Vkzz8FbjQRszCqNkVmzbU",
+  "cats": [
+   "火鍋餐廳",
+   "泰國餐廳"
+  ],
+  "addr": "高雄市前金區博孝里五福三路124號"
+ },
+ {
+  "name": "這一小鍋 高雄SKM店【呷Bar店】",
+  "rating": 4.7,
+  "reviews": 1271,
+  "lat": 22.5835491,
+  "lng": 120.32958839999999,
+  "hex": "0x346e037f08ecbb79:0x3b8c69281e4c6505",
+  "pid": "ChIJebvsCH8DbjQRBWVMHihpjDs",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "高雄市前鎮區明正里中安路1之1號3F"
+ },
+ {
+  "name": "拼鍋呿（最後收客為打烊前一小時）",
+  "rating": 4.8,
+  "reviews": 938,
+  "lat": 22.6345217,
+  "lng": 120.35042709999999,
+  "hex": "0x346e1bb5f5679705:0x9c7d875d33be275e",
+  "pid": "ChIJBZdn9bUbbjQRXie-M12HfZw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "高雄市鳳山區文華里文化路153號"
+ },
+ {
+  "name": "廣東沙茶爐火鍋",
+  "rating": 4.8,
+  "reviews": 608,
+  "lat": 22.631747999999998,
+  "lng": 120.2921593,
+  "hex": "0x346e05eb907bf8b3:0x9c0423b31d273e56",
+  "pid": "ChIJs_h7kOsFbjQRVj4nHbMjBJw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "高雄市前金區新生里七賢二路249號1樓"
+ },
+ {
+  "name": "湯棧 中山店",
+  "rating": 4.8,
+  "reviews": 2459,
+  "lat": 22.6212387,
+  "lng": 120.3019623,
+  "hex": "0x346e05006b257f55:0xd3853d79350f6584",
+  "pid": "ChIJVX8lawAFbjQRhGUPNXk9hdM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "高雄市新興區振華里中山二路500號"
+ },
+ {
+  "name": "天鍋麻辣 鴛鴦鍋 高雄時代店",
+  "rating": 4.8,
+  "reviews": 10784,
+  "lat": 22.5969798,
+  "lng": 120.3113843,
+  "hex": "0x346e036dce41c607:0x5427528e9a9bd045",
+  "pid": "ChIJB8ZBzm0DbjQRRdCbmo5SJ1Q",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "高雄市前鎮區興邦里時代南二路88號碳佐麻里時代園區1Ｆ"
+ },
+ {
+  "name": "牧鍋頂級熟成牛鍋物-高雄大立店",
+  "rating": 4.7,
+  "reviews": 1089,
+  "lat": 22.621707699999998,
+  "lng": 120.29828069999999,
+  "hex": "0x346e05b567b31c75:0xbf874ef4b6d2fd76",
+  "pid": "ChIJdRyzZ7UFbjQRdv3StvROh78",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "高雄市前金區文西里五福三路57號B2"
+ },
+ {
+  "name": "汕頭泉成沙茶潮鍋(高雄五甲公園店)",
+  "rating": 4.9,
+  "reviews": 1260,
+  "lat": 22.594897,
+  "lng": 120.32151209999999,
+  "hex": "0x346e034edb1a2b5b:0x477162345dd4e7c8",
+  "pid": "ChIJWysa204DbjQRyOfUXTRicUc",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "高雄市前鎮區興邦里凱興街123號"
+ },
+ {
+  "name": "黃記迷你石頭火鍋(最後收客23:30)-高雄火鍋推薦、個人鍋、獨食鍋物",
+  "rating": 4.9,
+  "reviews": 111,
+  "lat": 22.6121123,
+  "lng": 120.33231239999999,
+  "hex": "0x346e056cd2da9d23:0x9260ed313e00ab1",
+  "pid": "ChIJI53a0mwFbjQRsQrgE9MOJgk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "高雄市前鎮區瑞誠里二聖路15號"
+ },
+ {
+  "name": "築間幸福鍋物 高雄大立店",
+  "rating": 4.6,
+  "reviews": 2690,
+  "lat": 22.621707699999998,
+  "lng": 120.29828069999999,
+  "hex": "0x346e058ce15609cb:0x9db45b1a3c7819b",
+  "pid": "ChIJywlW4YwFbjQRm4HHo7FF2wk",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "高雄市前金區文西里五福三路57號10樓"
+ },
+ {
+  "name": "菊石鍋物 蔬食自助吧無限享用 by 鸚鵡螺",
+  "rating": 4.6,
+  "reviews": 1499,
+  "lat": 22.640141999999997,
+  "lng": 120.3462181,
+  "hex": "0x346e1bfdb82a074f:0x15555adc035f1923",
+  "pid": "ChIJTwcquP0bbjQRIxlfA9xaVRU",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳",
+   "海鮮餐廳",
+   "壽喜燒和日式火鍋餐廳",
+   "壽喜燒餐廳"
+  ],
+  "addr": "高雄市三民區褒揚東街168號"
+ },
+ {
+  "name": "玖玖香一品鍋",
+  "rating": 4.5,
+  "reviews": 1985,
+  "lat": 22.608152999999998,
+  "lng": 120.3123677,
+  "hex": "0x346e036496ba4587:0x719f9f38567a636d",
+  "pid": "ChIJh0W6lmQDbjQRbWN6Vjifn3E",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "高雄市前鎮區民權里民權二路228號"
+ },
+ {
+  "name": "辣癮食尚麻辣火鍋",
+  "rating": 4.5,
+  "reviews": 1823,
+  "lat": 22.6322173,
+  "lng": 120.30176,
+  "hex": "0x346e04812cce2923:0xded749e47391c422",
+  "pid": "ChIJIynOLIEEbjQRIsSRc-RJ194",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "高雄市新興區明莊里中山一路137號"
+ },
+ {
+  "name": "野饗鍋中山店｜",
+  "rating": 4.6,
+  "reviews": 735,
+  "lat": 22.622006199999998,
+  "lng": 120.30106959999999,
+  "hex": "0x346e05e40a650ed5:0x1e5aa6bb927c767",
+  "pid": "ChIJ1Q5lCuQFbjQRZ8cnuWuq5QE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "高雄市前金區文東里中山二路577號"
+ },
+ {
+  "name": "肉多多火鍋-高雄三多店 新光三越",
+  "rating": 4.5,
+  "reviews": 2868,
+  "lat": 22.6144461,
+  "lng": 120.3067782,
+  "hex": "0x346e037d703b0475:0x560cd81581be6177",
+  "pid": "ChIJdQQ7cH0DbjQRd2G-gRXYDFY",
+  "cats": [
+   "火鍋餐廳",
+   "自助餐廳",
+   "餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "高雄市前鎮區盛興里三多三路213號12樓"
+ },
+ {
+  "name": "香遇火鍋•L&Serendipity",
+  "rating": 4.7,
+  "reviews": 1056,
+  "lat": 22.6234423,
+  "lng": 120.3092408,
+  "hex": "0x346e0599d9d969d3:0xa6c3cc6bc8a5dbea",
+  "pid": "ChIJ02nZ2ZkFbjQR6tulyGvMw6Y",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "高雄市新興區復興二路278號"
+ }
+]

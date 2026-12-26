@@ -1,0 +1,264 @@
+[
+ {
+  "name": "忻殿堂火鍋 Xin HOT POT",
+  "rating": 4.7,
+  "reviews": 4064,
+  "lat": 25.043448599999998,
+  "lng": 121.5479034,
+  "hex": "0x3442abdad6309537:0xa554faa3229a4b1e",
+  "pid": "ChIJN5Uw1tqrQjQRHkuaIqP6VKU",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺北市大安區光武里敦化南路一段160巷12號"
+ },
+ {
+  "name": "深紅海鮮鍋物 台北民權店 活體現撈專門",
+  "rating": 4.8,
+  "reviews": 3671,
+  "lat": 25.0596389,
+  "lng": 121.544748,
+  "hex": "0x3442ab5284cb37bd:0xa14349c0ac8e3271",
+  "pid": "ChIJvTfLhFKrQjQRcTKOrMBJQ6E",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市松山區民有里民權東路三段106巷32號 32號"
+ },
+ {
+  "name": "東華川府重慶老火鍋 - 台北忠孝店",
+  "rating": 4.8,
+  "reviews": 1658,
+  "lat": 25.0390987,
+  "lng": 121.552106,
+  "hex": "0x3442ab7c3242700b:0x5f39d573ef853260",
+  "pid": "ChIJC3BCMnyrQjQRYDKF73PVOV8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市大安區建倫里仁愛路四段345巷4弄31號"
+ },
+ {
+  "name": "石鮮鍋物-石頭火鍋丨涮涮鍋丨極品海鮮",
+  "rating": 4.9,
+  "reviews": 1235,
+  "lat": 25.069208999999997,
+  "lng": 121.61274329999999,
+  "hex": "0x3442adfc8041d339:0xfab1308745b3061a",
+  "pid": "ChIJOdNBgPytQjQRGgazRYcwsfo",
+  "cats": [
+   "火鍋餐廳",
+   "海鮮餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺北市內湖區安湖里東湖路7巷3-1號1樓"
+ },
+ {
+  "name": "COCA泰式海鮮火鍋",
+  "rating": 4.7,
+  "reviews": 3158,
+  "lat": 25.040725899999998,
+  "lng": 121.552645,
+  "hex": "0x3442ab2f5206ecdd:0x2f9c02d78e46b096",
+  "pid": "ChIJ3ewGUi-rQjQRlrBGjtcCnC8",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳",
+   "泰國餐廳"
+  ],
+  "addr": "臺北市大安區建倫里忠孝東路四段216巷8弄2號1樓"
+ },
+ {
+  "name": "肥龍老火鍋（重慶風味）- 台北東區店",
+  "rating": 4.9,
+  "reviews": 147,
+  "lat": 25.0424118,
+  "lng": 121.55156629999999,
+  "hex": "0x3442ab8cafe876cb:0x1589e39f0b70f02b",
+  "pid": "ChIJy3bor4yrQjQRK_BwC5_jiRU",
+  "cats": [
+   "火鍋餐廳",
+   "小餐館",
+   "餐廳"
+  ],
+  "addr": "臺北市大安區建安里敦化南路一段187巷46-1號"
+ },
+ {
+  "name": "菊花盛開麻辣老火鍋 忠孝店",
+  "rating": 4.8,
+  "reviews": 9626,
+  "lat": 25.0412535,
+  "lng": 121.55250029999999,
+  "hex": "0x3442abc5be55e759:0x6b2f1fba6b88e36c",
+  "pid": "ChIJWedVvsWrQjQRbOOIa7ofL2s",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館"
+  ],
+  "addr": "臺北市大安區建倫里忠孝東路四段210號2樓"
+ },
+ {
+  "name": "養鍋 石頭涮涮鍋 台北松菸店（寵物友善餐廳）",
+  "rating": 4.8,
+  "reviews": 3108,
+  "lat": 25.0428137,
+  "lng": 121.56383729999999,
+  "hex": "0x3442abb27fa4d8c3:0xa84755abeb7573c7",
+  "pid": "ChIJw9ikf7KrQjQRx3N166tVR6g",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市信義區新仁里忠孝東路四段559巷28號"
+ },
+ {
+  "name": "囍聚精緻鍋物",
+  "rating": 4.5,
+  "reviews": 5585,
+  "lat": 25.044234,
+  "lng": 121.557182,
+  "hex": "0x3442abc0d5c0fd01:0xcfeb978e0a3990db",
+  "pid": "ChIJAf3A1cCrQjQR25A5Co6X688",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市大安區華聲里光復南路72巷7弄17號"
+ },
+ {
+  "name": "22:02八德店",
+  "rating": 4.6,
+  "reviews": 5330,
+  "lat": 25.0488353,
+  "lng": 121.55840649999999,
+  "hex": "0x3442abc021b8510b:0xaaefe27b533d7975",
+  "pid": "ChIJC1G4IcCrQjQRdXk9U3vi76o",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市松山區吉祥里八德路四段17巷7號"
+ },
+ {
+  "name": "梁湯港式煲湯火鍋",
+  "rating": 4.8,
+  "reviews": 3141,
+  "lat": 25.0485585,
+  "lng": 121.54728069999999,
+  "hex": "0x3442ab039d33b2fb:0x915af9feb867d1a4",
+  "pid": "ChIJ-7IznQOrQjQRpNFnuP75WpE",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市松山區中正里八德路二段451巷1號"
+ },
+ {
+  "name": "三分半海鮮鍋物",
+  "rating": 4.8,
+  "reviews": 1151,
+  "lat": 25.042799499999997,
+  "lng": 121.56615029999999,
+  "hex": "0x3442ab106d29f141:0x89903d847c666b96",
+  "pid": "ChIJQfEpbRCrQjQRlmtmfIQ9kIk",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市信義區興雅里基隆路一段147巷5弄9號"
+ },
+ {
+  "name": "竹苑shabu",
+  "rating": 4.8,
+  "reviews": 7946,
+  "lat": 25.0441102,
+  "lng": 121.5475233,
+  "hex": "0x3442ab4e7bf8ca8f:0x10caa29367f15204",
+  "pid": "ChIJj8r4e06rQjQRBFLxZ5OiyhA",
+  "cats": [
+   "火鍋餐廳",
+   "海鮮餐廳"
+  ],
+  "addr": "臺北市大安區光武里大安路一段31巷31號"
+ },
+ {
+  "name": "尚癮正宗成都串串香-台北串串 台北火鍋 台北麻辣鍋 國父紀念館美食 大安區火鍋",
+  "rating": 4.8,
+  "reviews": 773,
+  "lat": 25.041173999999998,
+  "lng": 121.5551234,
+  "hex": "0x3442ab006f681dc9:0x3b5e4aa99b236cda",
+  "pid": "ChIJyR1obwCrQjQR2mwjm6lKXjs",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市大安區正聲里忠孝東路四段276號1樓"
+ },
+ {
+  "name": "樂崎火鍋-民生店",
+  "rating": 4.8,
+  "reviews": 4867,
+  "lat": 25.058261599999998,
+  "lng": 121.55119499999999,
+  "hex": "0x3442abe6612725bd:0xe16d23004e71f158",
+  "pid": "ChIJvSUnYearQjQRWPFxTgAjbeE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市松山區精忠里民生東路四段55巷3弄14號"
+ },
+ {
+  "name": "1+1鍋物—忠孝店",
+  "rating": 4.8,
+  "reviews": 2508,
+  "lat": 25.0399644,
+  "lng": 121.5527894,
+  "hex": "0x3442ab12d0b91e57:0xc189319f26aa9c73",
+  "pid": "ChIJVx650BKrQjQRc5yqJp8xicE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市大安區建倫里忠孝東路四段216巷32弄1號1樓"
+ },
+ {
+  "name": "霑泊鍋物 霑泊餐飲開發",
+  "rating": 4.9,
+  "reviews": 1188,
+  "lat": 25.0736343,
+  "lng": 121.57632679999999,
+  "hex": "0x3442ad1068f676e5:0x1c2e08b7e5c0aba3",
+  "pid": "ChIJ5Xb2aBCtQjQRo6vA5bcILhw",
+  "cats": [
+   "火鍋餐廳",
+   "親子餐廳",
+   "餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺北市內湖區港墘里瑞光路188巷60號1樓"
+ },
+ {
+  "name": "闊 shabu shabu",
+  "rating": 4.7,
+  "reviews": 2091,
+  "lat": 25.079653,
+  "lng": 121.55883399999999,
+  "hex": "0x3442adf7a1d85159:0xade0c37c28f4eb6b",
+  "pid": "ChIJWVHYofetQjQRa-v0KHzD4K0",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺北市中山區金泰里樂群二路198號"
+ },
+ {
+  "name": "SAMA Shabu Shabu 火鍋-麻辣醬の專門",
+  "rating": 4.6,
+  "reviews": 973,
+  "lat": 25.0395306,
+  "lng": 121.5525139,
+  "hex": "0x3442abcf613e3101:0xc74785046255060b",
+  "pid": "ChIJATE-Yc-rQjQRCwZVYgSFR8c",
+  "cats": [
+   "火鍋餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺北市大安區建倫里忠孝東路四段216巷40弄7號"
+ }
+]

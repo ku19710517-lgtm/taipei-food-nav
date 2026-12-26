@@ -1,0 +1,269 @@
+[
+ {
+  "name": "18 DIX-HUIT PÂTISSERIE 壹拾捌甜點室",
+  "rating": 4.8,
+  "reviews": 651,
+  "lat": 25.041117999999997,
+  "lng": 121.574484,
+  "hex": "0x3442abcb7ddad42d:0xd32d82cedef9af02",
+  "pid": "ChIJLdTafcurQjQRAq_53s6CLdM",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市信義區富台里忠孝東路五段353號1樓"
+ },
+ {
+  "name": "深夜裡的法國手工甜點",
+  "rating": 4.5,
+  "reviews": 4515,
+  "lat": 25.0424404,
+  "lng": 121.54355179999999,
+  "hex": "0x3442a9907a168b5b:0x33d2815c8c3eb8c5",
+  "pid": "ChIJW4sWepCpQjQRxbg-jFyB0jM",
+  "cats": [
+   "法式糕餅店",
+   "餅店",
+   "咖啡店",
+   "甜品餐廳",
+   "甜品店",
+   "糕餅店",
+   "餐廳"
+  ],
+  "addr": "臺北市大安區誠安里復興南路一段146號"
+ },
+ {
+  "name": "添糖法式甜點 X 花寓珠寶花藝",
+  "rating": 4.9,
+  "reviews": 471,
+  "lat": 25.0273039,
+  "lng": 121.5705842,
+  "hex": "0x40a3c71b98a5b9c9:0x68159d7e81b2dca9",
+  "pid": "ChIJybmlmBvHo0ARqdyygX6dFWg",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "精品店"
+  ],
+  "addr": "臺北市信義區信義路五段150巷22弄61號1樓"
+ },
+ {
+  "name": "沐 - 手作甜點 ｜外帶甜點｜手工甜點｜客製甜點 ｜禮盒訂製（所有甜點只提供預訂，沒有現貨販售）",
+  "rating": 4.9,
+  "reviews": 268,
+  "lat": 25.0584368,
+  "lng": 121.53255449999999,
+  "hex": "0x3442ab301704bbd9:0xa72330728185274c",
+  "pid": "ChIJ2bsEFzCrQjQRTCeFgXIwI6c",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市中山區中庄里松江路226巷8號2樓之2"
+ },
+ {
+  "name": "在室。甜點｜En vie Pâtisserie",
+  "rating": 4.6,
+  "reviews": 2235,
+  "lat": 25.061990899999998,
+  "lng": 121.5285078,
+  "hex": "0x3442a9f8edcd9369:0xf240243a39890d53",
+  "pid": "ChIJaZPN7fipQjQRUw2JOTokQPI",
+  "cats": [
+   "法式糕餅店",
+   "餐廳"
+  ],
+  "addr": "臺北市中山區新生里新生北路二段149巷26號"
+ },
+ {
+  "name": "甜點架式 Jasmine & Partners",
+  "rating": 4.8,
+  "reviews": 541,
+  "lat": 25.0452692,
+  "lng": 121.5243917,
+  "hex": "0x3442a904b37e234b:0x814e7a9b6a9b84bf",
+  "pid": "ChIJSyN-swSpQjQRv4Sbapt6ToE",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市中正區梅花里林森北路5巷11之2號1樓"
+ },
+ {
+  "name": "Wannaeat 好想吃甜點工作室",
+  "rating": 4.5,
+  "reviews": 1139,
+  "lat": 25.042458399999997,
+  "lng": 121.5677588,
+  "hex": "0x3442abbc66707c07:0x27bf59b37761a023",
+  "pid": "ChIJB3xwZryrQjQRI6Bhd7NZvyc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市信義區興雅里永吉路30巷158弄23號"
+ },
+ {
+  "name": "舒適圈．Comfortzone",
+  "rating": 4.4,
+  "reviews": 2106,
+  "lat": 25.0239428,
+  "lng": 121.5503852,
+  "hex": "0x3442aa318edd8ef3:0x170e72417debae12",
+  "pid": "ChIJ847djjGqQjQREq7rfUFyDhc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市大安區和平東路三段70巷底 （樂業停車場斜對面，槽化線旁"
+ },
+ {
+  "name": "1789 Café Pâtisserie 法式甜點 仁愛店",
+  "rating": 4.4,
+  "reviews": 2213,
+  "lat": 25.038833999999998,
+  "lng": 121.55204699999999,
+  "hex": "0x3442a97eba77f447:0x18050154064432d8",
+  "pid": "ChIJR_R3un6pQjQR2DJEBlQBBRg",
+  "cats": [
+   "法式糕餅店",
+   "咖啡店",
+   "巧克力工匠",
+   "甜品店"
+  ],
+  "addr": "臺北市大安區建倫里仁愛路四段345巷4弄32號"
+ },
+ {
+  "name": "法國的秘密甜點 大安店",
+  "rating": 4.1,
+  "reviews": 2359,
+  "lat": 25.044306499999998,
+  "lng": 121.5460992,
+  "hex": "0x3442abdb0462b249:0x5dd47babd11ed330",
+  "pid": "ChIJSbJiBNurQjQRMNMe0at71F0",
+  "cats": [
+   "法式糕餅店",
+   "餅店"
+  ],
+  "addr": "臺北市大安區光武里大安路一段16巷2號"
+ },
+ {
+  "name": "1789 Café Pâtisserie 法式甜點 忠孝店",
+  "rating": 4.5,
+  "reviews": 2677,
+  "lat": 25.042747,
+  "lng": 121.54033229999999,
+  "hex": "0x3442abd9d6643feb:0xc65a38eee0b25cde",
+  "pid": "ChIJ6z9k1tmrQjQR3lyy4O44WsY",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "朱古力店",
+   "糕餅店"
+  ],
+  "addr": "臺北市大安區昌隆里忠孝東路三段217巷4弄10號 10號"
+ },
+ {
+  "name": "like Dessert 喜歡甜點",
+  "rating": 4.7,
+  "reviews": 47,
+  "lat": 25.0342153,
+  "lng": 121.54499829999999,
+  "hex": "0x3442abe8971caf2b:0xf46f33525350d040",
+  "pid": "ChIJK68cl-irQjQRQNBQU1Izb_Q",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "臺北市大安區仁慈里信義路四段53巷16號1樓"
+ },
+ {
+  "name": "吳一無二法式甜點",
+  "rating": 4.1,
+  "reviews": 3414,
+  "lat": 25.0435753,
+  "lng": 121.56360559999999,
+  "hex": "0x3442aa32188ab865:0x77d345f260b82134",
+  "pid": "ChIJZbiKGDKqQjQRNCG4YPJF03c",
+  "cats": [
+   "法式糕餅店",
+   "餅店",
+   "甜品店"
+  ],
+  "addr": "臺北市信義區新仁里忠孝東路四段553巷22弄37號"
+ },
+ {
+  "name": "quelques pâtisseries某某甜點（法式甜點外帶店）",
+  "rating": 4.4,
+  "reviews": 4493,
+  "lat": 25.0390421,
+  "lng": 121.55354759999999,
+  "hex": "0x3442abcdda64a51b:0x1b3b7a5bdbe37d29",
+  "pid": "ChIJG6Vk2s2rQjQRKX3j21t6Oxs",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "臺北市大安區車層里仁愛路四段345巷4弄7號"
+ },
+ {
+  "name": "Gelovery Gift 蒟若妮頂級法式甜點店 （大安店）",
+  "rating": 4.7,
+  "reviews": 2379,
+  "lat": 25.0431959,
+  "lng": 121.5474263,
+  "hex": "0x3442ab8db09befdb:0x2cac76225e2ae37c",
+  "pid": "ChIJ2--bsI2rQjQRfOMqXiJ2rCw",
+  "cats": [
+   "法式糕餅店"
+  ],
+  "addr": "臺北市大安區大安路一段51巷27號"
+ },
+ {
+  "name": "午冬 5.TUNG",
+  "rating": 4.3,
+  "reviews": 5364,
+  "lat": 25.0272534,
+  "lng": 121.55158549999999,
+  "hex": "0x3442a9c428c8562b:0xee69697743392e01",
+  "pid": "ChIJK1bIKMSpQjQRAS45Q3dpae4",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市大安區法治里樂利路33號"
+ },
+ {
+  "name": "OuiOui說好 法式甜點",
+  "rating": 4.7,
+  "reviews": 311,
+  "lat": 25.0050362,
+  "lng": 121.5356453,
+  "hex": "0x3442a94b7df7dd25:0x159c1b6c819fc489",
+  "pid": "ChIJJd33fUupQjQRicSfgWwbnBU",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市文山區萬和里汀州路四段144號"
+ },
+ {
+  "name": "慢爐 Man Ju",
+  "rating": 4.7,
+  "reviews": 601,
+  "lat": 25.0507919,
+  "lng": 121.52464239999999,
+  "hex": "0x3442a9ceef019311:0xcd4dc6deaa86d5bb",
+  "pid": "ChIJEZMB786pQjQRu9WGqt7GTc0",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "臺北市中山區正得里中山北路一段121巷36-2號"
+ },
+ {
+  "name": "Goody Pâtisserie 古迪法式甜點（僅提供外帶）",
+  "rating": 4.9,
+  "reviews": 718,
+  "lat": 25.0233784,
+  "lng": 121.5542988,
+  "hex": "0x3442ab5dd7ed68eb:0x2756a0756c96443c",
+  "pid": "ChIJ62jt112rQjQRPESWbHWgVic",
+  "cats": [
+   "法式糕餅店"
+  ],
+  "addr": "臺北市信義區黎平里崇德街38巷30號1樓"
+ }
+]

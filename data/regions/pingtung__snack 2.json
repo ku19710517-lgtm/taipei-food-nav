@@ -1,0 +1,269 @@
+[
+ {
+  "name": "屏東夜市",
+  "rating": 4.2,
+  "reviews": 16322,
+  "lat": 22.669887799999998,
+  "lng": 120.4898724,
+  "hex": "0x346e1784503cbaed:0x8549a3a6db254816",
+  "pid": "ChIJ7bo8UIQXbjQRFkgl26ajSYU",
+  "cats": [
+   "夜市",
+   "旅遊景點"
+  ],
+  "addr": "屏東縣屏東市金泉里民族路36號"
+ },
+ {
+  "name": "蘇家牛肉麵雲南小吃",
+  "rating": 4.2,
+  "reviews": 1377,
+  "lat": 22.827528299999997,
+  "lng": 120.53427029999999,
+  "hex": "0x346e4006d7145b15:0x90960d432dad7178",
+  "pid": "ChIJFVsU1wZAbjQReHGtLUMNlpA",
+  "cats": [
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "屏東縣里港鄉村東榮巷29-6號"
+ },
+ {
+  "name": "屏東肉圓",
+  "rating": 4.3,
+  "reviews": 343,
+  "lat": 22.8843554,
+  "lng": 120.48139859999999,
+  "hex": "0x346e6baca79cdba3:0xcd37f808c162d3f5",
+  "pid": "ChIJo9ucp6xrbjQR9dNiwQj4N80",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "高雄市旗山區太平里中山南街1巷5號"
+ },
+ {
+  "name": "信國陳家牛肉麵",
+  "rating": 4.3,
+  "reviews": 925,
+  "lat": 22.825816399999997,
+  "lng": 120.53647289999999,
+  "hex": "0x346e40016a2ff3a1:0x7a07c1d33268e939",
+  "pid": "ChIJofMvagFAbjQROeloMtPBB3o",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "屏東縣里港鄉信國26之2號"
+ },
+ {
+  "name": "福記餛飩",
+  "rating": 4.4,
+  "reviews": 3522,
+  "lat": 22.669936999999997,
+  "lng": 120.4905677,
+  "hex": "0x346e17802822b887:0xd1ec5514a22d988a",
+  "pid": "ChIJh7giKIAXbjQRipgtohRV7NE",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "屏東縣屏東市金泉里興市巷83-1號"
+ },
+ {
+  "name": "全鵝熱炒 平價小吃",
+  "rating": 4.6,
+  "reviews": 125,
+  "lat": 22.8819254,
+  "lng": 120.4831013,
+  "hex": "0x346e15176de3acf7:0x91b93090a4b51432",
+  "pid": "ChIJ96zjbRcVbjQRMhS1pJAwuZE",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "高雄市旗山區大德里東新街9-3號"
+ },
+ {
+  "name": "Pulu黑輪伯",
+  "rating": 4.2,
+  "reviews": 178,
+  "lat": 22.681208599999998,
+  "lng": 120.4931877,
+  "hex": "0x346e17982629fc11:0x188bb3044697f100",
+  "pid": "ChIJEfwpJpgXbjQRAPGXRgSzixg",
+  "cats": [
+   "關東煮餐廳"
+  ],
+  "addr": "屏東縣屏東市斯文里公勤二街70號"
+ },
+ {
+  "name": "東港正宗肉丸",
+  "rating": 4.3,
+  "reviews": 2003,
+  "lat": 22.4674475,
+  "lng": 120.4510418,
+  "hex": "0x3471e1909a778f65:0xf479a26289a57e2f",
+  "pid": "ChIJZY93mpDhcTQRL36liWKiefQ",
+  "cats": [
+   "熟食店",
+   "台灣餐廳"
+  ],
+  "addr": "屏東縣東港鎮新勝里新基街45巷39號"
+ },
+ {
+  "name": "金長興飯攤仔",
+  "rating": 4.3,
+  "reviews": 74,
+  "lat": 22.8905264,
+  "lng": 120.4822504,
+  "hex": "0x346e6a4d4a007893:0x43ab891f6008fbe9",
+  "pid": "ChIJk3gASk1qbjQR6fsIYB-Jq0M",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "高雄市旗山區中山路176號"
+ },
+ {
+  "name": "惜緣亭-米販部",
+  "rating": 4.5,
+  "reviews": 2916,
+  "lat": 22.5868187,
+  "lng": 120.5445383,
+  "hex": "0x346e17157cf9072b:0xc4d0a02e94a9c680",
+  "pid": "ChIJKwf5fBUXbjQRgMaplC6g0MQ",
+  "cats": [
+   "餐廳",
+   "客家菜館"
+  ],
+  "addr": "屏東縣竹田鄉竹田村中正路116號"
+ },
+ {
+  "name": "文記肉圓",
+  "rating": 4.5,
+  "reviews": 1982,
+  "lat": 22.551206,
+  "lng": 120.54044859999999,
+  "hex": "0x346e21ef43830a85:0x4961720a7ac63fd9",
+  "pid": "ChIJhQqDQ-8hbjQR2T_GegpyYUk",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "屏東縣潮州鎮潮州里建基路177號"
+ },
+ {
+  "name": "傘兵旗魚黑輪",
+  "rating": 4.2,
+  "reviews": 1643,
+  "lat": 22.668688799999998,
+  "lng": 120.47412209999999,
+  "hex": "0x346e177c490fd4e1:0x844818b605c43dca",
+  "pid": "ChIJ4dQPSXwXbjQRyj3EBbYYSIQ",
+  "cats": [
+   "熟食店",
+   "關東煮餐廳"
+  ],
+  "addr": "屏東縣屏東市永光里光復路207號"
+ },
+ {
+  "name": "百年老店 阿婆炒粿仔",
+  "rating": 4.1,
+  "reviews": 3461,
+  "lat": 22.548667299999998,
+  "lng": 120.539717,
+  "hex": "0x346e21e89c183ed5:0x7e5f2da0cc4a6d1f",
+  "pid": "ChIJ1T4YnOghbjQRH21KzKAtX34",
+  "cats": [
+   "台灣餐廳",
+   "亞洲菜餐廳"
+  ],
+  "addr": "屏東縣潮州鎮新榮里育英路35-2號"
+ },
+ {
+  "name": "上好佳客式炒粄條",
+  "rating": 4.1,
+  "reviews": 2379,
+  "lat": 22.5509693,
+  "lng": 120.5406726,
+  "hex": "0x346e21ef37f4fa53:0x7066b78f2ee1895c",
+  "pid": "ChIJU_r0N-8hbjQRXInhLo-3ZnA",
+  "cats": [
+   "台灣餐廳",
+   "麵店"
+  ],
+  "addr": "屏東縣潮州鎮西市路33-8號"
+ },
+ {
+  "name": "東南飲食部",
+  "rating": 4.6,
+  "reviews": 43,
+  "lat": 22.8423555,
+  "lng": 120.4680908,
+  "hex": "0x346e6b3248ef946f:0x6a15e6bd492c42c4",
+  "pid": "ChIJb5TvSDJrbjQRxEIsSb3mFWo",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "高雄市旗山區南洲里中洲路"
+ },
+ {
+  "name": "美濃廟口粄條",
+  "rating": 4.2,
+  "reviews": 5922,
+  "lat": 22.8864807,
+  "lng": 120.530805,
+  "hex": "0x346e41df02124649:0x6f13e2a5292527d5",
+  "pid": "ChIJSUYSAt9BbjQR1SclKaXiE28",
+  "cats": [
+   "客家菜館"
+  ],
+  "addr": "高雄市美濃區中壇里中興路一段793號"
+ },
+ {
+  "name": "正老牌潮州冷熱冰",
+  "rating": 4.1,
+  "reviews": 6796,
+  "lat": 22.5513571,
+  "lng": 120.53999759999999,
+  "hex": "0x346e21ef5d0584b1:0x32f3067a6310ac92",
+  "pid": "ChIJsYQFXe8hbjQRkqwQY3oG8zI",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "屏東縣潮州鎮同榮里新生路120號"
+ },
+ {
+  "name": "旗山新城小吃(蚵仔煎、米糕)",
+  "rating": 4.6,
+  "reviews": 81,
+  "lat": 22.8904422,
+  "lng": 120.4844531,
+  "hex": "0x346e6b48f081e72f:0x49d9ff31550d8dda",
+  "pid": "ChIJL-eB8EhrbjQR2o0NVTH_2Uk",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "高雄市旗山區瑞吉里中華路567號"
+ },
+ {
+  "name": "山東小吃麵食館",
+  "rating": 4.2,
+  "reviews": 274,
+  "lat": 22.5513566,
+  "lng": 120.5421835,
+  "hex": "0x346e21eee2010c27:0x74a8d8e6bc90adac",
+  "pid": "ChIJJwwB4u4hbjQRrK2QvObYqHQ",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "屏東縣潮州鎮潮州里文化路10號"
+ },
+ {
+  "name": "古早味（田）米粉明(65)",
+  "rating": 4.5,
+  "reviews": 119,
+  "lat": 22.8893785,
+  "lng": 120.4824745,
+  "hex": "0x346e6b3f0e061699:0xb421d64622e687a3",
+  "pid": "ChIJmRYGDj9rbjQRo4fmIkbWIbQ",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "高雄市旗山區湄洲里平和街12號"
+ }
+]

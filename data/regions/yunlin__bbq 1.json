@@ -1,0 +1,294 @@
+[
+ {
+  "name": "禾野燒肉 Hoya Yakiniku",
+  "rating": 4.8,
+  "reviews": 733,
+  "lat": 23.706839,
+  "lng": 120.5289734,
+  "hex": "0x346ec9920671d9e5:0x6dfbc2a257647417",
+  "pid": "ChIJ5dlxBpLJbjQRF3RkV6LC-20",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房",
+   "啤酒專賣店",
+   "日本餐廳",
+   "海鮮餐廳"
+  ],
+  "addr": "雲林縣斗六市保庄里廣西路10號1樓"
+ },
+ {
+  "name": "焰屋燒肉 （焔や 焼き肉 Honooya Yakiniku）",
+  "rating": 4.5,
+  "reviews": 2467,
+  "lat": 23.7181847,
+  "lng": 120.5435476,
+  "hex": "0x346ec833cf67decd:0x18c5e309c1dd5329",
+  "pid": "ChIJzd5nzzPIbjQRKVPdwQnjxRg",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "雲林縣斗六市鎮北里明德北路一段693號"
+ },
+ {
+  "name": "墨噠燒肉",
+  "rating": 4.9,
+  "reviews": 912,
+  "lat": 23.7010389,
+  "lng": 120.5342283,
+  "hex": "0x346ec9aa590fc901:0x782ed7c527228afc",
+  "pid": "ChIJAckPWarJbjQR_IoiJ8XXLng",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "雲林縣斗六市鎮南里中堅西路585號"
+ },
+ {
+  "name": "丸京燒肉 割烹專門店 Marukyo yakiniku (斗六旗艦店)",
+  "rating": 4.8,
+  "reviews": 3660,
+  "lat": 23.712249099999998,
+  "lng": 120.54277139999999,
+  "hex": "0x346ec9821ac13989:0x8d97213fc57c8e7c",
+  "pid": "ChIJiTnBGoLJbjQRfI58xT8hl40",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "雲林縣斗六市信義里民生路243號"
+ },
+ {
+  "name": "獨炙燒肉-斗六店(平價個人燒肉)",
+  "rating": 4.6,
+  "reviews": 164,
+  "lat": 23.702919599999998,
+  "lng": 120.5372474,
+  "hex": "0x346ec908a617fff5:0x287e41748d6ba046",
+  "pid": "ChIJ9f8XpgjJbjQRRqBrjXRBfig",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "雲林縣斗六市民生南路111號"
+ },
+ {
+  "name": "炭火燒肉工房-斗六店",
+  "rating": 4.4,
+  "reviews": 1223,
+  "lat": 23.704106799999998,
+  "lng": 120.5509881,
+  "hex": "0x346ec947dd37de8d:0xef75130143570fe3",
+  "pid": "ChIJjd433UfJbjQR4w9XQwETde8",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "雲林縣斗六市成功里莊敬路27號"
+ },
+ {
+  "name": "初次燒肉Hajime",
+  "rating": 4.4,
+  "reviews": 484,
+  "lat": 23.710333199999997,
+  "lng": 120.5471218,
+  "hex": "0x346ec9930c019ddb:0x9de48071338d801a",
+  "pid": "ChIJ250BDJPJbjQRGoCNM3GA5J0",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "燒烤用品店",
+   "內臟燒肉餐廳",
+   "冰品飲料店",
+   "韓式燒烤餐廳",
+   "日式串燒餐廳",
+   "湯羹餐廳",
+   "日式牛舌餐廳"
+  ],
+  "addr": "雲林縣斗六市忠孝里永樂街87號"
+ },
+ {
+  "name": "色鼎燒肉斗六店",
+  "rating": 4.8,
+  "reviews": 3367,
+  "lat": 23.7039932,
+  "lng": 120.53760779999999,
+  "hex": "0x346ec822ec6d97cb:0x56c8aff87ab17f1d",
+  "pid": "ChIJy5dt7CLIbjQRHX-xevivyFY",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房"
+  ],
+  "addr": "雲林縣斗六市鎮南里南興街31號"
+ },
+ {
+  "name": "官東燒肉-斗六店",
+  "rating": 4.2,
+  "reviews": 1840,
+  "lat": 23.7102437,
+  "lng": 120.5312721,
+  "hex": "0x346ec820d2819cdf:0x603fc54e12be3193",
+  "pid": "ChIJ35yB0iDIbjQRkzG-Ek7FP2A",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "雲林縣斗六市保庄里明德北路三段89號"
+ },
+ {
+  "name": "宮本武丼｜直火燒肉丼｜斗六店",
+  "rating": 4.7,
+  "reviews": 1127,
+  "lat": 23.701866199999998,
+  "lng": 120.5371804,
+  "hex": "0x346ec9059f4c4357:0xe292fea71164388c",
+  "pid": "ChIJV0NMnwXJbjQRjDhkEaf-kuI",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "牛丼餐廳",
+   "日式串燒餐廳",
+   "勝丼餐廳"
+  ],
+  "addr": "雲林縣斗六市鎮南里民生南路147號"
+ },
+ {
+  "name": "夯石頭無煙燒肉 斗六旗艦館",
+  "rating": 4.5,
+  "reviews": 1758,
+  "lat": 23.7029283,
+  "lng": 120.5532193,
+  "hex": "0x346ec815de1fe099:0x647dbed8b7d2aa69",
+  "pid": "ChIJmeAf3hXIbjQRaarSt9i-fWQ",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "雲林縣斗六市成功里大學路二段8號"
+ },
+ {
+  "name": "二弄燒肉-斗六必吃燒肉|特色燒肉|平價燒肉|燒肉餐廳|燒肉推薦|在地推薦燒肉",
+  "rating": 4.3,
+  "reviews": 235,
+  "lat": 23.7069904,
+  "lng": 120.54021519999999,
+  "hex": "0x346ec9d65f0d167d:0x41c68dec2722dfc0",
+  "pid": "ChIJfRYNX9bJbjQRwN8iJ-yNxkE",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "雲林縣斗六市中和里中山路133號"
+ },
+ {
+  "name": "夯石頭無煙燒肉 虎尾旗艦館",
+  "rating": 4.3,
+  "reviews": 711,
+  "lat": 23.7042474,
+  "lng": 120.4286343,
+  "hex": "0x346eba075dce79a7:0xc9591b055b4428d9",
+  "pid": "ChIJp3nOXQe6bjQR2ShEWwUbWck",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "燒烤用品店",
+   "火鍋餐廳",
+   "日本餐廳",
+   "日式串燒餐廳",
+   "餐廳",
+   "涮涮鍋餐廳",
+   "日式烤雞串餐廳"
+  ],
+  "addr": "雲林縣虎尾鎮西安里林森路二段197號"
+ },
+ {
+  "name": "樂燒肉咖哩飯",
+  "rating": 4.5,
+  "reviews": 132,
+  "lat": 23.7063266,
+  "lng": 120.5416686,
+  "hex": "0x346ec900061df9bf:0x75ddb0208f4803b2",
+  "pid": "ChIJv_kdBgDJbjQRsgNIjyCw3XU",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "雲林縣斗六市社口里府前街43號"
+ },
+ {
+  "name": "八屋燒肉［個人燒肉］",
+  "rating": 3.9,
+  "reviews": 131,
+  "lat": 23.709681699999997,
+  "lng": 120.4351494,
+  "hex": "0x346eb1ca5984f2bd:0x567d024353a57e98",
+  "pid": "ChIJvfKEWcqxbjQRmH6lU0MCfVY",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤用品店"
+  ],
+  "addr": "雲林縣虎尾鎮新興里福民路116號"
+ },
+ {
+  "name": "李記燒肉",
+  "rating": 4.7,
+  "reviews": 559,
+  "lat": 23.7032933,
+  "lng": 120.538731,
+  "hex": "0x346ec822b77608a3:0xb6d0163376daa1b3",
+  "pid": "ChIJowh2tyLIbjQRs6HadjMW0LY",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "雲林縣斗六市鎮南里中山路262號"
+ },
+ {
+  "name": "豪客居酒屋",
+  "rating": 4.8,
+  "reviews": 1594,
+  "lat": 23.7134966,
+  "lng": 120.5594345,
+  "hex": "0x346ec92d2d17bf69:0x8602fa15e41fe043",
+  "pid": "ChIJab8XLS3JbjQRQ-Af5BX6AoY",
+  "cats": [
+   "居酒屋",
+   "餐廳"
+  ],
+  "addr": "雲林縣斗六市鎮東里文化路610號"
+ },
+ {
+  "name": "原味燒烤",
+  "rating": 4.3,
+  "reviews": 19,
+  "lat": 23.6917053,
+  "lng": 120.529129,
+  "hex": "0x346ec80293a522d3:0xda409e9ed5808d66",
+  "pid": "ChIJ0yKlkwLIbjQRZo2A1Z6eQNo",
+  "cats": [
+   "中東烤肉店"
+  ],
+  "addr": "雲林縣斗六市龍潭里龍潭路7號號"
+ },
+ {
+  "name": "豬烤官韓式烤肉吃到飽 -虎尾店",
+  "rating": 4.1,
+  "reviews": 674,
+  "lat": 23.7117006,
+  "lng": 120.4412387,
+  "hex": "0x346eb7ceebc78df1:0xbe3489dc92fea8fd",
+  "pid": "ChIJ8Y3H6863bjQR_aj-ktyJNL4",
+  "cats": [
+   "韓式燒烤餐廳"
+  ],
+  "addr": "雲林縣虎尾鎮東仁里民族路2號"
+ },
+ {
+  "name": "有肉藏菜．野菜放題 火烤兩吃",
+  "rating": 3.6,
+  "reviews": 276,
+  "lat": 23.7067668,
+  "lng": 120.5407839,
+  "hex": "0x346ec9007ab16359:0xe7eaa018acf7b45e",
+  "pid": "ChIJWWOxegDJbjQRXrT3rBig6uc",
+  "cats": [
+   "自助餐餐廳"
+  ],
+  "addr": "雲林縣斗六市中和里城頂街132-1號"
+ }
+]

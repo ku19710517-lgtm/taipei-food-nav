@@ -1,0 +1,243 @@
+[
+ {
+  "name": "董室甜點烘焙坊",
+  "rating": 4.9,
+  "reviews": 1239,
+  "lat": 24.0493646,
+  "lng": 120.4392652,
+  "hex": "0x34694718abb5dc29:0xf3ce6049284d81b0",
+  "pid": "ChIJKdy1qxhHaTQRsIFNKElgzvM",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "外帶咖啡專賣店",
+   "曲奇餅店",
+   "精品店",
+   "糕餅店",
+   "法式糕餅店"
+  ],
+  "addr": "彰化縣鹿港鎮泰興里彰鹿路八段4號"
+ },
+ {
+  "name": "雅覓甜點咖啡",
+  "rating": 4.9,
+  "reviews": 232,
+  "lat": 24.0472041,
+  "lng": 120.43721749999999,
+  "hex": "0x346947e6651054d9:0x6caf0eb6bc27a0a3",
+  "pid": "ChIJ2VQQZeZHaTQRo6AnvLYOr2w",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "彰化縣鹿港鎮街尾里復興南路99號"
+ },
+ {
+  "name": "暖甜.甜點Warm Sweet",
+  "rating": 4.8,
+  "reviews": 294,
+  "lat": 24.1082938,
+  "lng": 120.4991774,
+  "hex": "0x34694759cda02afb:0xe7f6fe2566dbc869",
+  "pid": "ChIJ-yqgzVlHaTQRacjbZiX-9uc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "彰化縣和美鎮和東里仁化路75號"
+ },
+ {
+  "name": "丹夏甜點 彰化甜點 彰化甜點推薦 彰化美食 彰化生日蛋糕 彰化下午茶 彰化蛋糕推薦",
+  "rating": 4.9,
+  "reviews": 135,
+  "lat": 24.0879358,
+  "lng": 120.549808,
+  "hex": "0x3469391f0c81d6ab:0x999fee10c4331b6a",
+  "pid": "ChIJq9aBDB85aTQRahszxBDun5k",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "彰化縣彰化市萬安里長順街144-2號"
+ },
+ {
+  "name": "霏妮嗜塔甜點工作室-鹿港千層蛋糕-預訂制無店面",
+  "rating": 4.9,
+  "reviews": 143,
+  "lat": 24.0697463,
+  "lng": 120.4689743,
+  "hex": "0x34694706c12b4cbd:0xc95ec91b9b830981",
+  "pid": "ChIJvUwrwQZHaTQRgQmDmxvJXsk",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "彰化縣鹿港鎮廖厝里楊厝巷90號"
+ },
+ {
+  "name": "DeerHer甜點廚坊 和美店",
+  "rating": 4.6,
+  "reviews": 1797,
+  "lat": 24.091459399999998,
+  "lng": 120.51992999999999,
+  "hex": "0x346947677cfc7bcf:0x4a25086fa5a76638",
+  "pid": "ChIJz3v8fGdHaTQROGanpW8IJUo",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "曲奇餅店",
+   "禮盒專賣店"
+  ],
+  "addr": "彰化縣和美鎮嘉犁里線東路二段712號"
+ },
+ {
+  "name": "小巷七貳 | ALLEY 72 手作甜點 咖啡烘焙",
+  "rating": 4.5,
+  "reviews": 2022,
+  "lat": 24.058021699999998,
+  "lng": 120.4318545,
+  "hex": "0x346945b7e56276bb:0xe9465f103e809961",
+  "pid": "ChIJu3Zi5bdFaTQRYZmAPhBfRuk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣鹿港鎮洛津里後車巷72號"
+ },
+ {
+  "name": "暖甜.甜點-鹿港民族店",
+  "rating": 4.4,
+  "reviews": 367,
+  "lat": 24.0549631,
+  "lng": 120.43568429999999,
+  "hex": "0x346945d768b2047b:0x6be6a18cee2002f7",
+  "pid": "ChIJewSyaNdFaTQR9wIg7oyh5ms",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "彰化縣鹿港鎮泰興里民族路123號"
+ },
+ {
+  "name": "薇笑甜點屋",
+  "rating": 4.9,
+  "reviews": 107,
+  "lat": 24.0607765,
+  "lng": 120.4415362,
+  "hex": "0x3469460904eb2f31:0x79ed9da1f4ac4132",
+  "pid": "ChIJMS_rBAlGaTQRMkGs9KGd7Xk",
+  "cats": [
+   "糕餅店",
+   "美式餐車店"
+  ],
+  "addr": "彰化縣鹿港鎮永安里鹿和路一段173號"
+ },
+ {
+  "name": "沐光樹Sunnytree",
+  "rating": 4.2,
+  "reviews": 1628,
+  "lat": 24.033319499999998,
+  "lng": 120.4972804,
+  "hex": "0x346947d19d708075:0x5f31b877a4a5ee89",
+  "pid": "ChIJdYBwndFHaTQRie6lpHe4MV8",
+  "cats": [
+   "咖啡店",
+   "藝術中心",
+   "餅店",
+   "社區中心"
+  ],
+  "addr": "彰化縣秀水鄉福安村中山路400號"
+ },
+ {
+  "name": "Daily Sweet Thing 恬事",
+  "rating": 4.9,
+  "reviews": 651,
+  "lat": 24.051719799999997,
+  "lng": 120.432245,
+  "hex": "0x346945ab0b0307fb:0x3fc0a3dc07b61a91",
+  "pid": "ChIJ-wcDC6tFaTQRkRq2B9yjwD8",
+  "cats": [
+   "甜品店",
+   "書店",
+   "咖啡店",
+   "精品店",
+   "法式餐廳"
+  ],
+  "addr": "彰化縣鹿港鎮菜園里菜園路38號"
+ },
+ {
+  "name": "淳手作甜點工作室",
+  "rating": 4.5,
+  "reviews": 1054,
+  "lat": 24.071849,
+  "lng": 120.53651599999999,
+  "hex": "0x34693886807db4db:0x7617ad75b4463602",
+  "pid": "ChIJ27R9gIY4aTQRAjZGtHWtF3Y",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "彰化縣彰化市中正路二段461巷7號"
+ },
+ {
+  "name": "咕嚕手作甜點冰淇淋丨修車廠店丨交通器材三角錐展售",
+  "rating": 4.8,
+  "reviews": 118,
+  "lat": 24.071175699999998,
+  "lng": 120.5177454,
+  "hex": "0x3469472fd0aadff3:0xad3feb5b8e5df0bd",
+  "pid": "ChIJ89-q0C9HaTQRvfBdjlvrP60",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣彰化市平和里線東路一段281號"
+ },
+ {
+  "name": "稻香緣黃金蛋糕-鹿港創始店",
+  "rating": 4.9,
+  "reviews": 2558,
+  "lat": 24.058828,
+  "lng": 120.43419499999999,
+  "hex": "0x346945e51fe85c79:0xadd8be515e601d2",
+  "pid": "ChIJeVzoH-VFaTQR0gHmFeWL3Qo",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "彰化縣鹿港鎮復興路487號"
+ },
+ {
+  "name": "倪好日式創意紅豆餅",
+  "rating": 4.9,
+  "reviews": 107,
+  "lat": 24.052991499999997,
+  "lng": 120.4402973,
+  "hex": "0x346947d5da9ae757:0x73eba9ac8227ef85",
+  "pid": "ChIJV-ea2tVHaTQRhe8ngqyp63M",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "彰化縣福興鄉橋頭村復興路116巷19弄2號"
+ },
+ {
+  "name": "福寶甜品專賣店｜豆花｜挫冰｜雞蛋糕｜仙草｜紅豆湯圓",
+  "rating": 4.9,
+  "reviews": 154,
+  "lat": 24.0851805,
+  "lng": 120.4803594,
+  "hex": "0x346947eac548b8bd:0xd5012cf91a7045a8",
+  "pid": "ChIJvbhIxepHaTQRqEVwGvksAdU",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "彰化縣鹿港鎮溝墘里鹿和路三段622巷2號"
+ },
+ {
+  "name": "洛津有夢 Lo̍k-tin Ū-bāng Café(feat.瘦子咖啡•鹿港大街)",
+  "rating": 4.7,
+  "reviews": 2213,
+  "lat": 24.053865899999998,
+  "lng": 120.435155,
+  "hex": "0x346945603d9f61b7:0x3cb3c9c1de436fb9",
+  "pid": "ChIJt2GfPWBFaTQRuW9D3sHJszw",
+  "cats": [
+   "咖啡店",
+   "外帶咖啡專賣店"
+  ],
+  "addr": "彰化縣鹿港鎮長興里中山路163號"
+ }
+]

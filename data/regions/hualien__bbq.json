@@ -1,0 +1,255 @@
+[
+ {
+  "name": "栄次郎個人燒肉plus+ 花蓮中山店",
+  "rating": 4.6,
+  "reviews": 537,
+  "lat": 23.9866471,
+  "lng": 121.60047569999999,
+  "hex": "0x34689ffb4fe7df19:0xadb406881fa0c1ce",
+  "pid": "ChIJGd_nT_ufaDQRzsGgH4gGtK0",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國魂里中山路549-1號"
+ },
+ {
+  "name": "花蓮赤物日式燒肉",
+  "rating": 4.6,
+  "reviews": 541,
+  "lat": 23.9754689,
+  "lng": 121.60872669999999,
+  "hex": "0x34689f6dfbbb5053:0x9187f53c53f078bd",
+  "pid": "ChIJU1C7-22faDQRvXjwUzz1h5E",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主商里光復街24號"
+ },
+ {
+  "name": "將門燒肉",
+  "rating": 4.7,
+  "reviews": 1157,
+  "lat": 23.976081699999998,
+  "lng": 121.60682349999999,
+  "hex": "0x34689f4cd4c0cd9d:0x5af2c7ed6f877039",
+  "pid": "ChIJnc3A1EyfaDQROXCHb-3H8lo",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主勤里中華路84號"
+ },
+ {
+  "name": "京之苑燒肉",
+  "rating": 4.9,
+  "reviews": 726,
+  "lat": 23.9810061,
+  "lng": 121.60644669999999,
+  "hex": "0x34689f180f0e1403:0x886237463066dc8d",
+  "pid": "ChIJAxQODxifaDQRjdxmMEY3Yog",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國威里中山路290號"
+ },
+ {
+  "name": "燒肉神保町花蓮館",
+  "rating": 4.8,
+  "reviews": 2118,
+  "lat": 23.9939471,
+  "lng": 121.6063856,
+  "hex": "0x34689f75a7670e3f:0x9b730a8b883c9428",
+  "pid": "ChIJPw5np3WfaDQRKJQ8iIsKc5s",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國盛里國盛二街42號"
+ },
+ {
+  "name": "一筷燒肉-花蓮吉安店",
+  "rating": 4.3,
+  "reviews": 525,
+  "lat": 23.9736431,
+  "lng": 121.5816722,
+  "hex": "0x34689fef45362709:0xc72065f870e04111",
+  "pid": "ChIJCSc2Re-faDQREUHgcPhlIMc",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "花蓮縣吉安鄉宜昌村中華路二段256號"
+ },
+ {
+  "name": "八百里燒肉",
+  "rating": 4.7,
+  "reviews": 1218,
+  "lat": 23.982821599999998,
+  "lng": 121.60908359999999,
+  "hex": "0x34689f35a3562629:0xad680dd9d98b5f7e",
+  "pid": "ChIJKSZWozWfaDQRfl-L2dkNaK0",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國光里明禮路26巷10號"
+ },
+ {
+  "name": "花蓮石屋燒肉",
+  "rating": 4.7,
+  "reviews": 3096,
+  "lat": 23.981478499999998,
+  "lng": 121.61337209999999,
+  "hex": "0x34689fc45cd4f08d:0x475e883108330abe",
+  "pid": "ChIJjfDUXMSfaDQRvgozCDGIXkc",
+  "cats": [
+   "日式串燒餐廳"
+  ],
+  "addr": "花蓮縣花蓮市中正路644之2號"
+ },
+ {
+  "name": "千兵衛炭火燒肉-花蓮店",
+  "rating": 4.5,
+  "reviews": 1271,
+  "lat": 23.989425699999998,
+  "lng": 121.6011283,
+  "hex": "0x34689fb9c19ce519:0xcdcdad32099b5729",
+  "pid": "ChIJGeWcwbmfaDQRKVebCTKtzc0",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國聯里國聯一路173號"
+ },
+ {
+  "name": "老時光燒肉酒肴",
+  "rating": 4.8,
+  "reviews": 23776,
+  "lat": 23.981076899999998,
+  "lng": 121.60917409999999,
+  "hex": "0x34689fc12d4055d9:0x79c7ce14739c3292",
+  "pid": "ChIJ2VVALcGfaDQRkjKccxTOx3k",
+  "cats": [
+   "居酒屋"
+  ],
+  "addr": "花蓮縣花蓮市國治里民國路88-1號"
+ },
+ {
+  "name": "海・燒肉｜預約制精緻燒肉",
+  "rating": 4.7,
+  "reviews": 609,
+  "lat": 24.0266958,
+  "lng": 121.6313241,
+  "hex": "0x346621894941cfd3:0x9fc9da00f4304fac",
+  "pid": "ChIJ089BSYkhZjQRrE8w9ADayZ8",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤"
+  ],
+  "addr": "花蓮縣新城鄉七星街53巷3號"
+ },
+ {
+  "name": "安東韓式燒烤 Korean BBQ",
+  "rating": 4.7,
+  "reviews": 503,
+  "lat": 23.9894598,
+  "lng": 121.583427,
+  "hex": "0x34689feef0f03a31:0x762579ad62878df2",
+  "pid": "ChIJMTrw8O6faDQR8o2HYq15JXY",
+  "cats": [
+   "韓式燒烤餐廳"
+  ],
+  "addr": "花蓮縣吉安鄉永安村建國路二段27號"
+ },
+ {
+  "name": "炭火燒肉工房",
+  "rating": 4.1,
+  "reviews": 1681,
+  "lat": 23.9773246,
+  "lng": 121.6064858,
+  "hex": "0x34689fc012d85229:0x6dde3354acd546b4",
+  "pid": "ChIJKVLYEsCfaDQRtEbVrFQz3m0",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主商里博愛街136號"
+ },
+ {
+  "name": "王室炭火燒烤 韓式料理🇰🇷",
+  "rating": 4.8,
+  "reviews": 455,
+  "lat": 23.976517899999997,
+  "lng": 121.601912,
+  "hex": "0x34689fb4c2804509:0x39a2b768bfed8309",
+  "pid": "ChIJCUWAwrSfaDQRCYPtv2i3ojk",
+  "cats": [
+   "韓國餐廳",
+   "炸雞外帶",
+   "韓式燒烤餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主工里民國路1-1號"
+ },
+ {
+  "name": "小巷子串燒週二不定時休假週三公休",
+  "rating": 4.7,
+  "reviews": 547,
+  "lat": 23.9757554,
+  "lng": 121.6083103,
+  "hex": "0x34689fa29abf8d37:0x10d76cca8a714bbd",
+  "pid": "ChIJN42_mqKfaDQRvUtxisps1xA",
+  "cats": [
+   "日式串燒餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主商里光復街35號"
+ },
+ {
+  "name": "路邊烤肉WildBBQ 花蓮奇萊店（花蓮必吃烤肉推薦／花蓮宵夜深夜晚上美食／花蓮聚餐餐廳）",
+  "rating": 4.2,
+  "reviews": 1542,
+  "lat": 23.979799,
+  "lng": 121.60274849999999,
+  "hex": "0x34689fbcc3a8ba99:0x2a1e1d96bcca6e50",
+  "pid": "ChIJmbqow7yfaDQRUG7KvJYdHio",
+  "cats": [
+   "日式串燒餐廳",
+   "燒烤",
+   "餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國華里林森路295號"
+ },
+ {
+  "name": "蒜香燒烤",
+  "rating": 4.8,
+  "reviews": 141,
+  "lat": 23.9807711,
+  "lng": 121.5875126,
+  "hex": "0x34689fdedcda368d:0x5ffa78ae38d7dc26",
+  "pid": "ChIJjTba3N6faDQRJtzXOK54-l8",
+  "cats": [
+   "酒吧扒房"
+  ],
+  "addr": "花蓮縣吉安鄉勝安村自強路213號"
+ },
+ {
+  "name": "牛匠太郎x直火炙燒丼飯",
+  "rating": 4.8,
+  "reviews": 2216,
+  "lat": 23.980591999999998,
+  "lng": 121.6039661,
+  "hex": "0x34689f461ebd4ce1:0x33cd94a1d1585fda",
+  "pid": "ChIJ4Uy9HkafaDQR2l9Y0aGUzTM",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國華里林森路331號"
+ },
+ {
+  "name": "高大俠海鮮燒烤Bar",
+  "rating": 4.9,
+  "reviews": 3594,
+  "lat": 23.972374499999997,
+  "lng": 121.6126848,
+  "hex": "0x34689feb477859eb:0x577c26f5393c2b15",
+  "pid": "ChIJ61l4R-ufaDQRFSs8OfUmfFc",
+  "cats": [
+   "酒吧扒房"
+  ],
+  "addr": "花蓮縣花蓮市民主里中山路50號"
+ }
+]

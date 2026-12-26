@@ -1,0 +1,234 @@
+[
+ {
+  "name": "榯玖珈琲所 |彰化咖啡廳 咖啡外帶 手沖咖啡 彰化甜點 彰化下午茶推薦 19NINETEEN COFFEE |",
+  "rating": 4.9,
+  "reviews": 642,
+  "lat": 24.0775445,
+  "lng": 120.541299,
+  "hex": "0x3469393f1ec229a1:0xacfcf08afdfdf7f1",
+  "pid": "ChIJoSnCHj85aTQR8ff9_Yrw_Kw",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "彰化縣彰化市大同里太平街118號"
+ },
+ {
+  "name": "Coffee Drinkone 桔萬咖啡",
+  "rating": 4.9,
+  "reviews": 564,
+  "lat": 24.0798237,
+  "lng": 120.53846109999999,
+  "hex": "0x346939fe320817a3:0xece3f91d362ee5f0",
+  "pid": "ChIJoxcIMv45aTQR8OUuNh354-w",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣彰化市長樂里永興街90號"
+ },
+ {
+  "name": "Chin coffee",
+  "rating": 4.8,
+  "reviews": 361,
+  "lat": 24.074581199999997,
+  "lng": 120.5356089,
+  "hex": "0x34693910ec7be313:0x738ead14b10e5944",
+  "pid": "ChIJE-N77BA5aTQRRFkOsRStjnM",
+  "cats": [
+   "咖啡店",
+   "雪茄店",
+   "甜品餐廳",
+   "手工藝品"
+  ],
+  "addr": "彰化縣彰化市大竹里西安里華山路273巷21號"
+ },
+ {
+  "name": "咖啡 烟 (無預約服務)",
+  "rating": 4.7,
+  "reviews": 2687,
+  "lat": 24.0772181,
+  "lng": 120.53900549999999,
+  "hex": "0x346939f964e85b5b:0x3a070e7df7df05d2",
+  "pid": "ChIJW1voZPk5aTQR0gXf930OBzo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣彰化市富貴里永樂街199號"
+ },
+ {
+  "name": "Skinny Cafe 瘦子咖啡｜彰化店",
+  "rating": 4.7,
+  "reviews": 2480,
+  "lat": 24.08041,
+  "lng": 120.5398505,
+  "hex": "0x34693894040648ab:0x2c2b7d0c6851bea",
+  "pid": "ChIJq0gGBJQ4aTQR6huFxtC3wgI",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "彰化縣彰化市長樂里光復路143巷4號"
+ },
+ {
+  "name": "暗街仔巷 咖啡藝文空間",
+  "rating": 4.9,
+  "reviews": 1512,
+  "lat": 24.0790769,
+  "lng": 120.541958,
+  "hex": "0x3469392b860e0379:0xf4cbaaf429ed4b68",
+  "pid": "ChIJeQMOhis5aTQRaEvtKfSqy_Q",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣彰化市光華里民生路195巷32號"
+ },
+ {
+  "name": "Anki Coffee Stand",
+  "rating": 4.7,
+  "reviews": 550,
+  "lat": 24.0789199,
+  "lng": 120.53904899999999,
+  "hex": "0x346939000d657c9f:0x2be3057a617d1042",
+  "pid": "ChIJn3xlDQA5aTQRQhB9YXoF4ys",
+  "cats": [
+   "咖啡店",
+   "外帶咖啡專賣店"
+  ],
+  "addr": "彰化縣彰化市中央里長安街178巷10號"
+ },
+ {
+  "name": "Chiu House Café(彰啡）",
+  "rating": 4.9,
+  "reviews": 114,
+  "lat": 24.0713331,
+  "lng": 120.524987,
+  "hex": "0x346947e61e2112e7:0xefb9d085c0b14bd2",
+  "pid": "ChIJ5xIhHuZHaTQR0kuxwIXQue8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣彰化市平和里林森西路9-1號"
+ },
+ {
+  "name": "咪咖啡 Mi_cafe'外帶專門",
+  "rating": 4.9,
+  "reviews": 231,
+  "lat": 24.07941,
+  "lng": 120.539745,
+  "hex": "0x34693984f9fc9c3d:0x63a36d020f4c4184",
+  "pid": "ChIJPZz8-YQ5aTQRhEFMDwJto2M",
+  "cats": [
+   "外帶咖啡專賣店",
+   "甜品店"
+  ],
+  "addr": "彰化縣彰化市長樂里陳稜路1號 189號之"
+ },
+ {
+  "name": "CAFE!N 硬咖啡 彰化中山門市",
+  "rating": 4.4,
+  "reviews": 260,
+  "lat": 24.0861259,
+  "lng": 120.5578101,
+  "hex": "0x346939615059e84d:0xc2b89ff0dd7f0557",
+  "pid": "ChIJTehZUGE5aTQRVwV_3fCfuMI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣彰化市中⼭路三段185巷8號"
+ },
+ {
+  "name": "隱園咖啡 Hidden Garden café",
+  "rating": 4.9,
+  "reviews": 232,
+  "lat": 24.0650937,
+  "lng": 120.533323,
+  "hex": "0x346939a3409bbee3:0x4098f092d314770",
+  "pid": "ChIJ476bQKM5aTQRcEcxLQmPCQQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣彰化市南瑤里中正路二段800巷7號No. 9"
+ },
+ {
+  "name": "FUFU HYGGE coffee & pop shop",
+  "rating": 4.3,
+  "reviews": 2391,
+  "lat": 24.071575,
+  "lng": 120.54008549999999,
+  "hex": "0x3469390036cead3d:0x426edbd72608bd6d",
+  "pid": "ChIJPa3ONgA5aTQRbb0IJtfbbkI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣彰化市成功里南瑤路255號"
+ },
+ {
+  "name": "裝咖所在(休假日請看公告)",
+  "rating": 4.9,
+  "reviews": 349,
+  "lat": 24.073083699999998,
+  "lng": 120.5436064,
+  "hex": "0x346939ccaf7b4d61:0xb4d04c8a1ddeca5a",
+  "pid": "ChIJYU17r8w5aTQRWsreHYpM0LQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣彰化市華北里光華街142號"
+ },
+ {
+  "name": "Tzemdas Kaffa 手作.獨立思考咖啡",
+  "rating": 4.8,
+  "reviews": 1201,
+  "lat": 24.0905025,
+  "lng": 120.5451914,
+  "hex": "0x346938bea08524a7:0x49148066f334f808",
+  "pid": "ChIJpySFoL44aTQRCPg082aAFEk",
+  "cats": [
+   "咖啡店",
+   "舞蹈學院",
+   "花店",
+   "手芸教室",
+   "繪畫課"
+  ],
+  "addr": "彰化縣彰化市下廍里自強路248號"
+ },
+ {
+  "name": "Mor coffee",
+  "rating": 4.3,
+  "reviews": 1192,
+  "lat": 24.0742639,
+  "lng": 120.53723079999999,
+  "hex": "0x346939000ec305d9:0x348d6fce408ef468",
+  "pid": "ChIJ2QXDDgA5aTQRaPSOQM5vjTQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣彰化市民族路361巷75號"
+ },
+ {
+  "name": "Dreamers Coffee 彰化彰基店",
+  "rating": 4.3,
+  "reviews": 433,
+  "lat": 24.071472099999998,
+  "lng": 120.5419637,
+  "hex": "0x3469390023c69abb:0x5855c95250ec6bd9",
+  "pid": "ChIJu5rGIwA5aTQR2WvsUFLJVVg",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣彰化市成功里旭光西路22號"
+ },
+ {
+  "name": "53咖啡",
+  "rating": 4.9,
+  "reviews": 302,
+  "lat": 24.0752998,
+  "lng": 120.5421296,
+  "hex": "0x3469388fcda24e67:0x6abfb9c705254a1",
+  "pid": "ChIJZ06izY84aTQRoVRScJz7qwY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "彰化縣彰化市永生里民權路53巷2號"
+ }
+]

@@ -1,0 +1,221 @@
+[
+ {
+  "name": "初口甜點(無訂位服務)",
+  "rating": 4.6,
+  "reviews": 993,
+  "lat": 24.5626648,
+  "lng": 120.8305709,
+  "hex": "0x3469ad2d72e656c3:0x6b948aa2b72dec9",
+  "pid": "ChIJw1bmci2taTQRyd5yK6pIuQY",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "苗栗縣苗栗市玉華里玉清路142-1號"
+ },
+ {
+  "name": "蘭庭甜點舖（週三公休）",
+  "rating": 4.7,
+  "reviews": 450,
+  "lat": 24.5417564,
+  "lng": 120.838348,
+  "hex": "0x3469abeb729016b5:0xfbf2b7bfd7d6cec5",
+  "pid": "ChIJtRaQcuuraTQRxc7W17-38vs",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "苗栗縣公館鄉尖山村302-6號"
+ },
+ {
+  "name": "Rubato Handmade Lab.（預訂制）",
+  "rating": 4.9,
+  "reviews": 58,
+  "lat": 24.5587409,
+  "lng": 120.818423,
+  "hex": "0x3469ab15112b81bb:0x7cffa4d9d91f3eb4",
+  "pid": "ChIJu4ErERWraTQRtD4f2dmk_3w",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "苗栗縣苗栗市新都街27號"
+ },
+ {
+  "name": "屋裡工作室《甜點咖啡廳》",
+  "rating": 4.8,
+  "reviews": 174,
+  "lat": 24.6156257,
+  "lng": 120.78802839999999,
+  "hex": "0x3469af002efd5309:0xfc8ea5797d81021e",
+  "pid": "ChIJCVP9LgCvaTQRHgKBfXmljvw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "苗栗縣後龍鎮北龍里中華路64-19號"
+ },
+ {
+  "name": "Bonbons乳酪蛋糕專賣店（如遇店休歡迎至Bonbons甜點旗艦店）",
+  "rating": 4.9,
+  "reviews": 1078,
+  "lat": 24.5528647,
+  "lng": 120.81767989999999,
+  "hex": "0x3442a99e45dad20b:0x5b2bd3226645f79e",
+  "pid": "ChIJC9LaRZ6pQjQRnvdFZiLTK1s",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "苗栗縣苗栗市新苗里日新街5號"
+ },
+ {
+  "name": "Bonbons甜點・旗艦店 苗栗伴手禮｜十大金選｜特色禮盒",
+  "rating": 4.8,
+  "reviews": 217,
+  "lat": 24.5704079,
+  "lng": 120.81989779999999,
+  "hex": "0x3469ad000db71f21:0xe09e26a5c004afd6",
+  "pid": "ChIJIR-3DQCtaTQR1q8EwKUmnuA",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "苗栗縣苗栗市北苗里英明街68號"
+ },
+ {
+  "name": "庫魯咖啡烘焙（無供應甜點）Koorull Coffee Roastery",
+  "rating": 4.9,
+  "reviews": 310,
+  "lat": 24.552822799999998,
+  "lng": 120.81713579999999,
+  "hex": "0x3469ab7150103207:0x1bcb43fded0c05bb",
+  "pid": "ChIJBzIQUHGraTQRuwUM7f1Dyxs",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "蒸餾咖啡吧"
+  ],
+  "addr": "苗栗縣苗栗市高苗里中正路832號"
+ },
+ {
+  "name": "七成商行70%品茶空間 X Emily艾蜜莉甜點",
+  "rating": 4.9,
+  "reviews": 875,
+  "lat": 24.5850755,
+  "lng": 120.88606999999999,
+  "hex": "0x3469ad005031d065:0xa90c1035b6e097fb",
+  "pid": "ChIJZdAxUACtaTQR-5fgtjUQDKk",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "甜品餐廳",
+   "餐廳",
+   "茶藝館"
+  ],
+  "addr": "苗栗縣頭屋鄉明德村明德路92號"
+ },
+ {
+  "name": "植感咖啡 BotanicalCafe",
+  "rating": 4.6,
+  "reviews": 2803,
+  "lat": 24.5674563,
+  "lng": 120.8209705,
+  "hex": "0x3469ac0e7e4244c7:0x2272c4f6cefaa3ae",
+  "pid": "ChIJx0RCfg6saTQRrqP6zvbEciI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "苗栗縣苗栗市北苗里英才路55號"
+ },
+ {
+  "name": "Tommy café 糖迷",
+  "rating": 4.3,
+  "reviews": 550,
+  "lat": 24.5663152,
+  "lng": 120.81659189999999,
+  "hex": "0x3469ac0f4668ee71:0x42ce959e06ac5f5f",
+  "pid": "ChIJce5oRg-saTQRX1-sBp6VzkI",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "苗栗縣苗栗市北苗里自治路217號"
+ },
+ {
+  "name": "lilli小栗所｜司康肉桂捲｜公休詳見IG公告",
+  "rating": 4.9,
+  "reviews": 247,
+  "lat": 24.551903,
+  "lng": 120.81882859999999,
+  "hex": "0x3469ab1dda2def5f:0x296e9f3528a4a63a",
+  "pid": "ChIJX-8t2h2raTQROqakKDWfbik",
+  "cats": [
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "苗栗縣苗栗市新苗里新東街48號"
+ },
+ {
+  "name": "墨湘咖啡",
+  "rating": 4.9,
+  "reviews": 1097,
+  "lat": 24.5651178,
+  "lng": 120.81986029999999,
+  "hex": "0x3469ad09b9cbe903:0x7dfee6744dc218d9",
+  "pid": "ChIJA-nLuQmtaTQR2RjCTXTm_n0",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "餐廳"
+  ],
+  "addr": "苗栗縣苗栗市縣府路102號人面向青年創業指揮部大樓往左側走『最後方左側有顆一甲子大榕樹』1f"
+ },
+ {
+  "name": "甜蜜密爆餡雞蛋仔 - 苗栗至公店",
+  "rating": 4.8,
+  "reviews": 58,
+  "lat": 24.564675899999997,
+  "lng": 120.8115395,
+  "hex": "0x3469ad59d8848c03:0x640998c106b8a3df",
+  "pid": "ChIJA4yE2FmtaTQR36O4BsGYCWQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "苗栗縣苗栗市福麗里至公路482號"
+ },
+ {
+  "name": "食點心",
+  "rating": 4.8,
+  "reviews": 1320,
+  "lat": 24.496437999999998,
+  "lng": 120.788128,
+  "hex": "0x3469a9e7ab325dab:0x6da4a4b1f9678c52",
+  "pid": "ChIJq10yq-epaTQRUoxn-bGkpG0",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "苗栗縣銅鑼鄉朝陽村中山路215號"
+ },
+ {
+  "name": "萌虎燒",
+  "rating": 4.7,
+  "reviews": 436,
+  "lat": 24.5650846,
+  "lng": 120.82338569999999,
+  "hex": "0x3469abf39f69cbd5:0xf4b93d266c3df30e",
+  "pid": "ChIJ1ctpn_OraTQRDvM9bCY9ufQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "苗栗縣苗栗市建功里中山路203號"
+ },
+ {
+  "name": "雪寶｜冰品甜點🍧",
+  "rating": 4.5,
+  "reviews": 82,
+  "lat": 24.5493323,
+  "lng": 120.8153265,
+  "hex": "0x3469ab369f5b95c7:0xedbdacde888c5a66",
+  "pid": "ChIJx5VbnzaraTQRZlqMiN6sve0",
+  "cats": [
+   "冰品飲料店"
+  ],
+  "addr": "苗栗縣苗栗市恭敬里恭敬路43號"
+ }
+]

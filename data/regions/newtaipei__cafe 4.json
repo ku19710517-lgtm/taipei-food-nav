@@ -1,0 +1,273 @@
+[
+ {
+  "name": "The Mean Coffee 樂命咖啡",
+  "rating": 4.8,
+  "reviews": 464,
+  "lat": 25.0681022,
+  "lng": 121.6620093,
+  "hex": "0x345d53dba8e3afdb:0xdda6e289687e623d",
+  "pid": "ChIJ26_jqNtTXTQRPWJ-aInipt0",
+  "cats": [
+   "咖啡店",
+   "外帶咖啡專賣店",
+   "甜品店",
+   "熱狗餐廳",
+   "餐廳",
+   "輕食餐廳"
+  ],
+  "addr": "新北市汐止區新昌里汐科路23號"
+ },
+ {
+  "name": "林椐咖啡-自家烘焙咖啡|商業合作|甜點|可頌(店休日依粉絲專頁公告為主)",
+  "rating": 4.7,
+  "reviews": 2846,
+  "lat": 25.022842699999998,
+  "lng": 121.4174515,
+  "hex": "0x3442a7119deb55e7:0x2d23c1777d2ab3a8",
+  "pid": "ChIJ51XrnRGnQjQRqLMqfXfBIy0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區裕民里中正路新生巷55號"
+ },
+ {
+  "name": "92度半咖啡 新北汐止號 Coffee Togo 咖啡外帶隨行吧",
+  "rating": 4.8,
+  "reviews": 102,
+  "lat": 25.070237,
+  "lng": 121.6622476,
+  "hex": "0x345d53d18629c235:0xa18e7700e2da5ba3",
+  "pid": "ChIJNcIphtFTXTQRo1va4gB3jqE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市汐止區信望里中正路33號"
+ },
+ {
+  "name": "五十山咖啡（營業時間F B有公告）",
+  "rating": 4.8,
+  "reviews": 1384,
+  "lat": 25.0640327,
+  "lng": 121.6966277,
+  "hex": "0x345d53b8aab8347b:0x381d2811783c0f78",
+  "pid": "ChIJezS4qrhTXTQReA88eBEoHTg",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市汐止區東山里汐平路二段39號"
+ },
+ {
+  "name": "五指山星城咖啡",
+  "rating": 4.2,
+  "reviews": 3985,
+  "lat": 25.1259417,
+  "lng": 121.6046609,
+  "hex": "0x3442ad356bd70fef:0xef3e63ece8fd3d39",
+  "pid": "ChIJ7w_XazWtQjQROT396OxjPu8",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "新北市汐止區汐萬路三段"
+ },
+ {
+  "name": "深坑廳咖啡shenkeng coffee 【新北 深坑 咖啡廳推薦】 手沖咖啡|虹吸式咖啡|自家烘焙咖啡豆|人氣咖啡廳|特色咖啡廳|必吃手工甜點|菊韻提拉米蘇蛋糕|文青網美打卡咖啡館|熱門下午茶推薦",
+  "rating": 3.9,
+  "reviews": 380,
+  "lat": 25.001717,
+  "lng": 121.6151888,
+  "hex": "0x3442ab0936b8235d:0xf3be0a9aad7cf25c",
+  "pid": "ChIJXSO4NgmrQjQRXPJ8rZoKvvM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市深坑區深坑里深坑街55號"
+ },
+ {
+  "name": "咖啡172號(自家烘焙)",
+  "rating": 4.7,
+  "reviews": 1331,
+  "lat": 25.066399,
+  "lng": 121.68997069999999,
+  "hex": "0x345d53bbedc60bc5:0xe132eae39e15900b",
+  "pid": "ChIJxQvG7btTXTQRC5AVnuPqMuE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市汐止區保新里汐平路一段172號"
+ },
+ {
+  "name": "來可咖啡 LAGO CAFE",
+  "rating": 4.7,
+  "reviews": 630,
+  "lat": 25.0715352,
+  "lng": 121.6309301,
+  "hex": "0x345d530069f4443d:0x4f31b5d3f45e2135",
+  "pid": "ChIJPUT0aQBTXTQRNSFe9NO1MU8",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "新北市汐止區金龍里湖前街105號1樓"
+ },
+ {
+  "name": "D'or Cafe",
+  "rating": 4.6,
+  "reviews": 4496,
+  "lat": 25.063651999999998,
+  "lng": 121.45837929999999,
+  "hex": "0x3442a890427a75f1:0xab44696848631db5",
+  "pid": "ChIJ8XV6QpCoQjQRtR1jSGhpRKs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區福興里五工路66號1樓"
+ },
+ {
+  "name": "德正咖啡 – – by Jinfu",
+  "rating": 4.5,
+  "reviews": 987,
+  "lat": 25.0703464,
+  "lng": 121.63585479999999,
+  "hex": "0x345d53c51cd1f871:0x5a2dd26c90bdc9e4",
+  "pid": "ChIJcfjRHMVTXTQR5Mm9kGzSLVo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市汐止區湖光里康寧街598之1號"
+ },
+ {
+  "name": "鵲 Kasasagi Coffee Roasters（自家烘焙咖啡專門店）",
+  "rating": 4.9,
+  "reviews": 2837,
+  "lat": 25.040526,
+  "lng": 121.573115,
+  "hex": "0x3442ab894e1b48eb:0x141ec824cc85c96a",
+  "pid": "ChIJ60gbTomrQjQRasmFzCTIHhQ",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "臺北市信義區廣居里忠孝東路五段236巷3弄19號"
+ },
+ {
+  "name": "Turtle House 小屋 • 龜 ｜咖啡店",
+  "rating": 4.9,
+  "reviews": 476,
+  "lat": 25.067276,
+  "lng": 121.65319099999999,
+  "hex": "0x345d53db9ed02229:0x5b61ab9456d14dfd",
+  "pid": "ChIJKSLQnttTXTQR_U3RVpSrYVs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市汐止區智慧里大同路二段273號一樓之二"
+ },
+ {
+  "name": "吾家咖啡·布丁專門店",
+  "rating": 4.6,
+  "reviews": 261,
+  "lat": 25.0629918,
+  "lng": 121.6605853,
+  "hex": "0x345d533c101ca137:0x9139ff43325dd1c4",
+  "pid": "ChIJN6EcEDxTXTQRxNFdMkP_OZE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市汐止區秀峰里仁愛路59號"
+ },
+ {
+  "name": "QahWA Cafe",
+  "rating": 4.1,
+  "reviews": 47,
+  "lat": 25.060652599999997,
+  "lng": 121.64726019999999,
+  "hex": "0x345d53bcf3655b29:0xa799c89aea23dafa",
+  "pid": "ChIJKVtl87xTXTQR-toj6prImac",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市汐止區文化里新台五路一段86號"
+ },
+ {
+  "name": "Vennel coffee（紐斯咖啡）",
+  "rating": 4.6,
+  "reviews": 67,
+  "lat": 25.061683,
+  "lng": 121.64596069999999,
+  "hex": "0x345d52360f8a4061:0x8ccecabf932a0e09",
+  "pid": "ChIJYUCKDzZSXTQRCQ4qk7_Kzow",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "新北市汐止區文化里新台五路一段79號號 B1"
+ },
+ {
+  "name": "山林咖啡Coffee Roaster ｜自家烘焙、虹吸專門、單品拿鐵 ｜",
+  "rating": 4.9,
+  "reviews": 837,
+  "lat": 25.021354,
+  "lng": 121.42779999999999,
+  "hex": "0x3442a7deee268101:0xa4b1b1caa634de96",
+  "pid": "ChIJAYEm7t6nQjQRlt40psqxsaQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區民全里民安路278號"
+ },
+ {
+  "name": "楓堤咖啡",
+  "rating": 4.5,
+  "reviews": 334,
+  "lat": 25.114820899999998,
+  "lng": 121.59892339999999,
+  "hex": "0x3442ad10b12cb649:0x1aceeed26592703d",
+  "pid": "ChIJSbYssRCtQjQRPXCSZdLuzho",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市汐止區長青里長青路432號"
+ },
+ {
+  "name": "Laifu coffee 來福咖啡//自家烘焙、咖啡豆批發、整模蛋糕4天前訂、不接待12歲以下兒童//",
+  "rating": 4.7,
+  "reviews": 1226,
+  "lat": 25.0253639,
+  "lng": 121.427533,
+  "hex": "0x3442a7ad60170a07:0x7045a458eb35949b",
+  "pid": "ChIJBwoXYK2nQjQRm5Q161ikRXA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區後港里建安街40巷22號"
+ },
+ {
+  "name": "CA.1 Coffee",
+  "rating": 4.5,
+  "reviews": 510,
+  "lat": 25.0323383,
+  "lng": 121.43487479999999,
+  "hex": "0x3442add0f68d580f:0xa490b06258e66189",
+  "pid": "ChIJD1iN9tCtQjQRiWHmWGKwkKQ",
+  "cats": [
+   "咖啡店",
+   "早午餐餐廳",
+   "咖啡烘焙廠"
+  ],
+  "addr": "新北市新莊區福營路79號"
+ },
+ {
+  "name": "A爸咖啡",
+  "rating": 4.9,
+  "reviews": 64,
+  "lat": 25.0681117,
+  "lng": 121.6379274,
+  "hex": "0x345d537f6b607249:0xd4868b0657885843",
+  "pid": "ChIJSXJga39TXTQRQ1iIVwaLhtQ",
+  "cats": [
+   "外帶咖啡專賣店"
+  ],
+  "addr": "新北市汐止區康福里福德一路107-1號"
+ }
+]

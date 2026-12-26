@@ -1,0 +1,271 @@
+[
+ {
+  "name": "Shah Pâtisserie・夏 甜點",
+  "rating": 4.8,
+  "reviews": 949,
+  "lat": 22.639580199999997,
+  "lng": 120.3198115,
+  "hex": "0x346e05807dd4592b:0x1169ff14529e8f10",
+  "pid": "ChIJK1nUfYAFbjQREI-eUhT_aRE",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "甜品餐廳",
+   "法式糕餅店"
+  ],
+  "addr": "高雄市三民區九如一路823號1樓"
+ },
+ {
+  "name": "Oh là là Pâtisserie 法式甜點",
+  "rating": 4.9,
+  "reviews": 1743,
+  "lat": 22.6401546,
+  "lng": 120.2991005,
+  "hex": "0x346e05d62bb8dfb9:0x8c52105d51d0c3c4",
+  "pid": "ChIJud-4K9YFbjQRxMPQUV0QUow",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "高雄市三民區鐵道三街158號"
+ },
+ {
+  "name": "屋裏有甜點WULI",
+  "rating": 4.6,
+  "reviews": 2177,
+  "lat": 22.630086799999997,
+  "lng": 120.3100092,
+  "hex": "0x346e0588041dab2b:0x3004c5726d7afa00",
+  "pid": "ChIJK6sdBIgFbjQRAPp6bXLFBDA",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "高雄市新興區德望里渤海街153號1樓"
+ },
+ {
+  "name": "Alice Brownie 高雄店",
+  "rating": 4.8,
+  "reviews": 154,
+  "lat": 22.629533,
+  "lng": 120.300039,
+  "hex": "0x346e056d42b73567:0x9d99c253184fd095",
+  "pid": "ChIJZzW3Qm0FbjQRldBPGFPCmZ0",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "高雄市新興區大明里自立橫路33號"
+ },
+ {
+  "name": "兔思糖法式甜點",
+  "rating": 4.7,
+  "reviews": 1998,
+  "lat": 22.631880799999998,
+  "lng": 120.3269067,
+  "hex": "0x346e0363faf3396f:0x9c1499a35ca8fe03",
+  "pid": "ChIJbznz-mMDbjQRA_6oXKOZFJw",
+  "cats": [
+   "甜品店",
+   "法式糕餅店"
+  ],
+  "addr": "高雄市苓雅區正文里家齊路29號"
+ },
+ {
+  "name": "小倉廚（甜點、咖啡）",
+  "rating": 4.8,
+  "reviews": 719,
+  "lat": 22.6147003,
+  "lng": 120.2982692,
+  "hex": "0x346e058583d1fb75:0x4b6c17dc644e4152",
+  "pid": "ChIJdfvRg4UFbjQRUkFOZNwXbEs",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "高雄市苓雅區城北里自強三路79巷21號"
+ },
+ {
+  "name": "京都苑日式甜點專賣｜美麗島旗艦店",
+  "rating": 4.5,
+  "reviews": 557,
+  "lat": 22.6316688,
+  "lng": 120.30222309999999,
+  "hex": "0x346e052f0d01636f:0x818f6beea95b8e0a",
+  "pid": "ChIJb2MBDS8FbjQRCo5bqe5rj4E",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "高雄市新興區明莊里中山一路115號B1"
+ },
+ {
+  "name": "望思甜點Once Dessert（全預訂制：高雄手工喜餅.彌月.婚禮蛋糕.生日蛋糕）",
+  "rating": 4.5,
+  "reviews": 1379,
+  "lat": 22.6238018,
+  "lng": 120.2845794,
+  "hex": "0x346e052f7721baff:0xcb0a1237581b29b4",
+  "pid": "ChIJ_7ohdy8FbjQRtCkbWDcSCss",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "高雄市鹽埕區光明里莒光街171號"
+ },
+ {
+  "name": "貓草甜手工甜點CatnipSweet（不定休，營業時間請看貼文）",
+  "rating": 4.8,
+  "reviews": 280,
+  "lat": 22.6207562,
+  "lng": 120.3104549,
+  "hex": "0x346e05faf42316ab:0xed7764663b7b1402",
+  "pid": "ChIJqxYj9PoFbjQRAhR7O2Zkd-0",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "高雄市苓雅區晴朗里四維三路8巷51號"
+ },
+ {
+  "name": "Chill Bake",
+  "rating": 4.5,
+  "reviews": 1206,
+  "lat": 22.621172599999998,
+  "lng": 120.2867114,
+  "hex": "0x346e04786c20b67b:0xdef0a22a4c84d5da",
+  "pid": "ChIJe7YgbHgEbjQR2tWETCqi8N4",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "高雄市鹽埕區南端里五福四路63巷37號"
+ },
+ {
+  "name": "晴。晨甜點咖啡",
+  "rating": 4.7,
+  "reviews": 779,
+  "lat": 22.634695,
+  "lng": 120.296064,
+  "hex": "0x346e057055e8c929:0xbf7b8c3f12cbc51a",
+  "pid": "ChIJKcnoVXAFbjQRGsXLEj-Me78",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "高雄市前金區長城里瑞源路181號"
+ },
+ {
+  "name": "蘇西 Susie（ 甜點12:30開始供應 ）",
+  "rating": 4.7,
+  "reviews": 433,
+  "lat": 22.6283271,
+  "lng": 120.3099714,
+  "hex": "0x346e05a8249ebae5:0xf95127c6a2ec57e3",
+  "pid": "ChIJ5bqeJKgFbjQR41fsosYnUfk",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "高雄市新興區德望里錦田路11號"
+ },
+ {
+  "name": "晴。晨Morning Sun",
+  "rating": 4.6,
+  "reviews": 641,
+  "lat": 22.6208976,
+  "lng": 120.298339,
+  "hex": "0x346e048617120ad5:0x71ab7a32ca6b997f",
+  "pid": "ChIJ1QoSF4YEbjQRf5lryjJ6q3E",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "高雄市前金區文西里文武三街190號"
+ },
+ {
+  "name": "懂懂甜點工作室",
+  "rating": 4.9,
+  "reviews": 252,
+  "lat": 22.6477862,
+  "lng": 120.3237456,
+  "hex": "0x346e05f5afc74311:0x170fb0fdb72c6573",
+  "pid": "ChIJEUPHr_UFbjQRc2Ust_2wDxc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "高雄市三民區正順里建昌路9號"
+ },
+ {
+  "name": "厚山 Hòu Shān",
+  "rating": 4.8,
+  "reviews": 265,
+  "lat": 22.6465811,
+  "lng": 120.2913822,
+  "hex": "0x346e05bf25a00651:0x388e458d92501bea",
+  "pid": "ChIJUQagJb8FbjQR6htQko1Fjjg",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "高雄市三民區德西里中華二路337號"
+ },
+ {
+  "name": "陪伴甜點（可麗露專賣）",
+  "rating": 4.6,
+  "reviews": 883,
+  "lat": 22.6402014,
+  "lng": 120.29719929999999,
+  "hex": "0x346e05710198f587:0x5d97e8332a41a885",
+  "pid": "ChIJh_WYAXEFbjQRhahBKjPol10",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "高雄市三民區立業里鐵道三街266號"
+ },
+ {
+  "name": "GALAKO 旮旯子｜可頌｜咖啡｜澳洲甜點",
+  "rating": 4.8,
+  "reviews": 1504,
+  "lat": 22.6021079,
+  "lng": 120.3060869,
+  "hex": "0x346e03ad2f6e6cf5:0xeadbc22a9dac59c",
+  "pid": "ChIJ9WxuL60DbjQRnMXaqSK8rQ4",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "高雄市前鎮區忠純里中華五路979號"
+ },
+ {
+  "name": "Ciao Jessy手作甜點",
+  "rating": 4.5,
+  "reviews": 562,
+  "lat": 22.6304212,
+  "lng": 120.31218659999999,
+  "hex": "0x346e04973095c89f:0x6f94206eef8ef984",
+  "pid": "ChIJn8iVMJcEbjQRhPmO724glG8",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "高雄市新興區中正三路1-15號1樓"
+ },
+ {
+  "name": "榕點 dessert bar（現場候位）",
+  "rating": 4.8,
+  "reviews": 1021,
+  "lat": 22.6345113,
+  "lng": 120.314725,
+  "hex": "0x346e05c64e03f413:0xb9beafec6a3856ba",
+  "pid": "ChIJE_QDTsYFbjQRulY4auyvvrk",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "酒吧"
+  ],
+  "addr": "高雄市新興區順昌里尚文街11巷5號"
+ },
+ {
+  "name": "15-1甜點屋",
+  "rating": 4.9,
+  "reviews": 8775,
+  "lat": 22.6262933,
+  "lng": 120.27961619999999,
+  "hex": "0x346e0473fbafeb33:0x57d8cf8e47b700cc",
+  "pid": "ChIJM-uv-3MEbjQRzAC3R47P2Fc",
+  "cats": [
+   "甜品店",
+   "餅店"
+  ],
+  "addr": "高雄市鹽埕區教仁里大安街129號"
+ }
+]

@@ -1,0 +1,271 @@
+[
+ {
+  "name": "時刻暖鍋",
+  "rating": 4.9,
+  "reviews": 4356,
+  "lat": 22.9814296,
+  "lng": 120.2109912,
+  "hex": "0x346e774ac40fc249:0x8cb1fc6898ae60a6",
+  "pid": "ChIJScIPxEp3bjQRpmCumGj8sYw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市中西區法華里健康路一段26號"
+ },
+ {
+  "name": "熟鍋",
+  "rating": 4.9,
+  "reviews": 2380,
+  "lat": 22.9986847,
+  "lng": 120.2295159,
+  "hex": "0x346e776ae087d903:0x17e240e87cae6bf3",
+  "pid": "ChIJA9mH4Gp3bjQR82uufOhA4hc",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳",
+   "壽喜燒和日式火鍋餐廳",
+   "涮涮鍋餐廳",
+   "壽喜燒餐廳"
+  ],
+  "addr": "臺南市東區東和路30號"
+ },
+ {
+  "name": "花花世界鍋物",
+  "rating": 4.6,
+  "reviews": 6887,
+  "lat": 22.9957003,
+  "lng": 120.2331016,
+  "hex": "0x346e77a086fed823:0x48934be9d05fd47",
+  "pid": "ChIJI9j-hqB3bjQRR_0Fnb40iQQ",
+  "cats": [
+   "火鍋餐廳",
+   "海鮮餐廳"
+  ],
+  "addr": "臺南市東區莊敬路118號"
+ },
+ {
+  "name": "藏菋SHABU",
+  "rating": 4.9,
+  "reviews": 477,
+  "lat": 22.9977765,
+  "lng": 120.2058806,
+  "hex": "0x346e77206d1fa073:0x58640bd86d71817f",
+  "pid": "ChIJc6AfbSB3bjQRf4FxbdgLZFg",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市中西區赤嵌里觀亭街79號"
+ },
+ {
+  "name": "陶湘涮涮鍋",
+  "rating": 4.7,
+  "reviews": 328,
+  "lat": 23.0025402,
+  "lng": 120.1949423,
+  "hex": "0x346e77001be99b33:0x2ae55badf8b1c2fe",
+  "pid": "ChIJM5vpGwB3bjQR_sKx-K1b5So",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市北區雙安里成功路586之5號及600巷2號1樓"
+ },
+ {
+  "name": "井賀鍋物 文賢旗艦店",
+  "rating": 4.7,
+  "reviews": 2364,
+  "lat": 23.0060812,
+  "lng": 120.1959488,
+  "hex": "0x346e7700425e615f:0x5db190e779940351",
+  "pid": "ChIJX2FeQgB3bjQRUQOUeeeQsV0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市北區文成里文賢一路77號"
+ },
+ {
+  "name": "嗑肉石鍋 台南東門店",
+  "rating": 4.7,
+  "reviews": 2286,
+  "lat": 22.982147299999998,
+  "lng": 120.2283303,
+  "hex": "0x346e7768f1267765:0xa8872d2850d40043",
+  "pid": "ChIJZXcm8Wh3bjQRQwDUUCgth6g",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺南市東區富強里東門路二段387號"
+ },
+ {
+  "name": "哞麻溫體牛肉火鍋",
+  "rating": 4.7,
+  "reviews": 2124,
+  "lat": 22.9898421,
+  "lng": 120.23397539999999,
+  "hex": "0x346e77e922367063:0xc60c4042efd2f60a",
+  "pid": "ChIJY3A2Iul3bjQRCvbS70JADMY",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺南市東區後甲里中華東路一段219號"
+ },
+ {
+  "name": "春囍打邊爐 台南店",
+  "rating": 4.9,
+  "reviews": 7782,
+  "lat": 22.978977099999998,
+  "lng": 120.227812,
+  "hex": "0x346e7769588fa059:0xf7d73b5fd7d57a73",
+  "pid": "ChIJWaCPWGl3bjQRc3rV11871_c",
+  "cats": [
+   "火鍋餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺南市東區崇善里中華東路三段89號"
+ },
+ {
+  "name": "輕井澤鍋物 台南店",
+  "rating": 4.4,
+  "reviews": 12362,
+  "lat": 22.9868669,
+  "lng": 120.1864914,
+  "hex": "0x346e767437b90013:0x65868f7e8821835e",
+  "pid": "ChIJEwC5N3R2bjQRXoMhiH6PhmU",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺南市安平區文平里中華西路二段7號"
+ },
+ {
+  "name": "開鍋CAGUO育德店｜北區火鍋",
+  "rating": 4.9,
+  "reviews": 1237,
+  "lat": 23.0131956,
+  "lng": 120.20636049999999,
+  "hex": "0x346e776261aa18cf:0x8dde8d43c3987229",
+  "pid": "ChIJzxiqYWJ3bjQRKXKYw0ON3o0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市北區福德里育德路411號"
+ },
+ {
+  "name": "鍋湯滙24H(台南永康)",
+  "rating": 4.5,
+  "reviews": 884,
+  "lat": 23.0022999,
+  "lng": 120.23532309999999,
+  "hex": "0x346e77172fe619a5:0x283ccbf824627b19",
+  "pid": "ChIJpRnmLxd3bjQRGXtiJPjLPCg",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市永康區成功里中華路88號"
+ },
+ {
+  "name": "聚 日式鍋物 台南中華西店",
+  "rating": 4.9,
+  "reviews": 5022,
+  "lat": 22.992949,
+  "lng": 120.1865704,
+  "hex": "0x346e777a349c320d:0x2bf484fa9540abbd",
+  "pid": "ChIJDTKcNHp3bjQRvatAlfqE9Cs",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市安平區建平里中華西路二段317號2樓"
+ },
+ {
+  "name": "辣麼牛川味麻辣火鍋",
+  "rating": 4.8,
+  "reviews": 751,
+  "lat": 22.985847,
+  "lng": 120.2228858,
+  "hex": "0x346e77faf69e1d39:0xde53e6baf7500047",
+  "pid": "ChIJOR2e9vp3bjQRRwBQ97rmU94",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市東區東安里林森路二段18號"
+ },
+ {
+  "name": "福來小棧沙茶爐－特色火鍋",
+  "rating": 4.7,
+  "reviews": 1083,
+  "lat": 22.998749,
+  "lng": 120.1956872,
+  "hex": "0x346e7755b945e94d:0x90e3877bbcf58107",
+  "pid": "ChIJTelFuVV3bjQRB4H1vHuH45A",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市中西區藥王里民族路三段147號"
+ },
+ {
+  "name": "辣訣-秘藏鍋物-台南大灣店",
+  "rating": 4.7,
+  "reviews": 730,
+  "lat": 22.99938,
+  "lng": 120.2534251,
+  "hex": "0x346e7194a48ac623:0x6854fbcb377ada57",
+  "pid": "ChIJI8aKpJRxbjQRV9p6N8v7VGg",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市永康區崑山里大灣路1008號"
+ },
+ {
+  "name": "井賀鍋物東橋店",
+  "rating": 4.7,
+  "reviews": 1013,
+  "lat": 23.0204023,
+  "lng": 120.23602419999999,
+  "hex": "0x346e772e77dd2ef7:0xf58027ed3ed6df89",
+  "pid": "ChIJ9y7ddy53bjQRid_WPu0ngPU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市永康區東橋里東橋六街160號"
+ },
+ {
+  "name": "密密一鍋",
+  "rating": 4.5,
+  "reviews": 1738,
+  "lat": 22.989238099999998,
+  "lng": 120.202986,
+  "hex": "0x346e767d1779f433:0xf49d947016d772f3",
+  "pid": "ChIJM_R5F312bjQR83LXFnCUnfQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市中西區南門里府前路一段245號"
+ },
+ {
+  "name": "尬麻火鍋聚場",
+  "rating": 4.5,
+  "reviews": 2153,
+  "lat": 22.9914289,
+  "lng": 120.2341029,
+  "hex": "0x346e77b53b12991d:0x3c7a159cce932f20",
+  "pid": "ChIJHZkSO7V3bjQRIC-TzpwVejw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市東區後甲里中華東路一段143號一樓"
+ },
+ {
+  "name": "汕頭泉成沙茶潮鍋（台南誠品新興園區店）",
+  "rating": 4.6,
+  "reviews": 490,
+  "lat": 22.9723468,
+  "lng": 120.184198,
+  "hex": "0x346e756677ccfc27:0xf7009356583d1787",
+  "pid": "ChIJJ_zMd2Z1bjQRhxc9WFaTAPc",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺南市南區彰南里中華西路一段76號4F"
+ }
+]

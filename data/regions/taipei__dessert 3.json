@@ -1,0 +1,278 @@
+[
+ {
+  "name": "放空吃甜點 Enjoy Dessert",
+  "rating": 4.8,
+  "reviews": 119,
+  "lat": 25.1156699,
+  "lng": 121.51089549999999,
+  "hex": "0x3442afd7909471df:0xc6352d0b6af4f9cf",
+  "pid": "ChIJ33GUkNevQjQRz_n0agstNcY",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市北投區吉利里實踐街83巷4弄1號1樓"
+ },
+ {
+  "name": "花磚甜點",
+  "rating": 4.7,
+  "reviews": 955,
+  "lat": 25.115112999999997,
+  "lng": 121.53235889999999,
+  "hex": "0x3442af204f59de2d:0xc94e334e4fef3933",
+  "pid": "ChIJLd5ZTyCvQjQRMznvT04zTsk",
+  "cats": [
+   "甜品店",
+   "禮盒專賣店"
+  ],
+  "addr": "臺北市士林區忠誠路二段154巷7號1樓"
+ },
+ {
+  "name": "Pâtisserie Mon Cœur甜心嚐甜點坊｜@813sgqtl",
+  "rating": 4.7,
+  "reviews": 614,
+  "lat": 25.0817159,
+  "lng": 121.58851999999999,
+  "hex": "0x3442ad6b492aa97f:0x8f0b60b8826997d3",
+  "pid": "ChIJf6kqSWutQjQR05dpgrhgC48",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "禮盒專賣店",
+   "精品店",
+   "外送速遞餐廳",
+   "派對籌辦人",
+   "法式糕餅店"
+  ],
+  "addr": "臺北市內湖區內湖路二段209號"
+ },
+ {
+  "name": "Brillante patisserie 星忱甜點",
+  "rating": 4.7,
+  "reviews": 984,
+  "lat": 25.103524,
+  "lng": 121.519792,
+  "hex": "0x3442af001d895c15:0xb4a3d724204d09bc",
+  "pid": "ChIJFVyJHQCvQjQRvAlNICTXo7Q",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "雪糕店",
+   "法式糕餅店"
+  ],
+  "addr": "臺北市士林區蘭興里文林路762號1樓"
+ },
+ {
+  "name": "Jelly Cake.M 甜室工作坊 - 大直店",
+  "rating": 4.7,
+  "reviews": 1398,
+  "lat": 25.0840283,
+  "lng": 121.5468343,
+  "hex": "0x3442ad96cc1f14c1:0x694f9b2b2cb91ddc",
+  "pid": "ChIJwRQfzJatQjQR3B25LCubT2k",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市中山區大直里大直街83號1樓"
+ },
+ {
+  "name": "小週末手工甜點 weekendholic kitchen",
+  "rating": 4.9,
+  "reviews": 194,
+  "lat": 25.097083899999998,
+  "lng": 121.5195948,
+  "hex": "0x3442aebc26933aa3:0x8068c9b2aadc0f58",
+  "pid": "ChIJozqTJryuQjQRWA_cqrLJaIA",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市士林區福佳里美崙街116號"
+ },
+ {
+  "name": "撒子甜點Isaac dessert",
+  "rating": 4.1,
+  "reviews": 1237,
+  "lat": 25.0832163,
+  "lng": 121.5527515,
+  "hex": "0x3442ac11ddaa0f83:0xd9b9af5f48a5f46a",
+  "pid": "ChIJgw-q3RGsQjQRavSlSF-vudk",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市中山區成功里敬業一路128巷12號1樓"
+ },
+ {
+  "name": "又室甜點店 Y Dessert specialty",
+  "rating": 4.7,
+  "reviews": 295,
+  "lat": 25.1246844,
+  "lng": 121.5066914,
+  "hex": "0x3442a9a2df758cd1:0xb7239fe0525db40d",
+  "pid": "ChIJ0Yx136KpQjQRDbRdUuCfI7c",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市北投區奇岩里公舘路302號"
+ },
+ {
+  "name": "Sugar Miss",
+  "rating": 4.2,
+  "reviews": 3409,
+  "lat": 25.082703799999997,
+  "lng": 121.5915196,
+  "hex": "0x3442abc632ecc2f7:0x16e03324828ca8f3",
+  "pid": "ChIJ98LsMsarQjQR86iMgiQz4BY",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "臺北市內湖區內湖里內湖路二段392號1 樓"
+ },
+ {
+  "name": "艸式甜點(蛋黃酥）",
+  "rating": 4.7,
+  "reviews": 726,
+  "lat": 25.1028618,
+  "lng": 121.5213606,
+  "hex": "0x3442a93239a5586f:0x63eb62336f3dd4b6",
+  "pid": "ChIJb1ilOTKpQjQRttQ9bzNi62M",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市士林區福華路141巷28號1樓"
+ },
+ {
+  "name": "原味起點法式烘焙坊（法式甜點外帶）",
+  "rating": 4.7,
+  "reviews": 417,
+  "lat": 25.0794815,
+  "lng": 121.4882231,
+  "hex": "0x3442a8d6f7a39ac9:0x337da5d51db612c6",
+  "pid": "ChIJyZqj99aoQjQRxhK2HdWlfTM",
+  "cats": [
+   "甜品店",
+   "餅店"
+  ],
+  "addr": "新北市三重區福樂里三和路四段145巷160號"
+ },
+ {
+  "name": "偉岸法式甜點專賣店｜北投生日蛋糕&甜點店",
+  "rating": 4.5,
+  "reviews": 275,
+  "lat": 25.126949399999997,
+  "lng": 121.500163,
+  "hex": "0x3442afa09294eb0f:0x80a89b31f83b3862",
+  "pid": "ChIJD-uUkqCvQjQRYjg7-DGbqIA",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "法式糕餅店"
+  ],
+  "addr": "臺北市北投區八仙里中央南路二段14-2號1樓"
+ },
+ {
+  "name": "Ami de bonbons 阿米手作蛋糕(每週二公休)",
+  "rating": 4.9,
+  "reviews": 437,
+  "lat": 25.1055103,
+  "lng": 121.53030799999999,
+  "hex": "0x3442afa9327574db:0x96053d4283e4d752",
+  "pid": "ChIJ23R1MqmvQjQRUtfkg0I9BZY",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "餅店",
+   "糕餅店",
+   "法式糕餅店"
+  ],
+  "addr": "臺北市士林區聖山里忠義街32號"
+ },
+ {
+  "name": "珍心屋低卡甜品",
+  "rating": 4.6,
+  "reviews": 102,
+  "lat": 25.0935281,
+  "lng": 121.5269646,
+  "hex": "0x3442af855ee43269:0xca409785ee351b68",
+  "pid": "ChIJaTLkXoWvQjQRaBs17oWXQMo",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "臺北市士林區福林里中正路213巷61號"
+ },
+ {
+  "name": "吃吃看",
+  "rating": 4.1,
+  "reviews": 3261,
+  "lat": 25.1161151,
+  "lng": 121.5285924,
+  "hex": "0x3442ae86f65cf2cf:0xe33fed94fa05be94",
+  "pid": "ChIJz_Jc9oauQjQRlL4F-pTtP-M",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市士林區天祿里中山北路六段770號1樓"
+ },
+ {
+  "name": "甜典16號",
+  "rating": 4.3,
+  "reviews": 1661,
+  "lat": 25.117915,
+  "lng": 121.5320041,
+  "hex": "0x3442ae80b9f30505:0xc634aabbda34d607",
+  "pid": "ChIJBQXzuYCuQjQRB9Y02ruqNMY",
+  "cats": [
+   "甜品店",
+   "到會服務",
+   "餅店",
+   "禮盒專賣店"
+  ],
+  "addr": "臺北市士林區天福里天母東路16號"
+ },
+ {
+  "name": "Gustave & Henri 古斯塔亨利｜甜塔鹹派專賣 內湖店",
+  "rating": 4.8,
+  "reviews": 1810,
+  "lat": 25.0828708,
+  "lng": 121.5965291,
+  "hex": "0x3442aced2edaaa03:0x4fc326fdb3bd7d4a",
+  "pid": "ChIJA6raLu2sQjQRSn29s_0mw08",
+  "cats": [
+   "法式糕餅店",
+   "餅店",
+   "到會服務",
+   "外帶咖啡專賣店",
+   "咖啡店",
+   "甜品店",
+   "外送速遞餐廳",
+   "餡餅店"
+  ],
+  "addr": "臺北市內湖區清白里金湖路34號"
+ },
+ {
+  "name": "Pâtisserie Francis旋轉木馬點心坊",
+  "rating": 4.3,
+  "reviews": 557,
+  "lat": 25.0834111,
+  "lng": 121.55209669999999,
+  "hex": "0x3442ac11c7237081:0xc49596d323b88eab",
+  "pid": "ChIJgXAjxxGsQjQRq464I9OWlcQ",
+  "cats": [
+   "甜品店",
+   "禮盒專賣店"
+  ],
+  "addr": "臺北市中山區成功里明水路672巷46號"
+ },
+ {
+  "name": "YunYun Patisserie昀昀甜點工作室",
+  "rating": 4.7,
+  "reviews": 419,
+  "lat": 25.112949699999998,
+  "lng": 121.5098647,
+  "hex": "0x3442afe2e1cbab59:0x1a4cc7c628726a47",
+  "pid": "ChIJWavL4eKvQjQRR2pyKMbHTBo",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市北投區吉慶里石牌路一段21號胖老爹內"
+ }
+]

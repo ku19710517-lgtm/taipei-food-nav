@@ -1,0 +1,275 @@
+[
+ {
+  "name": "佐原拉麵",
+  "rating": 4.8,
+  "reviews": 7206,
+  "lat": 24.1530155,
+  "lng": 120.68088549999999,
+  "hex": "0x346910ace4f71361:0x1c7ae8968f77b1a6",
+  "pid": "ChIJYRP35KwQaTQRprF3j5boehw",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "臺中市北區五常里五權路379號"
+ },
+ {
+  "name": "麵屋六花 MenyaRokka（最終收客20：30）",
+  "rating": 4.4,
+  "reviews": 3815,
+  "lat": 24.160760999999997,
+  "lng": 120.681213,
+  "hex": "0x34693d624ddde529:0xf9f4cb5e17609d42",
+  "pid": "ChIJKeXdTWI9aTQRQp1gF17L9Pk",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "臺中市北區建興里學士路236巷2號"
+ },
+ {
+  "name": "ajussi -阿啾西拉麵圖書館-台中西區文化店",
+  "rating": 4.9,
+  "reviews": 263,
+  "lat": 24.1522875,
+  "lng": 120.6714561,
+  "hex": "0x34693d00303aed9f:0x57dcab64b6617721",
+  "pid": "ChIJn-06MAA9aTQRIXdhtmSr3Fc",
+  "cats": [
+   "餐廳",
+   "自助餐廳",
+   "冰品飲料店"
+  ],
+  "addr": "臺中市西區民龍里文化街156號"
+ },
+ {
+  "name": "Kitaho 北穗製麵所《最後取號20:50》",
+  "rating": 4.6,
+  "reviews": 3827,
+  "lat": 24.1510686,
+  "lng": 120.66102079999999,
+  "hex": "0x34693d469e397d33:0xe8dd16ee1b3f005c",
+  "pid": "ChIJM305nkY9aTQRXAA_G-4W3eg",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺中市西區中興里公益路124巷2號"
+ },
+ {
+  "name": "信川屋博多豚骨拉麵店",
+  "rating": 4.5,
+  "reviews": 3201,
+  "lat": 24.148497,
+  "lng": 120.66225279999999,
+  "hex": "0x34693d9e91ba7c3b:0xdee410e87036a007",
+  "pid": "ChIJO3y6kZ49aTQRB6A2cOgQ5N4",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "臺中市西區中興里中興四巷21號"
+ },
+ {
+  "name": "屯京拉麵 台中lalaport店",
+  "rating": 4.6,
+  "reviews": 1153,
+  "lat": 24.135762,
+  "lng": 120.692551,
+  "hex": "0x34693dae95a81035:0x8be046e0bf943bbe",
+  "pid": "ChIJNRCola49aTQRvjuUv-BG4Is",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "臺中市東區泉源里進德路600號 北館號5樓"
+ },
+ {
+  "name": "山下公園 ラーメン",
+  "rating": 4.2,
+  "reviews": 6538,
+  "lat": 24.155738,
+  "lng": 120.66326099999999,
+  "hex": "0x34693d97c45a0297:0xc92f93b5badb116e",
+  "pid": "ChIJlwJaxJc9aTQRbhHburWTL8k",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "臺中市西區忠明里健行路1049號金典綠園道商場三樓第六市場內"
+ },
+ {
+  "name": "芯滋嵐拉麵-台中精武店",
+  "rating": 4.8,
+  "reviews": 124,
+  "lat": 24.1493158,
+  "lng": 120.70885039999999,
+  "hex": "0x34693d45b591d8f7:0x84078ed883cf300d",
+  "pid": "ChIJ99iRtUU9aTQRDTDPg9iOB4Q",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺中市東區十甲里精武東路101號"
+ },
+ {
+  "name": "MEN EIJI 北海道鴨白湯拉麵-台中勤美店 | 米其林必比登推薦",
+  "rating": 4.7,
+  "reviews": 2172,
+  "lat": 24.1486786,
+  "lng": 120.66321669999999,
+  "hex": "0x34693da1394164eb:0xbd8256cd6c3532d9",
+  "pid": "ChIJ62RBOaE9aTQR2TI1bM1Wgr0",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "臺中市西區中興里中興街130號"
+ },
+ {
+  "name": "有囍拉麵中山店",
+  "rating": 4.3,
+  "reviews": 6732,
+  "lat": 24.139136999999998,
+  "lng": 120.68179429999999,
+  "hex": "0x34693d1374aa8a0d:0x940b608f00341dd1",
+  "pid": "ChIJDYqqdBM9aTQR0R00AI9gC5Q",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺中市中區公園里中山路82號"
+ },
+ {
+  "name": "囍奧愙（21:00停餐，無訂位）",
+  "rating": 4.8,
+  "reviews": 589,
+  "lat": 24.1632806,
+  "lng": 120.6684274,
+  "hex": "0x34693d3aca80ccd5:0xa6e85bc2d1f57960",
+  "pid": "ChIJ1cyAyjo9aTQRYHn10cJb6KY",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺中市北區忠太東路64號"
+ },
+ {
+  "name": "魚本商行",
+  "rating": 4.5,
+  "reviews": 3461,
+  "lat": 24.157615999999997,
+  "lng": 120.66358489999999,
+  "hex": "0x3469178bea1bea31:0x7634feb58e251044",
+  "pid": "ChIJMeob6osXaTQRRBAljrX-NHY",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺中市西區博館路165號"
+ },
+ {
+  "name": "麵屋灯川",
+  "rating": 4.8,
+  "reviews": 1220,
+  "lat": 24.1654883,
+  "lng": 120.68197699999999,
+  "hex": "0x346917e3f2365485:0x72c14b631fd8a402",
+  "pid": "ChIJhVQ28uMXaTQRAqTYH2NLwXI",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺中市北區賴厝里太原路二段229號"
+ },
+ {
+  "name": "渡山樓",
+  "rating": 4.7,
+  "reviews": 3543,
+  "lat": 24.149109199999998,
+  "lng": 120.66057889999999,
+  "hex": "0x34693d2e66b63fdd:0xbf2df96d1c41da9",
+  "pid": "ChIJ3T-2Zi49aTQRqR3E0Zbf8gs",
+  "cats": [
+   "拉麵店",
+   "日本餐廳",
+   "麵店"
+  ],
+  "addr": "臺中市西區中興里公正路170號"
+ },
+ {
+  "name": "亼＜ㄐ一ˊ＞ 拉麵專門店",
+  "rating": 4.8,
+  "reviews": 1047,
+  "lat": 24.1706534,
+  "lng": 120.6860231,
+  "hex": "0x346915b904af6f13:0x7854ac537af05cb2",
+  "pid": "ChIJE2-vBLkVaTQRslzwelOsVHg",
+  "cats": [
+   "拉麵店",
+   "冰品飲料店",
+   "麵店",
+   "餐廳",
+   "湯羹餐廳"
+  ],
+  "addr": "臺中市北屯區平安里北平路四段2號"
+ },
+ {
+  "name": "狸匠拉麵",
+  "rating": 4.3,
+  "reviews": 4966,
+  "lat": 24.124349,
+  "lng": 120.6811989,
+  "hex": "0x34693d162d497ff9:0xba77f65cfe79e1f2",
+  "pid": "ChIJ-X9JLRY9aTQR8uF5_lz2d7o",
+  "cats": [
+   "拉麵店",
+   "熟食店"
+  ],
+  "addr": "臺中市南區國光里興大路90號"
+ },
+ {
+  "name": "豚骨一笑",
+  "rating": 4.7,
+  "reviews": 1403,
+  "lat": 24.1502166,
+  "lng": 120.7107825,
+  "hex": "0x34693d180bdf8a8b:0xf7deedbf27e97ba",
+  "pid": "ChIJi4rfCxg9aTQRupd-8tvufQ8",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺中市太平區新高里樹德路12-2號"
+ },
+ {
+  "name": "らー麵 北商店（台中北屯拉麵）",
+  "rating": 4.9,
+  "reviews": 562,
+  "lat": 24.1719772,
+  "lng": 120.689404,
+  "hex": "0x346917b4d66f9d5b:0xd64faad715fbec83",
+  "pid": "ChIJW51v1rQXaTQRg-z7FdeqT9Y",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺中市北屯區平心里文心路四段719號1樓"
+ },
+ {
+  "name": "鷄勵軒",
+  "rating": 4.4,
+  "reviews": 3152,
+  "lat": 24.152094599999998,
+  "lng": 120.6852017,
+  "hex": "0x34693d4f27d08461:0xc0df031db0a19671",
+  "pid": "ChIJYYTQJ089aTQRcZahsB0D38A",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺中市北區新北里三民路三段166-3號"
+ },
+ {
+  "name": "麵屋清流",
+  "rating": 4.3,
+  "reviews": 2678,
+  "lat": 24.1488105,
+  "lng": 120.67263399999999,
+  "hex": "0x34693dbc081c56a3:0x636656f20a659cd6",
+  "pid": "ChIJo1YcCLw9aTQR1pxlCvJWZmM",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺中市西區和龍里臺灣大道二段48號"
+ }
+]

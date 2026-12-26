@@ -1,0 +1,279 @@
+[
+ {
+  "name": "億品鍋-桃園平鎮店",
+  "rating": 4.7,
+  "reviews": 1463,
+  "lat": 24.9186631,
+  "lng": 121.25368639999999,
+  "hex": "0x346823007d5d0e15:0x3ccdae5071046e07",
+  "pid": "ChIJFQ5dfQAjaDQRB24EcVCuzTw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "桃園市平鎮區新安里平東路22號"
+ },
+ {
+  "name": "沐沐鍋物 龍潭店 ｜249火鍋自助吧吃到飽｜安格斯牛·膠原牛奶鍋",
+  "rating": 4.7,
+  "reviews": 561,
+  "lat": 24.862835,
+  "lng": 121.2082531,
+  "hex": "0x34683dd7dc1ce8a9:0xaf87407fa49b1704",
+  "pid": "ChIJqegc3Nc9aDQRBBebpH9Ah68",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "桃園市龍潭區中豐路上林段121號"
+ },
+ {
+  "name": "金蒔鍋物-桃園站前店",
+  "rating": 4.8,
+  "reviews": 923,
+  "lat": 24.991073399999998,
+  "lng": 121.3109162,
+  "hex": "0x34681f0021e040c1:0xe678f460dc47d376",
+  "pid": "ChIJwUDgIQAfaDQRdtNH3GD0eOY",
+  "cats": [
+   "火鍋餐廳",
+   "自助餐廳",
+   "餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "桃園市桃園區文化里中華路28號"
+ },
+ {
+  "name": "姜家海鮮石頭火鍋",
+  "rating": 4.9,
+  "reviews": 168,
+  "lat": 24.8969496,
+  "lng": 121.2272756,
+  "hex": "0x3468237850f03a59:0xa4be90c5683c5265",
+  "pid": "ChIJWTrwUHgjaDQRZVI8aMWQvqQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "桃園市平鎮區福林里福龍路一段545號之1"
+ },
+ {
+  "name": "石萬火鍋（桃園龜山店）",
+  "rating": 4.9,
+  "reviews": 348,
+  "lat": 25.016907999999997,
+  "lng": 121.40259239999999,
+  "hex": "0x34681dc5a40ad6f9:0xf201a3cbae8d6c7b",
+  "pid": "ChIJ-dYKpMUdaDQRe2yNrsujAfI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "桃園市龜山區龍華里龍興街2號1樓"
+ },
+ {
+  "name": "珍上堂火鍋",
+  "rating": 4.9,
+  "reviews": 1418,
+  "lat": 24.989604999999997,
+  "lng": 121.31063839999999,
+  "hex": "0x34681fd179af3da9:0xdb6a5ba0d71ec05b",
+  "pid": "ChIJqT2vedEfaDQRW8Ae16Bbats",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "桃園市桃園區復興路165號1樓"
+ },
+ {
+  "name": "岩漿漢方麻辣火鍋-桃園中正店",
+  "rating": 4.9,
+  "reviews": 829,
+  "lat": 25.011380499999998,
+  "lng": 121.3005623,
+  "hex": "0x34681f00205969a1:0xef56df51b8eadd14",
+  "pid": "ChIJoWlZIAAfaDQRFN3quFHfVu8",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館"
+  ],
+  "addr": "桃園市桃園區中寧里中正路895號"
+ },
+ {
+  "name": "寒聚精緻鍋物-桃園正光店",
+  "rating": 4.8,
+  "reviews": 1390,
+  "lat": 24.998876199999998,
+  "lng": 121.2948459,
+  "hex": "0x34681f166e6f590b:0xf016545a94182423",
+  "pid": "ChIJC1lvbhYfaDQRIyQYlFpUFvA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "桃園市桃園區文中里正光路325號"
+ },
+ {
+  "name": "養鍋 石頭涮涮鍋 桃園龍潭店",
+  "rating": 4.7,
+  "reviews": 2044,
+  "lat": 24.8636405,
+  "lng": 121.2161654,
+  "hex": "0x34683d48cc6dca6f:0xeafbeab54b623d39",
+  "pid": "ChIJb8ptzEg9aDQROT1iS7Xq--o",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "桃園市龍潭區龍星里龍華路139號"
+ },
+ {
+  "name": "攪攪風味小火鍋—桃園大同店",
+  "rating": 4.8,
+  "reviews": 750,
+  "lat": 24.9896028,
+  "lng": 121.31152499999999,
+  "hex": "0x34681fb654040bcf:0xba565408d981149f",
+  "pid": "ChIJzwsEVLYfaDQRnxSB2QhUVro",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "桃園市桃園區文化里大同路66號"
+ },
+ {
+  "name": "嗑肉石鍋-桃園春日店",
+  "rating": 4.8,
+  "reviews": 2106,
+  "lat": 25.009794,
+  "lng": 121.3110147,
+  "hex": "0x34681f78625a7add:0x567ebd36516d03e2",
+  "pid": "ChIJ3XpaYngfaDQR4gNtUTa9flY",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "桃園市桃園區大業里春日路636號1樓"
+ },
+ {
+  "name": "好鍋 Hao Guo",
+  "rating": 4.8,
+  "reviews": 1434,
+  "lat": 24.869027,
+  "lng": 121.2176128,
+  "hex": "0x34683daa6f6a916b:0x1ca02ac58bfa2421",
+  "pid": "ChIJa5Fqb6o9aDQRIST6i8UqoBw",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "桃園市龍潭區中山里華南路一段128號"
+ },
+ {
+  "name": "寒舍精緻鍋物",
+  "rating": 4.9,
+  "reviews": 2146,
+  "lat": 24.98743,
+  "lng": 121.294754,
+  "hex": "0x34681f8ebd2dca8d:0xab49216c87230095",
+  "pid": "ChIJjcotvY4faDQRlQAjh2whSas",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "桃園市桃園區中原里泰昌三街84號"
+ },
+ {
+  "name": "孫太太。私料。慢火鍋 - 桃園總店",
+  "rating": 4.7,
+  "reviews": 4427,
+  "lat": 24.991945899999997,
+  "lng": 121.2993753,
+  "hex": "0x34681febd3549939:0x484aa8d1c9672bbc",
+  "pid": "ChIJOZlU0-sfaDQRvCtnydGoSkg",
+  "cats": [
+   "火鍋餐廳",
+   "多功能室設施",
+   "雪糕店",
+   "超級市場"
+  ],
+  "addr": "桃園市桃園區中山路546號"
+ },
+ {
+  "name": "鍋泰暖。泰式南洋火鍋-桃園中壢店",
+  "rating": 4.9,
+  "reviews": 2211,
+  "lat": 24.955159599999998,
+  "lng": 121.2361791,
+  "hex": "0x346823074a98f4d5:0xc9971062ffd94ba1",
+  "pid": "ChIJ1fSYSgcjaDQRoUvZ_2IQl8k",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "桃園市中壢區普仁里中山東路一段323號"
+ },
+ {
+  "name": "龍潭火鍋-石原鍋物",
+  "rating": 4.8,
+  "reviews": 574,
+  "lat": 24.8679767,
+  "lng": 121.21724979999999,
+  "hex": "0x34683dd27659cc5d:0x89d11b669fba6fa4",
+  "pid": "ChIJXcxZdtI9aDQRpG-6n2Yb0Yk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "桃園市龍潭區中山里北龍路273號"
+ },
+ {
+  "name": "超有肉涮涮屋龍潭店",
+  "rating": 4.9,
+  "reviews": 3093,
+  "lat": 24.86863,
+  "lng": 121.214531,
+  "hex": "0x34683d92d9cac315:0x5745b52548d0c2a3",
+  "pid": "ChIJFcPK2ZI9aDQRo8LQSCW1RVc",
+  "cats": [
+   "火鍋餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "桃園市龍潭區中山里中正路60號"
+ },
+ {
+  "name": "享享鍋物 龍潭連鎖店-龍潭鍋物,龍潭美食,龍潭火鍋",
+  "rating": 4.6,
+  "reviews": 1461,
+  "lat": 24.8699834,
+  "lng": 121.2140927,
+  "hex": "0x34683d4471faa2b5:0x4c2e021d95de0227",
+  "pid": "ChIJtaL6cUQ9aDQRJwLelR0CLkw",
+  "cats": [
+   "火鍋餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "桃園市龍潭區中山里中豐路6號1樓"
+ },
+ {
+  "name": "魯山人和風壽喜鍋物-桃園店",
+  "rating": 4.6,
+  "reviews": 1858,
+  "lat": 24.990368,
+  "lng": 121.3129426,
+  "hex": "0x34681f09d89412f3:0x88f84bd523519594",
+  "pid": "ChIJ8xKU2AkfaDQRlJVRI9VL-Ig",
+  "cats": [
+   "壽喜燒餐廳",
+   "自助餐廳",
+   "日本餐廳",
+   "海鮮餐廳"
+  ],
+  "addr": "桃園市桃園區文化里復興路123號2樓"
+ },
+ {
+  "name": "攪攪風味小火鍋-桃園八德店",
+  "rating": 4.7,
+  "reviews": 779,
+  "lat": 24.9645953,
+  "lng": 121.29437209999999,
+  "hex": "0x34681feec44f81a9:0xa373424c1864fd1",
+  "pid": "ChIJqYFPxO4faDQR0U-GwSQ0Nwo",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "桃園市桃園區中德里桃德路17號"
+ }
+]

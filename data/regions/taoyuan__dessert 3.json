@@ -1,0 +1,268 @@
+[
+ {
+  "name": "艾蕾蒂巴黎甜點-桃園美食 中壢甜點 中壢下午茶 桃園咖啡廳 中壢必吃 中壢可麗露 中壢達克瓦茲 八德甜點",
+  "rating": 4.6,
+  "reviews": 916,
+  "lat": 24.9278582,
+  "lng": 121.25951049999999,
+  "hex": "0x3468223e3da2afaf:0x829cc4f52b693ea7",
+  "pid": "ChIJr6-iPT4iaDQRpz5pK_XEnII",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市八德區龍友里新生路318號之1"
+ },
+ {
+  "name": "點藏甜點Dian Cang",
+  "rating": 4.9,
+  "reviews": 118,
+  "lat": 24.824344699999997,
+  "lng": 121.23405129999999,
+  "hex": "0x34683dae70e12677:0xf3e8660c15c90cb4",
+  "pid": "ChIJdybhcK49aDQRtAzJFQxm6PM",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市龍潭區民治四街66號"
+ },
+ {
+  "name": "日子裡的·甜點工作室(售完提早打烊）",
+  "rating": 4.9,
+  "reviews": 338,
+  "lat": 24.9945719,
+  "lng": 121.2962249,
+  "hex": "0x34681f527bc4aabf:0xf48d844ca9ce86af",
+  "pid": "ChIJv6rEe1IfaDQRr4bOqUyEjfQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區中正里廈門街136號"
+ },
+ {
+  "name": "LT Pâtisserie 甜點專門店(週一週二純取貨)",
+  "rating": 4.7,
+  "reviews": 344,
+  "lat": 24.9907205,
+  "lng": 121.3100298,
+  "hex": "0x3468237b32b36c81:0x2e5c36753fb2a34c",
+  "pid": "ChIJgWyzMnsjaDQRTKOyP3U2XC4",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區文化里中華路66號1樓"
+ },
+ {
+  "name": "一又四分之一",
+  "rating": 4.8,
+  "reviews": 559,
+  "lat": 24.9258296,
+  "lng": 121.28901189999999,
+  "hex": "0x61f4ed454b14e7ad:0x6690bd48c82b9124",
+  "pid": "ChIJrecUS0Xt9GERJJEryEi9kGY",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市八德區瑞豐里豐德路258號4樓"
+ },
+ {
+  "name": "吾舍。生活 Woosah-Life",
+  "rating": 4.6,
+  "reviews": 890,
+  "lat": 24.8467324,
+  "lng": 121.226,
+  "hex": "0x34683d689d8cd661:0x9eeb868fc5ab4160",
+  "pid": "ChIJYdaMnWg9aDQRYEGrxY-G654",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "桃園市龍潭區富林里民生路191號"
+ },
+ {
+  "name": "十二分之一布朗尼/預訂制韓系蛋糕（電話沒接表示公休或已售完）",
+  "rating": 4.7,
+  "reviews": 567,
+  "lat": 24.866253999999998,
+  "lng": 121.2136881,
+  "hex": "0x34683db1a6ffa5ad:0xf4fc013f30de8514",
+  "pid": "ChIJraX_prE9aDQRFIXeMD8B_PQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市龍潭區中山里東龍路288號"
+ },
+ {
+  "name": "迪爾森戀人",
+  "rating": 4.9,
+  "reviews": 203,
+  "lat": 24.8803029,
+  "lng": 121.24260249999999,
+  "hex": "0x34683d41bf7861e9:0xd191b79741965aa5",
+  "pid": "ChIJ6WF4v0E9aDQRpVqWQZe3kdE",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "桃園市龍潭區民豐一街99號"
+ },
+ {
+  "name": "布丁叔叔的美味甜點",
+  "rating": 4.6,
+  "reviews": 247,
+  "lat": 24.8829145,
+  "lng": 121.28718479999999,
+  "hex": "0x346818223312466f:0x89ad74375945b827",
+  "pid": "ChIJb0YSMyIYaDQRJ7hFWTd0rYk",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市大溪區興和里中正路26號"
+ },
+ {
+  "name": "禾平甜點(不定時公休可參考IG限時）",
+  "rating": 4.8,
+  "reviews": 40,
+  "lat": 24.8825331,
+  "lng": 121.2881548,
+  "hex": "0x3468199b7de46ba7:0x238150dce075a6a8",
+  "pid": "ChIJp2vkfZsZaDQRqKZ14NxQgSM",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "桃園市大溪區興和里康莊路82號"
+ },
+ {
+  "name": "半糖主義甜品屋",
+  "rating": 4.7,
+  "reviews": 389,
+  "lat": 24.8746615,
+  "lng": 121.22709069999999,
+  "hex": "0x34683d66c21ed55f:0x8702e53646570f0b",
+  "pid": "ChIJX9UewmY9aDQRCw9XRjblAoc",
+  "cats": [
+   "甜品店",
+   "餅店"
+  ],
+  "addr": "桃園市龍潭區黃唐里成功路159號"
+ },
+ {
+  "name": "PURE純粹手作",
+  "rating": 4.7,
+  "reviews": 897,
+  "lat": 24.8651154,
+  "lng": 121.21831519999999,
+  "hex": "0x34683d8716c3b2f1:0x48b496669b9b8969",
+  "pid": "ChIJ8bLDFoc9aDQRaYmbm2aWtEg",
+  "cats": [
+   "咖啡店",
+   "餅店"
+  ],
+  "addr": "桃園市龍潭區中山里五福街48號"
+ },
+ {
+  "name": "甜點先生 Mr.Sweets-龍岡店",
+  "rating": 4.6,
+  "reviews": 474,
+  "lat": 24.9281869,
+  "lng": 121.24166729999999,
+  "hex": "0x34682327f4910e79:0xdbddc1bdf75154c6",
+  "pid": "ChIJeQ6R9CcjaDQRxlRR973B3ds",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市中壢區龍岡里龍岡路三段634號1樓"
+ },
+ {
+  "name": "簡法甜點 MOINS Pâtisserie",
+  "rating": 4.9,
+  "reviews": 662,
+  "lat": 25.0164647,
+  "lng": 121.3046924,
+  "hex": "0x34681f6a35eabdef:0xd45d6adc6b62b0ae",
+  "pid": "ChIJ773qNWofaDQRrrBia9xqXdQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區經國里天祥三街10號1樓"
+ },
+ {
+  "name": "滿來甜品屋",
+  "rating": 4.9,
+  "reviews": 509,
+  "lat": 24.8342764,
+  "lng": 121.2468583,
+  "hex": "0x34683d9e73049795:0x5d75cae457e27b6e",
+  "pid": "ChIJlZcEc549aDQRbnviV-TKdV0",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "桃園市龍潭區三坑里永昌路24巷8號"
+ },
+ {
+  "name": "小初心法式甜點",
+  "rating": 4.4,
+  "reviews": 1366,
+  "lat": 24.9866627,
+  "lng": 121.28854349999999,
+  "hex": "0x34681f15a7c84407:0x43f9cecf5c3c74a6",
+  "pid": "ChIJB0TIpxUfaDQRpnQ8XM_O-UM",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區中泰里國聖一街111號"
+ },
+ {
+  "name": "QQ 田甜品工坊-平鎮南豐店",
+  "rating": 4.9,
+  "reviews": 133,
+  "lat": 24.8999803,
+  "lng": 121.20769469999999,
+  "hex": "0x346823794f34edfd:0x78a1bf495d55761b",
+  "pid": "ChIJ_e00T3kjaDQRG3ZVXUm_oXg",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市平鎮區南豐路127號1樓"
+ },
+ {
+  "name": "QQ田甜品工坊-桃園龍潭大池店-龍潭創意日式冰品|首選手作冰店|日式特色冰店|人氣冰店|熱門手作豆花仙草甜湯店|水果冰品|必吃人氣甜品|在地推薦冰店",
+  "rating": 4.7,
+  "reviews": 732,
+  "lat": 24.861387999999998,
+  "lng": 121.2118878,
+  "hex": "0x34683d451844d605:0x284f7fbf064b2cae",
+  "pid": "ChIJBdZEGEU9aDQRrixLBr9_Tyg",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市龍潭區上林里玉龍路29號1樓"
+ },
+ {
+  "name": "Petit Pafé 法式甜點 | 烘焙咖啡 (建議可先線上訂位）",
+  "rating": 4.7,
+  "reviews": 1130,
+  "lat": 24.912349199999998,
+  "lng": 121.2398652,
+  "hex": "0x3468229535f48a15:0x62be1017f92dd94d",
+  "pid": "ChIJFYr0NZUiaDQRTdkt-RcQvmI",
+  "cats": [
+   "法式糕餅店",
+   "咖啡店"
+  ],
+  "addr": "桃園市平鎮區建安里平東路667號"
+ },
+ {
+  "name": "Chubby Doo 甜甜圈專賣店 I 甜點禮盒 I 花束軟餅乾千層酥",
+  "rating": 4.7,
+  "reviews": 646,
+  "lat": 25.0296465,
+  "lng": 121.2979814,
+  "hex": "0x34681fd003ac8f3d:0xd54e980cec84fc12",
+  "pid": "ChIJPY-sA9AfaDQREvyE7AyYTtU",
+  "cats": [
+   "甜品店",
+   "甜品餐廳",
+   "冬甩店"
+  ],
+  "addr": "桃園市桃園區汴洲里經國二路85號"
+ }
+]

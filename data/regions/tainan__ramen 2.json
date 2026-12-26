@@ -1,0 +1,263 @@
+[
+ {
+  "name": "墨玖拉麵（公休日請見臉書粉專，google不準）",
+  "rating": 4.8,
+  "reviews": 1068,
+  "lat": 22.995055699999998,
+  "lng": 120.196832,
+  "hex": "0x346e7783235fb7ed:0x60401b6df41c84c8",
+  "pid": "ChIJ7bdfI4N3bjQRyIQc9G0bQGA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市中西區淺草里民生路二段89號"
+ },
+ {
+  "name": "麵屋一燈 台南西門新天地",
+  "rating": 4.2,
+  "reviews": 545,
+  "lat": 22.987031899999998,
+  "lng": 120.1986542,
+  "hex": "0x346e77212a353dad:0x75ba9be5055ceba1",
+  "pid": "ChIJrT01KiF3bjQRoetcBeWbunU",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市中西區小西門里西門路一段658號B 2"
+ },
+ {
+  "name": "一拉面-豚骨專賣",
+  "rating": 4.5,
+  "reviews": 3234,
+  "lat": 23.0088775,
+  "lng": 120.2204955,
+  "hex": "0x346e77989d1e8655:0x81024a287238f3d0",
+  "pid": "ChIJVYYenZh3bjQR0PM4cihKAoE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市北區長勝里長榮路五段35號"
+ },
+ {
+  "name": "覺丸拉麵",
+  "rating": 4.5,
+  "reviews": 4842,
+  "lat": 22.9960029,
+  "lng": 120.2297402,
+  "hex": "0x346e76c075aa3a33:0x6399402cf32a429c",
+  "pid": "ChIJMzqqdcB2bjQRnEIq8yxAmWM",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市東區小東里東興路275號"
+ },
+ {
+  "name": "八峰亭-萬昌店",
+  "rating": 4.5,
+  "reviews": 3620,
+  "lat": 22.9895441,
+  "lng": 120.20982869999999,
+  "hex": "0x346e7688a6c3a759:0x59bce0c81224499a",
+  "pid": "ChIJWafDpoh2bjQRmkkkEsjgvFk",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市中西區開山里萬昌街15號1樓"
+ },
+ {
+  "name": "賀也拉麵（育樂街）",
+  "rating": 4.9,
+  "reviews": 1120,
+  "lat": 22.9935996,
+  "lng": 120.2145468,
+  "hex": "0x346e778ae27995f3:0x7bdbc4dd0c02193a",
+  "pid": "ChIJ85V54op3bjQROhkCDN3E23s",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市東區成大里育樂街210號"
+ },
+ {
+  "name": "九湯屋日本拉麵 台南安南怡安店",
+  "rating": 4.6,
+  "reviews": 157,
+  "lat": 23.044466999999997,
+  "lng": 120.1955165,
+  "hex": "0x346e77007af2f163:0x3c6579afd9e6f9de",
+  "pid": "ChIJY_HyegB3bjQR3vnm2a95ZTw",
+  "cats": [
+   "拉麵店",
+   "日本餐廳"
+  ],
+  "addr": "臺南市安南區鳳凰里怡安路二段543號之1"
+ },
+ {
+  "name": "俺の豚",
+  "rating": 4.4,
+  "reviews": 4771,
+  "lat": 23.0192496,
+  "lng": 120.23343879999999,
+  "hex": "0x346e7720d6d8dbdf:0x256825cefae1b71e",
+  "pid": "ChIJ39vY1iB3bjQRHrfh-s4laCU",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市永康區東橋里東橋一路250號"
+ },
+ {
+  "name": "二男家 家系拉麵",
+  "rating": 4.5,
+  "reviews": 2579,
+  "lat": 23.015375,
+  "lng": 120.2137729,
+  "hex": "0x346e77aaf18d213b:0xe38831c19e879bcf",
+  "pid": "ChIJOyGN8ap3bjQRz5uHnsExiOM",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市北區公園路928號"
+ },
+ {
+  "name": "淳鳩一夫拉麵",
+  "rating": 4.5,
+  "reviews": 2806,
+  "lat": 22.9956791,
+  "lng": 120.2012499,
+  "hex": "0x346e7663db357fab:0xbb2e072a5c93d199",
+  "pid": "ChIJq38122N2bjQRmdGTXCoHLrs",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市中西區赤嵌里民權路二段218號"
+ },
+ {
+  "name": "(桂田酒店)鶴拉麵",
+  "rating": 4.9,
+  "reviews": 438,
+  "lat": 23.043903999999998,
+  "lng": 120.243009,
+  "hex": "0x346e7704dee624a1:0x24b649d09942c7ce",
+  "pid": "ChIJoSTm3gR3bjQRzsdCmdBJtiQ",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市永康區塩興里永安一街99號本館2F"
+ },
+ {
+  "name": "麵家宇味（休假請依fb粉絲專頁為準）",
+  "rating": 4.6,
+  "reviews": 2553,
+  "lat": 22.9995182,
+  "lng": 120.2009349,
+  "hex": "0x346e7666b94aa7f3:0xdc4b76262dd35d95",
+  "pid": "ChIJ86dKuWZ2bjQRlV3TLSZ2S9w",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市中西區五條港里西門路二段429號"
+ },
+ {
+  "name": "麵匡匡拉麵食堂 台南大同店",
+  "rating": 4.9,
+  "reviews": 877,
+  "lat": 22.9797065,
+  "lng": 120.2125184,
+  "hex": "0x346e7760fc75a83d:0x30f1fa4321424282",
+  "pid": "ChIJPah1_GB3bjQRgkJCIUP68TA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市南區新生里大同路二段118號"
+ },
+ {
+  "name": "鯉作拉麵",
+  "rating": 4.8,
+  "reviews": 809,
+  "lat": 22.9814379,
+  "lng": 120.23742589999999,
+  "hex": "0x346e7710b872609d:0x40e4265e50c7ed33",
+  "pid": "ChIJnWByuBB3bjQRM-3HUF4m5EA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市東區復興里自由路三段312號"
+ },
+ {
+  "name": "龍銀辰拉麵食堂台南總店",
+  "rating": 4.4,
+  "reviews": 648,
+  "lat": 22.992713,
+  "lng": 120.2217364,
+  "hex": "0x346e77e7fd012a01:0x65eb4c8fe10445b0",
+  "pid": "ChIJASoB_ed3bjQRsEUE4Y9M62U",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市東區大學里長榮路三段22號"
+ },
+ {
+  "name": "洛屋 - 牛骨拉麵、鴨清湯拉麵（無訂位、14:30/20:30最後點餐）",
+  "rating": 4.8,
+  "reviews": 2320,
+  "lat": 22.9931782,
+  "lng": 120.2062888,
+  "hex": "0x346e779afb36dd79:0xd98a1c750f548b4f",
+  "pid": "ChIJed02-5p3bjQRT4tUD3Ucitk",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市中西區城隍里中山路32號"
+ },
+ {
+  "name": "漣戶拉麵",
+  "rating": 4.4,
+  "reviews": 3526,
+  "lat": 22.9960208,
+  "lng": 120.232945,
+  "hex": "0x346e776719fbc817:0xa5b33c28b4737403",
+  "pid": "ChIJF8j7GWd3bjQRA3RztCg8s6U",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市東區莊敬里莊敬路161號莊敬里"
+ },
+ {
+  "name": "Hiro's らぁ麵Kitchen 台南店",
+  "rating": 4.3,
+  "reviews": 488,
+  "lat": 22.985011699999998,
+  "lng": 120.19664689999999,
+  "hex": "0x346e77cd47905249:0xa55e707f363e8860",
+  "pid": "ChIJSVKQR813bjQRYIg-Nn9wXqU",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市南區新昌里南寧街125號"
+ },
+ {
+  "name": "神武日本拉麵（民權店）",
+  "rating": 4.4,
+  "reviews": 419,
+  "lat": 22.991787799999997,
+  "lng": 120.2080632,
+  "hex": "0x346e77255b99832d:0x59426834d6c6bea1",
+  "pid": "ChIJLYOZWyV3bjQRob7G1jRoQlk",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市中西區城隍里民權路一段190號"
+ },
+ {
+  "name": "白露拉麵 bailu ramen",
+  "rating": 4.5,
+  "reviews": 1272,
+  "lat": 22.989836999999998,
+  "lng": 120.2083244,
+  "hex": "0x346e77bab41970bd:0xd7c99b74c3e560fe",
+  "pid": "ChIJvXAZtLp3bjQR_mDlw3Sbydc",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺南市中西區開山里城隍街50號"
+ }
+]

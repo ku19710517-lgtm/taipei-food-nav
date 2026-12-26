@@ -1,0 +1,255 @@
+[
+ {
+  "name": "福記餛飩",
+  "rating": 4.4,
+  "reviews": 3522,
+  "lat": 22.669936999999997,
+  "lng": 120.4905677,
+  "hex": "0x346e17802822b887:0xd1ec5514a22d988a",
+  "pid": "ChIJh7giKIAXbjQRipgtohRV7NE",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "屏東縣屏東市金泉里興市巷83-1號"
+ },
+ {
+  "name": "傘兵旗魚黑輪",
+  "rating": 4.2,
+  "reviews": 1643,
+  "lat": 22.668688799999998,
+  "lng": 120.47412209999999,
+  "hex": "0x346e177c490fd4e1:0x844818b605c43dca",
+  "pid": "ChIJ4dQPSXwXbjQRyj3EBbYYSIQ",
+  "cats": [
+   "熟食店",
+   "關東煮餐廳"
+  ],
+  "addr": "屏東縣屏東市永光里光復路207號"
+ },
+ {
+  "name": "屏東夜市雞肉飯",
+  "rating": 3.5,
+  "reviews": 949,
+  "lat": 22.6696517,
+  "lng": 120.4909007,
+  "hex": "0x346e1785cb900af5:0x2006bd19c3be047",
+  "pid": "ChIJ9QqQy4UXbjQRR-A7nNFrAAI",
+  "cats": [
+   "雞肉料理餐廳"
+  ],
+  "addr": "屏東縣屏東市金泉里民權路21號"
+ },
+ {
+  "name": "正老牌屏東肉圓",
+  "rating": 4.3,
+  "reviews": 1219,
+  "lat": 22.669637299999998,
+  "lng": 120.49067,
+  "hex": "0x346e17844e1400e3:0xd79a6cf5dbdba787",
+  "pid": "ChIJ4wAUToQXbjQRh6fb2_Vsmtc",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "屏東縣屏東市金泉里民族路61號"
+ },
+ {
+  "name": "老夫子甜不辣",
+  "rating": 3.6,
+  "reviews": 448,
+  "lat": 22.6731642,
+  "lng": 120.4916583,
+  "hex": "0x346e179ac95bddd5:0x7d45bfc9cae1d466",
+  "pid": "ChIJ1d1byZoXbjQRZtThysm_RX0",
+  "cats": [
+   "熟食店",
+   "關東煮餐廳"
+  ],
+  "addr": "屏東縣屏東市公園里林森路98-1號"
+ },
+ {
+  "name": "大埔大腸香腸",
+  "rating": 4.4,
+  "reviews": 1034,
+  "lat": 22.6713639,
+  "lng": 120.48132129999999,
+  "hex": "0x346e17827bbab581:0xc26c0a5d395b1aa0",
+  "pid": "ChIJgbW6e4IXbjQRoBpbOV0KbMI",
+  "cats": [
+   "熱狗餐廳",
+   "商店"
+  ],
+  "addr": "屏東縣屏東市信義路與號柳州街交叉口"
+ },
+ {
+  "name": "屏東鼎億肉燥飯",
+  "rating": 4.1,
+  "reviews": 1336,
+  "lat": 22.6788858,
+  "lng": 120.4793261,
+  "hex": "0x346e17765a29046b:0x760fe5bb68cba4cc",
+  "pid": "ChIJawQpWnYXbjQRzKTLaLvlD3Y",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "屏東縣屏東市永城里勝利路201號"
+ },
+ {
+  "name": "Pulu黑輪伯",
+  "rating": 4.2,
+  "reviews": 178,
+  "lat": 22.681208599999998,
+  "lng": 120.4931877,
+  "hex": "0x346e17982629fc11:0x188bb3044697f100",
+  "pid": "ChIJEfwpJpgXbjQRAPGXRgSzixg",
+  "cats": [
+   "關東煮餐廳"
+  ],
+  "addr": "屏東縣屏東市斯文里公勤二街70號"
+ },
+ {
+  "name": "瑜香小吃",
+  "rating": 4.5,
+  "reviews": 128,
+  "lat": 22.611575199999997,
+  "lng": 120.56902799999999,
+  "hex": "0x346e22fc8f0be7e9:0x1511a5e6f4f6df10",
+  "pid": "ChIJ6ecLj_wibjQREN_29OalERU",
+  "cats": [
+   "客家菜館"
+  ],
+  "addr": "屏東縣內埔鄉內埔村文化路318號"
+ },
+ {
+  "name": "阿秀小吃部牛肉麵",
+  "rating": 4.2,
+  "reviews": 4165,
+  "lat": 22.666468,
+  "lng": 120.465105,
+  "hex": "0x346e19d8b6387047:0x16934885d25cf23d",
+  "pid": "ChIJR3A4ttgZbjQRPfJc0oVIkxY",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "屏東縣屏東市長安里光復路388-2號"
+ },
+ {
+  "name": "溫家飽小吃 Full House Eatery",
+  "rating": 4.7,
+  "reviews": 69,
+  "lat": 22.703174699999998,
+  "lng": 120.6366125,
+  "hex": "0x346e3beecf93ae87:0x224b12f5f4b3cdb1",
+  "pid": "ChIJh66Tz-47bjQRsc2z9PUSSyI",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "屏東縣內埔鄉隘寮村清涼二段238之1號"
+ },
+ {
+  "name": "香芸台越食堂-屏東美食-餐廳-河粉-春捲-小吃",
+  "rating": 4.8,
+  "reviews": 135,
+  "lat": 22.683313899999998,
+  "lng": 120.4925054,
+  "hex": "0x346e172e96fc67cf:0x46c6f5b79a4ff549",
+  "pid": "ChIJz2f8li4XbjQRSfVPmrf1xkY",
+  "cats": [
+   "越式河粉餐廳"
+  ],
+  "addr": "屏東縣屏東市北勢里中正路283號"
+ },
+ {
+  "name": "薌女越式美食",
+  "rating": 4.6,
+  "reviews": 101,
+  "lat": 22.6764586,
+  "lng": 120.6008832,
+  "hex": "0x346e3da1588f01ad:0x541040b479cf7275",
+  "pid": "ChIJrQGPWKE9bjQRdXLPebRAEFQ",
+  "cats": [
+   "越南餐廳",
+   "越式河粉餐廳"
+  ],
+  "addr": "Noi Pho 屏東縣內埔鄉, No. 353號昭勝路龍潭村屏東市屏東縣900"
+ },
+ {
+  "name": "吃四方小吃",
+  "rating": 4.6,
+  "reviews": 29,
+  "lat": 22.677236999999998,
+  "lng": 120.479636,
+  "hex": "0x346e17515f5ffcd5:0x31bc4583a6d93b17",
+  "pid": "ChIJ1fxfX1EXbjQRFzvZpoNFvDE",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "屏東縣屏東市永城里康定街143號"
+ },
+ {
+  "name": "双囍小吃",
+  "rating": 4.5,
+  "reviews": 302,
+  "lat": 22.6812041,
+  "lng": 120.4891303,
+  "hex": "0x346e1756d486ee7b:0xbf1a5f5b7461b74d",
+  "pid": "ChIJe-6G1FYXbjQRTbdhdFtfGr8",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "屏東縣屏東市斯文里忠孝路138之11號"
+ },
+ {
+  "name": "歸來肉圓老店",
+  "rating": 4.4,
+  "reviews": 1769,
+  "lat": 22.6610244,
+  "lng": 120.50668689999999,
+  "hex": "0x346e17f51a379645:0xf026c8a553c5d097",
+  "pid": "ChIJRZY3GvUXbjQRl9DFU6XIJvA",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "屏東縣屏東市瑞光里歸仁路162號"
+ },
+ {
+  "name": "屏東夜市",
+  "rating": 4.2,
+  "reviews": 16322,
+  "lat": 22.669887799999998,
+  "lng": 120.4898724,
+  "hex": "0x346e1784503cbaed:0x8549a3a6db254816",
+  "pid": "ChIJ7bo8UIQXbjQRFkgl26ajSYU",
+  "cats": [
+   "夜市",
+   "旅遊景點"
+  ],
+  "addr": "屏東縣屏東市金泉里民族路36號"
+ },
+ {
+  "name": "阿燿小吃",
+  "rating": 4.6,
+  "reviews": 25,
+  "lat": 22.6833097,
+  "lng": 120.5016055,
+  "hex": "0x346e17eaf8a2911d:0x6ff4df7352b78f77",
+  "pid": "ChIJHZGi-OoXbjQRd4-3UnPf9G8",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "屏東縣屏東市華山里華山街13號"
+ },
+ {
+  "name": "民族夜市𩵚魠魚焿",
+  "rating": 4.2,
+  "reviews": 2263,
+  "lat": 22.669828799999998,
+  "lng": 120.4896247,
+  "hex": "0x346e1784455ad951:0x5dcb6fafbc7da9d2",
+  "pid": "ChIJUdlaRYQXbjQR0ql9vK9vy10",
+  "cats": [
+   "熟食店",
+   "餐廳"
+  ],
+  "addr": "屏東縣屏東市金泉里復興路9號"
+ }
+]

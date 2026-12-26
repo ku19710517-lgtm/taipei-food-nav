@@ -1,0 +1,262 @@
+[
+ {
+  "name": "After Coffee",
+  "rating": 4.8,
+  "reviews": 1111,
+  "lat": 24.7305627,
+  "lng": 121.782761,
+  "hex": "0x3467e52310558569:0x1791b48fbed8893f",
+  "pid": "ChIJaYVVECPlZzQRP4nYvo-0kRc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣壯圍鄉美福村美福路三段48-42號"
+ },
+ {
+  "name": "雨山咖啡",
+  "rating": 4.9,
+  "reviews": 1427,
+  "lat": 24.7265867,
+  "lng": 121.7570403,
+  "hex": "0x3467e5cc1959d10d:0xcf2810c49765bddc",
+  "pid": "ChIJDdFZGczlZzQR3L1ll8QQKM8",
+  "cats": [
+   "咖啡店",
+   "甜品店"
+  ],
+  "addr": "宜蘭縣宜蘭市建業路87號"
+ },
+ {
+  "name": "CAFE!N 硬咖啡 宜蘭築楓門市",
+  "rating": 4.3,
+  "reviews": 486,
+  "lat": 24.7427627,
+  "lng": 121.75564419999999,
+  "hex": "0x3467e5eebea58b65:0x2e711d9e98968984",
+  "pid": "ChIJZYulvu7lZzQRhImWmJ4dcS4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣宜蘭市擺厘里嵐峰路一段1號"
+ },
+ {
+  "name": "山色有無中咖啡(縣政1號店)",
+  "rating": 4.9,
+  "reviews": 243,
+  "lat": 24.7285303,
+  "lng": 121.7647885,
+  "hex": "0x3467e5006995a511:0x9f74f905c4fad30b",
+  "pid": "ChIJEaWVaQDlZzQRC9P6xAX5dJ8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣宜蘭市南津里縣政一街1號"
+ },
+ {
+  "name": "Gather食聚咖啡",
+  "rating": 4.3,
+  "reviews": 12490,
+  "lat": 24.7159928,
+  "lng": 121.7278666,
+  "hex": "0x3467eff986096427:0xd1dee77532ff1ee9",
+  "pid": "ChIJJ2QJhvnvZzQR6R7_MnXn3tE",
+  "cats": [
+   "咖啡店",
+   "餅店",
+   "甜品店"
+  ],
+  "addr": "宜蘭縣員山鄉七賢村尚深路60巷29號"
+ },
+ {
+  "name": "真島洋食 Majima Cafe 沒有貓咪了",
+  "rating": 4.8,
+  "reviews": 1668,
+  "lat": 24.7599523,
+  "lng": 121.75561359999999,
+  "hex": "0x3467e52e4a8b6eb5:0x44c450dea60c58eb",
+  "pid": "ChIJtW6LSi7lZzQR61gMpt5QxEQ",
+  "cats": [
+   "咖啡店",
+   "午餐餐廳",
+   "意大利麵食店",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市菜園里吉祥路91號"
+ },
+ {
+  "name": "92度半咖啡-宜蘭北館號",
+  "rating": 4.9,
+  "reviews": 374,
+  "lat": 24.756390999999997,
+  "lng": 121.75308489999999,
+  "hex": "0x3467e563632f4b1f:0x3a4bc13c2588dd2e",
+  "pid": "ChIJH0svY2PlZzQRLt2IJTzBSzo",
+  "cats": [
+   "外帶咖啡專賣店"
+  ],
+  "addr": "宜蘭縣宜蘭市新民里康樂路139號"
+ },
+ {
+  "name": "Inner Child 陶焙咖啡 (空間小品項少，一人小店，主賣咖啡）",
+  "rating": 4.9,
+  "reviews": 478,
+  "lat": 24.7398864,
+  "lng": 121.7219391,
+  "hex": "0x3467e5a8ae7e2ecf:0x6aaf1ceeb1dda287",
+  "pid": "ChIJzy5-rqjlZzQRh6Ldse4cr2o",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣員山鄉尚德村賢德路二段317號"
+ },
+ {
+  "name": "寒山咖啡",
+  "rating": 4.9,
+  "reviews": 1323,
+  "lat": 24.6770022,
+  "lng": 121.7723214,
+  "hex": "0x3467e715d9d8d387:0x37d4f64479cfadb7",
+  "pid": "ChIJh9PY2RXnZzQRt63PeUT21Dc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣羅東鎮大新里和平路99號"
+ },
+ {
+  "name": "麋境咖啡",
+  "rating": 4.4,
+  "reviews": 2893,
+  "lat": 24.766950599999998,
+  "lng": 121.77960909999999,
+  "hex": "0x3467fb5bb9d5ba39:0x2293ccdaa90c4a0d",
+  "pid": "ChIJObrVuVv7ZzQRDUoMqdrMkyI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣壯圍鄉功勞村美功路一段41巷18號"
+ },
+ {
+  "name": "野禾咖啡",
+  "rating": 4.8,
+  "reviews": 309,
+  "lat": 24.6787344,
+  "lng": 121.8000678,
+  "hex": "0x3467e500777fe93d:0x7b8716d6dd8920f7",
+  "pid": "ChIJPel_dwDlZzQR9yCJ3dYWh3s",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣五結鄉協和村五結中路一段171號"
+ },
+ {
+  "name": "一弄咖啡",
+  "rating": 4.6,
+  "reviews": 1248,
+  "lat": 24.7440462,
+  "lng": 121.74740609999999,
+  "hex": "0x3467e4ec05678bef:0x649c64a755b2c72d",
+  "pid": "ChIJ74tnBezkZzQRLceyVadknGQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣宜蘭市進士里進士路二段387巷2弄49號"
+ },
+ {
+  "name": "逸境咖啡(採預約制/免費停車)",
+  "rating": 4.9,
+  "reviews": 775,
+  "lat": 24.758908599999998,
+  "lng": 121.7828303,
+  "hex": "0x3467e53474011d09:0xca07bea817688e5b",
+  "pid": "ChIJCR0BdDTlZzQRW45oF6i-B8o",
+  "cats": [
+   "咖啡店",
+   "咖啡機供應商",
+   "咖啡烘焙廠",
+   "外帶咖啡專賣店",
+   "甜品店",
+   "無酒精飲料店",
+   "茶藝館"
+  ],
+  "addr": "宜蘭縣宜蘭市七張里七張路117號"
+ },
+ {
+  "name": "無所時時 Woosh Cafe x 半日森 Halfday Inn",
+  "rating": 4.9,
+  "reviews": 1956,
+  "lat": 24.6785684,
+  "lng": 121.8172328,
+  "hex": "0x3467ef002891f697:0x1fe6b5481bcef30f",
+  "pid": "ChIJl_aRKADvZzQRD_POG0i15h8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣五結鄉協和村公園一路35號"
+ },
+ {
+  "name": "散步cafe sanpo 「100cm以上均需要低消」「6位（包含6）內用低消金額$250，基本需要一杯飲品」",
+  "rating": 4.7,
+  "reviews": 2602,
+  "lat": 24.750175,
+  "lng": 121.7549566,
+  "hex": "0x3467e4dd222ca985:0x40d6f4ee1884da0c",
+  "pid": "ChIJhaksIt3kZzQRDNqEGO701kA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣宜蘭市神農里和睦路2之20號"
+ },
+ {
+  "name": "沖ya咖啡",
+  "rating": 4.8,
+  "reviews": 152,
+  "lat": 24.6618271,
+  "lng": 121.6210935,
+  "hex": "0x34680bfd6732e2e3:0xe8684c208c09a2be",
+  "pid": "ChIJ4-IyZ_0LaDQRvqIJjCBMaOg",
+  "cats": [
+   "咖啡店",
+   "冰品飲料店"
+  ],
+  "addr": "宜蘭縣三星鄉天福村福山街207號"
+ },
+ {
+  "name": "／咖啡／甜點／空間／『預約制』ㄕㄨˋㄖㄣˊ咖啡",
+  "rating": 4.9,
+  "reviews": 118,
+  "lat": 24.680736,
+  "lng": 121.76319819999999,
+  "hex": "0x3467e734acf960af:0xd55d851d3ea88ddd",
+  "pid": "ChIJr2D5rDTnZzQR3Y2oPh2FXdU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣羅東鎮樹林里樹人路6號"
+ },
+ {
+  "name": "Orla Café",
+  "rating": 4.9,
+  "reviews": 1570,
+  "lat": 24.683747099999998,
+  "lng": 121.7304525,
+  "hex": "0x3467e78c0d0437a5:0x888f7ba53b1ae7af",
+  "pid": "ChIJpTcEDYznZzQRr-caO6V7j4g",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣冬山鄉柯林村柯林新路63號"
+ },
+ {
+  "name": "鳴草咖啡 自家烘焙館",
+  "rating": 4.7,
+  "reviews": 1956,
+  "lat": 24.7597152,
+  "lng": 121.7514815,
+  "hex": "0x3467f70d22619b09:0xddfb4edc41172659",
+  "pid": "ChIJCZthIg33ZzQRWSYXQdxO-90",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "宜蘭縣宜蘭市中山里碧霞街20-1號"
+ }
+]

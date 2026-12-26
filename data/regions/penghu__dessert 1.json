@@ -1,0 +1,221 @@
+[
+ {
+  "name": "𝐧𝐢𝐤𝐨𝐧𝐢",
+  "rating": 4.9,
+  "reviews": 2107,
+  "lat": 23.5696379,
+  "lng": 119.5700959,
+  "hex": "0x346c5ba578decc7f:0xd372846d541481d6",
+  "pid": "ChIJf8zeeKVbbDQR1oEUVG2EctM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣馬公市中華路49-2號"
+ },
+ {
+  "name": "NORI甜點工作室｜COFFEE&FOOD",
+  "rating": 4.9,
+  "reviews": 217,
+  "lat": 23.562433799999997,
+  "lng": 119.6429963,
+  "hex": "0x346c4577f212246b:0xd78e8a4fb2674335",
+  "pid": "ChIJayQS8ndFbDQRNUNnsk-Kjtc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "澎湖縣湖西鄉林投村12-22"
+ },
+ {
+  "name": "跟著貓貓走 精緻手作甜點佐手調飲品",
+  "rating": 4.9,
+  "reviews": 145,
+  "lat": 23.5730042,
+  "lng": 119.5745293,
+  "hex": "0x346c5b5c5df4012f:0x364f612599224dad",
+  "pid": "ChIJLwH0XVxbbDQRrU0imSVhTzY",
+  "cats": [
+   "珍珠奶茶店"
+  ],
+  "addr": "澎湖縣馬公市朝陽里陽明路62號"
+ },
+ {
+  "name": "星海鋮 café 乳酪蛋糕",
+  "rating": 4.7,
+  "reviews": 394,
+  "lat": 23.577163,
+  "lng": 119.5720559,
+  "hex": "0x346c5b9b14aa77ad:0x93ee775141e70c2e",
+  "pid": "ChIJrXeqFJtbbDQRLgznQVF37pM",
+  "cats": [
+   "甜品店",
+   "早午餐餐廳",
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "澎湖縣馬公市光榮里三多路377號"
+ },
+ {
+  "name": "禾風冰品",
+  "rating": 4.9,
+  "reviews": 1062,
+  "lat": 23.5647284,
+  "lng": 119.56661249999999,
+  "hex": "0x346c5b6c8a2523c5:0x4c41e6c6e8c307a9",
+  "pid": "ChIJxSMlimxbbDQRqQfD6MbmQUw",
+  "cats": [
+   "雪糕店",
+   "冰品飲料店",
+   "湯羹餐廳"
+  ],
+  "addr": "澎湖縣馬公市啟明里啟明街3號"
+ },
+ {
+  "name": "好鯛How Diao［澎湖創始店｜日式鯛魚燒｜必吃甜點｜推薦美食］",
+  "rating": 4.6,
+  "reviews": 65,
+  "lat": 23.5727916,
+  "lng": 119.57034589999999,
+  "hex": "0x346c5b272c1ae1d7:0xe0f4f525c47e7593",
+  "pid": "ChIJ1-EaLCdbbDQRk3V-xCX19OA",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "澎湖縣馬公市光明里文光路82號之1"
+ },
+ {
+  "name": "慢熟ベーカリー",
+  "rating": 4.9,
+  "reviews": 135,
+  "lat": 23.575579899999997,
+  "lng": 119.5740589,
+  "hex": "0x346c5b3b667a6f7f:0xf27db81bddaa7e73",
+  "pid": "ChIJf296ZjtbbDQRc36q3Ru4ffI",
+  "cats": [
+   "餅店",
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市光榮里光榮街82號"
+ },
+ {
+  "name": "御品家食品",
+  "rating": 4.6,
+  "reviews": 730,
+  "lat": 23.564183999999997,
+  "lng": 119.56470929999999,
+  "hex": "0x346c5a8cc0c5cfa9:0x8eb301742e4c6e51",
+  "pid": "ChIJqc_FwIxabDQRUW5MLnQBs44",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "澎湖縣馬公市中央里惠安路20號"
+ },
+ {
+  "name": "麗洋手作伴手禮",
+  "rating": 4.3,
+  "reviews": 2302,
+  "lat": 23.5642778,
+  "lng": 119.56460779999999,
+  "hex": "0x346c5a8cc6e5c22b:0xc4481154ef09f0f4",
+  "pid": "ChIJK8LlxoxabDQR9PAJ71QRSMQ",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "澎湖縣馬公市中央里中央街6號"
+ },
+ {
+  "name": "最愛小米甜甜圈（營業時間依FB為公告）",
+  "rating": 4.9,
+  "reviews": 63,
+  "lat": 23.5847111,
+  "lng": 119.66188249999999,
+  "hex": "0x346c45eee40d4b39:0x5795ac3e2cb52d00",
+  "pid": "ChIJOUsN5O5FbDQRAC21LD6slVc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "澎湖縣湖西鄉湖西村湖西163號之2"
+ },
+ {
+  "name": "哪兒呀",
+  "rating": 4.5,
+  "reviews": 373,
+  "lat": 23.5656805,
+  "lng": 119.5674157,
+  "hex": "0x346c5af2ec7e465b:0x485b75b48b97e72",
+  "pid": "ChIJW0Z-7PJabDQRcn65SFu3hQQ",
+  "cats": [
+   "甜品店",
+   "冰品飲料店"
+  ],
+  "addr": "澎湖縣馬公市重慶里光明路1-112號"
+ },
+ {
+  "name": "澎湖反轉厚奶酥",
+  "rating": 4.7,
+  "reviews": 509,
+  "lat": 23.5664506,
+  "lng": 119.5639156,
+  "hex": "0x346c5b89b4c745af:0x763c0f29b7778e14",
+  "pid": "ChIJr0XHtIlbbDQRFI53tykPPHY",
+  "cats": [
+   "餐廳",
+   "早餐店",
+   "早午餐餐廳",
+   "甜品自助餐"
+  ],
+  "addr": "澎湖縣馬公市長安里民族路39號"
+ },
+ {
+  "name": "Pino Gelato 皮諾義式冰淇淋",
+  "rating": 4.9,
+  "reviews": 823,
+  "lat": 23.556739399999998,
+  "lng": 119.57873959999999,
+  "hex": "0x346c5b14a9629d39:0xf2ac43a9f075689e",
+  "pid": "ChIJOZ1iqRRbbDQRnmh18KlDrPI",
+  "cats": [
+   "雪糕店"
+  ],
+  "addr": "澎湖縣馬公市文山路369號"
+ },
+ {
+  "name": "光和咖啡",
+  "rating": 4.8,
+  "reviews": 564,
+  "lat": 23.587281299999997,
+  "lng": 119.60817829999999,
+  "hex": "0x346c5ac1ce0ef18b:0xda3be5bcb7c692e5",
+  "pid": "ChIJi_EOzsFabDQR5ZLGt7zlO9o",
+  "cats": [
+   "咖啡店",
+   "咖啡批發商"
+  ],
+  "addr": "澎湖縣湖西鄉許家村23之7號"
+ },
+ {
+  "name": "滿溢本舖．澎湖馬公店",
+  "rating": 4.5,
+  "reviews": 128,
+  "lat": 23.5612019,
+  "lng": 119.58167279999999,
+  "hex": "0x346c5ba44c27efff:0x16959d23f5aa6ffb",
+  "pid": "ChIJ_-8nTKRbbDQR-2-q9SOdlRY",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "澎湖縣馬公市文學路281號"
+ },
+ {
+  "name": "巷口Hanako雞蛋糕（澎湖馬公店）",
+  "rating": 4.9,
+  "reviews": 18,
+  "lat": 23.5761607,
+  "lng": 119.5743856,
+  "hex": "0x346c5bbcb88a50b7:0x4f6a8f0e827948d8",
+  "pid": "ChIJt1CKuLxbbDQR2Eh5gg6Pak8",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "澎湖縣馬公市光榮里三多路181號"
+ }
+]

@@ -1,0 +1,244 @@
+[
+ {
+  "name": "蝦米工坊-蝦餅伴手禮專賣店",
+  "rating": 4.9,
+  "reviews": 1638,
+  "lat": 22.9647105,
+  "lng": 120.1786214,
+  "hex": "0x346e75de644db0ed:0xd123eb5156ff95ea",
+  "pid": "ChIJ7bBNZN51bjQR6pX_VlHrI9E",
+  "cats": [
+   "食品製造供應",
+   "曲奇餅店"
+  ],
+  "addr": "臺南市南區彰南里新平路26號"
+ },
+ {
+  "name": "阿嬤的珍藏",
+  "rating": 4.7,
+  "reviews": 1017,
+  "lat": 22.971441799999997,
+  "lng": 120.2457491,
+  "hex": "0x346e76af0845abe9:0xa6e24a83843bed1d",
+  "pid": "ChIJ6atFCK92bjQRHe07hINK4qY",
+  "cats": [
+   "糕餅店",
+   "餅店",
+   "甜品店",
+   "禮盒專賣店"
+  ],
+  "addr": "臺南市仁德區仁德里文華路三段428巷111號"
+ },
+ {
+  "name": "方蘭川布丁 - 台南伴手禮",
+  "rating": 4.4,
+  "reviews": 853,
+  "lat": 22.999610399999998,
+  "lng": 120.1520262,
+  "hex": "0x346e75b83149d65b:0x59a1d34a4e1b74f7",
+  "pid": "ChIJW9ZJMbh1bjQR93QbTkrToVk",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺南市安平區安北路452號"
+ },
+ {
+  "name": "熱富安平伴手禮-延平老街店",
+  "rating": 4.5,
+  "reviews": 97,
+  "lat": 23.0008549,
+  "lng": 120.1618846,
+  "hex": "0x346e77e6b9d49a5f:0xed37980e12637a4",
+  "pid": "ChIJX5rUueZ3bjQRpDcm4YB50w4",
+  "cats": [
+   "禮盒專賣店",
+   "食品生產商"
+  ],
+  "addr": "臺南市安平區王城里延平街136號"
+ },
+ {
+  "name": "愛豆屋洋菓子工坊 (伴手禮、夏威夷豆塔、低溫烘焙堅果、牛軋糖餅、蛋黃酥、芋香流心酥、南棗核桃糕、高纖燕麥堅果脆餅、牛軋糖、堅果塔、彌月)",
+  "rating": 4.9,
+  "reviews": 348,
+  "lat": 22.981558,
+  "lng": 120.221183,
+  "hex": "0x346e769c0987e0db:0xaa228bc5310ef560",
+  "pid": "ChIJ2-CHCZx2bjQRYPUOMcWLIqo",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "精品店",
+   "堅果店"
+  ],
+  "addr": "臺南市東區德光里崇德二街99號"
+ },
+ {
+  "name": "美格瑪乳酪專賣店",
+  "rating": 4.8,
+  "reviews": 2895,
+  "lat": 22.9972758,
+  "lng": 120.2007905,
+  "hex": "0x346e766176dce433:0x74ee4cf5aa4c1d63",
+  "pid": "ChIJM-TcdmF2bjQRYx1MqvVM7nQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺南市中西區赤嵌里民族路二段413號"
+ },
+ {
+  "name": "大師兄手工蛋捲",
+  "rating": 4.6,
+  "reviews": 1249,
+  "lat": 22.997562,
+  "lng": 120.20205,
+  "hex": "0x346e7661080b961b:0x79fd6586a91fb2bb",
+  "pid": "ChIJG5YLCGF2bjQRu7IfqYZl_Xk",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "臺南市中西區赤嵌里赤嵌街7號"
+ },
+ {
+  "name": "進福大灣花生糖-赤崁店",
+  "rating": 4.7,
+  "reviews": 1010,
+  "lat": 22.9967074,
+  "lng": 120.202739,
+  "hex": "0x346e7661845b6d85:0xec0689c504f4f4c3",
+  "pid": "ChIJhW1bhGF2bjQRw_T0BMWJBuw",
+  "cats": [
+   "精品店",
+   "糖果糕餅店"
+  ],
+  "addr": "臺南市中西區南美里民族路二段327號"
+ },
+ {
+  "name": "安平小舖｜台南安平伴手禮・非油炸蝦餅 形象店",
+  "rating": 4.4,
+  "reviews": 882,
+  "lat": 23.000334,
+  "lng": 120.1614682,
+  "hex": "0x346e761cc56401a5:0xe1e1e2e7cbab472",
+  "pid": "ChIJpQFkxRx2bjQRcrS6fC4eHg4",
+  "cats": [
+   "食品供應商",
+   "食品製造供應"
+  ],
+  "addr": "臺南市安平區天妃里安平路788號"
+ },
+ {
+  "name": "長生本舖-長崎蜂蜜蛋糕專門店",
+  "rating": 4.6,
+  "reviews": 242,
+  "lat": 22.989913899999998,
+  "lng": 120.20486149999999,
+  "hex": "0x346e768c1b440ba7:0xa084e863aadaa63c",
+  "pid": "ChIJpwtEG4x2bjQRPKbaqmPohKA",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "臺南市中西區永華里南門路57號"
+ },
+ {
+  "name": "派星堂PALAXY台南旗艦店",
+  "rating": 4.9,
+  "reviews": 1180,
+  "lat": 22.990192,
+  "lng": 120.2461905,
+  "hex": "0x346e77d8b2f497d3:0x20a36688d50c526e",
+  "pid": "ChIJ05f0sth3bjQRblIM1YhmoyA",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "甜品餐廳",
+   "高級食材店",
+   "冰品飲料店",
+   "餐廳",
+   "餐廳用品店"
+  ],
+  "addr": "臺南市東區南聖里裕農路1016號"
+ },
+ {
+  "name": "安平手工蛋捲",
+  "rating": 4.9,
+  "reviews": 130,
+  "lat": 23.000303,
+  "lng": 120.163873,
+  "hex": "0x346e761c97ded8b3:0xa18327529d1273b6",
+  "pid": "ChIJs9jelxx2bjQRtnMSnVIng6E",
+  "cats": [
+   "曲奇餅店",
+   "精品店"
+  ],
+  "addr": "臺南市安平區天妃里延平街25號"
+ },
+ {
+  "name": "掌糕點",
+  "rating": 4.4,
+  "reviews": 447,
+  "lat": 22.9852016,
+  "lng": 120.1962236,
+  "hex": "0x346e77c6355c9941:0x3559e5825b101fce",
+  "pid": "ChIJQZlcNcZ3bjQRzh8QW4LlWTU",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "臺南市南區新昌里南寧街208號"
+ },
+ {
+  "name": "名坂奇洋菓子",
+  "rating": 4.6,
+  "reviews": 8160,
+  "lat": 22.9799743,
+  "lng": 120.2452684,
+  "hex": "0x346e76b3d5f539fd:0xb703dde2cc800628",
+  "pid": "ChIJ_Tn11bN2bjQRKAaAzOLdA7c",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺南市東區南聖里裕信路321號"
+ },
+ {
+  "name": "台南府城 吳萬春蜜餞",
+  "rating": 4.5,
+  "reviews": 290,
+  "lat": 22.9970927,
+  "lng": 120.20343949999999,
+  "hex": "0x346e76617ddd9e59:0x1fb3a992ed8529de",
+  "pid": "ChIJWZ7dfWF2bjQR3imF7ZKpsx8",
+  "cats": [
+   "果乾店",
+   "美食廣場",
+   "禮盒專賣店"
+  ],
+  "addr": "臺南市中西區赤嵌里赤崁東街22號"
+ },
+ {
+  "name": "連得堂餅家",
+  "rating": 4.4,
+  "reviews": 5180,
+  "lat": 23.0004068,
+  "lng": 120.2066691,
+  "hex": "0x346e768acb9aed1f:0x98bb4fb4948368ce",
+  "pid": "ChIJH-2ay4p2bjQRzmiDlLRPu5g",
+  "cats": [
+   "曲奇餅店"
+  ],
+  "addr": "臺南市北區北華里崇安街54號"
+ },
+ {
+  "name": "大灣花生糖 台南名產 伴手禮 西門店",
+  "rating": 4.2,
+  "reviews": 233,
+  "lat": 22.9872811,
+  "lng": 120.1973258,
+  "hex": "0x346e767bc38fdae5:0xf54557da28d948ab",
+  "pid": "ChIJ5dqPw3t2bjQRq0jZKNpXRfU",
+  "cats": [
+   "糖果店",
+   "熟食店",
+   "商店"
+  ],
+  "addr": "臺南市南區西門路一段697號"
+ }
+]

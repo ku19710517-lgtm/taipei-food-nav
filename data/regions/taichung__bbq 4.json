@@ -1,0 +1,282 @@
+[
+ {
+  "name": "札卡燒肉-漢口店",
+  "rating": 4.8,
+  "reviews": 7006,
+  "lat": 24.1671755,
+  "lng": 120.6841771,
+  "hex": "0x3469170e56998ced:0x28aba1b4c3063a04",
+  "pid": "ChIJ7YyZVg4XaTQRBDoGw7Shqyg",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市北區漢口路四段387號"
+ },
+ {
+  "name": "敘禾燒肉專門店",
+  "rating": 4.7,
+  "reviews": 4783,
+  "lat": 24.134163299999997,
+  "lng": 120.66316619999999,
+  "hex": "0x3469ad34692e0bc3:0xfad8bead997af843",
+  "pid": "ChIJwwsuaTStaTQRQ_h6ma2-2Po",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤餐廳"
+  ],
+  "addr": "臺中市西區公舘里五權西三街111號"
+ },
+ {
+  "name": "燒肉Smile 臺中景賢店",
+  "rating": 4.8,
+  "reviews": 18239,
+  "lat": 24.166960099999997,
+  "lng": 120.7247297,
+  "hex": "0x3469199c98a52aad:0xafc90573b42f69ae",
+  "pid": "ChIJrSqlmJwZaTQRrmkvtHMFya8",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "餐廳"
+  ],
+  "addr": "臺中市北屯區廍子里景賢路226號"
+ },
+ {
+  "name": "瓦庫燒肉",
+  "rating": 4.5,
+  "reviews": 18256,
+  "lat": 24.136171299999997,
+  "lng": 120.6821212,
+  "hex": "0x34693d115f536519:0xeac85f803ef5b668",
+  "pid": "ChIJGWVTXxE9aTQRaLb1PoBfyOo",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市中區綠川里民權路16號"
+ },
+ {
+  "name": "焼肉スマイル（燒肉Smile）台中一中店",
+  "rating": 4.8,
+  "reviews": 26707,
+  "lat": 24.1488908,
+  "lng": 120.68650819999999,
+  "hex": "0x34693d4575686c8f:0xbbc8976554a3acc9",
+  "pid": "ChIJj2xodUU9aTQRyayjVGWXyLs",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "餐廳"
+  ],
+  "addr": "臺中市北區新北里育才街3號1樓"
+ },
+ {
+  "name": "老井極上燒肉 美村店",
+  "rating": 4.9,
+  "reviews": 39983,
+  "lat": 24.1471827,
+  "lng": 120.6618635,
+  "hex": "0x34693d7dac948a17:0x451f0d9f1842cb99",
+  "pid": "ChIJF4qUrH09aTQRmctCGJ8NH0U",
+  "cats": [
+   "燒烤餐廳",
+   "燒烤"
+  ],
+  "addr": "臺中市西區中興里美村路一段289號"
+ },
+ {
+  "name": "羽悦YuJoy燒肉",
+  "rating": 4.8,
+  "reviews": 6248,
+  "lat": 24.148912799999998,
+  "lng": 120.6680566,
+  "hex": "0x34693d0054293e79:0x914221441ed59a7d",
+  "pid": "ChIJeT4pVAA9aTQRfZrVHkQhQpE",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤餐廳"
+  ],
+  "addr": "臺中市西區後龍里民權路229巷19號"
+ },
+ {
+  "name": "金三燒肉 台中敦富 KIMSARO YAKINIKU",
+  "rating": 4.8,
+  "reviews": 169,
+  "lat": 24.1831919,
+  "lng": 120.707691,
+  "hex": "0x346917ed6b52356d:0xba791b1f57e2990",
+  "pid": "ChIJbTVSa-0XaTQRkCl-9bGRpws",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市北屯區敦富路147號"
+ },
+ {
+  "name": "山鯨燒肉 漢口店",
+  "rating": 4.7,
+  "reviews": 17895,
+  "lat": 24.1668144,
+  "lng": 120.67531559999999,
+  "hex": "0x346917d7a6375395:0x102cbab7bcb8550f",
+  "pid": "ChIJlVM3ptcXaTQRD1W4vLe6LBA",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房",
+   "日式串燒餐廳",
+   "日式烤雞串餐廳"
+  ],
+  "addr": "臺中市北區賴厝里漢口路四段70-1號"
+ },
+ {
+  "name": "脂 板前 炭火燒肉",
+  "rating": 4.7,
+  "reviews": 15254,
+  "lat": 24.135901999999998,
+  "lng": 120.662257,
+  "hex": "0x34693da63ac9ac59:0xe5786ea19a177eea",
+  "pid": "ChIJWazJOqY9aTQR6n4XmqFueOU",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市西區吉龍里五權六街61巷1號"
+ },
+ {
+  "name": "月見里山 炭火燒肉",
+  "rating": 4.7,
+  "reviews": 8501,
+  "lat": 24.187189999999998,
+  "lng": 120.6871079,
+  "hex": "0x346917d2271e076d:0xffe948da176642c8",
+  "pid": "ChIJbQceJ9IXaTQRyEJmF9pI6f8",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "臺中市北屯區崇德九路520號"
+ },
+ {
+  "name": "森森燒肉 台中站前秀泰店",
+  "rating": 4.9,
+  "reviews": 7982,
+  "lat": 24.1402686,
+  "lng": 120.6916708,
+  "hex": "0x34693dc2f283e7cd:0xd9b68c317a4f8d71",
+  "pid": "ChIJzeeD8sI9aTQRcY1PejGMttk",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "臺中市東區干城里南京路66號S2館1樓"
+ },
+ {
+  "name": "肉次方 燒肉放題 台中文心崇德店",
+  "rating": 4.9,
+  "reviews": 13714,
+  "lat": 24.1725855,
+  "lng": 120.68407549999999,
+  "hex": "0x3469171fb70b8921:0xdb688c056868e6ca",
+  "pid": "ChIJIYkLtx8XaTQRyuZoaAWMaNs",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市北屯區文心路四段585號1樓、2樓"
+ },
+ {
+  "name": "屋馬燒肉 中友店",
+  "rating": 4.9,
+  "reviews": 21913,
+  "lat": 24.153147,
+  "lng": 120.6840342,
+  "hex": "0x34693d1d2591e555:0x6e3b4c7da822cb2",
+  "pid": "ChIJVeWRJR09aTQRsiyC2se04wY",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市北區錦平里育才北路69號"
+ },
+ {
+  "name": "石頭日式炭火燒肉",
+  "rating": 4.8,
+  "reviews": 6765,
+  "lat": 24.1657799,
+  "lng": 120.6633248,
+  "hex": "0x34693d80f1155159:0xbeb3cd8585694fc2",
+  "pid": "ChIJWVEV8YA9aTQRwk9phYXNs74",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "臺中市西屯區何福里漢口路二段148號"
+ },
+ {
+  "name": "肉肉燒肉大里店",
+  "rating": 4.8,
+  "reviews": 1044,
+  "lat": 24.1110749,
+  "lng": 120.6900751,
+  "hex": "0x34693dae0cd66291:0x5bc8b60047223122",
+  "pid": "ChIJkWLWDK49aTQRIjEiRwC2yFs",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市大里區內新里中興路二段482號"
+ },
+ {
+  "name": "屋馬燒肉 崇德店",
+  "rating": 4.9,
+  "reviews": 36178,
+  "lat": 24.1794533,
+  "lng": 120.68572809999999,
+  "hex": "0x3469173f6682b245:0x6ea7ab55adcbb4d8",
+  "pid": "ChIJRbKCZj8XaTQR2LTLrVWrp24",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "餐廳"
+  ],
+  "addr": "臺中市北屯區崇德路二段369號"
+ },
+ {
+  "name": "焼肉スマイル（燒肉Smile） 台中高工店",
+  "rating": 4.9,
+  "reviews": 15049,
+  "lat": 24.114279,
+  "lng": 120.66802609999999,
+  "hex": "0x34693d47b70d941b:0x5e0720931af344cb",
+  "pid": "ChIJG5QNt0c9aTQRy0TzGpMgB14",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "餐廳"
+  ],
+  "addr": "臺中市南區永和里高工路388之9號"
+ },
+ {
+  "name": "HOME燒肉-綠園道店",
+  "rating": 4.7,
+  "reviews": 2393,
+  "lat": 24.1358537,
+  "lng": 120.6632363,
+  "hex": "0x34693d073d77a697:0x7adfa5190da24711",
+  "pid": "ChIJl6Z3PQc9aTQREUeiDRml33o",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤餐廳",
+   "燒烤用品店",
+   "餐廳"
+  ],
+  "addr": "臺中市西區吉龍里五權六街59號"
+ },
+ {
+  "name": "樂樂燒肉-台中崇德店",
+  "rating": 4.6,
+  "reviews": 1125,
+  "lat": 24.1747747,
+  "lng": 120.6860856,
+  "hex": "0x3469172c30505427:0x62a6b47327b8d995",
+  "pid": "ChIJJ1RQMCwXaTQRldm4J3O0pmI",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市北屯區崇德路二段256號"
+ }
+]

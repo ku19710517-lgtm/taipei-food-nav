@@ -1,0 +1,242 @@
+[
+ {
+  "name": "成功食品廠(手工餅乾)",
+  "rating": 4.5,
+  "reviews": 3181,
+  "lat": 23.462132099999998,
+  "lng": 120.2496163,
+  "hex": "0x346e9c74ca6fe1a9:0xc52b88ee811be73",
+  "pid": "ChIJqeFvynScbjQRc74R6I64Ugw",
+  "cats": [
+   "曲奇餅店"
+  ],
+  "addr": "嘉義縣朴子市平和里文明南路81號"
+ },
+ {
+  "name": "八野爺土鳳梨酥",
+  "rating": 4.7,
+  "reviews": 1971,
+  "lat": 23.4653325,
+  "lng": 120.2617858,
+  "hex": "0x346e9bf6c7c31951:0x6d83d2c6c5f7a9b",
+  "pid": "ChIJURnDx_abbjQRm3pfbCw92AY",
+  "cats": [
+   "精品店",
+   "糕餅店"
+  ],
+  "addr": "嘉義縣朴子市大鄉里958號"
+ },
+ {
+  "name": "新港軒食品有限公司(奉天宮前)新港飴 嘉義伴手禮 嘉義名產 嘉義美食 新港伴手禮 嘉義喜餅 新港美食",
+  "rating": 4.6,
+  "reviews": 248,
+  "lat": 23.556205,
+  "lng": 120.3476761,
+  "hex": "0x346ebd538cf5f1cd:0x7fcc710d83537cbf",
+  "pid": "ChIJzfH1jFO9bjQRv3xTgw1xzH8",
+  "cats": [
+   "糖果糕餅店"
+  ],
+  "addr": "嘉義縣新港鄉宮前村中山路8號"
+ },
+ {
+  "name": "順發禮餅舖",
+  "rating": 4.6,
+  "reviews": 72,
+  "lat": 23.4048651,
+  "lng": 120.34347729999999,
+  "hex": "0x346e9a9e26e0765d:0xa906d09e336a9363",
+  "pid": "ChIJXXbgJp6abjQRY5NqM57QBqk",
+  "cats": [
+   "婚禮糕餅店"
+  ],
+  "addr": "嘉義縣鹿草鄉後堀村51號"
+ },
+ {
+  "name": "金讚成食品行",
+  "rating": 4.5,
+  "reviews": 262,
+  "lat": 23.552899,
+  "lng": 120.3472405,
+  "hex": "0x346ebd5474e14573:0xd1f402b9864c4e58",
+  "pid": "ChIJc0XhdFS9bjQRWE5MhrkC9NE",
+  "cats": [
+   "商店",
+   "糖果店",
+   "甜品餐廳",
+   "精品店",
+   "食品製造供應"
+  ],
+  "addr": "嘉義縣新港鄉宮前村中山路130號"
+ },
+ {
+  "name": "用九柑仔店",
+  "rating": 4.4,
+  "reviews": 8453,
+  "lat": 23.5065386,
+  "lng": 120.2764655,
+  "hex": "0x346e99372e138b5f:0x30040cc79379b481",
+  "pid": "ChIJX4sTLjeZbjQRgbR5k8cMBDA",
+  "cats": [
+   "超級市場",
+   "亞洲雜貨舖",
+   "商店",
+   "旅遊景點"
+  ],
+  "addr": "嘉義縣六腳鄉潭墘村90號"
+ },
+ {
+  "name": "旺萊山嘉義高鐵店",
+  "rating": 4.7,
+  "reviews": 69,
+  "lat": 23.4590398,
+  "lng": 120.3228604,
+  "hex": "0x346e9b631e8aca2b:0xc8559744658ca486",
+  "pid": "ChIJK8qKHmObbjQRhqSMZUSXVcg",
+  "cats": [
+   "禮盒專賣店",
+   "保健與美容用品店",
+   "糕餅店"
+  ],
+  "addr": "嘉義縣太保市太保里高鐵嘉義站"
+ },
+ {
+  "name": "老福仔蒜頭餅名店",
+  "rating": 4.8,
+  "reviews": 2439,
+  "lat": 23.5471692,
+  "lng": 120.2958577,
+  "hex": "0x346e9889855b5a99:0x25e444ff5328f85d",
+  "pid": "ChIJmVpbhYmYbjQRXfgoU_9E5CU",
+  "cats": [
+   "中式糕餅店",
+   "婚禮糕餅店"
+  ],
+  "addr": "嘉義縣六腳鄉六斗村227-7號"
+ },
+ {
+  "name": "台菓子工作室",
+  "rating": 4.6,
+  "reviews": 99,
+  "lat": 23.466452699999998,
+  "lng": 120.2439775,
+  "hex": "0x346e9c0c955a1bf7:0x50171277773644f0",
+  "pid": "ChIJ9xtalQycbjQR8EQ2d3cSF1A",
+  "cats": [
+   "商店"
+  ],
+  "addr": "嘉義縣朴子市美食街68號"
+ },
+ {
+  "name": "尚一豆烘焙坊",
+  "rating": 4.6,
+  "reviews": 499,
+  "lat": 23.4431151,
+  "lng": 120.2969363,
+  "hex": "0x346e9a52aab9d93f:0x46fbc877030a9e5d",
+  "pid": "ChIJP9m5qlKabjQRXZ4KA3fI-0Y",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "嘉義縣太保市安仁里9號"
+ },
+ {
+  "name": "金讚號",
+  "rating": 4.7,
+  "reviews": 87,
+  "lat": 23.5530919,
+  "lng": 120.34724639999999,
+  "hex": "0x346ebd55b2c463d3:0x2c46f954364a9a76",
+  "pid": "ChIJ02PEslW9bjQRdppKNlT5Riw",
+  "cats": [
+   "商店",
+   "糖果店",
+   "食品製造供應"
+  ],
+  "addr": "嘉義縣新港鄉宮前村中山路120號"
+ },
+ {
+  "name": "日日好農脆蛋捲 垂楊店",
+  "rating": 4.9,
+  "reviews": 451,
+  "lat": 23.474824899999998,
+  "lng": 120.4581659,
+  "hex": "0x346e9449a7009473:0x551379936e4388ac",
+  "pid": "ChIJc5QAp0mUbjQRrIhDbpN5E1U",
+  "cats": [
+   "曲奇餅店",
+   "果乾店",
+   "農產品批發商"
+  ],
+  "addr": "嘉義市東區朝陽里垂楊路120號"
+ },
+ {
+  "name": "Jiu Zhen Nan HSR Chiayi Store",
+  "rating": 4.9,
+  "reviews": 86,
+  "lat": 23.4595129,
+  "lng": 120.32307929999999,
+  "hex": "0x346e9a177e775fd3:0x1d97c6603173d2c8",
+  "pid": "ChIJ0193fheabjQRyNJzMWDGlx0",
+  "cats": [
+   "中式糕餅店",
+   "婚禮糕餅店"
+  ],
+  "addr": "嘉義縣太保市太保里高鐵西路168號"
+ },
+ {
+  "name": "弘家馨方塊酥",
+  "rating": 4.6,
+  "reviews": 137,
+  "lat": 23.420393999999998,
+  "lng": 120.42225839999999,
+  "hex": "0x346e916f3d43727b:0xa1b8a9a005407722",
+  "pid": "ChIJe3JDPW-RbjQRIndABaCpuKE",
+  "cats": [
+   "曲奇餅店",
+   "食品製造供應"
+  ],
+  "addr": "嘉義縣水上鄉義興村20之1號"
+ },
+ {
+  "name": "新寶珍蒜頭餅",
+  "rating": 4.4,
+  "reviews": 391,
+  "lat": 23.4925812,
+  "lng": 120.2917097,
+  "hex": "0x346e9971549aba4f:0x3d3dfaf4ab60b537",
+  "pid": "ChIJT7qaVHGZbjQRN7Vgq_T6PT0",
+  "cats": [
+   "中式糕餅店"
+  ],
+  "addr": "嘉義縣六腳鄉蒜頭村77-28號"
+ },
+ {
+  "name": "聖保羅烘焙花園 朴子店",
+  "rating": 4.8,
+  "reviews": 160,
+  "lat": 23.465715,
+  "lng": 120.2447692,
+  "hex": "0x346e9b8155555555:0xc97ac913c2e07250",
+  "pid": "ChIJVVVVVYGbbjQRUHLgwhPJesk",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "嘉義縣朴子市平和里山通路116號"
+ },
+ {
+  "name": "日日好農脆蛋捲 文化店",
+  "rating": 4.9,
+  "reviews": 500,
+  "lat": 23.4790098,
+  "lng": 120.4503287,
+  "hex": "0x346e95e79c61d5bf:0x3a930c76bb2a8bb6",
+  "pid": "ChIJv9VhnOeVbjQRtosqu3YMkzo",
+  "cats": [
+   "曲奇餅店",
+   "果乾店",
+   "農產品批發商"
+  ],
+  "addr": "嘉義市東區中央里中正路392號"
+ }
+]

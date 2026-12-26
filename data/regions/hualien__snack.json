@@ -1,0 +1,267 @@
+[
+ {
+  "name": "福建街香腸",
+  "rating": 4.4,
+  "reviews": 1942,
+  "lat": 23.970351899999997,
+  "lng": 121.6026716,
+  "hex": "0x34689f930ae63ded:0x6ece6f5785e3df53",
+  "pid": "ChIJ7T3mCpOfaDQRU9_jhVdvzm4",
+  "cats": [
+   "熟食店",
+   "餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主和里福建街205號"
+ },
+ {
+  "name": "歐桑米粉湯",
+  "rating": 4.4,
+  "reviews": 3504,
+  "lat": 23.976416,
+  "lng": 121.6016801,
+  "hex": "0x34689fce35e114eb:0x95e5c5c3ee1b79de",
+  "pid": "ChIJ6xThNc6faDQR3nkb7sPF5ZU",
+  "cats": [
+   "台灣餐廳",
+   "麵店"
+  ],
+  "addr": "花蓮縣花蓮市主力里和平路466號"
+ },
+ {
+  "name": "莊記古早味小吃",
+  "rating": 4.7,
+  "reviews": 95,
+  "lat": 23.9987908,
+  "lng": 121.59855089999999,
+  "hex": "0x34689fb348ecc535:0xd8bb5038f0b4ab32",
+  "pid": "ChIJNcXsSLOfaDQRMqu08DhQu9g",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "花蓮縣花蓮市國裕里富強路215號"
+ },
+ {
+  "name": "壽豐小吃-慶豐店",
+  "rating": 4.7,
+  "reviews": 2837,
+  "lat": 23.978233799999998,
+  "lng": 121.57033999999999,
+  "hex": "0x34689f8cead4807b:0x5c6c83f920edd1cb",
+  "pid": "ChIJe4DU6oyfaDQRy9HtIPmDbFw",
+  "cats": [
+   "小吃店",
+   "餐廳"
+  ],
+  "addr": "花蓮縣吉安鄉慶豐村中山路三段318號"
+ },
+ {
+  "name": "二村小吃",
+  "rating": 4.9,
+  "reviews": 323,
+  "lat": 23.9986984,
+  "lng": 121.6164956,
+  "hex": "0x34689f007e1a26a9:0xb46834bddd006adf",
+  "pid": "ChIJqSYafgCfaDQR32oA3b00aLQ",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "花蓮縣花蓮市民意里民光453-3號"
+ },
+ {
+  "name": "博愛街黑白切米粉湯",
+  "rating": 4.4,
+  "reviews": 2143,
+  "lat": 23.9758222,
+  "lng": 121.6075078,
+  "hex": "0x34689fea9cc32a21:0xfc753f08863c79be",
+  "pid": "ChIJISrDnOqfaDQRvnk8hgg_dfw",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主勤里博愛街161號"
+ },
+ {
+  "name": "花蓮老地方阿富小吃部",
+  "rating": 4.7,
+  "reviews": 242,
+  "lat": 23.9802413,
+  "lng": 121.60348739999999,
+  "hex": "0x34689f1c5830fd49:0xaf45a267062dc126",
+  "pid": "ChIJSf0wWByfaDQRJsEtBmeiRa8",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "花蓮縣花蓮市林森路313號"
+ },
+ {
+  "name": "單一純賣 雞湯 小卷米粉",
+  "rating": 4.2,
+  "reviews": 7849,
+  "lat": 23.9870903,
+  "lng": 121.62192139999999,
+  "hex": "0x34689fd1377b3de5:0x4e78cf18aadf49a",
+  "pid": "ChIJ5T17N9GfaDQRmvStivGM5wQ",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "花蓮縣花蓮市民勤里中美路67-2號"
+ },
+ {
+  "name": "阿嬤ㄟ古早味麵店",
+  "rating": 4.1,
+  "reviews": 480,
+  "lat": 23.9802659,
+  "lng": 121.60596079999999,
+  "hex": "0x34689f287a286c65:0x169b6f497b276ec6",
+  "pid": "ChIJZWwoeiifaDQRxm4ne0lvmxY",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國威里大同街32-1號"
+ },
+ {
+  "name": "花蓮胖哥小吃",
+  "rating": 4.7,
+  "reviews": 48,
+  "lat": 23.9871284,
+  "lng": 121.5974476,
+  "hex": "0x34689f5265c93f0b:0x3bf98caae3a7c6fe",
+  "pid": "ChIJCz_JZVKfaDQR_san46qM-Ts",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "花蓮縣吉安鄉北昌村莊敬路17號"
+ },
+ {
+  "name": "林記明禮路葱油餅",
+  "rating": 4.6,
+  "reviews": 1657,
+  "lat": 23.982116599999998,
+  "lng": 121.6087342,
+  "hex": "0x34689fc6ceb785b9:0x203aebe1457018f8",
+  "pid": "ChIJuYW3zsafaDQR-BhwReHrOiA",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "花蓮縣花蓮市國光里明禮路18-3號"
+ },
+ {
+  "name": "阿嬤麵店",
+  "rating": 4.1,
+  "reviews": 795,
+  "lat": 23.9793804,
+  "lng": 121.60659609999999,
+  "hex": "0x34689fc091b753ff:0xcf30f3d3444d4071",
+  "pid": "ChIJ_1O3kcCfaDQRcUBNRNPzMM8",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "花蓮縣花蓮市國威里新港街56號970"
+ },
+ {
+  "name": "金蘭號",
+  "rating": 4.1,
+  "reviews": 484,
+  "lat": 23.9771295,
+  "lng": 121.6088723,
+  "hex": "0x34689f1be33a4187:0x23faedaf6462c9be",
+  "pid": "ChIJh0E64xufaDQRvsliZK_t-iM",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "花蓮縣花蓮市民生里公正街13號"
+ },
+ {
+  "name": "阿珍小吃店",
+  "rating": 4.2,
+  "reviews": 284,
+  "lat": 23.9902584,
+  "lng": 121.60537199999999,
+  "hex": "0x34689fb628688a05:0x7fa186c9f7ca635c",
+  "pid": "ChIJBYpoKLafaDQRXGPK98mGoX8",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "花蓮縣花蓮市國聯里國聯三路89號"
+ },
+ {
+  "name": "萬寶家食堂 花蓮美食",
+  "rating": 4.6,
+  "reviews": 1355,
+  "lat": 23.9759398,
+  "lng": 121.61385039999999,
+  "hex": "0x34689fb1737696c1:0x4dde6d78576b9445",
+  "pid": "ChIJwZZ2c7GfaDQRRZRrV3ht3k0",
+  "cats": [
+   "台灣餐廳",
+   "中菜館"
+  ],
+  "addr": "花蓮縣花蓮市民主里花崗街42巷2號"
+ },
+ {
+  "name": "古早味小吃",
+  "rating": 4.3,
+  "reviews": 47,
+  "lat": 23.987807399999998,
+  "lng": 121.5965676,
+  "hex": "0x34689fbaf4a93a35:0xe9eefe61c5c13a09",
+  "pid": "ChIJNTqp9LqfaDQRCTrBxWH-7uk",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "花蓮縣吉安鄉北昌村莊敬路75號"
+ },
+ {
+  "name": "荖溪小吃｜無訂位｜現場候位｜最後點餐1:30｜全新裝潢｜冷氣也裝新的囉",
+  "rating": 4.5,
+  "reviews": 914,
+  "lat": 23.8922796,
+  "lng": 121.5083686,
+  "hex": "0x3468a47607660be1:0xb2afe0af5b3a6396",
+  "pid": "ChIJ4QtmB3akaDQRlmM6W6_gr7I",
+  "cats": [
+   "熟食店",
+   "中菜館"
+  ],
+  "addr": "花蓮縣壽豐鄉池南村池南路五段82號"
+ },
+ {
+  "name": "和香村(十六股小吃店)",
+  "rating": 4.4,
+  "reviews": 56,
+  "lat": 24.0017957,
+  "lng": 121.60170459999999,
+  "hex": "0x34689e4ba44636d7:0xe626c05263ff2561",
+  "pid": "ChIJ1zZGpEueaDQRYSX_Y1LAJuY",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "花蓮縣花蓮市國強里豐村路49號"
+ },
+ {
+  "name": "大同蘭陽米粉羹",
+  "rating": 4.1,
+  "reviews": 934,
+  "lat": 23.980916999999998,
+  "lng": 121.60652089999999,
+  "hex": "0x34689fc0ba731a25:0x247d52c8c84de58",
+  "pid": "ChIJJRpzusCfaDQRWN6EjCzVRwI",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "花蓮縣花蓮市國威里中山路284號"
+ },
+ {
+  "name": "胖嘟嘟臭豆腐",
+  "rating": 4.8,
+  "reviews": 847,
+  "lat": 23.9830993,
+  "lng": 121.60468039999999,
+  "hex": "0x34689ffe953aad03:0x259ceb8e5f02221c",
+  "pid": "ChIJA606lf6faDQRHCICX47rnCU",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "花蓮縣花蓮市國安里中山路392號"
+ }
+]

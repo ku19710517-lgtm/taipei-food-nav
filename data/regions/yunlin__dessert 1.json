@@ -1,0 +1,253 @@
+[
+ {
+  "name": "回溫甜點工作室",
+  "rating": 4.6,
+  "reviews": 302,
+  "lat": 23.6782748,
+  "lng": 120.514776,
+  "hex": "0x346ec9ea80ec8cc5:0xd6d6056704918650",
+  "pid": "ChIJxYzsgOrJbjQRUIaRBGcF1tY",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣斗六市久安里久福街51號"
+ },
+ {
+  "name": "初茉制甜 雲林行啟店(1店)",
+  "rating": 4.5,
+  "reviews": 848,
+  "lat": 23.7055047,
+  "lng": 120.5420157,
+  "hex": "0x346ec9ebd01d8a95:0x1952360c01d335af",
+  "pid": "ChIJlYod0OvJbjQRrzXTAQw2Uhk",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "雲林縣斗六市府前街109號"
+ },
+ {
+  "name": "法米法式甜點",
+  "rating": 4.2,
+  "reviews": 1695,
+  "lat": 23.7038098,
+  "lng": 120.53842929999999,
+  "hex": "0x346ec822c664e6b3:0xd33dbcce5108e22f",
+  "pid": "ChIJs-ZkxiLIbjQRL-IIUc68PdM",
+  "cats": [
+   "法式糕餅店",
+   "咖啡店",
+   "甜品店"
+  ],
+  "addr": "雲林縣斗六市鎮南里南興街17號"
+ },
+ {
+  "name": "甜蜜如詩法式甜點",
+  "rating": 4.6,
+  "reviews": 856,
+  "lat": 23.710253299999998,
+  "lng": 120.55007289999999,
+  "hex": "0x346ec83af329cf33:0xb0d0af4e3f2fc3ae",
+  "pid": "ChIJM88p8zrIbjQRrsMvP06v0LA",
+  "cats": [
+   "法式糕餅店"
+  ],
+  "addr": "雲林縣斗六市文化里大同路279巷19號"
+ },
+ {
+  "name": "另一個胃甜點工作室（預約制）",
+  "rating": 4.7,
+  "reviews": 324,
+  "lat": 23.706464,
+  "lng": 120.53874839999999,
+  "hex": "0x346ec9887f578afb:0x8e14c268e40c6fe1",
+  "pid": "ChIJ-4pXf4jJbjQR4W8M5GjCFI4",
+  "cats": [
+   "法式糕餅店",
+   "餅店",
+   "糖果糕餅店",
+   "甜品自助餐",
+   "甜品餐廳",
+   "甜品店",
+   "禮盒專賣店",
+   "糕餅店",
+   "婚禮糕餅店"
+  ],
+  "addr": "雲林縣斗六市城頂街178號"
+ },
+ {
+  "name": "初禾甜點．咖啡 - 初創店",
+  "rating": 4.3,
+  "reviews": 535,
+  "lat": 23.7080387,
+  "lng": 120.54928819999999,
+  "hex": "0x346ec838f56e3871:0xd36505076e739f91",
+  "pid": "ChIJcThu9TjIbjQRkZ9zbgcFZdM",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "雲林縣斗六市成功里內環路577號"
+ },
+ {
+  "name": "Immense 恬恬",
+  "rating": 4.7,
+  "reviews": 4094,
+  "lat": 23.7091842,
+  "lng": 120.5421083,
+  "hex": "0x346ec83b00f481b7:0xdf8c04721504ed82",
+  "pid": "ChIJt4H0ADvIbjQRgu0EFXIEjN8",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "雲林縣斗六市四維里太平路52號"
+ },
+ {
+  "name": "女王手作甜品",
+  "rating": 4.9,
+  "reviews": 216,
+  "lat": 23.7057984,
+  "lng": 120.35367289999999,
+  "hex": "0x346ebb472d3b8355:0x903e8f8da33ad0c",
+  "pid": "ChIJVYM7LUe7bjQRDK0z2vjoAwk",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣土庫鎮南平里民權路31-1號"
+ },
+ {
+  "name": "初禾甜點 初虎店",
+  "rating": 4.2,
+  "reviews": 309,
+  "lat": 23.7091945,
+  "lng": 120.4417706,
+  "hex": "0x346eb74ef9ef9255:0x51bb4cc784e6e8d6",
+  "pid": "ChIJVZLv-U63bjQR1ujmhMdMu1E",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣虎尾鎮新興里光明路191號"
+ },
+ {
+  "name": "瑪麗安東妮手工法國點心工作坊",
+  "rating": 4.8,
+  "reviews": 527,
+  "lat": 23.673390599999998,
+  "lng": 120.4789394,
+  "hex": "0x346eb9d0f3541931:0x922198c04381e084",
+  "pid": "ChIJMRlU89C5bjQRhOCBQ8CYIZI",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣斗南鎮南昌里南昌路124號"
+ },
+ {
+  "name": "歐蕾瓦甜點工作室 Orewa Bakery",
+  "rating": 4.9,
+  "reviews": 480,
+  "lat": 23.7025592,
+  "lng": 120.53450749999999,
+  "hex": "0x346ec97b26ea2e39:0xcb0cd78b4863bf2",
+  "pid": "ChIJOS7qJnvJbjQR8juGtHjNsAw",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "雲林縣斗六市鎮西里同德街43號"
+ },
+ {
+  "name": "甜菓子手作甜點",
+  "rating": 4.4,
+  "reviews": 50,
+  "lat": 23.7090842,
+  "lng": 120.5434145,
+  "hex": "0x346ec9912bc0b015:0xfe713f77a7902775",
+  "pid": "ChIJFbDAK5HJbjQRdSeQp3c_cf4",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣斗六市四維里公正街36號"
+ },
+ {
+  "name": "方島R角甜點店（咖啡/下午茶）",
+  "rating": 4.8,
+  "reviews": 567,
+  "lat": 23.6589039,
+  "lng": 120.3342655,
+  "hex": "0x346ea53dff14dad3:0x8dd8215f04b39c95",
+  "pid": "ChIJ09oU_z2lbjQRlZyzBF8h2I0",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "雲林縣元長鄉子茂村22-1號"
+ },
+ {
+  "name": "雲林100碗(Thunderϟ閃電甜點：：天然手作工作室)",
+  "rating": 4.7,
+  "reviews": 607,
+  "lat": 23.769014,
+  "lng": 120.41543069999999,
+  "hex": "0x346eb13fab960f5d:0x8bfd08b2a5d9af2c",
+  "pid": "ChIJXQ-Wqz-xbjQRLK_ZpbII_Ys",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣二崙鄉崙東村民族路152號"
+ },
+ {
+  "name": "HiCo.Chiffon 海口起風【營業時間、菜單詳見IG】",
+  "rating": 4.6,
+  "reviews": 731,
+  "lat": 23.805304,
+  "lng": 120.27665289999999,
+  "hex": "0x346eaff221578451:0x128fc8c8b067a4c1",
+  "pid": "ChIJUYRXIfKvbjQRwaRnsMjIjxI",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣麥寮鄉新吉村1之3號"
+ },
+ {
+  "name": "芊品坊‧甜點專賣",
+  "rating": 4.2,
+  "reviews": 251,
+  "lat": 23.7023098,
+  "lng": 120.5322502,
+  "hex": "0x346ec81f3147377b:0x8ef528e44092859e",
+  "pid": "ChIJezdHMR_IbjQRnoWSQOQo9Y4",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "甜品餐廳"
+  ],
+  "addr": "雲林縣斗六市鎮西里中堅西路698號"
+ },
+ {
+  "name": "田.點工作室",
+  "rating": 4.8,
+  "reviews": 348,
+  "lat": 23.6249546,
+  "lng": 120.55345639999999,
+  "hex": "0x346ec7212c6ef273:0xa13527dcccec2cd6",
+  "pid": "ChIJc_JuLCHHbjQR1izszNwnNaE",
+  "cats": [
+   "咖啡店",
+   "糕餅店"
+  ],
+  "addr": "雲林縣古坑鄉永光村光昌路78號"
+ },
+ {
+  "name": "畾食易事甜點店｜生日蛋糕預訂才有做｜現場現貨依粉絲專頁po文為主",
+  "rating": 4.9,
+  "reviews": 41,
+  "lat": 23.7140682,
+  "lng": 120.54180679999999,
+  "hex": "0x346ec9e725db0351:0xb18e2873e763b7f2",
+  "pid": "ChIJUQPbJefJbjQR8rdj53MojrE",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣斗六市公誠里西安街30號一樓"
+ }
+]

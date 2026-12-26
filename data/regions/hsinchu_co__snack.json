@@ -1,0 +1,278 @@
+[
+ {
+  "name": "劉大叔肉圓",
+  "rating": 4.1,
+  "reviews": 601,
+  "lat": 24.8317801,
+  "lng": 121.0122382,
+  "hex": "0x34683784ace6ce71:0xddd21d562690de03",
+  "pid": "ChIJcc7mrIQ3aDQRA96QJlYd0t0",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新竹縣竹北市文化里縣政九路190號"
+ },
+ {
+  "name": "竹東邱記排骨酥麵-竹北店",
+  "rating": 4.3,
+  "reviews": 8680,
+  "lat": 24.8160192,
+  "lng": 121.0212026,
+  "hex": "0x346836581ff2ba69:0x247ddd4c9f2e1def",
+  "pid": "ChIJabryH1g2aDQR7x0un0zdfSQ",
+  "cats": [
+   "中式麵食店",
+   "麵店",
+   "台灣餐廳"
+  ],
+  "addr": "新竹縣竹北市鹿場里成功十街39號"
+ },
+ {
+  "name": "十一街",
+  "rating": 3.9,
+  "reviews": 11176,
+  "lat": 24.8314925,
+  "lng": 121.0105159,
+  "hex": "0x346836949320f693:0x8e3a17356cdc8c62",
+  "pid": "ChIJk_Ygk5Q2aDQRYozcbDUXOo4",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹縣竹北市文化里光明一路275號"
+ },
+ {
+  "name": "源香屋",
+  "rating": 3.7,
+  "reviews": 1668,
+  "lat": 24.827907999999997,
+  "lng": 121.0751215,
+  "hex": "0x34683759158880b1:0x2d19c2d39da98d66",
+  "pid": "ChIJsYCIFVk3aDQRZo2pndPCGS0",
+  "cats": [
+   "麵店",
+   "中菜館"
+  ],
+  "addr": "新竹縣新埔鎮新生里中正路445號"
+ },
+ {
+  "name": "線上點餐｜蕃薯竹東客家麵 ｜內用至19:40｜外送",
+  "rating": 4.5,
+  "reviews": 573,
+  "lat": 24.8294331,
+  "lng": 120.99877149999999,
+  "hex": "0x34683717563df549:0x5642085b06f3ade4",
+  "pid": "ChIJSfU9Vhc3aDQR5K3zBlsIQlY",
+  "cats": [
+   "客家菜館"
+  ],
+  "addr": "新竹縣竹北市新崙里光明十一路23號"
+ },
+ {
+  "name": "竹北黑",
+  "rating": 4.4,
+  "reviews": 934,
+  "lat": 24.810213299999997,
+  "lng": 121.0263705,
+  "hex": "0x346837f4108c403b:0x3f9d513dee70aa4c",
+  "pid": "ChIJO0CMEPQ3aDQRTKpw7j1RnT8",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "新竹縣竹北市中興里嘉豐五路二段38號"
+ },
+ {
+  "name": "品串小吃店",
+  "rating": 4.1,
+  "reviews": 137,
+  "lat": 24.833611899999998,
+  "lng": 121.0069498,
+  "hex": "0x346837a518823c75:0x7bb5bb1899e87759",
+  "pid": "ChIJdTyCGKU3aDQRWXfomRi7tXs",
+  "cats": [
+   "餐廳",
+   "熟食店"
+  ],
+  "addr": "新竹縣竹北市北崙里博愛街210之6號"
+ },
+ {
+  "name": "幽靈馬車小吃店",
+  "rating": 3.9,
+  "reviews": 1088,
+  "lat": 24.8338491,
+  "lng": 121.0124305,
+  "hex": "0x346836eaeedcf82d:0xb2dbb845dac642f2",
+  "pid": "ChIJLfjc7uo2aDQR8kLG2kW427I",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "新竹縣竹北市竹仁里民權街26號"
+ },
+ {
+  "name": "萬客小吃店",
+  "rating": 4.2,
+  "reviews": 138,
+  "lat": 24.833824399999997,
+  "lng": 121.0124314,
+  "hex": "0x346837b1b7d7f623:0xc6dc7f59f815e3ac",
+  "pid": "ChIJI_bXt7E3aDQRrOMV-Fl_3MY",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹縣竹北市竹仁里民權街28號"
+ },
+ {
+  "name": "阿霞小吃店",
+  "rating": 4.1,
+  "reviews": 229,
+  "lat": 24.8163771,
+  "lng": 121.0260426,
+  "hex": "0x346836f9604eef0b:0x92270367485c9545",
+  "pid": "ChIJC-9OYPk2aDQRRZVcSGcDJ5I",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "新竹縣竹北市鹿場里嘉興路145號"
+ },
+ {
+  "name": "鴻竹客家小吃 Hongzhu Noodles",
+  "rating": 4.5,
+  "reviews": 283,
+  "lat": 24.8162809,
+  "lng": 121.0212183,
+  "hex": "0x346836f75d27d115:0xfa2b7e7e717afb28",
+  "pid": "ChIJFdEnXfc2aDQRKPt6cX5-K_o",
+  "cats": [
+   "中式麵食店",
+   "小吃店"
+  ],
+  "addr": "新竹縣竹北市鹿場里成功八路258號 1樓"
+ },
+ {
+  "name": "粄條大王",
+  "rating": 4.1,
+  "reviews": 3655,
+  "lat": 24.8279158,
+  "lng": 121.0813848,
+  "hex": "0x346839f795555555:0x86693c7cd509f12f",
+  "pid": "ChIJVVVVlfc5aDQRL_EJ1Xw8aYY",
+  "cats": [
+   "中式麵食店",
+   "麵店"
+  ],
+  "addr": "新竹縣新埔鎮楊新路一段20號"
+ },
+ {
+  "name": "小曾擔舖",
+  "rating": 4.5,
+  "reviews": 595,
+  "lat": 24.828811299999998,
+  "lng": 121.0090771,
+  "hex": "0x346837ec455e1cbf:0xd24f41c76fe5ad23",
+  "pid": "ChIJvxxeRew3aDQRI63lb8dBT9I",
+  "cats": [
+   "中式麵食店",
+   "小食/零食吧"
+  ],
+  "addr": "新竹縣竹北市北崙里縣政十街68號"
+ },
+ {
+  "name": "六街小吃",
+  "rating": 4.1,
+  "reviews": 346,
+  "lat": 24.8102379,
+  "lng": 121.022887,
+  "hex": "0x346836578d84dbe1:0x703a931bd2eb46c5",
+  "pid": "ChIJ4duEjVc2aDQRxUbr0huTOnA",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新竹縣竹北市東平里興隆路三段37巷83號"
+ },
+ {
+  "name": "樂仔小吃｜碗粿｜肉圓｜炒麵｜豬血湯｜純米蘿蔔糕｜竹北小吃｜下午茶｜點心",
+  "rating": 4.7,
+  "reviews": 256,
+  "lat": 24.8349768,
+  "lng": 121.0175177,
+  "hex": "0x346837a6fb5d6197:0x97714aa29619d1bb",
+  "pid": "ChIJl2Fd-6Y3aDQRu9EZlqJKcZc",
+  "cats": [
+   "小食/零食吧",
+   "早午餐餐廳",
+   "中式糕餅店",
+   "熟食店",
+   "午餐餐廳",
+   "餐廳",
+   "台灣餐廳"
+  ],
+  "addr": "新竹縣竹北市竹仁里中正東路101號"
+ },
+ {
+  "name": "★-小飛俠麵線糊-花生米血糕★",
+  "rating": 4.4,
+  "reviews": 822,
+  "lat": 24.841419899999998,
+  "lng": 121.0062286,
+  "hex": "0x346836c0923cdda7:0x4ab0c401492d111",
+  "pid": "ChIJp908ksA2aDQREdGSFEAMqwQ",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "新竹縣竹北市泰和里新泰路24號"
+ },
+ {
+  "name": "市場口小吃攤（創立於民國89年）",
+  "rating": 4.2,
+  "reviews": 134,
+  "lat": 24.8377385,
+  "lng": 121.01096589999999,
+  "hex": "0x3468377fc481d6c3:0x9f94d57bdb6746e8",
+  "pid": "ChIJw9aBxH83aDQR6EZn23vVlJ8",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "新竹縣竹北市竹仁里仁和街57號"
+ },
+ {
+  "name": "頂廂園",
+  "rating": 4.2,
+  "reviews": 3303,
+  "lat": 24.829421099999998,
+  "lng": 121.01750589999999,
+  "hex": "0x346836e94bd20c91:0x506e12681c97b7db",
+  "pid": "ChIJkQzSS-k2aDQR27eXHGgSblA",
+  "cats": [
+   "中式麵食店",
+   "中菜館"
+  ],
+  "addr": "新竹縣竹北市興安里縣政二路470-1號"
+ },
+ {
+  "name": "阿香小吃（滿千元可外送）",
+  "rating": 4.2,
+  "reviews": 1815,
+  "lat": 24.811449099999997,
+  "lng": 120.9560451,
+  "hex": "0x346835bb7fa36f49:0x76549357f0f1bfba",
+  "pid": "ChIJSW-jf7s1aDQRur_x8FeTVHY",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新竹市北區磐石里西大路705號"
+ },
+ {
+  "name": "陳家麵食館",
+  "rating": 4.4,
+  "reviews": 663,
+  "lat": 24.828067599999997,
+  "lng": 121.07449629999999,
+  "hex": "0x346837d4b5806e51:0xfc53ece171b48e92",
+  "pid": "ChIJUW6AtdQ3aDQRko60ceHsU_w",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "新竹縣新埔鎮新生里中正路616號"
+ }
+]

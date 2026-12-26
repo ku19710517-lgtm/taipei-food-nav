@@ -1,0 +1,268 @@
+[
+ {
+  "name": "蜀都串香火鍋（南投店）",
+  "rating": 4.9,
+  "reviews": 306,
+  "lat": 23.9448984,
+  "lng": 120.69487009999999,
+  "hex": "0x3469318c175cd5d1:0x72c1d84b61d222f4",
+  "pid": "ChIJ0dVcF4wxaTQR9CLSYUvYwXI",
+  "cats": [
+   "火鍋餐廳",
+   "午餐餐廳",
+   "餐廳"
+  ],
+  "addr": "南投縣南投市營北里中正路322號1樓"
+ },
+ {
+  "name": "众鍋火鍋 JUNG HOT POT",
+  "rating": 4.8,
+  "reviews": 860,
+  "lat": 23.9032023,
+  "lng": 120.68761839999999,
+  "hex": "0x346933003b5b49df:0xbfadd3baaa278f75",
+  "pid": "ChIJ30lbOwAzaTQRdY8nqrrTrb8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣南投市三和里復興路一街8號"
+ },
+ {
+  "name": "養鍋 Yang Guo 石頭涮涮鍋 (南投南陽店)",
+  "rating": 4.7,
+  "reviews": 394,
+  "lat": 23.9077472,
+  "lng": 120.6899462,
+  "hex": "0x34693100526381cf:0x2e2262336d7d2c8",
+  "pid": "ChIJz4FjUgAxaTQRyNLXNiMm4gI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣南投市龍泉里南陽路21號"
+ },
+ {
+  "name": "惹鍋 -南投店",
+  "rating": 4.7,
+  "reviews": 1625,
+  "lat": 23.9038012,
+  "lng": 120.68268359999999,
+  "hex": "0x346933aa8a71b8bb:0x365f24ea0965c513",
+  "pid": "ChIJu7hxiqozaTQRE8VlCeokXzY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣南投市三興里集賢路123-1號"
+ },
+ {
+  "name": "一畝石鍋 南投店",
+  "rating": 4.8,
+  "reviews": 622,
+  "lat": 23.905300999999998,
+  "lng": 120.68545739999999,
+  "hex": "0x34693337f1145c8f:0xe07a577e61a2e3",
+  "pid": "ChIJj1wU8TczaTQR46Jhfld64AA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣南投市彰南路一段1046號"
+ },
+ {
+  "name": "中壢正老牌牛肉麵（南投）",
+  "rating": 4.8,
+  "reviews": 145,
+  "lat": 23.9055517,
+  "lng": 120.68542799999999,
+  "hex": "0x346931f8860f2be9:0xd765cefb302bd988",
+  "pid": "ChIJ6SsPhvgxaTQRiNkrMPvOZdc",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "南投縣南投市彰南路一段1060號"
+ },
+ {
+  "name": "魂·鍋物",
+  "rating": 4.7,
+  "reviews": 982,
+  "lat": 23.945362799999998,
+  "lng": 120.66037709999999,
+  "hex": "0x346931364d95956d:0x29cdf3c2838c74",
+  "pid": "ChIJbZWVTTYxaTQRdIyDwvPNKQA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣南投市福興里吉利路126號"
+ },
+ {
+  "name": "火鍋世家草屯尊爵店",
+  "rating": 4.9,
+  "reviews": 2008,
+  "lat": 23.961866099999998,
+  "lng": 120.68185199999999,
+  "hex": "0x346931c87f2318c5:0xa569517392f1cb1d",
+  "pid": "ChIJxRgjf8gxaTQRHcvxknNRaaU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣草屯鎮山腳里太平路一段252號"
+ },
+ {
+  "name": "這鍋絕小火鍋-南投店",
+  "rating": 4.2,
+  "reviews": 303,
+  "lat": 23.9051185,
+  "lng": 120.685007,
+  "hex": "0x346933987148de9d:0x90fd014920c3ec7f",
+  "pid": "ChIJnd5IcZgzaTQRf-zDIEkB_ZA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣南投市三興里集賢路8號"
+ },
+ {
+  "name": "五鮮級2.0自助吧吃到飽 南投草屯店",
+  "rating": 4.6,
+  "reviews": 875,
+  "lat": 23.9598631,
+  "lng": 120.68115189999999,
+  "hex": "0x346931a80f2d6c6d:0x6d7c0cdc323f5463",
+  "pid": "ChIJbWwtD6gxaTQRY1Q_MtwMfG0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣草屯鎮上林里太平路一段165號"
+ },
+ {
+  "name": "億品鍋 南投市店",
+  "rating": 4.7,
+  "reviews": 615,
+  "lat": 23.904704799999998,
+  "lng": 120.68060439999999,
+  "hex": "0x346933905d5db9bf:0x50874f3fcfadbc58",
+  "pid": "ChIJv7ldXZAzaTQRWLytzz9Ph1A",
+  "cats": [
+   "涮涮鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "南投縣南投市南崗一路327號"
+ },
+ {
+  "name": "小聚場",
+  "rating": 4.4,
+  "reviews": 865,
+  "lat": 23.9078895,
+  "lng": 120.68820609999999,
+  "hex": "0x346931402afcc4a1:0xce560cfff4eca96",
+  "pid": "ChIJocT8KkAxaTQRlspO_89g5Qw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣南投市龍泉里大同街 88號"
+ },
+ {
+  "name": "重慶鮮讚火鍋",
+  "rating": 4.3,
+  "reviews": 122,
+  "lat": 23.9031572,
+  "lng": 120.68226969999999,
+  "hex": "0x346933005b6ca901:0xa0c4d33c6084f48",
+  "pid": "ChIJAalsWwAzaTQRSE8IxjNNDAo",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "南投縣南投市三興里南崗一路170號"
+ },
+ {
+  "name": "南投聞吔香火鍋牛排館",
+  "rating": 4.7,
+  "reviews": 127,
+  "lat": 23.909243099999998,
+  "lng": 120.6890013,
+  "hex": "0x346931f4b2dbb85d:0x9e045f3901e308f5",
+  "pid": "ChIJXbjbsvQxaTQR9QjjATlfBJ4",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣南投市平和里民族路189號"
+ },
+ {
+  "name": "饌品鍋-自助百匯火烤兩吃-南投店",
+  "rating": 4.5,
+  "reviews": 481,
+  "lat": 23.905251699999997,
+  "lng": 120.68510289999999,
+  "hex": "0x3469331ac54585cd:0x46a7795c4075fbeb",
+  "pid": "ChIJzYVFxRozaTQR6_t1QFx5p0Y",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣南投市三興里彰南路一段1049號"
+ },
+ {
+  "name": "鍋の焱（鍋之焱）-草屯熱門鍋物|特色鍋物|人氣鍋物|必吃火鍋|聚餐餐廳|在地推薦火鍋|麻辣火鍋|必吃涮涮鍋",
+  "rating": 4.6,
+  "reviews": 220,
+  "lat": 23.9762325,
+  "lng": 120.68570779999999,
+  "hex": "0x346931001dc69ecd:0x262ba913da2b57ef",
+  "pid": "ChIJzZ7GHQAxaTQR71cr2hOpKyY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣草屯鎮和平里虎山路829號"
+ },
+ {
+  "name": "江南御品 草屯店",
+  "rating": 4.7,
+  "reviews": 381,
+  "lat": 23.972785599999998,
+  "lng": 120.6863058,
+  "hex": "0x3469313a4c1eb029:0x7a5c5cb5f9ca2371",
+  "pid": "ChIJKbAeTDoxaTQRcSPK-bVcXHo",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣草屯鎮新厝里虎山路660號"
+ },
+ {
+  "name": "澎漁海味.壽司.鍋物（草屯店）",
+  "rating": 4.6,
+  "reviews": 3031,
+  "lat": 23.9740823,
+  "lng": 120.6804592,
+  "hex": "0x34693104332907b5:0xcf91971a6c4d6278",
+  "pid": "ChIJtQcpMwQxaTQReGJNbBqXkc8",
+  "cats": [
+   "火鍋餐廳",
+   "海鮮餐廳",
+   "壽司店"
+  ],
+  "addr": "南投縣草屯鎮中山里草溪路892號"
+ },
+ {
+  "name": "饗吃鍋物-草屯總店",
+  "rating": 4.6,
+  "reviews": 270,
+  "lat": 23.956913,
+  "lng": 120.68077439999999,
+  "hex": "0x346931297e3db8ed:0x733e7ce28334f33",
+  "pid": "ChIJ7bg9fikxaTQRM08zKM7nMwc",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣草屯鎮山腳里太平路一段55-1號"
+ },
+ {
+  "name": "美枝好鍋",
+  "rating": 4.7,
+  "reviews": 353,
+  "lat": 23.8986071,
+  "lng": 120.68795279999999,
+  "hex": "0x34693369addd1c67:0x93c692b890b7770d",
+  "pid": "ChIJZxzdrWkzaTQRDXe3kLiSxpM",
+  "cats": [
+   "火鍋餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "南投縣南投市嘉和一路49號"
+ }
+]

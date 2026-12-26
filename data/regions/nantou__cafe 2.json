@@ -1,0 +1,261 @@
+[
+ {
+  "name": "LEO咖啡異想世界",
+  "rating": 4.9,
+  "reviews": 390,
+  "lat": 23.9544669,
+  "lng": 120.6896111,
+  "hex": "0x346931e5d1f8590d:0xc497a7a646a51d5",
+  "pid": "ChIJDVn40eUxaTQR1VFqZHp6SQw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "南投縣南投市光華二路9號"
+ },
+ {
+  "name": "日晨咖啡烘焙 (SUNDaWN COFFEE ROASTER)南投 咖啡豆烘焙批發、零售、濾掛一站式代工專門店",
+  "rating": 4.8,
+  "reviews": 1903,
+  "lat": 23.9103946,
+  "lng": 120.6834696,
+  "hex": "0x346931ce1a43979b:0x7181b3d6fea43721",
+  "pid": "ChIJm5dDGs4xaTQRITek_tazgXE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "南投縣南投市三民里彰南路二段102號"
+ },
+ {
+  "name": "禾木咖啡 Hōmu coffee",
+  "rating": 4.7,
+  "reviews": 781,
+  "lat": 23.944186499999997,
+  "lng": 120.6952201,
+  "hex": "0x34693150cf76abc3:0xed5b9693b5af1ae6",
+  "pid": "ChIJw6t2z1AxaTQR5hqvtZOWW-0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "南投縣南投市營北里中正路330-13號"
+ },
+ {
+  "name": "Lazy Cafe 雷記咖啡",
+  "rating": 4.8,
+  "reviews": 1226,
+  "lat": 23.9745475,
+  "lng": 120.660564,
+  "hex": "0x346931991f36e801:0xa0e0dbc534f05f82",
+  "pid": "ChIJAeg2H5kxaTQRgl_wNMXb4KA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "南投縣草屯鎮碧峰里碧山路996-11號"
+ },
+ {
+  "name": "南投沙崙玫瑰咖啡簡餐",
+  "rating": 4.8,
+  "reviews": 445,
+  "lat": 23.9390944,
+  "lng": 120.69710719999999,
+  "hex": "0x346931da886e4b97:0xe716c54729f1af22",
+  "pid": "ChIJl0tuiNoxaTQRIq_xKUfFFuc",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "南投縣南投市中興路2號"
+ },
+ {
+  "name": "［中興新村］e92coffee 依舊愛咖啡",
+  "rating": 4.8,
+  "reviews": 2643,
+  "lat": 23.9422742,
+  "lng": 120.70016319999999,
+  "hex": "0x346917cdbe47b805:0x6b66890bc72f125f",
+  "pid": "ChIJBbhHvs0XaTQRXxIvxwuJZms",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "南投縣南投市光明里光明一路45號"
+ },
+ {
+  "name": "一日咖啡",
+  "rating": 4.6,
+  "reviews": 307,
+  "lat": 23.955794599999997,
+  "lng": 120.68928149999999,
+  "hex": "0x34693147199a9395:0x8b816ab41079294d",
+  "pid": "ChIJlZOaGUcxaTQRTSl5ELRqgYs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "南投縣南投市光華里環山路40號"
+ },
+ {
+  "name": "SUNDaWN COFFEE ROASTER",
+  "rating": 4.9,
+  "reviews": 1848,
+  "lat": 23.9743338,
+  "lng": 120.68051519999999,
+  "hex": "0x3469317920794145:0x5c28674b71ef4eab",
+  "pid": "ChIJRUF5IHkxaTQRq07vcUtnKFw",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "外帶咖啡專賣店",
+   "咖啡批發商",
+   "甜品店",
+   "糕餅店"
+  ],
+  "addr": "南投縣草屯鎮中山里草溪路906號"
+ },
+ {
+  "name": "南投｜有衫咖啡｜ haveshirt coffee",
+  "rating": 4.9,
+  "reviews": 138,
+  "lat": 23.8939764,
+  "lng": 120.6992913,
+  "hex": "0x3469330029801863:0xf70067df904c0f24",
+  "pid": "ChIJYxiAKQAzaTQRJA9MkN9nAPc",
+  "cats": [
+   "咖啡店",
+   "禮盒專賣店"
+  ],
+  "addr": "南投縣南投市千秋里千秋路351巷21號"
+ },
+ {
+  "name": "六千金咖啡six sisters cafe",
+  "rating": 4.3,
+  "reviews": 1448,
+  "lat": 23.9424052,
+  "lng": 120.6923947,
+  "hex": "0x3469310a63fd0455:0xfa5e956cfe747059",
+  "pid": "ChIJVQT9YwoxaTQRWXB0_myVXvo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "南投縣南投市營北里仁德路130號"
+ },
+ {
+  "name": "金壺子咖啡",
+  "rating": 4.8,
+  "reviews": 176,
+  "lat": 23.897414299999998,
+  "lng": 120.66441719999999,
+  "hex": "0x34693f56a0225fad:0xb14faa6aa463c93a",
+  "pid": "ChIJrV8ioFY_aTQROsljpGqqT7E",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "南投縣南投市三興里嶺興路161號"
+ },
+ {
+  "name": "樸樂咖啡_南投南陽店｜南投美食｜親子友善｜烏龍麵｜丼飯｜義大利麵｜燉飯｜盤餐｜早午晚餐-南投必吃義大利麵|義式燉飯|焗烤推薦|人氣早午餐|炸物拼盤|輕食沙拉餐|必吃早午餐|熱門早午餐",
+  "rating": 4.9,
+  "reviews": 395,
+  "lat": 23.913442699999997,
+  "lng": 120.6836896,
+  "hex": "0x346931006cf62bad:0x49dd9ce6ff8ce4ed",
+  "pid": "ChIJrSv2bAAxaTQR7eSM_-ac3Uk",
+  "cats": [
+   "早午餐餐廳",
+   "咖啡店"
+  ],
+  "addr": "南投縣南投市康壽里南陽路366號"
+ },
+ {
+  "name": "丘山茶 Hilltea",
+  "rating": 4.5,
+  "reviews": 4668,
+  "lat": 23.941948,
+  "lng": 120.7001768,
+  "hex": "0x346931cddb41fc1f:0xed409d478e22da9c",
+  "pid": "ChIJH_xB280xaTQRnNoijkedQO0",
+  "cats": [
+   "茶藝館",
+   "甜品餐廳"
+  ],
+  "addr": "南投縣南投市光明里光明一路38號"
+ },
+ {
+  "name": "合座舍 CO-FFEE",
+  "rating": 4.7,
+  "reviews": 256,
+  "lat": 23.9031806,
+  "lng": 120.6874211,
+  "hex": "0x34693368da546f5f:0x874128385b779a73",
+  "pid": "ChIJX29U2mgzaTQRc5p3WzgoQYc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "南投縣南投市三和里復興路一街5號"
+ },
+ {
+  "name": "COFFEELAND 療癒森林",
+  "rating": 4.4,
+  "reviews": 66,
+  "lat": 23.933619099999998,
+  "lng": 120.69771809999999,
+  "hex": "0x34693100439c3f23:0x9059e4349d4423bb",
+  "pid": "ChIJIz-cQwAxaTQRuyNEnTTkWZA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "南投縣南投市內興里文獻路89號"
+ },
+ {
+  "name": "老屋咖啡Old House Coffee",
+  "rating": 4.8,
+  "reviews": 1007,
+  "lat": 23.9143163,
+  "lng": 120.6374987,
+  "hex": "0x346933e18bcec61d:0x65282aed14125a44",
+  "pid": "ChIJHcbOi-EzaTQRRFoSFO0qKGU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "南投縣南投市福山里八卦路666號"
+ },
+ {
+  "name": "日晨 府前 TO GO SUNDaWN COFFEE (城市最早起的精品咖啡館、外帶一杯好品味)(生乳包、會議咖啡、會議餐盒專門店)",
+  "rating": 4.8,
+  "reviews": 186,
+  "lat": 23.9029487,
+  "lng": 120.6890031,
+  "hex": "0x346933f49094264f:0x6119b3055faa2cf",
+  "pid": "ChIJTyaUkPQzaTQRz6L6VTCbEQY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "南投縣南投市三和里三和一路22號"
+ },
+ {
+  "name": "墨啡",
+  "rating": 4.4,
+  "reviews": 1517,
+  "lat": 23.9440749,
+  "lng": 120.68696729999999,
+  "hex": "0x3469318dfff45e25:0x9b3819ffd08bdbfa",
+  "pid": "ChIJJV70_40xaTQR-tuL0P8ZOJs",
+  "cats": [
+   "咖啡店",
+   "歐洲餐廳",
+   "輕食餐廳"
+  ],
+  "addr": "南投縣南投市營北里營中路138號"
+ },
+ {
+  "name": "享好咖啡Savour café",
+  "rating": 4.8,
+  "reviews": 745,
+  "lat": 23.9441594,
+  "lng": 120.694306,
+  "hex": "0x346931ca6817b989:0xdd1efc0ff6486390",
+  "pid": "ChIJibkXaMoxaTQRkGNI9g_8Ht0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "南投縣南投市營北里仁德路18巷8號"
+ }
+]

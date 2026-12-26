@@ -1,0 +1,257 @@
+[
+ {
+  "name": "杏源珈琲Sing yuan coffee",
+  "rating": 4.9,
+  "reviews": 4331,
+  "lat": 22.9906567,
+  "lng": 120.1984792,
+  "hex": "0x346e77addd90ce05:0xc65a604c502e538c",
+  "pid": "ChIJBc6Q3a13bjQRjFMuUExgWsY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺南市中西區南美里府前路一段342巷2號"
+ },
+ {
+  "name": "萃行咖啡館",
+  "rating": 4.8,
+  "reviews": 3061,
+  "lat": 22.9863915,
+  "lng": 120.19698939999999,
+  "hex": "0x346e76797da8022d:0x887d7a3055663515",
+  "pid": "ChIJLQKofXl2bjQRFTVmVTB6fYg",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺南市南區新昌里樹林街二段420號"
+ },
+ {
+  "name": "成真咖啡 台南正興店",
+  "rating": 4.7,
+  "reviews": 4883,
+  "lat": 22.9947442,
+  "lng": 120.196614,
+  "hex": "0x346e7664ffa14fff:0x729c62532fd89353",
+  "pid": "ChIJ_0-h_2R2bjQRU5PYL1NinHI",
+  "cats": [
+   "咖啡店",
+   "早午餐餐廳"
+  ],
+  "addr": "臺南市中西區淺草里海安路二段78號"
+ },
+ {
+  "name": "Barista Ray Coffee",
+  "rating": 4.5,
+  "reviews": 2633,
+  "lat": 22.9910341,
+  "lng": 120.20195659999999,
+  "hex": "0x346e7664d19236ff:0x12f3622b0b39c9b8",
+  "pid": "ChIJ_zaS0WR2bjQRuMk5Cyti8xI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺南市中西區南美里友愛街22號"
+ },
+ {
+  "name": "錫鼓",
+  "rating": 4.6,
+  "reviews": 6530,
+  "lat": 22.990515,
+  "lng": 120.207511,
+  "hex": "0x346e7688185b8a93:0xd990d27513f8eb62",
+  "pid": "ChIJk4pbGIh2bjQRYuv4E3XSkNk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺南市中西區永華里開山路35巷39弄5號"
+ },
+ {
+  "name": "十八號隱巷咖啡館",
+  "rating": 4.9,
+  "reviews": 5510,
+  "lat": 22.9845671,
+  "lng": 120.19671109999999,
+  "hex": "0x346e77a75ce505f1:0xbf57bf9a13abd096",
+  "pid": "ChIJ8QXlXKd3bjQRltCrE5q_V78",
+  "cats": [
+   "咖啡店",
+   "甜品店"
+  ],
+  "addr": "臺南市南區新昌里西門路一段587巷18號"
+ },
+ {
+  "name": "小房子咖啡 L.M. café/台南小房子貳館 La Maisonnette Tainan No. 2",
+  "rating": 4.8,
+  "reviews": 1856,
+  "lat": 22.9892553,
+  "lng": 120.1956536,
+  "hex": "0x346e767a5a2b4571:0xf77f10075d0bdebe",
+  "pid": "ChIJcUUrWnp2bjQRvt4LXQcQf_c",
+  "cats": [
+   "咖啡店",
+   "民宿"
+  ],
+  "addr": "臺南市中西區南廠里大德街46號"
+ },
+ {
+  "name": "自己的房間",
+  "rating": 4.7,
+  "reviews": 2848,
+  "lat": 22.9974617,
+  "lng": 120.20126259999999,
+  "hex": "0x346e76616ea6f447:0x9ac0e69ff7231754",
+  "pid": "ChIJR_SmbmF2bjQRVBcj95_mwJo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺南市中西區赤嵌里新美街160號"
+ },
+ {
+  "name": "a Room房間咖啡",
+  "rating": 4.6,
+  "reviews": 4123,
+  "lat": 22.9849686,
+  "lng": 120.2190579,
+  "hex": "0x346e769afc3f9ddf:0xf5adbfd5d50393ac",
+  "pid": "ChIJ350__Jp2bjQRrJMD1dW_rfU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺南市東區龍山里長榮路一段234巷17號"
+ },
+ {
+  "name": "甜在心咖啡館",
+  "rating": 4.7,
+  "reviews": 1544,
+  "lat": 22.999065599999998,
+  "lng": 120.21136569999999,
+  "hex": "0x346e768ca58110c5:0x364a9be38ce1830b",
+  "pid": "ChIJxRCBpYx2bjQRC4PhjOObSjY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺南市北區公園里北忠街58巷12號"
+ },
+ {
+  "name": "Present Coffee",
+  "rating": 4.5,
+  "reviews": 2383,
+  "lat": 22.9987121,
+  "lng": 120.19951839999999,
+  "hex": "0x346e778282bc86ed:0x8564b7d3b4d39ea3",
+  "pid": "ChIJ7Ya8goJ3bjQRo57TtNO3ZIU",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "臺南市中西區五條港里慈聖街43號2樓"
+ },
+ {
+  "name": "here Kyoto 台南丨開山・清水",
+  "rating": 4.3,
+  "reviews": 4386,
+  "lat": 22.9919059,
+  "lng": 120.2063719,
+  "hex": "0x346e77001b33867f:0xea4ac5d720e74138",
+  "pid": "ChIJf4YzGwB3bjQROEHnINfFSuo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺南市中西區永華里開山路3巷21號"
+ },
+ {
+  "name": "巷隅咖啡",
+  "rating": 4.7,
+  "reviews": 1784,
+  "lat": 22.973175899999998,
+  "lng": 120.22065359999999,
+  "hex": "0x346e7426e43295df:0xf90bfdb7cd14b001",
+  "pid": "ChIJ35Uy5CZ0bjQRAbAUzbf9C_k",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "臺南市東區崇明里中華東路三段399巷5號"
+ },
+ {
+  "name": "言咖啡",
+  "rating": 4.7,
+  "reviews": 699,
+  "lat": 22.9891254,
+  "lng": 120.1965537,
+  "hex": "0x346e776b812cb58f:0x563520fa3cfc946c",
+  "pid": "ChIJj7UsgWt3bjQRbJT8PPogNVY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺南市中西區南廠里西門路一段743巷31號"
+ },
+ {
+  "name": "Wom salone",
+  "rating": 4.4,
+  "reviews": 2563,
+  "lat": 22.9874193,
+  "lng": 120.18754299999999,
+  "hex": "0x346e77703a3eb859:0xa30fb72f5cab8048",
+  "pid": "ChIJWbg-OnB3bjQRSICrXC-3D6M",
+  "cats": [
+   "咖啡店",
+   "甜品店",
+   "法式糕餅店"
+  ],
+  "addr": "臺南市中西區大涼里中華西路二段12巷30號"
+ },
+ {
+  "name": "台南-秘氏咖啡",
+  "rating": 4.6,
+  "reviews": 3883,
+  "lat": 22.997277,
+  "lng": 120.1985813,
+  "hex": "0x346e76641b0e3485:0xbc22cfd34fb364b4",
+  "pid": "ChIJhTQOG2R2bjQRtGSzT9PPIrw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺南市中西區五條港里國華街三段123-160號永樂市場2樓"
+ },
+ {
+  "name": "巷弄咖啡",
+  "rating": 4.7,
+  "reviews": 828,
+  "lat": 22.9763257,
+  "lng": 120.18975569999999,
+  "hex": "0x346e75db8782dc2b:0xe92f8e3b4767ee0b",
+  "pid": "ChIJK9yCh9t1bjQRC-5nRzuOL-k",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺南市南區金華路二段15巷30號"
+ },
+ {
+  "name": "甘單咖啡館",
+  "rating": 4.4,
+  "reviews": 2069,
+  "lat": 22.9942028,
+  "lng": 120.2069131,
+  "hex": "0x346e768995cd0b29:0xeefabe481d8c9019",
+  "pid": "ChIJKQvNlYl2bjQRGZCMHUi--u4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺南市中西區民權路二段4巷13號由中山路79巷進入"
+ },
+ {
+  "name": "StableNice BLDG.",
+  "rating": 4.3,
+  "reviews": 3503,
+  "lat": 22.9846968,
+  "lng": 120.19844359999999,
+  "hex": "0x346e77afccb9897d:0x7539722196d3ec41",
+  "pid": "ChIJfYm5zK93bjQRQezTliFyOXU",
+  "cats": [
+   "咖啡店",
+   "藝術中心"
+  ],
+  "addr": "臺南市中西區小西門里南寧街83巷9號"
+ }
+]

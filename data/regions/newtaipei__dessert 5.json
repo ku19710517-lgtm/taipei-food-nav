@@ -1,0 +1,274 @@
+[
+ {
+  "name": "Sylvie森林甜點新北新莊創始店",
+  "rating": 4.8,
+  "reviews": 871,
+  "lat": 25.0244468,
+  "lng": 121.4271146,
+  "hex": "0x3442a7c25cd32e85:0xa65e8448f0f4fb4c",
+  "pid": "ChIJhS7TXMKnQjQRTPv08EiEXqY",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區建安里建安街91號1樓"
+ },
+ {
+  "name": "森茗甜點Dessert&Coffee",
+  "rating": 4.9,
+  "reviews": 160,
+  "lat": 25.0257914,
+  "lng": 121.4253385,
+  "hex": "0x34681bf9008e1929:0x40a3d8aa617a1c89",
+  "pid": "ChIJKRmOAPkbaDQRiRx6YarYo0A",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "餅店"
+  ],
+  "addr": "新北市新莊區後港里後港一路28巷2弄1號之1"
+ },
+ {
+  "name": "Su & cake (handcrafted dessert)純手工甜點舖",
+  "rating": 4.3,
+  "reviews": 35,
+  "lat": 25.0338575,
+  "lng": 121.43157679999999,
+  "hex": "0x3442a7009ad46cb3:0x92a2157d45fb00f5",
+  "pid": "ChIJs2zUmgCnQjQR9QD7RX0VopI",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市新莊區中正路514巷71號"
+ },
+ {
+  "name": "Sylvie森林甜點新北林口店",
+  "rating": 4.9,
+  "reviews": 113,
+  "lat": 25.082901099999997,
+  "lng": 121.3746427,
+  "hex": "0x3442a7a5b9ad1da5:0xb07e7b78a160f7fc",
+  "pid": "ChIJpR2tuaWnQjQR_PdgoXh7frA",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "到會服務",
+   "芝士專賣店",
+   "外送速遞餐廳",
+   "糕餅店",
+   "法式糕餅店"
+  ],
+  "addr": "新北市林口區信義路378號"
+ },
+ {
+  "name": "何好甜點事務所 Réconcilier Pâtisserie",
+  "rating": 4.8,
+  "reviews": 1485,
+  "lat": 25.0335331,
+  "lng": 121.4431371,
+  "hex": "0x3442a708fd4cd7a9:0xb4784b1e0130d6ac",
+  "pid": "ChIJqddM_QinQjQRrNYwAR5LeLQ",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "餐廳"
+  ],
+  "addr": "新北市新莊區海山里瓊泰路188號"
+ },
+ {
+  "name": "法國的秘密甜點 林口店",
+  "rating": 4.5,
+  "reviews": 1147,
+  "lat": 25.0682665,
+  "lng": 121.36459649999999,
+  "hex": "0x3442a7285ada4877:0x973a03c1bc55040e",
+  "pid": "ChIJd0jaWiinQjQRDgRVvMEDOpc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市林口區南勢里文化二路一段123號3樓(二館"
+ },
+ {
+  "name": "滴滴來 手作甜點專賣",
+  "rating": 4.9,
+  "reviews": 273,
+  "lat": 25.075689999999998,
+  "lng": 121.36660219999999,
+  "hex": "0x3442a70c599863cb:0xb0903f1805b64f46",
+  "pid": "ChIJy2OYWQynQjQRRk-2BRg_kLA",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市林口區南勢里民族路108號"
+ },
+ {
+  "name": "朝暮豆行（咖啡、甜點、學開車）",
+  "rating": 4.8,
+  "reviews": 257,
+  "lat": 25.033039199999997,
+  "lng": 121.4361208,
+  "hex": "0x3442a7d5d2722e15:0x22b8e5e21f8f1415",
+  "pid": "ChIJFS5y0tWnQjQRFRSPH-LluCI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區中正路500號之1"
+ },
+ {
+  "name": "初出甜 TrueTrue Pâtisserie法式甜點",
+  "rating": 4.9,
+  "reviews": 234,
+  "lat": 25.0862944,
+  "lng": 121.376177,
+  "hex": "0x3442a7f903e18367:0xb79df394dc9fcb8e",
+  "pid": "ChIJZ4PhA_mnQjQRjsuf3JTznbc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市林口區湖南里民生路20號"
+ },
+ {
+  "name": "Ten Ten Den Den 點點甜甜",
+  "rating": 4.3,
+  "reviews": 5398,
+  "lat": 25.017354899999997,
+  "lng": 121.46171199999999,
+  "hex": "0x3442a81a160431bf:0x1253b4b5e8b68236",
+  "pid": "ChIJvzEEFhqoQjQRNoK26LW0UxI",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "餅店",
+   "甜品餐廳",
+   "糕餅店",
+   "法式糕餅店"
+  ],
+  "addr": "新北市板橋區漢生里光正街45巷2弄2號"
+ },
+ {
+  "name": "Noche Pâtisserie",
+  "rating": 4.7,
+  "reviews": 336,
+  "lat": 25.0735898,
+  "lng": 121.39018709999999,
+  "hex": "0x3442a70043756681:0xa0b31541f44f5e45",
+  "pid": "ChIJgWZ1QwCnQjQRRV5P9EEVs6A",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市林口區西林里興林一街52號"
+ },
+ {
+  "name": "迷途糕羊agneau patisserie(林口蛋糕甜點客製化外送｜龜山草莓造型餐盒生日推薦｜三井點心彌月手工外燴訂做親子課程)",
+  "rating": 4.6,
+  "reviews": 499,
+  "lat": 25.0706517,
+  "lng": 121.3614508,
+  "hex": "0x3442a7ce26d31d7f:0x1e5e17bdec6d8154",
+  "pid": "ChIJfx3TJs6nQjQRVIFt7L0XXh4",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "禮盒專賣店"
+  ],
+  "addr": "新北市林口區文化三路一段191巷24號"
+ },
+ {
+  "name": "Merci crème",
+  "rating": 4.5,
+  "reviews": 4082,
+  "lat": 25.0176546,
+  "lng": 121.4665234,
+  "hex": "0x3442a819d3a430d1:0x7ed6a0b91f3f3f6",
+  "pid": "ChIJ0TCk0xmoQjQR9vPzkQtq7Qc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市板橋區新民里漢生東路43巷34號"
+ },
+ {
+  "name": "MIRA Pâtisserie 米哈甜點",
+  "rating": 4.5,
+  "reviews": 516,
+  "lat": 25.0364936,
+  "lng": 121.45003919999999,
+  "hex": "0x3442a9b29b8b687f:0xeca073b2cd5fc49d",
+  "pid": "ChIJf2iLm7KpQjQRncRfzbJzoOw",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "曲奇餅店",
+   "餅店",
+   "禮盒專賣店"
+  ],
+  "addr": "新北市新莊區文聖里建興街27號"
+ },
+ {
+  "name": "Sylvie森林甜點新北蘆洲店",
+  "rating": 4.9,
+  "reviews": 299,
+  "lat": 25.0852598,
+  "lng": 121.4619932,
+  "hex": "0x3442a9c8308e5b79:0x1f27e347d4b7b024",
+  "pid": "ChIJeVuOMMipQjQRJLC31EfjJx8",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "法式糕餅店"
+  ],
+  "addr": "新北市蘆洲區正義里長興路146之1號"
+ },
+ {
+  "name": "家常甜點 Home dessert",
+  "rating": 4.9,
+  "reviews": 51,
+  "lat": 25.085491899999997,
+  "lng": 121.4350549,
+  "hex": "0x3442a7bcbd4017cf:0x749be8d2814b04df",
+  "pid": "ChIJzxdAvbynQjQR3wRLgdLom3Q",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市五股區民義里民義路一段81-1號"
+ },
+ {
+  "name": "Ponpie澎派 板橋店 水果塔專門店 甜點 生日蛋糕",
+  "rating": 4.3,
+  "reviews": 5215,
+  "lat": 25.0141664,
+  "lng": 121.45954049999999,
+  "hex": "0x3442a81b7eb32637:0xdc48d7b4b61e5e85",
+  "pid": "ChIJNyazfhuoQjQRhV4etrTXSNw",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市板橋區民安里民權路202巷4弄1號"
+ },
+ {
+  "name": "米樂-法式甜點-手作工坊",
+  "rating": 4.8,
+  "reviews": 230,
+  "lat": 25.0834065,
+  "lng": 121.43745829999999,
+  "hex": "0x3442a773d25eb34b:0xa2f141355612837a",
+  "pid": "ChIJS7Ne0nOnQjQReoMSVjVB8aI",
+  "cats": [
+   "法式糕餅店"
+  ],
+  "addr": "新北市五股區五股里民義路一段14號"
+ },
+ {
+  "name": "burp studio 飽嗝",
+  "rating": 4.4,
+  "reviews": 273,
+  "lat": 25.0765742,
+  "lng": 121.3859957,
+  "hex": "0x3442a7d1d17d546d:0x747648aef7949d0c",
+  "pid": "ChIJbVR90dGnQjQRDJ2U965IdnQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市林口區西林里竹林路1-3號"
+ }
+]

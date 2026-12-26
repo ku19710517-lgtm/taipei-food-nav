@@ -1,0 +1,207 @@
+[
+ {
+  "name": "CAFE!N 硬咖啡 金門金城門市",
+  "rating": 4.9,
+  "reviews": 384,
+  "lat": 24.433032299999997,
+  "lng": 118.3142086,
+  "hex": "0x3414a3c5249994cf:0xdb9fce78fae6e1f7",
+  "pid": "ChIJz5SZJMWjFDQR9-Hm-njOn9s",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "金門縣金城鎮南門里民權路88號"
+ },
+ {
+  "name": "咖啡微醺TipsyCoffeeRoasters｜自烘焙咖啡館",
+  "rating": 4.9,
+  "reviews": 1234,
+  "lat": 24.436068,
+  "lng": 118.31719149999999,
+  "hex": "0x3414a1a7a2e6316d:0xec231a8a4f8220b5",
+  "pid": "ChIJbTHmoqehFDQRtSCCT4oaI-w",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "金門縣金城鎮民權路142號"
+ },
+ {
+  "name": "隨憶SuiYi cafe",
+  "rating": 4.8,
+  "reviews": 385,
+  "lat": 24.4329251,
+  "lng": 118.315085,
+  "hex": "0x3414a26c24615535:0x3aa494e0aee8f3be",
+  "pid": "ChIJNVVhJGyiFDQRvvPoruCUpDo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "金門縣金城鎮西門里光前路69號893"
+ },
+ {
+  "name": "Garden coffee",
+  "rating": 4.6,
+  "reviews": 77,
+  "lat": 24.4390479,
+  "lng": 118.4197135,
+  "hex": "0x3414a5003df3ff63:0x400d27074c4f91c3",
+  "pid": "ChIJY__zPQClFDQRw5FPTAcnDUA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "金門縣金湖鎮新市里太湖路二段218號1樓"
+ },
+ {
+  "name": "荳咖啡室",
+  "rating": 4.8,
+  "reviews": 294,
+  "lat": 24.4436087,
+  "lng": 118.3520872,
+  "hex": "0x3414a313b8575e35:0xe928315ffad47625",
+  "pid": "ChIJNV5XuBOjFDQRJXbU-l8xKOk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "金門縣金寧鄉盤山村伯玉路二段460號中山林遊客中心內"
+ },
+ {
+  "name": "好日子咖啡Good day coffee",
+  "rating": 4.4,
+  "reviews": 670,
+  "lat": 24.447871499999998,
+  "lng": 118.46967699999999,
+  "hex": "0x3414a522f6f48753:0x49937b144a2cf579",
+  "pid": "ChIJU4f09iKlFDQRefUsShR7k0k",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "金門縣金湖鎮31-1號2F"
+ },
+ {
+  "name": "小島商號",
+  "rating": 4.8,
+  "reviews": 595,
+  "lat": 24.4348055,
+  "lng": 118.3204272,
+  "hex": "0x3414a3ed614e5acf:0x1a1af43ddf6c9b43",
+  "pid": "ChIJz1pOYe2jFDQRQ5ts3z30Gho",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "金門縣金城鎮北門里中興路205巷10號"
+ },
+ {
+  "name": "古多利咖啡",
+  "rating": 4.6,
+  "reviews": 399,
+  "lat": 24.5131119,
+  "lng": 118.4177095,
+  "hex": "0x3414bb164e3c9ea1:0x73fa1441f3bee9c0",
+  "pid": "ChIJoZ48Tha7FDQRwOm-80EU-nM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "金門縣金沙鎮官嶼里光華路二段360號"
+ },
+ {
+  "name": "孵島咖啡",
+  "rating": 4.9,
+  "reviews": 138,
+  "lat": 24.4326112,
+  "lng": 118.3194058,
+  "hex": "0x3414a3e7ea4e2155:0x3af34147964234a3",
+  "pid": "ChIJVSFO6uejFDQRozRClkdB8zo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "金門縣金城鎮北門里珠浦北路5巷12弄3號"
+ },
+ {
+  "name": "金門Mimo 自烘咖啡˙鬆餅屋",
+  "rating": 4.5,
+  "reviews": 190,
+  "lat": 24.4298647,
+  "lng": 118.3207003,
+  "hex": "0x3414a26a59a175a1:0x946390e653aca250",
+  "pid": "ChIJoXWhWWqiFDQRUKKsU-aQY5Q",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "金門縣浯江北堤路9巷4號"
+ },
+ {
+  "name": "Ms.W製菓｜ 甜點｜咖啡 Ms.W Cafe’",
+  "rating": 4.6,
+  "reviews": 353,
+  "lat": 24.4411518,
+  "lng": 118.33926389999999,
+  "hex": "0x3414a33c12d5858f:0xc17d7580f6967426",
+  "pid": "ChIJj4XVEjyjFDQRJnSW9oB1fcE",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "金門縣金寧鄉盤山村伯玉路二段250號"
+ },
+ {
+  "name": "耐心有限公司",
+  "rating": 4.3,
+  "reviews": 333,
+  "lat": 24.4313582,
+  "lng": 118.317371,
+  "hex": "0x3414a3a618ed5d9b:0xfebfbe72a0ec7ddb",
+  "pid": "ChIJm13tGKajFDQR233soHK-v_4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "金門縣金城鎮民族路180巷14號"
+ },
+ {
+  "name": "寂寞寂寞山芭地",
+  "rating": 4.9,
+  "reviews": 1063,
+  "lat": 24.4466555,
+  "lng": 118.3379023,
+  "hex": "0x3414a2f8f2486e03:0xfcae381419d7ad5c",
+  "pid": "ChIJA25I8viiFDQRXK3XGRQ4rvw",
+  "cats": [
+   "咖啡店",
+   "書店"
+  ],
+  "addr": "金門縣金寧鄉盤山村87號"
+ },
+ {
+  "name": "獅鄉LionTownship | 毛澤東奶茶 | 風獅爺博物館",
+  "rating": 4.9,
+  "reviews": 143,
+  "lat": 24.431788599999997,
+  "lng": 118.319098,
+  "hex": "0x3414a39af9f5a213:0x4b4aad37b9582624",
+  "pid": "ChIJE6L1-ZqjFDQRJCZYuTetSks",
+  "cats": [
+   "咖啡店",
+   "藝廊咖啡廳",
+   "藝術中心",
+   "美術用品商店",
+   "甜品店",
+   "手工藝品",
+   "意大利麵食店"
+  ],
+  "addr": "金門縣金城鎮北門里模範街22號"
+ },
+ {
+  "name": "三言兩語鮮茶咖啡美食館",
+  "rating": 4.5,
+  "reviews": 1562,
+  "lat": 24.442198599999998,
+  "lng": 118.41475989999999,
+  "hex": "0x3414a492ea1eaf45:0xb28a79282b8cb8fc",
+  "pid": "ChIJRa8e6pKkFDQR_LiMKyh5irI",
+  "cats": [
+   "咖啡店",
+   "餐廳",
+   "冰品飲料店"
+  ],
+  "addr": "金門縣金湖鎮新市里復興路116號"
+ }
+]

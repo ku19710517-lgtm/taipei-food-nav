@@ -1,0 +1,289 @@
+[
+ {
+  "name": "森森燒肉 桃園中路店",
+  "rating": 4.9,
+  "reviews": 8078,
+  "lat": 24.9999035,
+  "lng": 121.2945278,
+  "hex": "0x34681f0005afca41:0x638a8dd8b6d15003",
+  "pid": "ChIJQcqvBQAfaDQRA1DRttiNimM",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "桃園市桃園區中成里正光路377號2樓"
+ },
+ {
+  "name": "匠夯日式燒肉",
+  "rating": 4.9,
+  "reviews": 3677,
+  "lat": 25.010431999999998,
+  "lng": 121.30109929999999,
+  "hex": "0x34681f4ea06c6c29:0x80c253007f85786",
+  "pid": "ChIJKWxsoE4faDQRhlf4BzAlDAg",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房",
+   "燒烤場",
+   "小餐館",
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "桃園市桃園區中寧里中正路841號"
+ },
+ {
+  "name": "花燒肉-桃園中山旗艦店",
+  "rating": 4.8,
+  "reviews": 330,
+  "lat": 24.9969064,
+  "lng": 121.318242,
+  "hex": "0x34681f0884a30fcb:0x7ace4b2176bdee30",
+  "pid": "ChIJyw-jhAgfaDQRMO69diFLzno",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "桃園市桃園區成功里中山東路100號"
+ },
+ {
+  "name": "三柒燒肉專門店-桃園中華店",
+  "rating": 4.6,
+  "reviews": 641,
+  "lat": 24.9905552,
+  "lng": 121.3101629,
+  "hex": "0x34681ff190d8aab5:0x8a6d6e94cad77fe2",
+  "pid": "ChIJtarYkPEfaDQR4n_XypRubYo",
+  "cats": [
+   "日式串燒餐廳"
+  ],
+  "addr": "桃園市桃園區中華路71號"
+ },
+ {
+  "name": "尼匠燒肉",
+  "rating": 4.8,
+  "reviews": 4112,
+  "lat": 24.990733199999998,
+  "lng": 121.2878265,
+  "hex": "0x34681f00712aed23:0x98862df87bfc2a84",
+  "pid": "ChIJI-0qcQAfaDQRhCr8e_gthpg",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "桃園市桃園區中信里國際路二段27-1號"
+ },
+ {
+  "name": "川三 上選燒肉 Chuansan Yakiniku 桃園店",
+  "rating": 4.6,
+  "reviews": 1087,
+  "lat": 24.989840599999997,
+  "lng": 121.3105504,
+  "hex": "0x34681f0cc3fe1bc1:0x8b8b1c609273486c",
+  "pid": "ChIJwRv-wwwfaDQRbEhzkmAci4s",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房",
+   "燒烤用品店",
+   "日式串燒餐廳"
+  ],
+  "addr": "桃園市桃園區文化里復興路200號"
+ },
+ {
+  "name": "樂樂燒肉 桃園店",
+  "rating": 4.8,
+  "reviews": 2122,
+  "lat": 24.997899399999998,
+  "lng": 121.3087552,
+  "hex": "0x34681fdbd86037a9:0x41b90e560d5c2d8f",
+  "pid": "ChIJqTdg2NsfaDQRjy1cDVYOuUE",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "餐廳"
+  ],
+  "addr": "桃園市桃園區永興里中正路317號315號"
+ },
+ {
+  "name": "吃肉肉CHIH ROU ROU燒肉專門店-桃園店",
+  "rating": 4.6,
+  "reviews": 758,
+  "lat": 25.009794,
+  "lng": 121.3110147,
+  "hex": "0x34681f19b90c3acf:0xc05fe227bf70fa94",
+  "pid": "ChIJzzoMuRkfaDQRlPpwvyfiX8A",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "桃園市桃園區大業里春日路636號2樓"
+ },
+ {
+  "name": "森森燒肉 桃園春日店",
+  "rating": 4.9,
+  "reviews": 14361,
+  "lat": 25.008678,
+  "lng": 121.31160879999999,
+  "hex": "0x34681fe7d9633959:0x941ec26e5b1d805e",
+  "pid": "ChIJWTlj2ecfaDQRXoAdW27CHpQ",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "桃園市桃園區大業里春日路618-1號2樓"
+ },
+ {
+  "name": "三柒燒肉專門店-桃園藝文店",
+  "rating": 4.8,
+  "reviews": 3772,
+  "lat": 25.0176283,
+  "lng": 121.2967807,
+  "hex": "0x34681fbb06164f87:0x1529fea9aca34ba4",
+  "pid": "ChIJh08WBrsfaDQRpEujrKn-KRU",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房"
+  ],
+  "addr": "桃園市桃園區同德里南平路400號"
+ },
+ {
+  "name": "栄次郎個人燒肉ひとり やきにく",
+  "rating": 4.7,
+  "reviews": 2244,
+  "lat": 24.9920007,
+  "lng": 121.33544549999999,
+  "hex": "0x34681fcc4fe4eba1:0xbcc0960754f9ba40",
+  "pid": "ChIJoevkT8wfaDQRQLr5VAeWwLw",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "桃園市龜山區新路里中興路366號"
+ },
+ {
+  "name": "焼肉スマイル 新光桃園站前店",
+  "rating": 4.7,
+  "reviews": 2211,
+  "lat": 24.9900164,
+  "lng": 121.3126097,
+  "hex": "0x34681f0072ffdb55:0x84b1fc490c37da00",
+  "pid": "ChIJVdv_cgAfaDQRANo3DEn8sYQ",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房",
+   "餐廳"
+  ],
+  "addr": "桃園市桃園區文化里中正路19號10樓"
+ },
+ {
+  "name": "美術系烤滿分燒肉 桃園店",
+  "rating": 4.7,
+  "reviews": 2498,
+  "lat": 25.0073872,
+  "lng": 121.30070289999999,
+  "hex": "0x34681fd1ee05242b:0x55272a40723a9dd6",
+  "pid": "ChIJKyQF7tEfaDQR1p06ckAqJ1U",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "桃園市桃園區慈文里慈德街59號"
+ },
+ {
+  "name": "鬥佐和牛炭火燒肉 桃園店",
+  "rating": 4.6,
+  "reviews": 3255,
+  "lat": 25.0120856,
+  "lng": 121.29933969999999,
+  "hex": "0x34681f5705663267:0x4e4286563372ab4d",
+  "pid": "ChIJZzJmBVcfaDQRTatyM1aGQk4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "桃園市桃園區中寧里大興西路二段8號"
+ },
+ {
+  "name": "純水燒肉",
+  "rating": 4.6,
+  "reviews": 2180,
+  "lat": 25.0115928,
+  "lng": 121.30039959999999,
+  "hex": "0x34681f85e5d5f173:0xe97bfa6c0b3729f9",
+  "pid": "ChIJc_HV5YUfaDQR-Sk3C2z6e-k",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "桃園市桃園區中寧里中正路903號"
+ },
+ {
+  "name": "千兵衛燒肉/鍋物-桃園中正店",
+  "rating": 4.7,
+  "reviews": 1286,
+  "lat": 24.993076199999997,
+  "lng": 121.3122288,
+  "hex": "0x34681f5af6cf34db:0xc0a332432d63cd1c",
+  "pid": "ChIJ2zTP9lofaDQRHM1jLUMyo8A",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "桃園市桃園區武陵里中正路100號"
+ },
+ {
+  "name": "一修尼和牛炭火燒肉",
+  "rating": 4.7,
+  "reviews": 1012,
+  "lat": 25.004078999999997,
+  "lng": 121.29843489999999,
+  "hex": "0x34681fc5367add8b:0x69f062f8b7669d89",
+  "pid": "ChIJi916NsUfaDQRiZ1mt_hi8Gk",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "桃園市桃園區慈文里慈文路400號"
+ },
+ {
+  "name": "Ikkon Yakiniku",
+  "rating": 4.8,
+  "reviews": 2551,
+  "lat": 25.018668599999998,
+  "lng": 121.2965117,
+  "hex": "0x34681fba0c96b39b:0xdca79a5d2d890299",
+  "pid": "ChIJm7OWDLofaDQRmQKJLV2ap9w",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "桃園市桃園區明德里中寧街12巷1號"
+ },
+ {
+  "name": "刺客炭火燒肉",
+  "rating": 4.7,
+  "reviews": 4302,
+  "lat": 24.9669867,
+  "lng": 121.3006575,
+  "hex": "0x34681f2e921e69a5:0xb745b432d098d98d",
+  "pid": "ChIJpWkeki4faDQRjdmY0DK0Rbc",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "桃園市八德區大正里介壽路一段642號"
+ },
+ {
+  "name": "和東燒肉屋",
+  "rating": 4.2,
+  "reviews": 2137,
+  "lat": 25.012416899999998,
+  "lng": 121.31398349999999,
+  "hex": "0x34681e4dd87c4add:0x2748f9d4a4c86374",
+  "pid": "ChIJ3Up82E0eaDQRdGPIpNT5SCc",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "牛丼餐廳",
+   "小餐館",
+   "食堂與定食餐廳",
+   "親子餐廳",
+   "燒烤用品店",
+   "日本餐廳",
+   "日式牛舌餐廳"
+  ],
+  "addr": "桃園市桃園區民有三街485號1樓"
+ }
+]

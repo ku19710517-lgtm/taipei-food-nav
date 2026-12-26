@@ -1,0 +1,273 @@
+[
+ {
+  "name": "七味食堂/澎湖美食/小吃/附近美食/晚餐/必吃/複合式餐廳",
+  "rating": 4.8,
+  "reviews": 269,
+  "lat": 23.5632111,
+  "lng": 119.5812971,
+  "hex": "0x346c5bd7c156a92b:0xca2948d78e77845f",
+  "pid": "ChIJK6lWwddbbDQRX4R3jtdIKco",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市新店路383號"
+ },
+ {
+  "name": "原味漁村小吃",
+  "rating": 3.8,
+  "reviews": 3988,
+  "lat": 23.5649063,
+  "lng": 119.5652027,
+  "hex": "0x346c5a8cd2db14cd:0x902d4a8a62efa8f2",
+  "pid": "ChIJzRTb0oxabDQR8qjvYopKLZA",
+  "cats": [
+   "海鮮餐廳",
+   "台灣餐廳"
+  ],
+  "addr": "澎湖縣馬公市中央里中正路35-1號"
+ },
+ {
+  "name": "澎湖反轉厚奶酥",
+  "rating": 4.7,
+  "reviews": 509,
+  "lat": 23.5664506,
+  "lng": 119.5639156,
+  "hex": "0x346c5b89b4c745af:0x763c0f29b7778e14",
+  "pid": "ChIJr0XHtIlbbDQRFI53tykPPHY",
+  "cats": [
+   "餐廳",
+   "早餐店",
+   "早午餐餐廳",
+   "甜品自助餐"
+  ],
+  "addr": "澎湖縣馬公市長安里民族路39號"
+ },
+ {
+  "name": "西河食堂",
+  "rating": 4.4,
+  "reviews": 1693,
+  "lat": 23.564828,
+  "lng": 119.5651994,
+  "hex": "0x346c5a8cd2903d45:0x8d93af6372af3978",
+  "pid": "ChIJRT2Q0oxabDQReDmvcmOvk40",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "澎湖縣馬公市中央里中正路35號"
+ },
+ {
+  "name": "澎湖-回家炸粿",
+  "rating": 4.1,
+  "reviews": 4970,
+  "lat": 23.6324285,
+  "lng": 119.59858249999999,
+  "hex": "0x346c5cade88c5791:0xf141b7a9372ed1f2",
+  "pid": "ChIJkVeM6K1cbDQR8tEuN6m3QfE",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "澎湖縣白沙鄉講美村122號之1號"
+ },
+ {
+  "name": "阿挺海鮮",
+  "rating": 4.6,
+  "reviews": 863,
+  "lat": 23.6529878,
+  "lng": 119.5172432,
+  "hex": "0x346c5c1b7a38452b:0xa43434f90d5fee91",
+  "pid": "ChIJK0U4ehtcbDQRke5fDfk0NKQ",
+  "cats": [
+   "海鮮餐廳",
+   "餐廳"
+  ],
+  "addr": "澎湖縣西嶼鄉11-2號"
+ },
+ {
+  "name": "小萍的店",
+  "rating": 4.2,
+  "reviews": 5230,
+  "lat": 23.6532135,
+  "lng": 119.5174993,
+  "hex": "0x346c59de9ee36959:0x1576cc581835f779",
+  "pid": "ChIJWWnjnt5ZbDQRefc1GFjMdhU",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "澎湖縣西嶼鄉小門村11之3號"
+ },
+ {
+  "name": "拾貳鮮 鮮魚湯專賣店",
+  "rating": 4.5,
+  "reviews": 654,
+  "lat": 23.5653866,
+  "lng": 119.5677647,
+  "hex": "0x346c5bdb13004287:0x149df2c23533ea12",
+  "pid": "ChIJh0IAE9tbbDQREuozNcLynRQ",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "澎湖縣馬公市重慶里民權路48號"
+ },
+ {
+  "name": "華庭小吃館",
+  "rating": 4.5,
+  "reviews": 278,
+  "lat": 23.5635969,
+  "lng": 119.58479639999999,
+  "hex": "0x346c5b8a0e4130c1:0x32b6d5ef149d3652",
+  "pid": "ChIJwTBBDopbbDQRUjadFO_VtjI",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市東文里新店路537號"
+ },
+ {
+  "name": "澎湖老家餡餅",
+  "rating": 4.6,
+  "reviews": 1487,
+  "lat": 23.5660962,
+  "lng": 119.56778639999999,
+  "hex": "0x346c5af296c16ab3:0xb9156550eaf4d64d",
+  "pid": "ChIJs2rBlvJabDQRTdb06lBlFbk",
+  "cats": [
+   "餡餅店"
+  ],
+  "addr": "澎湖縣馬公市重慶里民權路72號光明路口與"
+ },
+ {
+  "name": "ㄇㄇ的臭豆腐",
+  "rating": 4.8,
+  "reviews": 537,
+  "lat": 23.5525828,
+  "lng": 119.6109748,
+  "hex": "0x346c4569395249a3:0x4cf1015cbfe05426",
+  "pid": "ChIJo0lSOWlFbDQRJlTgv1wB8Uw",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "澎湖縣馬公市雙頭掛1號之4號"
+ },
+ {
+  "name": "澎湖美食毛毛的店",
+  "rating": 4.4,
+  "reviews": 1632,
+  "lat": 23.5667094,
+  "lng": 119.5664377,
+  "hex": "0x346c5cf58a4ef953:0xce8d9d33a5ba8dbc",
+  "pid": "ChIJU_lOivVcbDQRvI26pTOdjc4",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市中興路39號"
+ },
+ {
+  "name": "曾記滿福堂擔仔麵",
+  "rating": 4.5,
+  "reviews": 513,
+  "lat": 23.574062299999998,
+  "lng": 119.5732396,
+  "hex": "0x346c5b2426ec4e65:0xb85f212d513a7bea",
+  "pid": "ChIJZU7sJiRbbDQR6ns6US0hX7g",
+  "cats": [
+   "擔擔麵專門店",
+   "中式麵食店",
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市朝陽里光復路162巷2號"
+ },
+ {
+  "name": "阿霜小吃部",
+  "rating": 4.2,
+  "reviews": 1407,
+  "lat": 23.549135699999997,
+  "lng": 119.62115829999999,
+  "hex": "0x346c454100000001:0xe8b4ed4dc74569c6",
+  "pid": "ChIJAQAAAEFFbDQRxmlFx03ttOg",
+  "cats": [
+   "熟食店",
+   "海鮮餐廳"
+  ],
+  "addr": "澎湖縣馬公市烏崁里125之28號"
+ },
+ {
+  "name": "外垵刈包 福氣早餐店",
+  "rating": 4.3,
+  "reviews": 2257,
+  "lat": 23.56469,
+  "lng": 119.4794616,
+  "hex": "0x346c59e0c8eab2b9:0x53d5af748bc454de",
+  "pid": "ChIJubLqyOBZbDQR3lTEi3Sv1VM",
+  "cats": [
+   "早餐店"
+  ],
+  "addr": "澎湖縣西嶼鄉外垵村163-1號"
+ },
+ {
+  "name": "彩韻榕園「買炸物.麵線.飯類送冰」燒肉飯｜仙人掌冰｜澎湖小吃 | 澎湖午餐 | 白沙鄉美食｜通梁村美食｜澎湖必吃美食｜海菜煎餅專賣｜友善素食",
+  "rating": 4.9,
+  "reviews": 755,
+  "lat": 23.658495199999997,
+  "lng": 119.5604022,
+  "hex": "0x346c5cf58847de41:0xb6f513a9d3b9799",
+  "pid": "ChIJQd5HiPVcbDQRmZc7nTpRbws",
+  "cats": [
+   "小吃攤",
+   "冰品飲料店",
+   "雪糕店"
+  ],
+  "addr": "澎湖縣白沙鄉通梁村66-22號"
+ },
+ {
+  "name": "澎湖漁港麵店",
+  "rating": 4.2,
+  "reviews": 1494,
+  "lat": 23.5641666,
+  "lng": 119.5683754,
+  "hex": "0x346c5a8d547b6e1f:0xda90856b53c2e60",
+  "pid": "ChIJH257VI1abDQRYC48tVYIqQ0",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "澎湖縣馬公市臨海路4-1號880"
+ },
+ {
+  "name": "漁翁島小池角美食坊",
+  "rating": 4.8,
+  "reviews": 310,
+  "lat": 23.5990176,
+  "lng": 119.5047084,
+  "hex": "0x346c5b2e58908e9d:0x173f9c39534af305",
+  "pid": "ChIJnY6QWC5bbDQRBfNKUzmcPxc",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "澎湖縣西嶼鄉池西村166之1號"
+ },
+ {
+  "name": "阿豹香腸攤",
+  "rating": 3.5,
+  "reviews": 2574,
+  "lat": 23.565573099999998,
+  "lng": 119.56380619999999,
+  "hex": "0x346c5af34d7bdc19:0x197793362d013ecf",
+  "pid": "ChIJGdx7TfNabDQRzz4BLTaTdxk",
+  "cats": [
+   "關東煮餐廳",
+   "中東烤肉店"
+  ],
+  "addr": "澎湖縣馬公市復興里仁愛路99號"
+ },
+ {
+  "name": "吹蚵仔海鮮&小管麵線",
+  "rating": 4.4,
+  "reviews": 1313,
+  "lat": 23.5641292,
+  "lng": 119.56788739999999,
+  "hex": "0x346c5a8d4e8c03b1:0x7eaa11626177ac96",
+  "pid": "ChIJsQOMTo1abDQRlqx3YWIRqn4",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市啟明里臨海路6巷14號"
+ }
+]

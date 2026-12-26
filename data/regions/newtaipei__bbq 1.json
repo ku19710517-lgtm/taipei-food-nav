@@ -1,0 +1,286 @@
+[
+ {
+  "name": "豚野日式炭火燒肉-新莊店",
+  "rating": 4.7,
+  "reviews": 1407,
+  "lat": 25.022111499999998,
+  "lng": 121.42492569999999,
+  "hex": "0x3442a7f37cad3f99:0xae443de77196c68c",
+  "pid": "ChIJmT-tfPOnQjQRjMaWcec9RK4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新北市新莊區八德里八德街57號"
+ },
+ {
+  "name": "Oh ! Yaki 精緻燒肉吃到飽-新莊店",
+  "rating": 4.1,
+  "reviews": 746,
+  "lat": 25.035249099999998,
+  "lng": 121.44784999999999,
+  "hex": "0x3442a900343793fd:0xce66fb8f583844b8",
+  "pid": "ChIJ_ZM3NACpQjQRuEQ4WI_7Zs4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新北市新莊區全泰里中正路254號"
+ },
+ {
+  "name": "米個人燒肉新莊富國店",
+  "rating": 4.8,
+  "reviews": 1083,
+  "lat": 25.0244435,
+  "lng": 121.42434589999999,
+  "hex": "0x3442a784a5804edb:0x3fa19079c202b500",
+  "pid": "ChIJ206ApYSnQjQRALUCwnmQoT8",
+  "cats": [
+   "快餐店"
+  ],
+  "addr": "新北市新莊區四維里富國路178號"
+ },
+ {
+  "name": "燒肉王日式碳燒",
+  "rating": 4.6,
+  "reviews": 2554,
+  "lat": 25.0073285,
+  "lng": 121.46047209999999,
+  "hex": "0x346803d4decd9139:0xe83ad46c789b438",
+  "pid": "ChIJOZHN3tQDaDQROLSJx0atgw4",
+  "cats": [
+   "酒吧扒房",
+   "日式串燒餐廳"
+  ],
+  "addr": "新北市板橋區館前東路23號2樓"
+ },
+ {
+  "name": "燒惑日式燒肉店",
+  "rating": 4.4,
+  "reviews": 1542,
+  "lat": 25.0205736,
+  "lng": 121.4662412,
+  "hex": "0x3442a92f9a50dbc1:0xe1b95d9a6c062989",
+  "pid": "ChIJwdtQmi-pQjQRiSkGbJpdueE",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新北市板橋區忠誠里文化路一段323號"
+ },
+ {
+  "name": "饞饞燒肉 燒烤單點&吃到飽(2人起)",
+  "rating": 4.3,
+  "reviews": 780,
+  "lat": 25.031914399999998,
+  "lng": 121.43405179999999,
+  "hex": "0x3442a793af08640d:0x304a29b3096e8be3",
+  "pid": "ChIJDWQIr5OnQjQR44tuCbMpSjA",
+  "cats": [
+   "日式燒肉餐廳",
+   "亞洲菜餐廳",
+   "酒吧扒房",
+   "親子餐廳",
+   "火鍋餐廳",
+   "中東烤肉店",
+   "韓式燒烤餐廳",
+   "日式串燒餐廳",
+   "燒烤"
+  ],
+  "addr": "新北市新莊區福營里建國一路11號"
+ },
+ {
+  "name": "發肉燒肉餐酒 板橋三店",
+  "rating": 4.9,
+  "reviews": 5319,
+  "lat": 25.006392299999998,
+  "lng": 121.45937599999999,
+  "hex": "0x3468030952fd9b33:0x36a0c4e7ff834e30",
+  "pid": "ChIJM5v9UgkDaDQRME6D_-fEoDY",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新北市板橋區鄉雲里四川路一段20號"
+ },
+ {
+  "name": "千兵衛炭火燒肉-新莊店",
+  "rating": 4.7,
+  "reviews": 1463,
+  "lat": 25.0230568,
+  "lng": 121.4247951,
+  "hex": "0x3442a75c0df46c63:0xc19c48dc3697ae6b",
+  "pid": "ChIJY2z0DVynQjQRa66XNtxInME",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤"
+  ],
+  "addr": "新北市新莊區八德里民安路188巷5號9樓"
+ },
+ {
+  "name": "赤富士日式燒肉鍋物 板橋店",
+  "rating": 4.8,
+  "reviews": 3629,
+  "lat": 25.0094347,
+  "lng": 121.46126029999999,
+  "hex": "0x3442a91b5e56457b:0x50a12896713c3361",
+  "pid": "ChIJe0VWXhupQjQRYTM8cZYooVA",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "新北市板橋區福丘里中山路一段50之7號"
+ },
+ {
+  "name": "炎上燒肉",
+  "rating": 4.6,
+  "reviews": 784,
+  "lat": 25.030763699999998,
+  "lng": 121.47274379999999,
+  "hex": "0x3442a90033a17bb7:0x6440eee93cc5d292",
+  "pid": "ChIJt3uhMwCpQjQRktLFPOnuQGQ",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤餐廳"
+  ],
+  "addr": "新北市板橋區柏翠里文化路二段351號1樓"
+ },
+ {
+  "name": "鹿兒島燒肉專賣店 板橋文化店",
+  "rating": 4.5,
+  "reviews": 4780,
+  "lat": 25.0168735,
+  "lng": 121.463162,
+  "hex": "0x3442a81f34a12d1b:0x4d403b2c84e5fb2f",
+  "pid": "ChIJGy2hNB-oQjQRL_vlhCw7QE0",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房",
+   "小餐館",
+   "燒烤用品店",
+   "日式串燒餐廳"
+  ],
+  "addr": "新北市板橋區漢生里文化路一段205號"
+ },
+ {
+  "name": "一旭燒肉鍋物放題-新莊店",
+  "rating": 4.9,
+  "reviews": 1624,
+  "lat": 25.036112499999998,
+  "lng": 121.45116639999999,
+  "hex": "0x3442a90055950965:0x5776c6f532152728",
+  "pid": "ChIJZQmVVQCpQjQRKCcVMvXGdlc",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤餐廳"
+  ],
+  "addr": "新北市新莊區興漢里中正路164號"
+ },
+ {
+  "name": "肉次方 燒肉放題 板橋江子翠店",
+  "rating": 4.6,
+  "reviews": 4943,
+  "lat": 25.029264899999998,
+  "lng": 121.4727657,
+  "hex": "0x3442a9702b03dd3d:0xa1b46a2c53510a45",
+  "pid": "ChIJPd0DK3CpQjQRRQpRUyxqtKE",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新北市板橋區文化路二段182巷3弄79號3樓"
+ },
+ {
+  "name": "燒肉アニキ-燒肉Aniki-板橋府中店",
+  "rating": 4.7,
+  "reviews": 4677,
+  "lat": 25.008115,
+  "lng": 121.4580601,
+  "hex": "0x346803ecf4920d4d:0xb51bc52e930b8466",
+  "pid": "ChIJTQ2S9OwDaDQRZoQLky7FG7U",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房",
+   "餐廳"
+  ],
+  "addr": "新北市板橋區東門街30-2號"
+ },
+ {
+  "name": "戰醬燒烤 新莊店",
+  "rating": 4.6,
+  "reviews": 2194,
+  "lat": 25.0346251,
+  "lng": 121.44935299999999,
+  "hex": "0x3442a96e6fd23bdd:0x489ece583cbe1516",
+  "pid": "ChIJ3TvSb26pQjQRFhW-PFjOnkg",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新北市新莊區文衡里新泰路56號"
+ },
+ {
+  "name": "中和｜燒肉政宗 YAKINIKU MASAMUNE",
+  "rating": 4.8,
+  "reviews": 775,
+  "lat": 25.004089,
+  "lng": 121.513173,
+  "hex": "0x3442a9d6cc2e3927:0x5e4c91ef0ed88d44",
+  "pid": "ChIJJzkuzNapQjQRRI3YDu-RTF4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新北市中和區中安里永貞路284號1樓"
+ },
+ {
+  "name": "花燒肉/新北中和店",
+  "rating": 4.7,
+  "reviews": 276,
+  "lat": 25.0053324,
+  "lng": 121.5045933,
+  "hex": "0x3442a98045bb4ae7:0x4918120cecec74dd",
+  "pid": "ChIJ50q7RYCpQjQR3XTs7AwSGEk",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新北市中和區佳和里中山路二段28號"
+ },
+ {
+  "name": "久天日式炭燒",
+  "rating": 4.4,
+  "reviews": 2291,
+  "lat": 25.006915,
+  "lng": 121.4592134,
+  "hex": "0x346802a7bb38341b:0x49330b023e685734",
+  "pid": "ChIJGzQ4u6cCaDQRNFdoPgILM0k",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "新北市板橋區鄉雲里館前西路3號"
+ },
+ {
+  "name": "栄次郎個人燒肉—板橋文化店",
+  "rating": 4.7,
+  "reviews": 2346,
+  "lat": 25.020661699999998,
+  "lng": 121.4661885,
+  "hex": "0x3442a951e9031db9:0xa7342950cc5e6af7",
+  "pid": "ChIJuR0D6VGpQjQR92pezFApNKc",
+  "cats": [
+   "酒吧扒房"
+  ],
+  "addr": "新北市板橋區忠誠里文化路一段325號"
+ },
+ {
+  "name": "米炭火燒肉小酒館新莊思源店",
+  "rating": 4.8,
+  "reviews": 2808,
+  "lat": 25.0540167,
+  "lng": 121.4596026,
+  "hex": "0x3442a97a3851f105:0x938ae4cab1030626",
+  "pid": "ChIJBfFROHqpQjQRJgYDscrkipM",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "新北市新莊區和平里思源路483號"
+ }
+]

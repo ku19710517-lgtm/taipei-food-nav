@@ -1,0 +1,277 @@
+[
+ {
+  "name": "舊時光新鮮事-老屋咖哩專賣",
+  "rating": 4.6,
+  "reviews": 6560,
+  "lat": 23.4765099,
+  "lng": 120.442194,
+  "hex": "0x346e95d2d8577849:0x9dbbf723ff172832",
+  "pid": "ChIJSXhX2NKVbjQRMigX_yP3u50",
+  "cats": [
+   "日式咖哩餐廳",
+   "餐廳"
+  ],
+  "addr": "嘉義市西區仁愛路494號"
+ },
+ {
+  "name": "-西市魯熟肉-嘉義美食 嘉義小吃 嘉義必吃 嘉義美食推薦 嘉義雞肉飯 嘉義雞肉飯推薦",
+  "rating": 4.2,
+  "reviews": 306,
+  "lat": 23.4792155,
+  "lng": 120.4481869,
+  "hex": "0x346e9431c199ac6f:0xec2bb03b675dcd46",
+  "pid": "ChIJb6yZwTGUbjQRRs1dZzuwK-w",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "嘉義市西區國華街245號2號6區"
+ },
+ {
+  "name": "崇文錦魯麵",
+  "rating": 4.4,
+  "reviews": 4737,
+  "lat": 23.471999999999998,
+  "lng": 120.45346719999999,
+  "hex": "0x346e943a33c285e1:0xea14921639e5731e",
+  "pid": "ChIJ4YXCMzqUbjQRHnPlORaSFOo",
+  "cats": [
+   "冷麵店",
+   "中式麵食店",
+   "麵店",
+   "餐廳"
+  ],
+  "addr": "嘉義市東區豐年里崇文街107號"
+ },
+ {
+  "name": "北回水晶餃",
+  "rating": 4.1,
+  "reviews": 3271,
+  "lat": 23.480528399999997,
+  "lng": 120.45433349999999,
+  "hex": "0x346e94341454f31d:0xbf6caa117de55405",
+  "pid": "ChIJHfNUFDSUbjQRBVTlfRGqbL8",
+  "cats": [
+   "餃子店"
+  ],
+  "addr": "嘉義市東區東興里忠孝路166號"
+ },
+ {
+  "name": "阿波鴨肉麵（公休日請看FB)",
+  "rating": 4.3,
+  "reviews": 3117,
+  "lat": 23.4759747,
+  "lng": 120.45170669999999,
+  "hex": "0x346e9430c1cebea5:0xfe520d5e742a4d15",
+  "pid": "ChIJpb7OwTCUbjQRFU0qdF4NUv4",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "嘉義市東區過溝里興中街52號"
+ },
+ {
+  "name": "嘉義肉圓【嘉義招牌肉圓】傳統小吃｜隱藏版小吃｜巷弄美食｜銅板美食｜平價小吃",
+  "rating": 4.3,
+  "reviews": 574,
+  "lat": 23.4889188,
+  "lng": 120.4462655,
+  "hex": "0x346e95d2896679bf:0x70fc88cb41db4a6",
+  "pid": "ChIJv3lmidKVbjQRprQdtIzIDwc",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "嘉義市西區北榮里向榮街26號"
+ },
+ {
+  "name": "檜町火雞肉飯",
+  "rating": 4.4,
+  "reviews": 2378,
+  "lat": 23.476223599999997,
+  "lng": 120.4534743,
+  "hex": "0x346e9564afd8f77d:0x7b31e92c3d207b0f",
+  "pid": "ChIJfffYr2SVbjQRD3sgPSzpMXs",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "嘉義市東區吳鳳北路101號"
+ },
+ {
+  "name": "民主火雞肉飯",
+  "rating": 4.2,
+  "reviews": 18626,
+  "lat": 23.476608199999998,
+  "lng": 120.457432,
+  "hex": "0x346e9436240b2ceb:0x194d29bb3cc6554",
+  "pid": "ChIJ6ywLJDaUbjQRVGXMs5vSlAE",
+  "cats": [
+   "雞肉料理餐廳",
+   "餐廳"
+  ],
+  "addr": "嘉義市東區華南里民族路149號"
+ },
+ {
+  "name": "阿岸米糕 阿彰的店",
+  "rating": 4.5,
+  "reviews": 1230,
+  "lat": 23.4741841,
+  "lng": 120.44693819999999,
+  "hex": "0x346e95ed780f966d:0x3868bd8b771af7a2",
+  "pid": "ChIJbZYPeO2VbjQRovcad4u9aDg",
+  "cats": [
+   "台灣餐廳",
+   "中菜館",
+   "小食/零食吧"
+  ],
+  "addr": "嘉義市西區新富里民生北路10號"
+ },
+ {
+  "name": "巷ㄚ內小吃店",
+  "rating": 4.5,
+  "reviews": 70,
+  "lat": 23.4997152,
+  "lng": 120.4520957,
+  "hex": "0x346e95f30e0626a7:0x68b2634418219a8a",
+  "pid": "ChIJpyYGDvOVbjQRipohGERjsmg",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "嘉義市東區義教里義教街891號"
+ },
+ {
+  "name": "林聰明沙鍋魚頭",
+  "rating": 4.1,
+  "reviews": 49465,
+  "lat": 23.4787729,
+  "lng": 120.4502528,
+  "hex": "0x346e94317548cf79:0x5d2d6566e26ff9dd",
+  "pid": "ChIJec9IdTGUbjQR3flv4mZlLV0",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "嘉義市東區中央里中正路361號"
+ },
+ {
+  "name": "鮮御快車 嘉義平價美食｜在地美食｜人氣雞湯｜雞湯推薦",
+  "rating": 4.8,
+  "reviews": 77,
+  "lat": 23.480597,
+  "lng": 120.44955999999999,
+  "hex": "0x346e95e75c620baf:0xe7557476ea9772e",
+  "pid": "ChIJrwtiXOeVbjQRLnepbkdXdQ4",
+  "cats": [
+   "湯品餐廳"
+  ],
+  "addr": "嘉義市東區中央里文化路204號"
+ },
+ {
+  "name": "阿岸米糕 元創店",
+  "rating": 4.3,
+  "reviews": 4820,
+  "lat": 23.474312599999998,
+  "lng": 120.4501279,
+  "hex": "0x346e9430ec4c04cf:0x4669132d1741335d",
+  "pid": "ChIJzwRM7DCUbjQRXTNBFy0TaUY",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "嘉義市西區東區文化路5號"
+ },
+ {
+  "name": "嘉義市東公有零售市場",
+  "rating": 4.2,
+  "reviews": 7930,
+  "lat": 23.4786908,
+  "lng": 120.4544073,
+  "hex": "0x346e9436af908873:0x9ee18948e8c15adb",
+  "pid": "ChIJc4iQrzaUbjQR21rB6EiJ4Z4",
+  "cats": [
+   "傳統市場",
+   "鮮食市場"
+  ],
+  "addr": "嘉義市東區忠孝路光彩街"
+ },
+ {
+  "name": "阿婆烤玉米",
+  "rating": 4.4,
+  "reviews": 2891,
+  "lat": 23.4764207,
+  "lng": 120.45300329999999,
+  "hex": "0x346e94372c8adc7d:0x5359c8cda627bc62",
+  "pid": "ChIJfdyKLDeUbjQRYrwnps3IWVM",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "嘉義市東區過溝里民族路312號"
+ },
+ {
+  "name": "德記小吃部",
+  "rating": 4.2,
+  "reviews": 1579,
+  "lat": 23.4767236,
+  "lng": 120.4515005,
+  "hex": "0x346e9430e7fcc9d1:0x3df6acfccbc5ba3a",
+  "pid": "ChIJ0cn85zCUbjQROrrFy_ys9j0",
+  "cats": [
+   "中式包點店",
+   "餐廳"
+  ],
+  "addr": "嘉義市東區過溝里興中街81號"
+ },
+ {
+  "name": "阿樓師火雞肉飯",
+  "rating": 4.2,
+  "reviews": 9412,
+  "lat": 23.4768917,
+  "lng": 120.4536528,
+  "hex": "0x346e9436d6da81cf:0x4692dbbba8a8dfef",
+  "pid": "ChIJz4Ha1jaUbjQR79-oqLvbkkY",
+  "cats": [
+   "雞肉料理餐廳",
+   "熟食店",
+   "餐廳"
+  ],
+  "addr": "嘉義市東區民族里吳鳳北路102號"
+ },
+ {
+  "name": "阿娥豆漿豆花",
+  "rating": 4.3,
+  "reviews": 5435,
+  "lat": 23.476731599999997,
+  "lng": 120.45072599999999,
+  "hex": "0x346e94305644a271:0xef6dbe2d7f2330ae",
+  "pid": "ChIJcaJEVjCUbjQRrjAjfy2-be8",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "嘉義市東區過溝里延平街233號"
+ },
+ {
+  "name": "老店典藏麵食",
+  "rating": 4.6,
+  "reviews": 740,
+  "lat": 23.4782461,
+  "lng": 120.457285,
+  "hex": "0x346e94360cad4b3d:0xfd941b7f4165aee7",
+  "pid": "ChIJPUutDDaUbjQR565lQX8blP0",
+  "cats": [
+   "中式麵食店",
+   "冷麵店",
+   "餃子店",
+   "麵店",
+   "小食/零食吧"
+  ],
+  "addr": "嘉義市東區華南里和平路235號"
+ },
+ {
+  "name": "好味飯麵",
+  "rating": 4.5,
+  "reviews": 166,
+  "lat": 23.4760429,
+  "lng": 120.4476758,
+  "hex": "0x346e950004d9a2f3:0x2c5261e87ea90dbb",
+  "pid": "ChIJ86LZBACVbjQRuw2pfuhhUiw",
+  "cats": [
+   "柬埔寨餐廳"
+  ],
+  "addr": "嘉義市西區西榮里忠義街27號"
+ }
+]

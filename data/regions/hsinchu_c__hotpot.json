@@ -1,0 +1,270 @@
+[
+ {
+  "name": "沐府.Nabemono-龍山店",
+  "rating": 4.9,
+  "reviews": 4187,
+  "lat": 24.7903445,
+  "lng": 121.0105329,
+  "hex": "0x34683777e784b859:0x44d0d05b28ad178c",
+  "pid": "ChIJWbiE53c3aDQRjBetKFvQ0EQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹市東區龍山里龍山西路66號"
+ },
+ {
+  "name": "堝鍋火鍋專門店",
+  "rating": 4.7,
+  "reviews": 2826,
+  "lat": 24.8091764,
+  "lng": 120.97292309999999,
+  "hex": "0x34683510a0549c07:0xa849fdeab7d96b3d",
+  "pid": "ChIJB5xUoBA1aDQRPWvZt-r9Sag",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹市東區復中里錦華街14號"
+ },
+ {
+  "name": "涮樂和牛鍋物 食べ放題 第一品牌-新竹經國店",
+  "rating": 4.8,
+  "reviews": 2204,
+  "lat": 24.813608799999997,
+  "lng": 120.96849619999999,
+  "hex": "0x346835e626847e0d:0xe6dabaf1f54b48f7",
+  "pid": "ChIJDX6EJuY1aDQR90hL9fG62uY",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹市東區光田里經國路一段673-1號2F"
+ },
+ {
+  "name": "巷內の鍋物",
+  "rating": 4.9,
+  "reviews": 514,
+  "lat": 24.7998612,
+  "lng": 120.96126799999999,
+  "hex": "0x34683569158ef0cd:0x6a772bc3dd9f4531",
+  "pid": "ChIJzfCOFWk1aDQRMUWf3cMrd2o",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "新竹市北區育英里西門街215號"
+ },
+ {
+  "name": "藏王 極上鍋物 新竹店",
+  "rating": 4.6,
+  "reviews": 3017,
+  "lat": 24.801222499999998,
+  "lng": 120.96462469999999,
+  "hex": "0x34683550324d3fbf:0x9d461166f53fb9a7",
+  "pid": "ChIJvz9NMlA1aDQRp7k_9WYRRp0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹市東區興南里勝利路175號"
+ },
+ {
+  "name": "12mini快煮小火鍋 新竹忠孝大全聯店",
+  "rating": 4.7,
+  "reviews": 172,
+  "lat": 24.8044796,
+  "lng": 120.98464089999999,
+  "hex": "0x346835877c277ab9:0xa7210d235324fb4f",
+  "pid": "ChIJuXonfIc1aDQRT_skUyMNIac",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹市東區東勢里忠孝路300號1樓"
+ },
+ {
+  "name": "真涮吃到飽新竹北大店",
+  "rating": 4.7,
+  "reviews": 3477,
+  "lat": 24.8027694,
+  "lng": 120.9603588,
+  "hex": "0x34683547864a4fc7:0x15d9eb8285c64d9c",
+  "pid": "ChIJx09Khkc1aDQRnE3GhYLr2RU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹市北區崇禮里北大路427號"
+ },
+ {
+  "name": "專蜀味覺平價火鍋",
+  "rating": 4.4,
+  "reviews": 355,
+  "lat": 24.8013761,
+  "lng": 120.96063,
+  "hex": "0x3468350048883ecf:0x11a0a06b2ee29942",
+  "pid": "ChIJzz6ISAA1aDQRQpniLmugoBE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹市北區育英里中山路277號"
+ },
+ {
+  "name": "八柴多元鍋物",
+  "rating": 4.8,
+  "reviews": 638,
+  "lat": 24.793461399999998,
+  "lng": 120.9629729,
+  "hex": "0x346835517b2bdcc7:0xad4d74dd070fe52e",
+  "pid": "ChIJx9wre1E1aDQRLuUPB910Ta0",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳用品店"
+  ],
+  "addr": "新竹市東區振興里南大路622號B1"
+ },
+ {
+  "name": "石憶食鍋",
+  "rating": 4.9,
+  "reviews": 3587,
+  "lat": 24.802334199999997,
+  "lng": 120.9907791,
+  "hex": "0x34683777026dab87:0xef705021bcbb9b41",
+  "pid": "ChIJh6ttAnc3aDQRQZu7vCFQcO8",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹市東區光復里忠孝路51號"
+ },
+ {
+  "name": "滿溢沙茶石頭火鍋",
+  "rating": 4.7,
+  "reviews": 2130,
+  "lat": 24.821507999999998,
+  "lng": 120.959661,
+  "hex": "0x346835b404cae75b:0x96c56c908b698388",
+  "pid": "ChIJW-fKBLQ1aDQRiINpi5BsxZY",
+  "cats": [
+   "火鍋餐廳",
+   "麵店",
+   "拉麵店"
+  ],
+  "addr": "新竹市北區福林里東大路二段537號"
+ },
+ {
+  "name": "鍋鼎日式涮涮鍋 新竹店",
+  "rating": 4.9,
+  "reviews": 276,
+  "lat": 24.801824,
+  "lng": 120.954647,
+  "hex": "0x346835006d3d7f47:0xd41dd1ef6f1a15f3",
+  "pid": "ChIJR389bQA1aDQR8xUab-_RHdQ",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新竹市北區中雅里經國路二段635號"
+ },
+ {
+  "name": "鍋牛鍋物料理",
+  "rating": 4.6,
+  "reviews": 3049,
+  "lat": 24.8068152,
+  "lng": 120.9757873,
+  "hex": "0x346835c35611b423:0xe542988bc4c6285b",
+  "pid": "ChIJI7QRVsM1aDQRWyjGxIuYQuU",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹市東區三民里民族路66號"
+ },
+ {
+  "name": "拼什鍋 新竹田美店",
+  "rating": 4.9,
+  "reviews": 793,
+  "lat": 24.8149579,
+  "lng": 120.97675369999999,
+  "hex": "0x3468358aa33af323:0xa23fa3e33f8017e5",
+  "pid": "ChIJI_M6o4o1aDQR5ReAP-OjP6I",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹市東區復興里田美三街1號"
+ },
+ {
+  "name": "岩漿漢方麻辣火鍋-新竹經國店",
+  "rating": 4.8,
+  "reviews": 2538,
+  "lat": 24.8136995,
+  "lng": 120.96791019999999,
+  "hex": "0x346835c62a4efd8f:0x50ea10c5c0d1f1ba",
+  "pid": "ChIJj_1OKsY1aDQRuvHRwMUQ6lA",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "新竹市北區光田里東大路二段78號"
+ },
+ {
+  "name": "銅話鍋物",
+  "rating": 4.4,
+  "reviews": 2122,
+  "lat": 24.807078999999998,
+  "lng": 120.975231,
+  "hex": "0x346835c4a6f0f45f:0xb6a098726572fc8",
+  "pid": "ChIJX_TwpsQ1aDQRyC9XJocJags",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹市東區三民里民族路69號2樓"
+ },
+ {
+  "name": "愛華火鍋-新竹火鍋_蔬菜自助無限 關埔人氣聚餐餐廳",
+  "rating": 4.6,
+  "reviews": 2522,
+  "lat": 24.7923552,
+  "lng": 121.01115539999999,
+  "hex": "0x3468373e30b7cc65:0x793a426550e278e0",
+  "pid": "ChIJZcy3MD43aDQR4HjiUGVCOnk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹市東區埔頂里埔頂二路120號"
+ },
+ {
+  "name": "真涮吃到飽火鍋（總部）",
+  "rating": 4.8,
+  "reviews": 3838,
+  "lat": 24.835090899999997,
+  "lng": 121.0120872,
+  "hex": "0x346837ec31579417:0xc489f8a77723a7dd",
+  "pid": "ChIJF5RXMew3aDQR3acjd6f4icQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹縣竹北市竹仁里中正東路307號"
+ },
+ {
+  "name": "養鍋 Yang Guo 石頭涮涮鍋 (新竹光復店)",
+  "rating": 4.8,
+  "reviews": 3068,
+  "lat": 24.7864,
+  "lng": 121.0113322,
+  "hex": "0x346837bdb70cc1cd:0x2e5e81756374886a",
+  "pid": "ChIJzcEMt703aDQRaoh0Y3WBXi4",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹市東區龍山里光復路一段526號"
+ },
+ {
+  "name": "熊本鍋物 南大店",
+  "rating": 4.7,
+  "reviews": 858,
+  "lat": 24.7947337,
+  "lng": 120.9648879,
+  "hex": "0x3468350839ad21e9:0x82737b2dad18165c",
+  "pid": "ChIJ6SGtOQg1aDQRXBYYrS17c4I",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹市東區南大路530號"
+ }
+]

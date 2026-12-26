@@ -1,0 +1,233 @@
+[
+ {
+  "name": "雨川食堂",
+  "rating": 4.5,
+  "reviews": 3275,
+  "lat": 24.432064699999998,
+  "lng": 118.3176075,
+  "hex": "0x3414a26bee9d890d:0x793474272043cd64",
+  "pid": "ChIJDYmd7muiFDQRZM1DICd0NHk",
+  "cats": [
+   "餐廳",
+   "熟食店"
+  ],
+  "addr": "金門縣金城鎮北門里莒光路53號"
+ },
+ {
+  "name": "金拌麵",
+  "rating": 4.6,
+  "reviews": 1617,
+  "lat": 24.448573099999997,
+  "lng": 118.38417779999999,
+  "hex": "0x3414a361ec622941:0xe5d6cae2bbd890d1",
+  "pid": "ChIJQSli7GGjFDQR0ZDYu-LK1uU",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金湖鎮瓊林里瓊徑路17號"
+ },
+ {
+  "name": "興隆小吃",
+  "rating": 4.7,
+  "reviews": 66,
+  "lat": 24.4325784,
+  "lng": 118.31961469999999,
+  "hex": "0x3414a300319dc83d:0xc089a3767a17bba4",
+  "pid": "ChIJPcidMQCjFDQRpLsXenajicA",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "金門縣金城鎮北門里珠浦東路4巷36-1號"
+ },
+ {
+  "name": "王阿婆小吃店",
+  "rating": 4.2,
+  "reviews": 589,
+  "lat": 24.5039117,
+  "lng": 118.4407081,
+  "hex": "0x3414bb3c6a50673f:0x7139e7c6afc7c28c",
+  "pid": "ChIJP2dQajy7FDQRjMLHr8bnOXE",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金沙鎮山后64號"
+ },
+ {
+  "name": "圓頭肉乾金門農牧美食概念館-名產伴手禮",
+  "rating": 4.7,
+  "reviews": 7814,
+  "lat": 24.4394173,
+  "lng": 118.3346169,
+  "hex": "0x3414a3f3614da7a5:0x9cf3368e64f069a5",
+  "pid": "ChIJpadNYfOjFDQRpWnwZI4285w",
+  "cats": [
+   "餐廳",
+   "商場"
+  ],
+  "addr": "金門縣金寧鄉伯玉路二段169號"
+ },
+ {
+  "name": "閩式燒餅專賣店",
+  "rating": 4.3,
+  "reviews": 2295,
+  "lat": 24.4900913,
+  "lng": 118.4131208,
+  "hex": "0x3414bacebf0e2513:0x14b1718ccc561127",
+  "pid": "ChIJEyUOv866FDQRJxFWzIxxsRQ",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "金門縣金沙鎮汶沙里博愛街48號"
+ },
+ {
+  "name": "良金牧場工廠總店",
+  "rating": 4.5,
+  "reviews": 7335,
+  "lat": 24.4373446,
+  "lng": 118.4065035,
+  "hex": "0x3414a484fa6d27cf:0xefe51d443b52debf",
+  "pid": "ChIJzydt-oSkFDQRv95SO0Qd5e8",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金湖鎮瓊林里漁村160號"
+ },
+ {
+  "name": "金門牛家莊",
+  "rating": 4.2,
+  "reviews": 5318,
+  "lat": 24.4309875,
+  "lng": 118.3141347,
+  "hex": "0x3414a26c5549df8b:0x98bad8024f9722c8",
+  "pid": "ChIJi99JVWyiFDQRyCKXTwLYupg",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金城鎮南門里民族路318巷5號"
+ },
+ {
+  "name": "金門 阿公ㄟ手工豆花（雙週一公休）",
+  "rating": 4.2,
+  "reviews": 1419,
+  "lat": 24.431828799999998,
+  "lng": 118.319223,
+  "hex": "0x3414a26bcf9c9405:0xde71ebdc2bd59a88",
+  "pid": "ChIJBZScz2uiFDQRiJrVK9zrcd4",
+  "cats": [
+   "甜品餐廳",
+   "餐廳"
+  ],
+  "addr": "金門縣金城鎮北門里模範街15號"
+ },
+ {
+  "name": "紫微庭園美食",
+  "rating": 4.8,
+  "reviews": 1513,
+  "lat": 24.4518694,
+  "lng": 118.3532671,
+  "hex": "0x3414a3b40eb34f93:0x8437056038166e04",
+  "pid": "ChIJk0-zDrSjFDQRBG4WOGAFN4Q",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金寧鄉后盤山35號"
+ },
+ {
+  "name": "永春廣東粥",
+  "rating": 4.5,
+  "reviews": 6645,
+  "lat": 24.4338287,
+  "lng": 118.316165,
+  "hex": "0x3414a26ea5a615a3:0x5761e45fa8961128",
+  "pid": "ChIJoxWmpW6iFDQRKBGWqF_kYVc",
+  "cats": [
+   "粥餐廳",
+   "早餐店",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "金門縣金城鎮西門里莒光路162-2號"
+ },
+ {
+  "name": "金門第一味牛肉麵店",
+  "rating": 4.8,
+  "reviews": 495,
+  "lat": 24.4328905,
+  "lng": 118.31745799999999,
+  "hex": "0x3414a342a95bba97:0xd797d1b93cb9be8e",
+  "pid": "ChIJl7pbqUKjFDQRjr65PLnRl9c",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金城鎮北門里浯江街15號"
+ },
+ {
+  "name": "珍香小吃店",
+  "rating": 4.2,
+  "reviews": 667,
+  "lat": 24.4312203,
+  "lng": 118.3185903,
+  "hex": "0x3414a26bbe4e1e81:0xad1305b1ede2cc71",
+  "pid": "ChIJgR5OvmuiFDQRcczi7bEFE60",
+  "cats": [
+   "熟食店",
+   "麵店"
+  ],
+  "addr": "金門縣金城鎮北門里莒光路一段47號"
+ },
+ {
+  "name": "和記油條",
+  "rating": 4.6,
+  "reviews": 947,
+  "lat": 24.4322011,
+  "lng": 118.3187521,
+  "hex": "0x3414a3a66142e27d:0xf93796abd0169e0a",
+  "pid": "ChIJfeJCYaajFDQRCp4W0KuWN_k",
+  "cats": [
+   "中菜館",
+   "小吃店"
+  ],
+  "addr": "金門縣金城鎮北門里北門里菜市場路43號"
+ },
+ {
+  "name": "金食堂",
+  "rating": 4.3,
+  "reviews": 543,
+  "lat": 24.4335038,
+  "lng": 118.31442419999999,
+  "hex": "0x3414a26c0da08c01:0xdaacad87024ae012",
+  "pid": "ChIJAYygDWyiFDQREuBKAoetrNo",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金城鎮光前路87-1號"
+ },
+ {
+  "name": "米香蚵嗲",
+  "rating": 4.8,
+  "reviews": 400,
+  "lat": 24.4902403,
+  "lng": 118.4123681,
+  "hex": "0x3414bb14037e6aab:0x457ae6646366092d",
+  "pid": "ChIJq2p-AxS7FDQRLQlmY2TmekU",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "金門縣金沙鎮汶沙里三民路41號"
+ },
+ {
+  "name": "三言兩語鮮茶咖啡美食館",
+  "rating": 4.5,
+  "reviews": 1562,
+  "lat": 24.442198599999998,
+  "lng": 118.41475989999999,
+  "hex": "0x3414a492ea1eaf45:0xb28a79282b8cb8fc",
+  "pid": "ChIJRa8e6pKkFDQR_LiMKyh5irI",
+  "cats": [
+   "餐廳",
+   "咖啡店",
+   "冰品飲料店"
+  ],
+  "addr": "金門縣金湖鎮新市里復興路116號"
+ }
+]

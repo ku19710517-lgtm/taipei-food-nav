@@ -1,0 +1,272 @@
+[
+ {
+  "name": "聚 日式鍋物 基隆信一店",
+  "rating": 4.9,
+  "reviews": 2070,
+  "lat": 25.1309333,
+  "lng": 121.74479199999999,
+  "hex": "0x345d4f0027b2dddb:0x5ba29a4f992e5ba9",
+  "pid": "ChIJ292yJwBPXTQRqVsumU-aols",
+  "cats": [
+   "火鍋餐廳",
+   "自助餐餐廳"
+  ],
+  "addr": "基隆市中正區港通里信一路177號 5樓"
+ },
+ {
+  "name": "涮一鍋",
+  "rating": 4.8,
+  "reviews": 803,
+  "lat": 25.1306753,
+  "lng": 121.7455342,
+  "hex": "0x345d4f005ae03901:0xed8dc0e4ab2152f7",
+  "pid": "ChIJATngWgBPXTQR91Ihq-TAje0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "基隆市中正區德義里義二路2巷9號"
+ },
+ {
+  "name": "巷弄有一鍋",
+  "rating": 4.8,
+  "reviews": 3102,
+  "lat": 25.1284149,
+  "lng": 121.74231719999999,
+  "hex": "0x345d4fe84e3f72b9:0x8c9fb480c97643ad",
+  "pid": "ChIJuXI_TuhPXTQRrUN2yYC0n4w",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "基隆市仁愛區仁德里愛三路49巷14號1樓"
+ },
+ {
+  "name": "豐盛鍋物",
+  "rating": 4.9,
+  "reviews": 474,
+  "lat": 25.1306515,
+  "lng": 121.7455092,
+  "hex": "0x345d4f1ab7601edd:0x2d3f06d17513f519",
+  "pid": "ChIJ3R5gtxpPXTQRGfUTddEGPy0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "基隆市中正區德義里義二路2巷5號"
+ },
+ {
+  "name": "麻江湖火鍋-基隆廟口店",
+  "rating": 4.8,
+  "reviews": 320,
+  "lat": 25.128913299999997,
+  "lng": 121.74406239999999,
+  "hex": "0x345d4f7dc81eb413:0x94b4c3fc616c746c",
+  "pid": "ChIJE7QeyH1PXTQRbHRsYfzDtJQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "基隆市仁愛區玉田里愛四路48號2樓"
+ },
+ {
+  "name": "肉出微笑涮涮鍋 基隆店",
+  "rating": 4.9,
+  "reviews": 787,
+  "lat": 25.1333986,
+  "lng": 121.74503759999999,
+  "hex": "0x3442ad85a2a781fb:0x53bc326349ef83f6",
+  "pid": "ChIJ-4GnooWtQjQR9oPvSWMyvFM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "基隆市中正區港通里中正路34-1號1樓"
+ },
+ {
+  "name": "荖子鍋PLUS 基隆店",
+  "rating": 4.8,
+  "reviews": 162,
+  "lat": 25.129431699999998,
+  "lng": 121.74315139999999,
+  "hex": "0x345d4f005296d90d:0xa8ceda9ddb80c8d3",
+  "pid": "ChIJDdmWUgBPXTQR08iA253azqg",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "基隆市仁愛區愛三路87號2 樓"
+ },
+ {
+  "name": "涮樂和牛鍋物-基隆店",
+  "rating": 4.8,
+  "reviews": 4451,
+  "lat": 25.1306591,
+  "lng": 121.7433013,
+  "hex": "0x345d4f12b67453e9:0xf3de292ecefd9ce",
+  "pid": "ChIJ6VN0thJPXTQRztnv7JLiPQ8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "基隆市仁愛區仁德里仁二路236號東岸商場 E-Square4F"
+ },
+ {
+  "name": "加分100%浜中特選昆布鍋物-廟口店",
+  "rating": 4.8,
+  "reviews": 2879,
+  "lat": 25.129231599999997,
+  "lng": 121.7440714,
+  "hex": "0x345d4f1c24baf5d5:0xb1243e444058ee58",
+  "pid": "ChIJ1fW6JBxPXTQRWO5YQEQ-JLE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "基隆市仁愛區愛四路41號2樓"
+ },
+ {
+  "name": "鮮牧火鍋 基隆店 I 單人海陸 I 野菜吃到飽",
+  "rating": 4.6,
+  "reviews": 1216,
+  "lat": 25.1300928,
+  "lng": 121.7413103,
+  "hex": "0x345d4f281eba98cd:0xc5db9fdcdb208095",
+  "pid": "ChIJzZi6HihPXTQRlYAg29yf28U",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "基隆市仁愛區新店里孝一路56號1樓"
+ },
+ {
+  "name": "森森小匠鍋",
+  "rating": 4.8,
+  "reviews": 882,
+  "lat": 25.1303007,
+  "lng": 121.7402187,
+  "hex": "0x345d4f004937810b:0x370cfb1676a5598e",
+  "pid": "ChIJC4E3SQBPXTQRjlmldhb7DDc",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館"
+  ],
+  "addr": "基隆市仁愛區新店里忠二路24號"
+ },
+ {
+  "name": "拾再健康鍋品",
+  "rating": 4.9,
+  "reviews": 207,
+  "lat": 25.1470247,
+  "lng": 121.7259315,
+  "hex": "0x345d4f7c912dbfb9:0xe19e526641c21588",
+  "pid": "ChIJub8tkXxPXTQRiBXCQWZSnuE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "基隆市中山區德和里復興路236號"
+ },
+ {
+  "name": "彩虹灣餐飲 -望海巷石頭火鍋、咖啡 Rainbow bay restaurants",
+  "rating": 4.9,
+  "reviews": 2209,
+  "lat": 25.1534063,
+  "lng": 121.76935209999999,
+  "hex": "0x345d4f2a4c4a8b4b:0x2f784e0d021ff5e0",
+  "pid": "ChIJS4tKTCpPXTQR4PUfAg1OeC8",
+  "cats": [
+   "火鍋餐廳",
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "基隆市中正區正濱里正濱路106號"
+ },
+ {
+  "name": "義美石頭火鍋",
+  "rating": 4.3,
+  "reviews": 10138,
+  "lat": 25.131137799999998,
+  "lng": 121.74590389999999,
+  "hex": "0x345d4e3f719affab:0x10871e99cde6519f",
+  "pid": "ChIJq_-acT9OXTQRn1HmzZkehxA",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館"
+  ],
+  "addr": "基隆市中正區信二路303號"
+ },
+ {
+  "name": "鍋之日手作鍋物/壽喜燒（深溪店）",
+  "rating": 4.9,
+  "reviews": 1449,
+  "lat": 25.1325051,
+  "lng": 121.78243099999999,
+  "hex": "0x345d4f1b4248a0bb:0xaf2ad38dd091e011",
+  "pid": "ChIJu6BIQhtPXTQREeCR0I3TKq8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "基隆市信義區孝忠里深溪路62號"
+ },
+ {
+  "name": "來一品火鍋",
+  "rating": 4.9,
+  "reviews": 511,
+  "lat": 25.141934199999998,
+  "lng": 121.7077238,
+  "hex": "0x345d4ddddd2b4cb1:0x83206c895fa3dbbd",
+  "pid": "ChIJsUwr3d1NXTQRvdujX4lsIIM",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳",
+   "台灣餐廳"
+  ],
+  "addr": "基隆市安樂區新崙里基金一路216-25號"
+ },
+ {
+  "name": "無名鍋",
+  "rating": 4.7,
+  "reviews": 1404,
+  "lat": 25.1296347,
+  "lng": 121.7472258,
+  "hex": "0x345d4f35f3dec3b5:0x2cc36344cdecda74",
+  "pid": "ChIJtcPe8zVPXTQRdNrszURjwyw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "基隆市信義區仁壽里信一路141巷7號1樓"
+ },
+ {
+  "name": "Lian",
+  "rating": 4.7,
+  "reviews": 752,
+  "lat": 25.1309333,
+  "lng": 121.74479199999999,
+  "hex": "0x3442aa26aa96db49:0x59b7169ece31365f",
+  "pid": "ChIJSduWqiaqQjQRXzYxzp4Wt1k",
+  "cats": [
+   "海鮮餐廳"
+  ],
+  "addr": "基隆市中正區信一路177號16樓"
+ },
+ {
+  "name": "涮乃葉 基隆好食城店",
+  "rating": 4.3,
+  "reviews": 1371,
+  "lat": 25.134964399999998,
+  "lng": 121.7455366,
+  "hex": "0x345d4f3553755a05:0x8fc006a417766f72",
+  "pid": "ChIJBVp1UzVPXTQRcm92F6QGwI8",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "基隆市中正區中正路3號2樓"
+ },
+ {
+  "name": "火鍋世家基隆信一店",
+  "rating": 4.8,
+  "reviews": 974,
+  "lat": 25.1287387,
+  "lng": 121.75021679999999,
+  "hex": "0x345d4f002d426049:0x9ad7586e2c9df1c5",
+  "pid": "ChIJSWBCLQBPXTQRxfGdLG5Y15o",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "基隆市信義區仁義里信一路101號"
+ }
+]

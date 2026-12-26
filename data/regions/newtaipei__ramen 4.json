@@ -1,0 +1,265 @@
+[
+ {
+  "name": "柑橘Shinn-小柑橘 Mikan Ramen 新北土城店",
+  "rating": 4.4,
+  "reviews": 325,
+  "lat": 24.986922699999997,
+  "lng": 121.4485938,
+  "hex": "0x34680384f5fc2bed:0x6ac99801edd1dd7e",
+  "pid": "ChIJ7Sv89YQDaDQRft3R7QGYyWo",
+  "cats": [
+   "拉麵店",
+   "麵店",
+   "餐廳"
+  ],
+  "addr": "新北市土城區裕生里裕生路21巷6弄8號1樓"
+ },
+ {
+  "name": "熊越岳",
+  "rating": 4.6,
+  "reviews": 9140,
+  "lat": 25.0492352,
+  "lng": 121.44780859999999,
+  "hex": "0x3442a9337a1cdf11:0x10c98e45c03aec63",
+  "pid": "ChIJEd8cejOpQjQRY-w6wEWOyRA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市新莊區幸福路736號一層號地下"
+ },
+ {
+  "name": "蒔桐日式拉麵館",
+  "rating": 4.4,
+  "reviews": 751,
+  "lat": 25.019607999999998,
+  "lng": 121.42056799999999,
+  "hex": "0x3442a78af010bf47:0xe8173bd876a1059e",
+  "pid": "ChIJR78Q8IqnQjQRngWhdtg7F-g",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市新莊區龍安路236號"
+ },
+ {
+  "name": "柑橘Shinn-小柑橘 Mikan Raman 新北新莊店",
+  "rating": 4.4,
+  "reviews": 685,
+  "lat": 25.0493036,
+  "lng": 121.4510411,
+  "hex": "0x3442a9e8e5fe82cf:0x11040ce124162da7",
+  "pid": "ChIJz4L-5eipQjQRpy0WJOEMBBE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市新莊區中港里幸福路626號1樓"
+ },
+ {
+  "name": "麵屋 赤天狗 豚蝦拉麵（舊名丸吉左衛門）",
+  "rating": 4.4,
+  "reviews": 479,
+  "lat": 25.0226631,
+  "lng": 121.4229622,
+  "hex": "0x3442a78b54bb7a17:0xbe83da081c614bc4",
+  "pid": "ChIJF3q7VIunQjQRxEthHAjag74",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市新莊區四維里四維路129號"
+ },
+ {
+  "name": "春㐂拉麵職人",
+  "rating": 4.4,
+  "reviews": 2029,
+  "lat": 25.0275754,
+  "lng": 121.47608559999999,
+  "hex": "0x3442a9aa689f017d:0xd960e74a4012f1a5",
+  "pid": "ChIJfQGfaKqpQjQRpfESQErnYNk",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市板橋區龍翠里雙十路二段42號"
+ },
+ {
+  "name": "麵屋龍拉麵專門店",
+  "rating": 4.5,
+  "reviews": 1258,
+  "lat": 25.044019499999997,
+  "lng": 121.4480712,
+  "hex": "0x3442a87836d6febf:0x26fdd6cfe66f4b0b",
+  "pid": "ChIJv_7WNnioQjQRC0tv5s_W_SY",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市新莊區立志里中和街29號"
+ },
+ {
+  "name": "旭拉麵 雞白湯專賣所（公休依粉絲專頁為主）",
+  "rating": 4.5,
+  "reviews": 333,
+  "lat": 25.063736499999997,
+  "lng": 121.6523697,
+  "hex": "0x345d5390824953b3:0xadd89830d347304b",
+  "pid": "ChIJs1NJgpBTXTQRSzBH0zCY2K0",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市汐止區龍安路202巷43號"
+ },
+ {
+  "name": "八王子東京拉麵-汐止iFG遠雄門市",
+  "rating": 3.6,
+  "reviews": 28,
+  "lat": 25.0621773,
+  "lng": 121.6490496,
+  "hex": "0x345d536141e3fa5b:0x7e9d3842c6dbc9d",
+  "pid": "ChIJW_rjQWFTXTQRnbxtLITT6Qc",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "新北市汐止區文化里新台五路一段99號B1 B棟"
+ },
+ {
+  "name": "麵屋一番新莊店",
+  "rating": 4.4,
+  "reviews": 497,
+  "lat": 25.0328537,
+  "lng": 121.4497406,
+  "hex": "0x3442a9078f6e0c8b:0xf3f976e7594026a0",
+  "pid": "ChIJiwxujwepQjQRoCZAWed2-fM",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市新莊區文衡里新泰路6號號旁"
+ },
+ {
+  "name": "青山製麵所",
+  "rating": 4.5,
+  "reviews": 595,
+  "lat": 25.061896599999997,
+  "lng": 121.6535598,
+  "hex": "0x345d531029493817:0xf9c0b37f5c3bfb92",
+  "pid": "ChIJFzhJKRBTXTQRkvs7XH-zwPk",
+  "cats": [
+   "拉麵店",
+   "日本餐廳"
+  ],
+  "addr": "新北市汐止區新台五路一段150號"
+ },
+ {
+  "name": "樂蝦拉麵 新莊宏匯店",
+  "rating": 4.8,
+  "reviews": 1211,
+  "lat": 25.0598435,
+  "lng": 121.4492614,
+  "hex": "0x3442a9002983934b:0x8b8366675f5f9f68",
+  "pid": "ChIJS5ODKQCpQjQRaJ9fX2dmg4s",
+  "cats": [
+   "亞洲菜餐廳"
+  ],
+  "addr": "新北市新莊區中原里新北大道四段3號5樓"
+ },
+ {
+  "name": "北海道炙燒拉麵 汐止大同店《汐止日料》丼飯｜咖哩｜日式小吃｜好吃｜特色｜人氣拉麵",
+  "rating": 4.6,
+  "reviews": 357,
+  "lat": 25.0659252,
+  "lng": 121.6557739,
+  "hex": "0x345d53120811149d:0xb5da78fc178aefb9",
+  "pid": "ChIJnRQRCBJTXTQRue-KF_x42rU",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市汐止區大同里大同路二段312巷14號"
+ },
+ {
+  "name": "雞湯桑 Torisan 港墘店",
+  "rating": 4.4,
+  "reviews": 1856,
+  "lat": 25.0770053,
+  "lng": 121.5755619,
+  "hex": "0x3442adb49c6c4551:0xcbc224e90c6ad2fe",
+  "pid": "ChIJUUVsnLStQjQR_tJqDOkkwss",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺北市內湖區港墘里港墘路157號"
+ },
+ {
+  "name": "樂麵屋 汐止遠雄店",
+  "rating": 3.6,
+  "reviews": 564,
+  "lat": 25.062098499999998,
+  "lng": 121.6492974,
+  "hex": "0x345d531b82f4fb9b:0x22d1f2b9cdf35399",
+  "pid": "ChIJm_v0ghtTXTQRmVPzzbny0SI",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市汐止區文化里新台五路一段97號B1"
+ },
+ {
+  "name": "初原麵場(新店北新店)",
+  "rating": 4.6,
+  "reviews": 1282,
+  "lat": 24.9727943,
+  "lng": 121.5431263,
+  "hex": "0x346801d3546a89b5:0x2407843a4aa34efe",
+  "pid": "ChIJtYlqVNMBaDQR_k6jSjqEByQ",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市新店區張北里北新路二段78號"
+ },
+ {
+  "name": "双豚ラーメン",
+  "rating": 4.3,
+  "reviews": 6177,
+  "lat": 25.027480699999998,
+  "lng": 121.4651899,
+  "hex": "0x3442a949818692a1:0x1713563b8fdb7bb6",
+  "pid": "ChIJoZKGgUmpQjQRtnvbjztWExc",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市板橋區明翠里民生路三段193號"
+ },
+ {
+  "name": "麵匡匡拉麵食堂 汐止福德店",
+  "rating": 4.8,
+  "reviews": 564,
+  "lat": 25.0662003,
+  "lng": 121.63254959999999,
+  "hex": "0x345d53119050e9ad:0x8ab4d601a6b36e78",
+  "pid": "ChIJrelQkBFTXTQReG6zpgHWtIo",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市汐止區中興里福德二路96號"
+ },
+ {
+  "name": "八魁拉麵",
+  "rating": 4.8,
+  "reviews": 111,
+  "lat": 25.0324127,
+  "lng": 121.43456309999999,
+  "hex": "0x3442a7776af2d609:0xa0f18275a9982746",
+  "pid": "ChIJCdbyanenQjQRRieYqXWC8aA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市新莊區福營里福營路87號"
+ },
+ {
+  "name": "懸日拉麵",
+  "rating": 4.2,
+  "reviews": 5072,
+  "lat": 25.0129825,
+  "lng": 121.46022099999999,
+  "hex": "0x3442a93ed4882185:0x63b6665c240fb013",
+  "pid": "ChIJhSGI1D6pQjQRE7APJFxmtmM",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新北市板橋區文化路一段31號"
+ }
+]

@@ -1,0 +1,248 @@
+[
+ {
+  "name": "一口香餡餅",
+  "rating": 4.2,
+  "reviews": 1767,
+  "lat": 24.568872199999998,
+  "lng": 120.8237655,
+  "hex": "0x3469ac0d850a1653:0x54168a4ada3dd697",
+  "pid": "ChIJUxYKhQ2saTQRl9Y92kqKFlQ",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "苗栗縣苗栗市上苗里中山路49之4號"
+ },
+ {
+  "name": "江技舊記-苗栗店",
+  "rating": 4.1,
+  "reviews": 15293,
+  "lat": 24.55229,
+  "lng": 120.8172645,
+  "hex": "0x3469abf0f614570b:0x5f31671004bbc0fb",
+  "pid": "ChIJC1cU9vCraTQR-8C7BBBnMV8",
+  "cats": [
+   "熟食店",
+   "亞洲菜餐廳",
+   "中式麵食店",
+   "中菜館",
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "苗栗縣苗栗市新苗里新苗街88號"
+ },
+ {
+  "name": "鳳娘小食堂_正宗馬來西亞料理_苗栗美食_頭屋美食_叻沙麵_椰漿飯_苗栗必吃_頭屋交流道附近美食",
+  "rating": 4.8,
+  "reviews": 1304,
+  "lat": 24.5751381,
+  "lng": 120.8523422,
+  "hex": "0x3469adf9b47bda1b:0xf34c52ad8dd5f74d",
+  "pid": "ChIJG9p7tPmtaTQRTffVja1STPM",
+  "cats": [
+   "亞洲菜餐廳"
+  ],
+  "addr": "苗栗縣頭屋鄉頭屋村中華街70號"
+ },
+ {
+  "name": "小木屋水晶餃",
+  "rating": 4.2,
+  "reviews": 1023,
+  "lat": 24.5526834,
+  "lng": 120.817752,
+  "hex": "0x3469abf0fb221d73:0x7aaee8b01b4c8828",
+  "pid": "ChIJcx0i-_CraTQRKIhMG7Dorno",
+  "cats": [
+   "早午餐餐廳"
+  ],
+  "addr": "苗栗縣苗栗市新苗里新苗街59號"
+ },
+ {
+  "name": "真香小吃",
+  "rating": 4.7,
+  "reviews": 539,
+  "lat": 24.556631199999998,
+  "lng": 120.81887429999999,
+  "hex": "0x3469ab43ecc31f2b:0xa95c7c16bb282e9e",
+  "pid": "ChIJKx_D7EOraTQRni4ouxZ8XKk",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "苗栗縣苗栗市青苗里中山路642號"
+ },
+ {
+  "name": "阿鄭伯古早味小吃（營業時間請參照google地圖）",
+  "rating": 4.2,
+  "reviews": 700,
+  "lat": 24.5582253,
+  "lng": 120.8180606,
+  "hex": "0x3469abf7b4176a01:0xd9c5d96fd4038723",
+  "pid": "ChIJAWoXtPeraTQRI4cD1G_Zxdk",
+  "cats": [
+   "熟食店",
+   "小吃攤"
+  ],
+  "addr": "苗栗縣苗栗市至公路82號 號 No"
+ },
+ {
+  "name": "阿蘭姊小吃店",
+  "rating": 4.4,
+  "reviews": 3492,
+  "lat": 24.5512266,
+  "lng": 120.81739999999999,
+  "hex": "0x3469abf0452ec385:0xc371ea2da987b01f",
+  "pid": "ChIJhcMuRfCraTQRH7CHqS3qccM",
+  "cats": [
+   "熟食店",
+   "早餐店",
+   "早午餐餐廳"
+  ],
+  "addr": "苗栗縣苗栗市新苗街61巷49號"
+ },
+ {
+  "name": "傳香麵食館",
+  "rating": 4.2,
+  "reviews": 298,
+  "lat": 24.553394899999997,
+  "lng": 120.816677,
+  "hex": "0x3469ab96679a9c63:0x20c862b7b9321543",
+  "pid": "ChIJY5yaZ5araTQRQxUyubdiyCA",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "苗栗縣苗栗市高苗里光復路58號"
+ },
+ {
+  "name": "橋頭小吃",
+  "rating": 4.3,
+  "reviews": 572,
+  "lat": 24.5668832,
+  "lng": 120.8243701,
+  "hex": "0x3469ac0d04233703:0xb3019eda41c5a617",
+  "pid": "ChIJAzcjBA2saTQRF6bFQdqeAbM",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "苗栗縣苗栗市上苗里中正路131號"
+ },
+ {
+  "name": "在地人擔仔麵",
+  "rating": 4.6,
+  "reviews": 391,
+  "lat": 24.5659843,
+  "lng": 120.8243177,
+  "hex": "0x3442a9f43c785bff:0xb0810396ffe64cf0",
+  "pid": "ChIJ_1t4PPSpQjQR8Ezm_5YDgbA",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "苗栗縣苗栗市上苗里中正路175號"
+ },
+ {
+  "name": "阿亮伯水餃館-恭敬店",
+  "rating": 4.3,
+  "reviews": 897,
+  "lat": 24.545402799999998,
+  "lng": 120.81509779999999,
+  "hex": "0x3469abe5f9e26041:0xe1f061b3779f0083",
+  "pid": "ChIJQWDi-eWraTQRgwCfd7Nh8OE",
+  "cats": [
+   "餐廳",
+   "小吃店",
+   "熟食店",
+   "台灣餐廳"
+  ],
+  "addr": "苗栗縣苗栗市恭敬里恭敬路181號"
+ },
+ {
+  "name": "苗栗花鳥和食美食餐廳",
+  "rating": 4.7,
+  "reviews": 2466,
+  "lat": 24.5658732,
+  "lng": 120.8182179,
+  "hex": "0x3469ad8f9f1b0535:0x3d9de31d12b35bb9",
+  "pid": "ChIJNQUbn4-taTQRuVuzEh3jnT0",
+  "cats": [
+   "海鮮丼餐廳",
+   "日本餐廳"
+  ],
+  "addr": "苗栗縣苗栗市建功里自治路155號"
+ },
+ {
+  "name": "天涯海餃",
+  "rating": 4.1,
+  "reviews": 1638,
+  "lat": 24.5669149,
+  "lng": 120.8243864,
+  "hex": "0x3469ac0da64d5083:0xcc71b564e78faddc",
+  "pid": "ChIJg1BNpg2saTQR3K2P52S1ccw",
+  "cats": [
+   "餃子店"
+  ],
+  "addr": "苗栗縣苗栗市上苗里中正路133號"
+ },
+ {
+  "name": "阿忠小吃",
+  "rating": 4.3,
+  "reviews": 231,
+  "lat": 24.5598727,
+  "lng": 120.8174354,
+  "hex": "0x3469ac09bb572f89:0xdc1a69f79a0ee4d9",
+  "pid": "ChIJiS9XuwmsaTQR2eQOmvdpGtw",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "苗栗縣苗栗市福麗里府前路154號"
+ },
+ {
+  "name": "第一佳水晶餃",
+  "rating": 4.2,
+  "reviews": 841,
+  "lat": 24.552375899999998,
+  "lng": 120.8176056,
+  "hex": "0x3469abf0f9922b0f:0xa1cfdf1ecc0cbce8",
+  "pid": "ChIJDyuS-fCraTQR6LwMzB7fz6E",
+  "cats": [
+   "早餐店"
+  ],
+  "addr": "苗栗縣苗栗市新苗里新苗街61巷7號"
+ },
+ {
+  "name": "武飯 美食 小吃",
+  "rating": 4.6,
+  "reviews": 84,
+  "lat": 24.5644159,
+  "lng": 120.82393309999999,
+  "hex": "0x3469ad5073c1030b:0x4626cb7b0e7b47f9",
+  "pid": "ChIJCwPBc1CtaTQR-Ud7DnvLJkY",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "苗栗縣苗栗市中正路240號"
+ },
+ {
+  "name": "六年庚班風味美食舖",
+  "rating": 4.3,
+  "reviews": 236,
+  "lat": 24.559956699999997,
+  "lng": 120.8177638,
+  "hex": "0x3469abf7d66c02c5:0x9de058de1f917771",
+  "pid": "ChIJxQJs1veraTQRcXeRH95Y4J0",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "苗栗縣苗栗市建功里府前路175號"
+ },
+ {
+  "name": "丑丑小吃店",
+  "rating": 4.4,
+  "reviews": 150,
+  "lat": 24.563694899999998,
+  "lng": 120.82470289999999,
+  "hex": "0x3469ac0b7ccf80f9:0xaad7fd3e19b3c5e2",
+  "pid": "ChIJ-YDPfAusaTQR4sWzGT7916o",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "苗栗縣苗栗市建功里建功街41號"
+ }
+]

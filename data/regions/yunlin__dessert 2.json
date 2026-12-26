@@ -1,0 +1,198 @@
+[
+ {
+  "name": "HiCo.Chiffon 海口起風【營業時間、菜單詳見IG】",
+  "rating": 4.6,
+  "reviews": 731,
+  "lat": 23.805304,
+  "lng": 120.27665289999999,
+  "hex": "0x346eaff221578451:0x128fc8c8b067a4c1",
+  "pid": "ChIJUYRXIfKvbjQRwaRnsMjIjxI",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣麥寮鄉新吉村1之3號"
+ },
+ {
+  "name": "千巧谷烘焙工場(麥寮店)",
+  "rating": 4.4,
+  "reviews": 817,
+  "lat": 23.7493309,
+  "lng": 120.2538046,
+  "hex": "0x346eaf530912f747:0xb38ad055ab98e1e0",
+  "pid": "ChIJR_cSCVOvbjQR4OGYq1XQirM",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中山路272號"
+ },
+ {
+  "name": "後街咖啡",
+  "rating": 4.6,
+  "reviews": 20,
+  "lat": 23.749232499999998,
+  "lng": 120.2533306,
+  "hex": "0x346eaf53125d3d73:0xa190a039ac014a64",
+  "pid": "ChIJcz1dElOvbjQRZEoBrDmgkKE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中山路279號"
+ },
+ {
+  "name": "熱氣球脆皮雞蛋-麥寮店",
+  "rating": 4.9,
+  "reviews": 24,
+  "lat": 23.749213299999997,
+  "lng": 120.25433029999999,
+  "hex": "0x346eaf3d64e0eafb:0x4551a0dd83b1f76c",
+  "pid": "ChIJ--rgZD2vbjQRbPexg92gUUU",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中山路262號"
+ },
+ {
+  "name": "韓國戀人",
+  "rating": 4.6,
+  "reviews": 1766,
+  "lat": 23.752117,
+  "lng": 120.2674158,
+  "hex": "0x346eaf206e1672ab:0x2652e003bf72b279",
+  "pid": "ChIJq3IWbiCvbjQRebJyvwPgUiY",
+  "cats": [
+   "韓國餐廳",
+   "咖啡店"
+  ],
+  "addr": "雲林縣麥寮鄉瓦窑村霄仁路140之10號"
+ },
+ {
+  "name": "麥寮湯圓",
+  "rating": 4.3,
+  "reviews": 19,
+  "lat": 23.748495899999998,
+  "lng": 120.2567531,
+  "hex": "0x346eaf53de9b032d:0x782abfe83da329cf",
+  "pid": "ChIJLQOb3lOvbjQRzymjPei_Kng",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村中山路167號"
+ },
+ {
+  "name": "冰",
+  "rating": 4.8,
+  "reviews": 5,
+  "lat": 23.7975294,
+  "lng": 120.22531749999999,
+  "hex": "0x346ea918d899c54b:0x8fd673a2285ff321",
+  "pid": "ChIJS8WZ2BipbjQRIfNfKKJz1o8",
+  "cats": [
+   "雪糕店"
+  ],
+  "addr": "雲林縣麥寮鄉中興村仁德西路二段567號之4"
+ },
+ {
+  "name": "御私藏鮮奶茶飲專賣-麥寮店",
+  "rating": 4.4,
+  "reviews": 78,
+  "lat": 23.7522019,
+  "lng": 120.245909,
+  "hex": "0x346ea9953209db85:0xff7d4cc1367c9b84",
+  "pid": "ChIJhdsJMpWpbjQRhJt8NsFMff8",
+  "cats": [
+   "冰品飲料店"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村豐安路9-3號"
+ },
+ {
+  "name": "明星珍餅舖",
+  "rating": 4.5,
+  "reviews": 404,
+  "lat": 23.748218599999998,
+  "lng": 120.25377929999999,
+  "hex": "0x346eafa754d3a451:0xb3e479886a5b15d7",
+  "pid": "ChIJUaTTVKevbjQR1xVbaoh55LM",
+  "cats": [
+   "食品製造供應"
+  ],
+  "addr": "雲林縣麥寮鄉中正路83巷25號"
+ },
+ {
+  "name": "雲林100碗(Thunderϟ閃電甜點：：天然手作工作室)",
+  "rating": 4.7,
+  "reviews": 607,
+  "lat": 23.769014,
+  "lng": 120.41543069999999,
+  "hex": "0x346eb13fab960f5d:0x8bfd08b2a5d9af2c",
+  "pid": "ChIJXQ-Wqz-xbjQRLK_ZpbII_Ys",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣二崙鄉崙東村民族路152號"
+ },
+ {
+  "name": "戀冰夏",
+  "rating": 3.7,
+  "reviews": 5,
+  "lat": 23.7974405,
+  "lng": 120.22808579999999,
+  "hex": "0x346eaf354e8126e3:0xfe76b384259c53c0",
+  "pid": "ChIJ4yaBTjWvbjQRwFOcJYSzdv4",
+  "cats": [
+   "雪糕店"
+  ],
+  "addr": "雲林縣麥寮鄉中興村仁德西路二段497號"
+ },
+ {
+  "name": "77號手作豆花坊",
+  "rating": 4.4,
+  "reviews": 1,
+  "lat": 23.7494689,
+  "lng": 120.25097439999999,
+  "hex": "0x346ea8acb5b85f17:0x759fd2cfb04822f",
+  "pid": "ChIJF1-4tayobjQRL4IE-yz9WQc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村華興路77號"
+ },
+ {
+  "name": "冰店",
+  "rating": 3.3,
+  "reviews": 3,
+  "lat": 23.7480183,
+  "lng": 120.252905,
+  "hex": "0x346eaf00701baf11:0xa59dc7f9c58897e4",
+  "pid": "ChIJEa8bcACvbjQR5JeIxfnHnaU",
+  "cats": [
+   "雪糕店"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村表福路121號"
+ },
+ {
+  "name": "享欣特色餐廳",
+  "rating": 4.5,
+  "reviews": 441,
+  "lat": 23.7505958,
+  "lng": 120.2473083,
+  "hex": "0x346ea8acf63ec417:0xc40681492577c012",
+  "pid": "ChIJF8Q-9qyobjQREsB3JUmBBsQ",
+  "cats": [
+   "海鮮餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村中山路435之16號"
+ },
+ {
+  "name": "水找茶（雲林-橋頭店）",
+  "rating": 4.1,
+  "reviews": 12,
+  "lat": 23.796675399999998,
+  "lng": 120.27497779999999,
+  "hex": "0x346eaee9f7deffaf:0x6afef075af3db0cd",
+  "pid": "ChIJr__e9-mubjQRzbA9r3Xw_mo",
+  "cats": [
+   "冰品飲料店"
+  ],
+  "addr": "雲林縣麥寮鄉橋頭村仁德路185號"
+ }
+]

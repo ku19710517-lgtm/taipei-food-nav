@@ -1,0 +1,271 @@
+[
+ {
+  "name": "王罔麵線糊",
+  "rating": 4.2,
+  "reviews": 7291,
+  "lat": 24.053760399999998,
+  "lng": 120.4320815,
+  "hex": "0x346945fc4ed95a6b:0x5631cb21bfefa532",
+  "pid": "ChIJa1rZTvxFaTQRMqXvvyHLMVY",
+  "cats": [
+   "台灣餐廳",
+   "麵店",
+   "餐廳"
+  ],
+  "addr": "彰化縣鹿港鎮大有里民族路268號"
+ },
+ {
+  "name": "阿香泰國小吃店",
+  "rating": 4.5,
+  "reviews": 916,
+  "lat": 24.0124334,
+  "lng": 120.48664009999999,
+  "hex": "0x3469485e11110077:0xeda9c598d407a3e2",
+  "pid": "ChIJdwAREV5IaTQR4qMH1JjFqe0",
+  "cats": [
+   "泰國餐廳"
+  ],
+  "addr": "彰化縣福興鄉萬豐村彰水路66號"
+ },
+ {
+  "name": "生炒五味",
+  "rating": 3.9,
+  "reviews": 2052,
+  "lat": 24.0543062,
+  "lng": 120.4345536,
+  "hex": "0x346945fda009488d:0x12d884de420277ff",
+  "pid": "ChIJjUgJoP1FaTQR_3cCQt6E2BI",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "彰化縣鹿港鎮長興里民族路163號"
+ },
+ {
+  "name": "阿三璋手工麵線糊",
+  "rating": 4.4,
+  "reviews": 996,
+  "lat": 24.0537931,
+  "lng": 120.432341,
+  "hex": "0x346945fc4f0007b3:0xd4c07557a4ff4890",
+  "pid": "ChIJswcAT_xFaTQRkEj_pFd1wNQ",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "彰化縣鹿港鎮大有里公園一路26號"
+ },
+ {
+  "name": "蚯蚓龍山麵線糊-鹿港店",
+  "rating": 4.3,
+  "reviews": 4454,
+  "lat": 24.0538071,
+  "lng": 120.4342246,
+  "hex": "0x346945fda264f8cf:0xe06f26529a31b880",
+  "pid": "ChIJz_hkov1FaTQRgLgxmlImb-A",
+  "cats": [
+   "台灣餐廳",
+   "麵店"
+  ],
+  "addr": "彰化縣鹿港鎮民族路193號"
+ },
+ {
+  "name": "金盛堂(油飯、龜粿、傳統米食)",
+  "rating": 4.6,
+  "reviews": 329,
+  "lat": 24.0531527,
+  "lng": 120.4346611,
+  "hex": "0x346945fc55555555:0xf0872aeb529d94c6",
+  "pid": "ChIJVVVVVfxFaTQRxpSdUusqh_A",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "彰化縣鹿港鎮興化里金盛巷69號"
+ },
+ {
+  "name": "魷魚王米血糕",
+  "rating": 4.3,
+  "reviews": 137,
+  "lat": 24.059324999999998,
+  "lng": 120.4306893,
+  "hex": "0x3469451062dd5f45:0x8d519bc0676adc79",
+  "pid": "ChIJRV_dYhBFaTQRedxqZ8CbUY0",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "彰化縣鹿港鎮新宮里中山路435號"
+ },
+ {
+  "name": "廟口第一家",
+  "rating": 4.2,
+  "reviews": 2667,
+  "lat": 24.0595063,
+  "lng": 120.4315257,
+  "hex": "0x346945bdca0acbdd:0x4ed73a1ade3b68ae",
+  "pid": "ChIJ3csKyr1FaTQRrmg73ho6104",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "彰化縣鹿港鎮玉順里後寮巷90號"
+ },
+ {
+  "name": "麗卿陽春麵",
+  "rating": 4.4,
+  "reviews": 709,
+  "lat": 24.05579,
+  "lng": 120.43686799999999,
+  "hex": "0x34694607e6737ae1:0xf8375c99d61f2d9f",
+  "pid": "ChIJ4Xpz5gdGaTQRny0f1plcN_g",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "彰化縣鹿港鎮景福里民族路49巷3號"
+ },
+ {
+  "name": "鹿港永香民俗小吃",
+  "rating": 3.6,
+  "reviews": 1148,
+  "lat": 24.050045599999997,
+  "lng": 120.43638519999999,
+  "hex": "0x1408ca01ccebd185:0x11bff54ac32c6726",
+  "pid": "ChIJhdHrzAHKCBQRJmcsw0r1vxE",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "彰化縣鹿港鎮街尾里金門巷55號"
+ },
+ {
+  "name": "老牌麵店",
+  "rating": 4.6,
+  "reviews": 174,
+  "lat": 24.059958899999998,
+  "lng": 120.428877,
+  "hex": "0x346945c0bb2845f1:0x7128575dad5d58e4",
+  "pid": "ChIJ8UUou8BFaTQR5FhdrV1XKHE",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "彰化縣鹿港鎮新宮里博愛路5號"
+ },
+ {
+  "name": "品先蚵仔煎",
+  "rating": 4.7,
+  "reviews": 2164,
+  "lat": 24.0595271,
+  "lng": 120.4314553,
+  "hex": "0x346945bfed9f6357:0x67c22230017fe88e",
+  "pid": "ChIJV2Of7b9FaTQRjuh_ATAiwmc",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "彰化縣鹿港鎮海埔里後寮巷86號"
+ },
+ {
+  "name": "彰化杉行碗粿",
+  "rating": 4.2,
+  "reviews": 2552,
+  "lat": 24.0828256,
+  "lng": 120.5413707,
+  "hex": "0x346938973dc01653:0xf2ae8c11b438da0c",
+  "pid": "ChIJUxbAPZc4aTQRDNo4tBGMrvI",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "彰化縣彰化市信義里成功路312號"
+ },
+ {
+  "name": "天天外省麵",
+  "rating": 4.1,
+  "reviews": 38,
+  "lat": 24.0850297,
+  "lng": 120.4800597,
+  "hex": "0x346946fdd511b1b7:0xa1313633f1573e0b",
+  "pid": "ChIJt7ER1f1GaTQRCz5X8TM2MaE",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "彰化縣鹿港鎮溝墘里鹿和路三段612號"
+ },
+ {
+  "name": "旺春豐傳統小吃鹿港店",
+  "rating": 4.2,
+  "reviews": 156,
+  "lat": 24.056753999999998,
+  "lng": 120.43656779999999,
+  "hex": "0x3469470048b48a4b:0xe0df7999be7f8bdf",
+  "pid": "ChIJS4q0SABHaTQR34t_vpl53-A",
+  "cats": [
+   "台灣餐廳",
+   "中菜館",
+   "外送速遞餐廳",
+   "小食/零食吧"
+  ],
+  "addr": "彰化縣鹿港鎮景福里萬壽路225、227號"
+ },
+ {
+  "name": "山東水餃",
+  "rating": 4.2,
+  "reviews": 224,
+  "lat": 24.0590431,
+  "lng": 120.4317557,
+  "hex": "0x346945e3141e29bb:0xc78606b280ecb563",
+  "pid": "ChIJuykeFONFaTQRY7XsgLIGhsc",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "彰化縣鹿港鎮玉順里中山路400號之5"
+ },
+ {
+  "name": "阿振肉包 振味珍",
+  "rating": 4.2,
+  "reviews": 6252,
+  "lat": 24.0520697,
+  "lng": 120.4362256,
+  "hex": "0x346946075c024c1f:0xbb65fc7adaa7ba8b",
+  "pid": "ChIJH0wCXAdGaTQRi7qn2nr8Zbs",
+  "cats": [
+   "中式包點店"
+  ],
+  "addr": "彰化縣鹿港鎮長興里中山路71號"
+ },
+ {
+  "name": "鹿港圓環頂麵食館",
+  "rating": 4.6,
+  "reviews": 2960,
+  "lat": 24.0594496,
+  "lng": 120.42867799999999,
+  "hex": "0x346945e4946f15c7:0xe5e4925523b4210a",
+  "pid": "ChIJxxVvlORFaTQRCiG0I1WS5OU",
+  "cats": [
+   "台灣餐廳",
+   "麵店"
+  ],
+  "addr": "彰化縣鹿港鎮新宮里博愛路42號"
+ },
+ {
+  "name": "彰化老担阿璋肉圓",
+  "rating": 4.2,
+  "reviews": 21169,
+  "lat": 24.0795711,
+  "lng": 120.5392806,
+  "hex": "0x3469389a7fa3efb7:0xebfb037632ebf6db",
+  "pid": "ChIJt--jf5o4aTQR2_brMnYD--s",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "彰化縣彰化市長樂里長安街144號"
+ },
+ {
+  "name": "鹿港阿南師民俗小吃",
+  "rating": 3.8,
+  "reviews": 1832,
+  "lat": 24.058844699999998,
+  "lng": 120.4312329,
+  "hex": "0x346945e3402237e9:0x63b1d0009318e0f4",
+  "pid": "ChIJ6TciQONFaTQR9OAYkwDQsWM",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "彰化縣鹿港鎮新宮里中山路401號"
+ }
+]

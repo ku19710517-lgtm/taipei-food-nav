@@ -1,0 +1,275 @@
+[
+ {
+  "name": "隱鍋 台北林森北路店",
+  "rating": 4.4,
+  "reviews": 3725,
+  "lat": 25.0569734,
+  "lng": 121.5262606,
+  "hex": "0x3442a9837277519b:0x41c5511d39dfc550",
+  "pid": "ChIJm1F3coOpQjQRUMXfOR1RxUE",
+  "cats": [
+   "火鍋餐廳",
+   "美食廣場",
+   "高級食材店",
+   "餐廳"
+  ],
+  "addr": "臺北市中山區中山里林森北路353巷20號1樓"
+ },
+ {
+  "name": "這一小鍋 台北東森站前店（無接受訂位）【呷Bar店】",
+  "rating": 4.5,
+  "reviews": 2198,
+  "lat": 25.04646,
+  "lng": 121.5174454,
+  "hex": "0x3442a9a3d0cf5eff:0x787b7968fef1d578",
+  "pid": "ChIJ_17P0KOpQjQReNXx_mh5e3g",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市中正區忠孝西路一段47號B1F(台北車站K區"
+ },
+ {
+  "name": "忻殿堂火鍋 Xin HOT POT",
+  "rating": 4.7,
+  "reviews": 4064,
+  "lat": 25.043448599999998,
+  "lng": 121.5479034,
+  "hex": "0x3442abdad6309537:0xa554faa3229a4b1e",
+  "pid": "ChIJN5Uw1tqrQjQRHkuaIqP6VKU",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺北市大安區光武里敦化南路一段160巷12號"
+ },
+ {
+  "name": "青花驕麻辣鍋 台北中山北店",
+  "rating": 4.8,
+  "reviews": 25882,
+  "lat": 25.051733,
+  "lng": 121.522787,
+  "hex": "0x3442a9dca56e2dbd:0x369414802e4b830c",
+  "pid": "ChIJvS1updypQjQRDINLLoAUlDY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市中山區正得里中山北路一段137號"
+ },
+ {
+  "name": "深紅海鮮鍋物 台北民權店 活體現撈專門",
+  "rating": 4.8,
+  "reviews": 3671,
+  "lat": 25.0596389,
+  "lng": 121.544748,
+  "hex": "0x3442ab5284cb37bd:0xa14349c0ac8e3271",
+  "pid": "ChIJvTfLhFKrQjQRcTKOrMBJQ6E",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市松山區民有里民權東路三段106巷32號 32號"
+ },
+ {
+  "name": "無老鍋(台北中山店)",
+  "rating": 4.3,
+  "reviews": 7139,
+  "lat": 25.0544016,
+  "lng": 121.522374,
+  "hex": "0x3442a96903907a95:0x49dcaaa99c710207",
+  "pid": "ChIJlXqQA2mpQjQRBwJxnKmq3Ek",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市中山區民安里中山北路二段36之1號"
+ },
+ {
+  "name": "二本松涮涮屋 本館",
+  "rating": 4.9,
+  "reviews": 16690,
+  "lat": 25.0296552,
+  "lng": 121.54253639999999,
+  "hex": "0x3442aba271147663:0x4a6c25c475935367",
+  "pid": "ChIJY3YUcaKrQjQRZ1OTdcQlbEo",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市大安區龍圖里瑞安街118號"
+ },
+ {
+  "name": "竹苑shabu",
+  "rating": 4.8,
+  "reviews": 7946,
+  "lat": 25.0441102,
+  "lng": 121.5475233,
+  "hex": "0x3442ab4e7bf8ca8f:0x10caa29367f15204",
+  "pid": "ChIJj8r4e06rQjQRBFLxZ5OiyhA",
+  "cats": [
+   "火鍋餐廳",
+   "海鮮餐廳"
+  ],
+  "addr": "臺北市大安區光武里大安路一段31巷31號"
+ },
+ {
+  "name": "樂崎火鍋-萬華店",
+  "rating": 4.8,
+  "reviews": 7203,
+  "lat": 25.0258172,
+  "lng": 121.49645729999999,
+  "hex": "0x3442a9b41200feab:0xfb1275297d6a0ff4",
+  "pid": "ChIJq_4AErSpQjQR9A9qfSl1Evs",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市萬華區忠德里東園街68號"
+ },
+ {
+  "name": "石研室 爆炒石頭火鍋 - 誠品北車店",
+  "rating": 4.5,
+  "reviews": 4495,
+  "lat": 25.0457668,
+  "lng": 121.5171127,
+  "hex": "0x3442a972f0a953fb:0x46c2c11df52e3916",
+  "pid": "ChIJ-1Op8HKpQjQRFjku9R3BwkY",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市中正區黎明里忠孝西路一段36號B1F 誠品北車"
+ },
+ {
+  "name": "砸鍋賣鐵 小火鍋吃到飽",
+  "rating": 4.8,
+  "reviews": 1976,
+  "lat": 25.0452943,
+  "lng": 121.51354339999999,
+  "hex": "0x3442a9df795ab2f5:0x95bf80d506965374",
+  "pid": "ChIJ9bJaed-pQjQRdFOWBtWAv5U",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "臺北市中正區黎明里漢口街一段35號2樓"
+ },
+ {
+  "name": "皇家帝國麻辣火鍋",
+  "rating": 4.9,
+  "reviews": 179221,
+  "lat": 25.038774399999998,
+  "lng": 121.506892,
+  "hex": "0x3442a9a76a51d019:0x7049c4f46633d3ec",
+  "pid": "ChIJGdBRaqepQjQR7NMzZvTESXA",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市萬華區中華路一段192號1樓"
+ },
+ {
+  "name": "聚火鍋",
+  "rating": 4.9,
+  "reviews": 85,
+  "lat": 25.023912199999998,
+  "lng": 121.5244446,
+  "hex": "0x3442a9a27f99be39:0x554e016970075e84",
+  "pid": "ChIJOb6Zf6KpQjQRhF4HcGkBTlU",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺北市中正區頂東里南昌路二段216號2 樓"
+ },
+ {
+  "name": "肉老大頂級肉品涮涮鍋 台北中山火鍋店| 錦西",
+  "rating": 4.8,
+  "reviews": 6426,
+  "lat": 25.0604096,
+  "lng": 121.52127809999999,
+  "hex": "0x3442a943caa94bb3:0xda9d6e86f3237ccf",
+  "pid": "ChIJs0upykOpQjQRz3wj84Zundo",
+  "cats": [
+   "火鍋餐廳",
+   "燒烤",
+   "中菜館",
+   "壽喜燒和日式火鍋餐廳",
+   "涮涮鍋餐廳",
+   "台灣餐廳"
+  ],
+  "addr": "臺北市中山區集英里錦西街11號"
+ },
+ {
+  "name": "詹記麻辣火鍋-西門大世界",
+  "rating": 4.6,
+  "reviews": 7438,
+  "lat": 25.0431071,
+  "lng": 121.505162,
+  "hex": "0x3442a9a344ec6749:0xf55c37310a88a154",
+  "pid": "ChIJSWfsRKOpQjQRVKGICjE3XPU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市萬華區西門里成都路81號B1"
+ },
+ {
+  "name": "功殿火鍋",
+  "rating": 4.8,
+  "reviews": 3554,
+  "lat": 25.0544248,
+  "lng": 121.5271279,
+  "hex": "0x3442a97da1449d57:0xa3efd7a1613b5173",
+  "pid": "ChIJV51EoX2pQjQRc1E7YaHX76M",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市中山區康樂里新生北路二段32號"
+ },
+ {
+  "name": "這一鍋 台北信義殿",
+  "rating": 4.6,
+  "reviews": 9332,
+  "lat": 25.0329859,
+  "lng": 121.5474232,
+  "hex": "0x3442abd262e7315f:0xbc44710e4a0020d8",
+  "pid": "ChIJXzHnYtKrQjQR2CAASg5xRLw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市大安區住安里信義路四段88號2樓"
+ },
+ {
+  "name": "寬二代火鍋｜水湯火鍋 台北",
+  "rating": 4.8,
+  "reviews": 285,
+  "lat": 25.035672299999998,
+  "lng": 121.5329819,
+  "hex": "0x3442a900752a7351:0x613090319656d6a1",
+  "pid": "ChIJUXMqdQCpQjQRodZWljGQMGE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市大安區民炤里新生南路一段147之2號1 樓"
+ },
+ {
+  "name": "雅香石頭火鍋(西門總店)",
+  "rating": 4.2,
+  "reviews": 8681,
+  "lat": 25.0438263,
+  "lng": 121.50285489999999,
+  "hex": "0x3442a9062a96b0f7:0xa6f4a544dbbee179",
+  "pid": "ChIJ97CWKgapQjQReeG-20Sl9KY",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市萬華區西門里成都路159號"
+ },
+ {
+  "name": "熱滾滾石頭火鍋",
+  "rating": 4.7,
+  "reviews": 1039,
+  "lat": 25.0351347,
+  "lng": 121.4980023,
+  "hex": "0x3442a903870dd02b:0xca88025ff37abfdc",
+  "pid": "ChIJK9ANhwOpQjQR3L96818CiMo",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市萬華區糖廍里和平西路三段172號"
+ }
+]

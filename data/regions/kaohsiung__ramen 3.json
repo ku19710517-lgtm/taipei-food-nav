@@ -1,0 +1,252 @@
+[
+ {
+  "name": "らーめん壱 拉麵",
+  "rating": 4.3,
+  "reviews": 3057,
+  "lat": 22.620606799999997,
+  "lng": 120.29538389999999,
+  "hex": "0x346e050f9bf3a493:0x12b58f7d1b1d4cca",
+  "pid": "ChIJk6Tzmw8FbjQRykwdG32PtRI",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市前金區榮復里成功一路298號"
+ },
+ {
+  "name": "一本拉麵·梟",
+  "rating": 4.4,
+  "reviews": 1920,
+  "lat": 22.6224417,
+  "lng": 120.3176713,
+  "hex": "0x346e05ff0bcb6f03:0x22146d8418c2f4b6",
+  "pid": "ChIJA2_LC_8FbjQRtvTCGIRtFCI",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市苓雅區林泉里廣州一街123之1號"
+ },
+ {
+  "name": "一本拉麵 本店",
+  "rating": 4.4,
+  "reviews": 2424,
+  "lat": 22.6244657,
+  "lng": 120.30267339999999,
+  "hex": "0x346e05e61a94a5b9:0x51111789bb07938b",
+  "pid": "ChIJuaWUGuYFbjQRi5MHu4kXEVE",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市新興區玉衡里玉竹二街5號"
+ },
+ {
+  "name": "麵屋高-美麗島店",
+  "rating": 4.3,
+  "reviews": 3629,
+  "lat": 22.6316192,
+  "lng": 120.30157609999999,
+  "hex": "0x346e05e35d34acfb:0x98337af39b78f1f4",
+  "pid": "ChIJ-6w0XeMFbjQR9PF4m_N6M5g",
+  "cats": [
+   "拉麵店",
+   "台灣餐廳"
+  ],
+  "addr": "高雄市新興區明莊里中山一路115號B1"
+ },
+ {
+  "name": "魚月製麵 — 雞湯專門店（市府店）",
+  "rating": 4.8,
+  "reviews": 1161,
+  "lat": 22.6214007,
+  "lng": 120.3100169,
+  "hex": "0x346e05d05dc12309:0x52fd6f3637a66b54",
+  "pid": "ChIJCSPBXdAFbjQRVGumNzZv_VI",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市苓雅區晴朗里復興二路188號"
+ },
+ {
+  "name": "長生塩人 五福",
+  "rating": 4.8,
+  "reviews": 2630,
+  "lat": 22.6296569,
+  "lng": 120.3211267,
+  "hex": "0x346e05005d086d47:0x692d7cd654fdbc74",
+  "pid": "ChIJR20IXQAFbjQRdLz9VNZ8LWk",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市苓雅區凱旋里五福一路7號1樓"
+ },
+ {
+  "name": "らーめん天満",
+  "rating": 4.6,
+  "reviews": 1409,
+  "lat": 22.614896299999998,
+  "lng": 120.32277409999999,
+  "hex": "0x346e0fa1fb6102ed:0x5fa552d016191ed",
+  "pid": "ChIJ7QJh-6EPbjQR7ZFhAS1V-gU",
+  "cats": [
+   "拉麵店",
+   "麵店"
+  ],
+  "addr": "高雄市前鎮區竹北里和平二路272號"
+ },
+ {
+  "name": "初代花山拉麵",
+  "rating": 4.5,
+  "reviews": 1952,
+  "lat": 22.628733099999998,
+  "lng": 120.3127655,
+  "hex": "0x346e051eeb63b183:0x1eec255c66c3ea86",
+  "pid": "ChIJg7Fj6x4FbjQRhurDZlwl7B4",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市新興區光耀里民族二路5號"
+ },
+ {
+  "name": "萬金拉麵",
+  "rating": 4.8,
+  "reviews": 290,
+  "lat": 22.623755,
+  "lng": 120.3169279,
+  "hex": "0x346e05d65aa06b39:0xa8a656270c048f89",
+  "pid": "ChIJOWugWtYFbjQRiY8EDCdWpqg",
+  "cats": [
+   "拉麵店",
+   "小食/零食吧"
+  ],
+  "addr": "高雄市苓雅區林德街43號"
+ },
+ {
+  "name": "拉麵追緝令Ramen Fiction",
+  "rating": 4.9,
+  "reviews": 114,
+  "lat": 22.6166005,
+  "lng": 120.29851959999999,
+  "hex": "0x346e053fb5b52589:0x3d6c0ecb75004935",
+  "pid": "ChIJiSW1tT8FbjQRNUkAdcsObD0",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市苓雅區鼓中里自強三路125號苓雅市場內信22"
+ },
+ {
+  "name": "瀧澤軒食堂［拉麵屋］苓雅林泉店",
+  "rating": 4.5,
+  "reviews": 3357,
+  "lat": 22.623178,
+  "lng": 120.318315,
+  "hex": "0x346e049787f0c2af:0x7498b07f63fa8053",
+  "pid": "ChIJr8Lwh5cEbjQRU4D6Y3-wmHQ",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市苓雅區林南里林泉街44號"
+ },
+ {
+  "name": "晴拉麵",
+  "rating": 4.6,
+  "reviews": 1261,
+  "lat": 22.6277005,
+  "lng": 120.3267032,
+  "hex": "0x346e053ebcfe749f:0xdcc1729b818b4b09",
+  "pid": "ChIJn3T-vD4FbjQRCUuLgZtywdw",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市苓雅區福南里福安路351號"
+ },
+ {
+  "name": "麵屋重生",
+  "rating": 4.4,
+  "reviews": 719,
+  "lat": 22.6203537,
+  "lng": 120.29913839999999,
+  "hex": "0x346e050d5435e8f9:0xf6f08eca6740254d",
+  "pid": "ChIJ-eg1VA0FbjQRTSVAZ8qO8PY",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市前金區文西里中華四路315號"
+ },
+ {
+  "name": "拉麵 横山家 高雄七賢店",
+  "rating": 4.5,
+  "reviews": 1229,
+  "lat": 22.634038,
+  "lng": 120.30871479999999,
+  "hex": "0x346e054899817ecf:0x8999d50724ca1e97",
+  "pid": "ChIJz36BmUgFbjQRlx7KJAfVmYk",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市新興區中東里七賢一路301號1樓"
+ },
+ {
+  "name": "中村製麵（拉麵店）",
+  "rating": 4.4,
+  "reviews": 2220,
+  "lat": 22.6182853,
+  "lng": 120.2959468,
+  "hex": "0x346e047f951f8e73:0x80c5a28220ff6f21",
+  "pid": "ChIJc44flX8EbjQRIW__IIKixYA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市苓雅區成功一路231號"
+ },
+ {
+  "name": "京澤拉麵-SKM Park店",
+  "rating": 4.5,
+  "reviews": 339,
+  "lat": 22.5832122,
+  "lng": 120.3297008,
+  "hex": "0x346e03aff2589cd9:0x103e2f1cc5f2cb74",
+  "pid": "ChIJ2ZxY8q8DbjQRdMvyxRwvPhA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市前鎮區明正里中安路1之1號大道東3F"
+ },
+ {
+  "name": "麵柒八",
+  "rating": 4.6,
+  "reviews": 1721,
+  "lat": 22.622137799999997,
+  "lng": 120.3592754,
+  "hex": "0x346e1bdca310d8d9:0x3ec59f407a664d00",
+  "pid": "ChIJ2dgQo9wbbjQRAE1mekCfxT4",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市鳳山區南興里中山路78之4號"
+ },
+ {
+  "name": "珧金",
+  "rating": 4.7,
+  "reviews": 716,
+  "lat": 22.629139799999997,
+  "lng": 120.3439389,
+  "hex": "0x346e1bf3c48ee2c1:0xd9b084d581d8cf53",
+  "pid": "ChIJweKOxPMbbjQRU8_YgdWEsNk",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市鳳山區忠義里府前路34號"
+ },
+ {
+  "name": "洛瓔 - 蝦濃湯拉麵、雞貝清湯拉麵（無訂位、14:30/20:30最後點餐）",
+  "rating": 4.7,
+  "reviews": 643,
+  "lat": 22.6409354,
+  "lng": 120.3016985,
+  "hex": "0x346e050063f3faa5:0x7587d683fca102d2",
+  "pid": "ChIJpfrzYwAFbjQR0gKh_IPWh3U",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "高雄市三民區立誠里重慶街1-9號"
+ }
+]

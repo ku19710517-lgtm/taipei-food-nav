@@ -1,0 +1,234 @@
+[
+ {
+  "name": "老日香/新北伴手禮 新莊伴手禮 新莊糕餅 新莊甜點 新莊美食 新莊餅舖",
+  "rating": 4.5,
+  "reviews": 310,
+  "lat": 25.0341114,
+  "lng": 121.4304312,
+  "hex": "0x3442a874b7567b17:0x1eb3e0f75a0f4473",
+  "pid": "ChIJF3tWt3SoQjQRc0QPWvfgsx4",
+  "cats": [
+   "中式糕餅店"
+  ],
+  "addr": "新北市新莊區營盤里中正路514巷53弄41號"
+ },
+ {
+  "name": "吉發老婆餅",
+  "rating": 4.3,
+  "reviews": 355,
+  "lat": 25.005780299999998,
+  "lng": 121.4126514,
+  "hex": "0x34681d6e3c80d1b1:0x388db57dc1022334",
+  "pid": "ChIJsdGAPG4daDQRNCMCwX21jTg",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "新北市樹林區獇寮里保安街二段275-1號"
+ },
+ {
+  "name": "萌焙司千讃-新莊中正店",
+  "rating": 4.2,
+  "reviews": 159,
+  "lat": 25.0253129,
+  "lng": 121.41742629999999,
+  "hex": "0x3442a78c048e2249:0x7a3e84081780dd19",
+  "pid": "ChIJSSKOBIynQjQRGd2AFwiEPno",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "新北市新莊區裕民里中正路881號之7"
+ },
+ {
+  "name": "杏仁菓子餅乾屋",
+  "rating": 4.7,
+  "reviews": 122,
+  "lat": 25.0089623,
+  "lng": 121.4306019,
+  "hex": "0x34681d02dd685b1f:0x979091c028949b7",
+  "pid": "ChIJH1to3QIdaDQRt0mJAhwJeQk",
+  "cats": [
+   "曲奇餅店"
+  ],
+  "addr": "新北市新莊區西盛里民安西路411號"
+ },
+ {
+  "name": "香貝里",
+  "rating": 4.9,
+  "reviews": 763,
+  "lat": 25.0354177,
+  "lng": 121.4377652,
+  "hex": "0x3442a7d82ae45d4d:0xb8e543d00179eefd",
+  "pid": "ChIJTV3kKtinQjQR_e55AdBD5bg",
+  "cats": [
+   "曲奇餅店"
+  ],
+  "addr": "新北市新莊區營盤里三泰路42-1號1樓"
+ },
+ {
+  "name": "囍群烘焙坊-新莊伴手禮 新莊會議餐盒 新莊外燴點心 新莊麵龜壽桃 新莊客製生日蛋糕 新莊貓吐司 新莊中秋月餅 新莊中秋禮盒",
+  "rating": 4.6,
+  "reviews": 149,
+  "lat": 25.0282393,
+  "lng": 121.41328659999999,
+  "hex": "0x3442a78fbba91c5d:0x250f92fa75d41659",
+  "pid": "ChIJXRypu4-nQjQRWRbUdfqSDyU",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "新北市新莊區祥鳳里雙鳳路120號"
+ },
+ {
+  "name": "七見櫻堂（板橋高鐵伴手禮門市）",
+  "rating": 4.9,
+  "reviews": 172,
+  "lat": 25.014186799999997,
+  "lng": 121.46353859999999,
+  "hex": "0x3442a93d884f8457:0xf86ba3e39b773168",
+  "pid": "ChIJV4RPiD2pQjQRaDF3m-Oja_g",
+  "cats": [
+   "禮盒專賣店"
+  ],
+  "addr": "新北市板橋區縣民大道二段7號板橋車站 B1F（近捷運板橋站3A出口"
+ },
+ {
+  "name": "布拉格的調色盤-新莊店 新北伴手禮 新莊伴手禮 新莊彌月蛋糕 新莊蜂蜜蛋糕 新莊生日蛋糕 新莊草莓蛋糕",
+  "rating": 4.4,
+  "reviews": 411,
+  "lat": 25.0596619,
+  "lng": 121.4493899,
+  "hex": "0x3442afac6d37e475:0x45bd33aea3b78ba5",
+  "pid": "ChIJdeQ3bayvQjQRpYu3o64zvUU",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市新莊區中原里新北大道四段3號B2"
+ },
+ {
+  "name": "牛菓子-芋品專門店（新北新莊甜點下午茶點心推薦／芋頭芋泥生日蛋糕伴手禮／新莊必吃甜點宅配外帶）",
+  "rating": 4.8,
+  "reviews": 234,
+  "lat": 25.0281043,
+  "lng": 121.4345695,
+  "hex": "0x3442a7007eb14e8d:0x59f1aada80abd9d1",
+  "pid": "ChIJjU6xfgCnQjQR0dmrgNqq8Vk",
+  "cats": [
+   "餅店",
+   "甜品餐廳",
+   "甜品店"
+  ],
+  "addr": "新北市新莊區福營里後港一路228號"
+ },
+ {
+  "name": "老順香糕餅店",
+  "rating": 4.2,
+  "reviews": 2115,
+  "lat": 25.0339562,
+  "lng": 121.4522812,
+  "hex": "0x3442a8737696aa17:0x55a09263143540c5",
+  "pid": "ChIJF6qWdnOoQjQRxUA1FGOSoFU",
+  "cats": [
+   "糕餅店",
+   "餅店"
+  ],
+  "addr": "新北市新莊區榮和里新莊路341號"
+ },
+ {
+  "name": "王媽媽法式溫馨酥",
+  "rating": 4.8,
+  "reviews": 286,
+  "lat": 25.0277478,
+  "lng": 121.43115209999999,
+  "hex": "0x3442a7efb2dadc33:0x5470d6433d3d8972",
+  "pid": "ChIJM9zasu-nQjQRcok9PUPWcFQ",
+  "cats": [
+   "糕餅店",
+   "餅店",
+   "曲奇餅店",
+   "甜品店",
+   "禮盒專賣店",
+   "精品店"
+  ],
+  "addr": "新北市新莊區福營里後港一路168號3樓"
+ },
+ {
+  "name": "三統漢菓子 三重門市",
+  "rating": 4.9,
+  "reviews": 464,
+  "lat": 25.0528747,
+  "lng": 121.4696037,
+  "hex": "0x3442a9988fb8cc43:0x51daab52580bcfeb",
+  "pid": "ChIJQ8y4j5ipQjQR688LWFKr2lE",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "新北市三重區中興里興德路143號"
+ },
+ {
+  "name": "小潘蛋糕坊 板橋中正店",
+  "rating": 4.2,
+  "reviews": 9840,
+  "lat": 25.0154824,
+  "lng": 121.4559405,
+  "hex": "0x3442a804bb619003:0x240961cf97e628",
+  "pid": "ChIJA5BhuwSoQjQRKOaXz2EJJAA",
+  "cats": [
+   "餅店",
+   "中式糕餅店"
+  ],
+  "addr": "新北市板橋區社後里中正路135巷11-1號"
+ },
+ {
+  "name": "角之館",
+  "rating": 4.8,
+  "reviews": 615,
+  "lat": 24.9973167,
+  "lng": 121.41877079999999,
+  "hex": "0x34681d6b39d8f6fd:0xa11e8a91dcf87423",
+  "pid": "ChIJ_fbYOWsdaDQRI3T43JGKHqE",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "新北市樹林區潭底里保安街一段287-6號"
+ },
+ {
+  "name": "振頤軒 旗艦店",
+  "rating": 4.4,
+  "reviews": 327,
+  "lat": 24.9989825,
+  "lng": 121.4172854,
+  "hex": "0x34681d57ed2cf36f:0x10c177f8cfce3460",
+  "pid": "ChIJb_Ms7VcdaDQRYDTOz_h3wRA",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "新北市樹林區保安街一段400號"
+ },
+ {
+  "name": "金合和糕餅",
+  "rating": 4.5,
+  "reviews": 610,
+  "lat": 25.034632199999997,
+  "lng": 121.4539157,
+  "hex": "0x3442a873b376f2f7:0x2669d8a142d7deda",
+  "pid": "ChIJ9_J2s3OoQjQR2t7XQqHYaSY",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "新北市新莊區新莊路269號"
+ },
+ {
+  "name": "振頤軒 中央工廠",
+  "rating": 3.8,
+  "reviews": 50,
+  "lat": 25.002295,
+  "lng": 121.40929299999999,
+  "hex": "0x34681d725af5ff47:0xc05a2849a7cec6f4",
+  "pid": "ChIJR__1WnIdaDQR9MbOp0koWsA",
+  "cats": [
+   "食品製造商",
+   "餅店",
+   "食品製造供應"
+  ],
+  "addr": "新北市樹林區光興里光興街91-2號"
+ }
+]

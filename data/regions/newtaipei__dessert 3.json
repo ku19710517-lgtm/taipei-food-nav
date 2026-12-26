@@ -1,0 +1,245 @@
+[
+ {
+  "name": "嗜甜",
+  "rating": 4.5,
+  "reviews": 1560,
+  "lat": 25.1769708,
+  "lng": 121.45089429999999,
+  "hex": "0x3442affe9b467d61:0x7dc59db5c0dd1cce",
+  "pid": "ChIJYX1Gm_6vQjQRzhzdwLWdxX0",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市淡水區北新里北新路184巷142弄23號"
+ },
+ {
+  "name": "Quatre Quarts Pâtisserie",
+  "rating": 4.8,
+  "reviews": 861,
+  "lat": 25.168660499999998,
+  "lng": 121.4428059,
+  "hex": "0x3442a558fdee2771:0x36f3c3335f7797bd",
+  "pid": "ChIJcSfu_VilQjQRvZd3XzPD8zY",
+  "cats": [
+   "法式糕餅店"
+  ],
+  "addr": "新北市淡水區草東里公明街40號"
+ },
+ {
+  "name": "孚手作甜點工作室",
+  "rating": 4.9,
+  "reviews": 133,
+  "lat": 25.142149399999997,
+  "lng": 121.460346,
+  "hex": "0x3442af71abf36a99:0xa0c8303468310376",
+  "pid": "ChIJmWrzq3GvQjQRdgMxaDQwyKA",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "新北市淡水區民生里民權路23號"
+ },
+ {
+  "name": "謐靜甜點工作室",
+  "rating": 4.6,
+  "reviews": 416,
+  "lat": 25.176792199999998,
+  "lng": 121.45158219999999,
+  "hex": "0x3442afebbad738ad:0x55b3350699706458",
+  "pid": "ChIJrTjXuuuvQjQRWGRwmQY1s1U",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市淡水區北新里北新路184巷258號"
+ },
+ {
+  "name": "Sylvie森林甜點新北蘆洲店",
+  "rating": 4.9,
+  "reviews": 299,
+  "lat": 25.0852598,
+  "lng": 121.4619932,
+  "hex": "0x3442a9c8308e5b79:0x1f27e347d4b7b024",
+  "pid": "ChIJeVuOMMipQjQRJLC31EfjJx8",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "法式糕餅店"
+  ],
+  "addr": "新北市蘆洲區正義里長興路146之1號"
+ },
+ {
+  "name": "空服員的手作甜點 淡水店",
+  "rating": 4.7,
+  "reviews": 506,
+  "lat": 25.1794036,
+  "lng": 121.44477889999999,
+  "hex": "0x3442afd77eb158f5:0x94045628e817007f",
+  "pid": "ChIJ9VixftevQjQRfwAX6ChWBJQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市淡水區水碓里中山北路一段196號"
+ },
+ {
+  "name": "甜爹爹手作洋菓子（無店面、需預約）",
+  "rating": 4.9,
+  "reviews": 119,
+  "lat": 25.1806062,
+  "lng": 121.4486257,
+  "hex": "0x3442abbd3c0ba69b:0xdfb76f9971248158",
+  "pid": "ChIJm6YLPL2rQjQRWIEkcZlvt98",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市淡水區正德里北新路169巷53號4 樓"
+ },
+ {
+  "name": "Sylvie森林甜點新北新莊創始店",
+  "rating": 4.8,
+  "reviews": 871,
+  "lat": 25.0244468,
+  "lng": 121.4271146,
+  "hex": "0x3442a7c25cd32e85:0xa65e8448f0f4fb4c",
+  "pid": "ChIJhS7TXMKnQjQRTPv08EiEXqY",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區建安里建安街91號1樓"
+ },
+ {
+  "name": "嗜甜漁港店",
+  "rating": 4.6,
+  "reviews": 1114,
+  "lat": 25.173579399999998,
+  "lng": 121.43564359999999,
+  "hex": "0x3442a5b19498c8af:0x8c4b632b89cfab4f",
+  "pid": "ChIJr8iYlLGlQjQRT6vPiStjS4w",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市淡水區文化里新生街2號"
+ },
+ {
+  "name": "墨甜小舖坊",
+  "rating": 4.8,
+  "reviews": 81,
+  "lat": 25.178311299999997,
+  "lng": 121.4459234,
+  "hex": "0x3442af003a1bf8ed:0xd64b1a94bb51adc",
+  "pid": "ChIJ7fgbOgCvQjQR3Bq1S6mxZA0",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市淡水區水碓里北新路59號"
+ },
+ {
+  "name": "Sylvie森林甜點新北林口店",
+  "rating": 4.9,
+  "reviews": 113,
+  "lat": 25.082901099999997,
+  "lng": 121.3746427,
+  "hex": "0x3442a7a5b9ad1da5:0xb07e7b78a160f7fc",
+  "pid": "ChIJpR2tuaWnQjQR_PdgoXh7frA",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "到會服務",
+   "芝士專賣店",
+   "外送速遞餐廳",
+   "糕餅店",
+   "法式糕餅店"
+  ],
+  "addr": "新北市林口區信義路378號"
+ },
+ {
+  "name": "何好甜點事務所 Réconcilier Pâtisserie",
+  "rating": 4.8,
+  "reviews": 1485,
+  "lat": 25.0335331,
+  "lng": 121.4431371,
+  "hex": "0x3442a708fd4cd7a9:0xb4784b1e0130d6ac",
+  "pid": "ChIJqddM_QinQjQRrNYwAR5LeLQ",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "餐廳"
+  ],
+  "addr": "新北市新莊區海山里瓊泰路188號"
+ },
+ {
+  "name": "沒有特別計畫咖啡",
+  "rating": 4.4,
+  "reviews": 2493,
+  "lat": 25.179191499999998,
+  "lng": 121.4430879,
+  "hex": "0x3442a555ac00ec21:0x54e5f90287fd818d",
+  "pid": "ChIJIewArFWlQjQRjYH9hwL55VQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新北市淡水區新興里中山北路一段207巷37弄1號"
+ },
+ {
+  "name": "Handshop撼動屋甜點店（中正店）",
+  "rating": 4.7,
+  "reviews": 1135,
+  "lat": 25.171846199999997,
+  "lng": 121.4379924,
+  "hex": "0x3442a5569a7a9629:0x134f8e312bbea339",
+  "pid": "ChIJKZZ6mlalQjQROaO-KzGOTxM",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": ", No. 282號中正路新生里淡水區新北市251"
+ },
+ {
+  "name": "森茗甜點Dessert&Coffee",
+  "rating": 4.9,
+  "reviews": 160,
+  "lat": 25.0257914,
+  "lng": 121.4253385,
+  "hex": "0x34681bf9008e1929:0x40a3d8aa617a1c89",
+  "pid": "ChIJKRmOAPkbaDQRiRx6YarYo0A",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "餅店"
+  ],
+  "addr": "新北市新莊區後港里後港一路28巷2弄1號之1"
+ },
+ {
+  "name": "Ten Ten Den Den 點點甜甜",
+  "rating": 4.3,
+  "reviews": 5398,
+  "lat": 25.017354899999997,
+  "lng": 121.46171199999999,
+  "hex": "0x3442a81a160431bf:0x1253b4b5e8b68236",
+  "pid": "ChIJvzEEFhqoQjQRNoK26LW0UxI",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "餅店",
+   "甜品餐廳",
+   "糕餅店",
+   "法式糕餅店"
+  ],
+  "addr": "新北市板橋區漢生里光正街45巷2弄2號"
+ },
+ {
+  "name": "Merci crème",
+  "rating": 4.5,
+  "reviews": 4082,
+  "lat": 25.0176546,
+  "lng": 121.4665234,
+  "hex": "0x3442a819d3a430d1:0x7ed6a0b91f3f3f6",
+  "pid": "ChIJ0TCk0xmoQjQR9vPzkQtq7Qc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市板橋區新民里漢生東路43巷34號"
+ }
+]

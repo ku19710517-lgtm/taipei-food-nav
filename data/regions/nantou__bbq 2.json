@@ -1,0 +1,271 @@
+[
+ {
+  "name": "炙町燒烤",
+  "rating": 4.7,
+  "reviews": 251,
+  "lat": 23.911206699999997,
+  "lng": 120.69421009999999,
+  "hex": "0x3469311284d42745:0x8c581e29ebf95b3e",
+  "pid": "ChIJRSfUhBIxaTQRPlv56ykeWIw",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "南投縣南投市中興路411-1號"
+ },
+ {
+  "name": "唯真燒肉 南投草屯店",
+  "rating": 4.8,
+  "reviews": 1453,
+  "lat": 23.981813199999998,
+  "lng": 120.6643761,
+  "hex": "0x3469318d5ba161cf:0x5e7cfe44db85d73d",
+  "pid": "ChIJz2GhW40xaTQRPdeF20T-fF4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": ", No. 72號北投路53巷16弄北投里草屯鎮南投縣542"
+ },
+ {
+  "name": "焰屋燒肉 （焔や 焼き肉 Honooya Yakiniku）草屯店",
+  "rating": 4.6,
+  "reviews": 974,
+  "lat": 23.97648,
+  "lng": 120.687558,
+  "hex": "0x346931dde0abcee1:0xe5f2db27347c176a",
+  "pid": "ChIJ4c6r4N0xaTQRahd8NCfb8uU",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "南投縣草屯鎮炎峰里育英街51號"
+ },
+ {
+  "name": "牛丁次郎坊-南投集賢店",
+  "rating": 4.6,
+  "reviews": 531,
+  "lat": 23.9047885,
+  "lng": 120.6848412,
+  "hex": "0x346933a8a73f6471:0xecf69ea400843f24",
+  "pid": "ChIJcWQ_p6gzaTQRJD-EAKSe9uw",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "南投縣南投市三興里集賢路19號"
+ },
+ {
+  "name": "豬對有韓式烤肉吃到飽(草屯店)",
+  "rating": 4.9,
+  "reviews": 1911,
+  "lat": 23.9694154,
+  "lng": 120.68692039999999,
+  "hex": "0x3469315ff706f753:0x98fbdf8d0a1217aa",
+  "pid": "ChIJU_cG918xaTQRqhcSCo3f-5g",
+  "cats": [
+   "韓式燒烤餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "自助餐廳",
+   "火鍋餐廳"
+  ],
+  "addr": "南投縣草屯鎮山腳里虎山路519號"
+ },
+ {
+  "name": "牛丁次郎坊x深夜裡的和魂燒肉丼x草屯支店",
+  "rating": 4.7,
+  "reviews": 233,
+  "lat": 23.975274199999998,
+  "lng": 120.6859721,
+  "hex": "0x34693181d9e635bb:0x72343d80ca9f69f9",
+  "pid": "ChIJuzXm2YExaTQR-WmfyoA9NHI",
+  "cats": [
+   "牛丼餐廳"
+  ],
+  "addr": "南投縣草屯鎮炎峰里虎山路750號"
+ },
+ {
+  "name": "林家烤肉南投店",
+  "rating": 4.4,
+  "reviews": 50,
+  "lat": 23.9220908,
+  "lng": 120.67745389999999,
+  "hex": "0x3469332ee6a5d593:0x60c5288380ae06a8",
+  "pid": "ChIJk9Wl5i4zaTQRqAaugIMoxWA",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "南投縣南投市平山里彰南路二段666號"
+ },
+ {
+  "name": "古錐ㄟ燒肉粽",
+  "rating": 4.7,
+  "reviews": 10,
+  "lat": 23.9784454,
+  "lng": 120.6808501,
+  "hex": "0x346931b3a158c1ef:0x9e3e10a75c2cb744",
+  "pid": "ChIJ78FYobMxaTQRRLcsXKcQPp4",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "南投縣草屯鎮中山里碧山路209號"
+ },
+ {
+  "name": "烤霸行動燒烤",
+  "rating": 4.7,
+  "reviews": 4,
+  "lat": 23.929656899999998,
+  "lng": 120.67047199999999,
+  "hex": "0x34693180a794c545:0xe7d7362a354bb9ae",
+  "pid": "ChIJRcWUp4AxaTQRrrlLNSo21-c",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "南投縣南投市新興里自強一路130號"
+ },
+ {
+  "name": "東北燒烤",
+  "rating": 4.3,
+  "reviews": 634,
+  "lat": 23.972944,
+  "lng": 120.6834727,
+  "hex": "0x3469319d94d18175:0x155069e21fda0b20",
+  "pid": "ChIJdYHRlJ0xaTQRIAvaH-JpUBU",
+  "cats": [
+   "燒烤",
+   "燒烤用品店"
+  ],
+  "addr": "南投縣草屯鎮新厝里太平路二段152號"
+ },
+ {
+  "name": "弘太郎 食堂",
+  "rating": 4.8,
+  "reviews": 340,
+  "lat": 23.9057718,
+  "lng": 120.6853258,
+  "hex": "0x346931fe562bc3bb:0x2c672965d81f152f",
+  "pid": "ChIJu8MrVv4xaTQRLxUf2GUpZyw",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "南投縣南投市崇文里彰南路一段1068號"
+ },
+ {
+  "name": "一饌泰式燒烤火鍋 南投草屯店",
+  "rating": 4.7,
+  "reviews": 1312,
+  "lat": 23.981804399999998,
+  "lng": 120.66429319999999,
+  "hex": "0x34693089b75721fb:0x541f39ff3e43a297",
+  "pid": "ChIJ-yFXt4kwaTQRl6JDPv85H1Q",
+  "cats": [
+   "火鍋餐廳",
+   "燒烤餐廳",
+   "融合菜式餐廳",
+   "泰國餐廳"
+  ],
+  "addr": "南投縣草屯鎮北投里北投路53巷16弄76號"
+ },
+ {
+  "name": "娘子醬燒-南投烤肉串燒店（南投民族總店）",
+  "rating": 4.4,
+  "reviews": 219,
+  "lat": 23.91042,
+  "lng": 120.6924466,
+  "hex": "0x346931a38c821687:0x8abbf4943b584dc",
+  "pid": "ChIJhxaCjKMxaTQR3IS1Q0m_qwg",
+  "cats": [
+   "燒烤用品店"
+  ],
+  "addr": "南投縣南投市平和里民族路53號"
+ },
+ {
+  "name": "韓味本家",
+  "rating": 4.5,
+  "reviews": 317,
+  "lat": 23.9058644,
+  "lng": 120.68649119999999,
+  "hex": "0x346931007a4547e3:0x665dfb2facbd2965",
+  "pid": "ChIJ40dFegAxaTQRZSm9rC_7XWY",
+  "cats": [
+   "韓國餐廳"
+  ],
+  "addr": "南投縣南投市崇文里中山街35號"
+ },
+ {
+  "name": "香串串烤肉用品南投店",
+  "rating": 4.8,
+  "reviews": 37,
+  "lat": 23.970485,
+  "lng": 120.661328,
+  "hex": "0x346930f410d53bb9:0xde0f01814b5b48e7",
+  "pid": "ChIJuTvVEPQwaTQR50hbS4EBD94",
+  "cats": [
+   "商店"
+  ],
+  "addr": "南投縣草屯鎮碧峰里立人路158巷101弄66號"
+ },
+ {
+  "name": "燒肉MEN埔里店 -YAKINIKU.MEN - 外帶咖哩販售中",
+  "rating": 4.8,
+  "reviews": 2088,
+  "lat": 23.970860599999998,
+  "lng": 120.9758296,
+  "hex": "0x3468d98abb7c1369:0x11cfab23bf95b1cc",
+  "pid": "ChIJaRN8u4rZaDQRzLGVvyOrzxE",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮北安里中山路二段37號"
+ },
+ {
+  "name": "正旺順腳庫飯",
+  "rating": 4.2,
+  "reviews": 182,
+  "lat": 23.91733,
+  "lng": 120.6980365,
+  "hex": "0x346931ef1c0b1567:0x5827889210246e84",
+  "pid": "ChIJZxULHO8xaTQRhG4kEJKIJ1g",
+  "cats": [
+   "到會服務"
+  ],
+  "addr": "南投縣南投市軍功里中興路356號"
+ },
+ {
+  "name": "湫禾 和牛壽喜燒",
+  "rating": 4.3,
+  "reviews": 1615,
+  "lat": 23.976384799999998,
+  "lng": 120.6657884,
+  "hex": "0x346931b4e7c4be05:0xc730f71fc6c9e38a",
+  "pid": "ChIJBb7E57QxaTQRiuPJxh_3MMc",
+  "cats": [
+   "壽喜燒餐廳"
+  ],
+  "addr": "南投縣草屯鎮碧山路820號"
+ },
+ {
+  "name": "家鄉碳烤",
+  "rating": 4.2,
+  "reviews": 22,
+  "lat": 23.9050296,
+  "lng": 120.6863151,
+  "hex": "0x346932207ea383e1:0xff847a51f03eed19",
+  "pid": "ChIJ4YOjfiAyaTQRGe0-8FF6hP8",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "540 號 縣 No, No. 10三和三路南投市南投縣540"
+ },
+ {
+  "name": "八番燒烤居酒舖",
+  "rating": 4.5,
+  "reviews": 111,
+  "lat": 23.903900999999998,
+  "lng": 120.6788373,
+  "hex": "0x34693226361481ed:0x725638edc6e73026",
+  "pid": "ChIJ7YEUNiYyaTQRJjDnxu04VnI",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "南投縣南投市三興里文化南路311號"
+ }
+]

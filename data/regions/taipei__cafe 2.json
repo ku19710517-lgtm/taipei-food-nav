@@ -1,0 +1,271 @@
+[
+ {
+  "name": "RUFOUS COFFEE ROASTERS 2",
+  "rating": 4.7,
+  "reviews": 2649,
+  "lat": 25.0614924,
+  "lng": 121.5422936,
+  "hex": "0x3442ab04d10ceabf:0x717415a87fa16402",
+  "pid": "ChIJv-oM0QSrQjQRAmShf6gVdHE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中山區民權東路三段60巷12號"
+ },
+ {
+  "name": "CURISTA COFFEE奎士咖啡 市府旗艦店",
+  "rating": 4.5,
+  "reviews": 5884,
+  "lat": 25.041588899999997,
+  "lng": 121.56405,
+  "hex": "0x3442abef9d1148d5:0x442b4fd839f0637e",
+  "pid": "ChIJ1UgRne-rQjQRfmPwOdhPK0Q",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市信義區新仁里忠孝東路四段563號1樓"
+ },
+ {
+  "name": "香瓜咖啡 Melon Coffee",
+  "rating": 4.7,
+  "reviews": 869,
+  "lat": 25.050885299999997,
+  "lng": 121.54466169999999,
+  "hex": "0x3442ab78751d8e53:0x72989d256ba75e5e",
+  "pid": "ChIJU44ddXirQjQRXl6nayWdmHI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市松山區南京東路三段256巷21號僅有一樓"
+ },
+ {
+  "name": "撞個咖啡Drunkard coffee",
+  "rating": 4.9,
+  "reviews": 373,
+  "lat": 25.0491016,
+  "lng": 121.5544145,
+  "hex": "0x3442abb44a1a4ea1:0x5c98a40b30228970",
+  "pid": "ChIJoU4aSrSrQjQRcIkiMAukmFw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市松山區復勢里寧安街5巷2-8號"
+ },
+ {
+  "name": "Cafe insomnie",
+  "rating": 4.7,
+  "reviews": 1161,
+  "lat": 25.046574,
+  "lng": 121.543066,
+  "hex": "0x3442abf9177d2377:0xcef9bf5dbb2d30a5",
+  "pid": "ChIJdyN9F_mrQjQRpTAtu12_-c4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中山區埤頭里復興南路一段30巷14號"
+ },
+ {
+  "name": "Homey's cafe",
+  "rating": 4.3,
+  "reviews": 1691,
+  "lat": 25.0405136,
+  "lng": 121.5464707,
+  "hex": "0x3442abd06e2f88b1:0x6414376b1f3e1b9f",
+  "pid": "ChIJsYgvbtCrQjQRnxs-H2s3FGQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市大安區仁愛里敦化南路一段236巷36號2樓"
+ },
+ {
+  "name": "Tzubi coffee",
+  "rating": 4.3,
+  "reviews": 3182,
+  "lat": 25.039317699999998,
+  "lng": 121.55157679999999,
+  "hex": "0x3442abcf7750f02b:0x73a90e307407b1ae",
+  "pid": "ChIJK_BQd8-rQjQRrrEHdDAOqXM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市大安區建倫里安和路一段21巷24號"
+ },
+ {
+  "name": "Café Kitsuné BELLAVITA",
+  "rating": 4.6,
+  "reviews": 1331,
+  "lat": 25.0397979,
+  "lng": 121.5674743,
+  "hex": "0x3442abd366a37f61:0xd309161bd09ff946",
+  "pid": "ChIJYX-jZtOrQjQRRvmf0BsWCdM",
+  "cats": [
+   "餐廳",
+   "咖啡店"
+  ],
+  "addr": "臺北市信義區興雅里松仁路28號2 樓"
+ },
+ {
+  "name": "Dreamers Coffee Roasters 光復店",
+  "rating": 4.3,
+  "reviews": 1770,
+  "lat": 25.0405372,
+  "lng": 121.5568512,
+  "hex": "0x3442ab4d6df242a7:0x8c0b89c1475e52b7",
+  "pid": "ChIJp0LybU2rQjQRt1JeR8GJC4w",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市大安區正聲里光復南路240巷11號1F"
+ },
+ {
+  "name": "Remember Me_記得我．café -深夜咖啡館 寵物友善",
+  "rating": 4.5,
+  "reviews": 9097,
+  "lat": 25.052356999999997,
+  "lng": 121.554531,
+  "hex": "0x3442abea2c8a3bf1:0x6abb2dee4dacb14a",
+  "pid": "ChIJ8TuKLOqrQjQRSrGsTe4tu2o",
+  "cats": [
+   "咖啡店",
+   "現場音樂表演場地",
+   "午餐餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市松山區東勢里南京東路四段133巷4弄16號"
+ },
+ {
+  "name": "台北日常咖啡商行 Regular Taipei cafe 優格 早餐",
+  "rating": 4.5,
+  "reviews": 885,
+  "lat": 25.043695,
+  "lng": 121.54582819999999,
+  "hex": "0x3442ab98f7876d53:0x33f004cc1a13835f",
+  "pid": "ChIJU22H95irQjQRX4MTGswE8DM",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "臺北市大安區光武里復興南路一段107巷35號"
+ },
+ {
+  "name": "嶼人咖啡-台北美食-餐廳-下午茶-cafe-coffee",
+  "rating": 4.8,
+  "reviews": 1554,
+  "lat": 25.0507937,
+  "lng": 121.5682162,
+  "hex": "0x3442ab174783ecd3:0x33d93299e018b39",
+  "pid": "ChIJ0-yDRxerQjQROYsBnimTPQM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市松山區新聚里南京東路五段250巷2弄39號1樓右側"
+ },
+ {
+  "name": "Coffee Space 咖啡空間",
+  "rating": 4.7,
+  "reviews": 832,
+  "lat": 25.043493899999998,
+  "lng": 121.5428864,
+  "hex": "0x3442abda2052feb3:0x23d6f7c96d4cff26",
+  "pid": "ChIJs_5SINqrQjQRJv9Mbcn31iM",
+  "cats": [
+   "咖啡店",
+   "蒸餾咖啡吧"
+  ],
+  "addr": "臺北市大安區誠安里復興南路一段122巷6-3號"
+ },
+ {
+  "name": "根本在旅行-信義品牌概念店",
+  "rating": 4.6,
+  "reviews": 1315,
+  "lat": 25.0431582,
+  "lng": 121.5631859,
+  "hex": "0x3442ab02528004bb:0x7abc63753aa18772",
+  "pid": "ChIJuwSAUgKrQjQRcoehOnVjvHo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市信義區新仁里忠孝東路四段553巷22弄4-1號"
+ },
+ {
+  "name": "瑞帛咖啡Rebirth Coffee",
+  "rating": 4.5,
+  "reviews": 2435,
+  "lat": 25.0503626,
+  "lng": 121.56173349999999,
+  "hex": "0x34681ee310f5e9c3:0x94e6b6de7e0a267d",
+  "pid": "ChIJw-n1EOMeaDQRfSYKft625pQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市松山區吉祥里光復北路11巷85號"
+ },
+ {
+  "name": "ALL DAY ROASTING COMPANY 民生店",
+  "rating": 4.4,
+  "reviews": 5988,
+  "lat": 25.056864299999997,
+  "lng": 121.56023719999999,
+  "hex": "0x3442ab92d6b3634f:0x7b063d11bea47c46",
+  "pid": "ChIJT2Oz1pKrQjQRRnykvhE9Bns",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市松山區介壽里延壽街329號1樓"
+ },
+ {
+  "name": "南京貳叄咖啡 Nanjing23 Cafe",
+  "rating": 4.9,
+  "reviews": 384,
+  "lat": 25.052308999999997,
+  "lng": 121.5581002,
+  "hex": "0x3442abfb1ec63c3f:0x933d12417c54ee3f",
+  "pid": "ChIJPzzGHvurQjQRP-5UfEESPZM",
+  "cats": [
+   "咖啡店",
+   "藝廊咖啡廳",
+   "咖啡批發商",
+   "蒸餾咖啡吧"
+  ],
+  "addr": "臺北市松山區東光里南京東路五段23巷6弄1-5號"
+ },
+ {
+  "name": "The Platypus Cafe",
+  "rating": 4.6,
+  "reviews": 1122,
+  "lat": 25.0717975,
+  "lng": 121.57814979999999,
+  "hex": "0x3442ad6fd36a9917:0x516e285d7f9168d6",
+  "pid": "ChIJF5lq02-tQjQR1miRf10oblE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市內湖區湖元里陽光街321巷40號"
+ },
+ {
+  "name": "Olivia Coffee Roaster",
+  "rating": 4.5,
+  "reviews": 748,
+  "lat": 25.0385194,
+  "lng": 121.55597119999999,
+  "hex": "0x3442abc89bc39569:0xb080bb7dcaa3127f",
+  "pid": "ChIJaZXDm8irQjQRfxKjyn27gLA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": ", No. 50號光復南路346巷正聲里大安區臺北市106"
+ },
+ {
+  "name": "Barista Ray Coffee (台北店)",
+  "rating": 4.5,
+  "reviews": 893,
+  "lat": 25.0405469,
+  "lng": 121.55412989999999,
+  "hex": "0x3442ab0026ecb80b:0xa40d8adf4a02d393",
+  "pid": "ChIJC7jsJgCrQjQRk9MCSt-KDaQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市大安區車層里忠孝東路四段248巷11號"
+ }
+]

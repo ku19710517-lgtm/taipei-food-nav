@@ -1,0 +1,254 @@
+[
+ {
+  "name": "青禾鍋物",
+  "rating": 4.8,
+  "reviews": 2799,
+  "lat": 24.5654242,
+  "lng": 120.8188373,
+  "hex": "0x3469ad10bdc971eb:0xff138b90d876bbcf",
+  "pid": "ChIJ63HJvRCtaTQRz7t22JCLE_8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市建功里縣府路126號"
+ },
+ {
+  "name": "超有肉涮涮屋-苗栗店",
+  "rating": 4.9,
+  "reviews": 1631,
+  "lat": 24.558061,
+  "lng": 120.81664649999999,
+  "hex": "0x3469ab003d55a99f:0x8919fb7684a0bc81",
+  "pid": "ChIJn6lVPQCraTQRgbyghHb7GYk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市福麗里忠貞路16號"
+ },
+ {
+  "name": "火鍋世家 苗栗饒平店",
+  "rating": 4.8,
+  "reviews": 758,
+  "lat": 24.560854799999998,
+  "lng": 120.8176469,
+  "hex": "0x3469ad15086bb71f:0xc93ff5ec5530e965",
+  "pid": "ChIJH7drCBWtaTQRZekwVez1P8k",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市建功里饒平街24號"
+ },
+ {
+  "name": "貢鍋共鍋麻辣火鍋店",
+  "rating": 4.6,
+  "reviews": 3075,
+  "lat": 24.568412499999997,
+  "lng": 120.8230055,
+  "hex": "0x3469ad7b85d2fa9f:0x5c04dfdb706de8f8",
+  "pid": "ChIJn_rShXutaTQR-OhtcNvfBFw",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "苗栗縣苗栗市上苗里建中街61巷8號"
+ },
+ {
+  "name": "億品鍋 苗栗店",
+  "rating": 4.7,
+  "reviews": 648,
+  "lat": 24.5571406,
+  "lng": 120.82000199999999,
+  "hex": "0x3469ab001964c87b:0xb36c3484db53f895",
+  "pid": "ChIJe8hkGQCraTQRlfhT24Q0bLM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市青苗里至公路22號"
+ },
+ {
+  "name": "東門初火鍋-後龍自助吧鍋物|個人鍋物",
+  "rating": 4.7,
+  "reviews": 205,
+  "lat": 24.6140568,
+  "lng": 120.7895872,
+  "hex": "0x3469af217c030917:0x1a80b76628669a5f",
+  "pid": "ChIJFwkDfCGvaTQRX5pmKGa3gBo",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣後龍鎮中龍里東門街126號"
+ },
+ {
+  "name": "House V 好室鍋物-苗栗店",
+  "rating": 4.8,
+  "reviews": 1377,
+  "lat": 24.5625841,
+  "lng": 120.8208746,
+  "hex": "0x3469ad6e730d4259:0x89d4ed38b7c82cc1",
+  "pid": "ChIJWUINc26taTQRwSzItzjt1Ik",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市建功里府東路113號"
+ },
+ {
+  "name": "喫火鍋",
+  "rating": 4.1,
+  "reviews": 877,
+  "lat": 24.5663093,
+  "lng": 120.8168395,
+  "hex": "0x3469ac0fffffffff:0xa278404750a27ac1",
+  "pid": "ChIJ_____w-saTQRwXqiUEdAeKI",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "苗栗縣苗栗市北苗里自治路215號"
+ },
+ {
+  "name": "饗沐鍋物",
+  "rating": 4.7,
+  "reviews": 1028,
+  "lat": 24.613073099999998,
+  "lng": 120.7924599,
+  "hex": "0x3469af102c166ec1:0x3ca384f9f7d573dd",
+  "pid": "ChIJwW4WLBCvaTQR3XPV9_mEozw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣後龍鎮大庄里中山路187-1號"
+ },
+ {
+  "name": "一之賀鍋物",
+  "rating": 4.4,
+  "reviews": 879,
+  "lat": 24.566116899999997,
+  "lng": 120.8210955,
+  "hex": "0x3469ad785d06f823:0xb5764722b7fabeba",
+  "pid": "ChIJI_gGXXitaTQRur76tyJHdrU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市北苗里英才路22號"
+ },
+ {
+  "name": "鍋全日式涮涮鍋-苗栗店",
+  "rating": 4.1,
+  "reviews": 809,
+  "lat": 24.565869,
+  "lng": 120.8195497,
+  "hex": "0x3469adeb31b96045:0xbf8be122eb0d2329",
+  "pid": "ChIJRWC5MeutaTQRKSMN6yLhi78",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "苗栗縣苗栗市北苗里自治路60號"
+ },
+ {
+  "name": "億．吃到飽自助式火鍋",
+  "rating": 3.9,
+  "reviews": 458,
+  "lat": 24.5661111,
+  "lng": 120.8186111,
+  "hex": "0x140ee99eab21a535:0x35840d4294ebed98",
+  "pid": "ChIJNaUhq57pDhQRmO3rlEINhDU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市北苗里自治路90號"
+ },
+ {
+  "name": "萬福石頭火鍋",
+  "rating": 4.6,
+  "reviews": 23,
+  "lat": 24.563866899999997,
+  "lng": 120.82177089999999,
+  "hex": "0x3469ad6759ceb4c3:0xedf9905b906aff9f",
+  "pid": "ChIJw7TOWWetaTQRn_9qkFuQ-e0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市縣府路71號"
+ },
+ {
+  "name": "小蒙牛頂級麻辣養生鍋-苗栗忠孝店(二代店)",
+  "rating": 4.9,
+  "reviews": 961,
+  "lat": 24.5651357,
+  "lng": 120.81862179999999,
+  "hex": "0x3469adb712435cfd:0x2a807391d2440eb1",
+  "pid": "ChIJ_VxDEretaTQRsQ5E0pFzgCo",
+  "cats": [
+   "火鍋餐廳",
+   "燒烤餐廳"
+  ],
+  "addr": "苗栗縣苗栗市建功里忠孝路18號"
+ },
+ {
+  "name": "53番精緻火鍋",
+  "rating": 4.4,
+  "reviews": 186,
+  "lat": 24.5692389,
+  "lng": 120.81952109999999,
+  "hex": "0x3469ac0e3c28871f:0x33247eb812f34a8f",
+  "pid": "ChIJH4coPA6saTQRj0rzErh-JDM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市北苗里正發路53號"
+ },
+ {
+  "name": "洄饗極の鍋物 苗栗店",
+  "rating": 4.2,
+  "reviews": 685,
+  "lat": 24.5659991,
+  "lng": 120.8140907,
+  "hex": "0x3469adddf4108693:0x2c994f72c322d225",
+  "pid": "ChIJk4YQ9N2taTQRJdIiw3JPmSw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市福麗里國華路973號"
+ },
+ {
+  "name": "綠園日式涮涮鍋",
+  "rating": 4.6,
+  "reviews": 310,
+  "lat": 24.5647609,
+  "lng": 120.8166469,
+  "hex": "0x3469ac09fe9c55c3:0x73ab770681710b5b",
+  "pid": "ChIJw1Wc_gmsaTQRWwtxgQZ3q3M",
+  "cats": [
+   "涮涮鍋餐廳",
+   "壽喜燒和日式火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市北苗里北安街166號"
+ },
+ {
+  "name": "石二鍋 苗栗萬家福店",
+  "rating": 4.7,
+  "reviews": 979,
+  "lat": 24.5737588,
+  "lng": 120.8176455,
+  "hex": "0x3469ad2af9608ec5:0xd2f53335c193c029",
+  "pid": "ChIJxY5g-SqtaTQRKcCTwTUz9dI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市文聖里國華路599號"
+ },
+ {
+  "name": "湯䊾mini鍋物",
+  "rating": 4.2,
+  "reviews": 27,
+  "lat": 24.5601098,
+  "lng": 120.8176343,
+  "hex": "0x3469ad50d1cd4ce1:0xb87b25bee243b250",
+  "pid": "ChIJ4UzN0VCtaTQRULJD4r4le7g",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市府前路142號"
+ }
+]

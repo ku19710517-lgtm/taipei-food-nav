@@ -1,0 +1,274 @@
+[
+ {
+  "name": "萃年華",
+  "rating": 4.7,
+  "reviews": 288,
+  "lat": 25.1701701,
+  "lng": 121.4394803,
+  "hex": "0x3442a58a2c367267:0x25776b7c067c9502",
+  "pid": "ChIJZ3I2LIqlQjQRApV8BnxrdyU",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "新北市淡水區民安里中正路123號"
+ },
+ {
+  "name": "四十年老店-淡水名產甜不辣",
+  "rating": 4.4,
+  "reviews": 61,
+  "lat": 25.1704284,
+  "lng": 121.4449063,
+  "hex": "0x3442a563c35e8b91:0x651b21a8c4b25ed4",
+  "pid": "ChIJkYtew2OlQjQR1F6yxKghG2U",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "新北市淡水區長庚里清水街28號"
+ },
+ {
+  "name": "淡江府城小吃-小上海香酥雞",
+  "rating": 4.8,
+  "reviews": 27,
+  "lat": 25.1775631,
+  "lng": 121.4509978,
+  "hex": "0x3442affe3bc97391:0x37ecd256cad28e3b",
+  "pid": "ChIJkXPJO_6vQjQRO47SylbS7Dc",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "新北市淡水區北新路184巷64號"
+ },
+ {
+  "name": "豆輔庄 經典台味小吃 新莊總店",
+  "rating": 4.7,
+  "reviews": 224,
+  "lat": 25.0342584,
+  "lng": 121.4529292,
+  "hex": "0x3442a9303f15b9ed:0xc8618c9fb346afb2",
+  "pid": "ChIJ7bkVPzCpQjQRsq9Gs5-MYcg",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "新北市新莊區新莊路315號"
+ },
+ {
+  "name": "江記小吃",
+  "rating": 4.7,
+  "reviews": 296,
+  "lat": 25.1710703,
+  "lng": 121.4418645,
+  "hex": "0x3442a559c4535b11:0x88b1b2f706734fb1",
+  "pid": "ChIJEVtTxFmlQjQRsU9zBveysYg",
+  "cats": [
+   "亞洲 Fusion 菜餐廳"
+  ],
+  "addr": "新北市淡水區清文里原德路3號1 樓"
+ },
+ {
+  "name": "淡水林記肉圓",
+  "rating": 4.5,
+  "reviews": 337,
+  "lat": 25.170627,
+  "lng": 121.4471641,
+  "hex": "0x3442aff7fe4e7b5b:0xecb98db132c1b2b1",
+  "pid": "ChIJW3tO_vevQjQRsbLBMrGNuew",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新北市淡水區幸福里水源街一段122巷37號"
+ },
+ {
+  "name": "八里開心果園美食",
+  "rating": 4.6,
+  "reviews": 1426,
+  "lat": 25.124426699999997,
+  "lng": 121.40832189999999,
+  "hex": "0x3442a5c9acf4dc79:0xdf2279b886445a83",
+  "pid": "ChIJedz0rMmlQjQRg1pEhrh5It8",
+  "cats": [
+   "餐廳",
+   "農場"
+  ],
+  "addr": "新北市八里區荖阡坑路69號"
+ },
+ {
+  "name": "日興小吃",
+  "rating": 4.3,
+  "reviews": 81,
+  "lat": 25.179458699999998,
+  "lng": 121.44241099999999,
+  "hex": "0x3442a5545113cce3:0xd141549e75c34c63",
+  "pid": "ChIJ48wTUVSlQjQRY0zDdZ5UQdE",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新北市淡水區新興里中山北路一段247巷92號"
+ },
+ {
+  "name": "新莊夜市台南美食澎湖小吃",
+  "rating": 4.4,
+  "reviews": 119,
+  "lat": 25.019192,
+  "lng": 121.423407,
+  "hex": "0x3442a96f463fd8f3:0x98179f0cec10974e",
+  "pid": "ChIJ89g_Rm-pQjQRTpcQ7AyfF5g",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新北市新莊區成德里八德街163號"
+ },
+ {
+  "name": "Buona Pasta 水源店",
+  "rating": 4.6,
+  "reviews": 647,
+  "lat": 25.173845,
+  "lng": 121.45195199999999,
+  "hex": "0x3442affbfae2ef35:0xea857f4d91971630",
+  "pid": "ChIJNe_i-vuvQjQRMBaXkU1_heo",
+  "cats": [
+   "意大利餐廳",
+   "意大利麵食店",
+   "餐廳"
+  ],
+  "addr": "新北市淡水區學府里水源街二段74巷25號"
+ },
+ {
+  "name": "臺北港生炒鴨肉羹",
+  "rating": 4.4,
+  "reviews": 460,
+  "lat": 25.147537699999997,
+  "lng": 121.40015509999999,
+  "hex": "0x3442a5fec1b1d85f:0xf2d5b80327536384",
+  "pid": "ChIJX9ixwf6lQjQRhGNTJwO41fI",
+  "cats": [
+   "小食/零食吧",
+   "中式麵食店",
+   "美食廣場",
+   "午餐餐廳",
+   "外送速遞餐廳",
+   "餐廳",
+   "湯羹餐廳"
+  ],
+  "addr": "新北市八里區中山路二段335號"
+ },
+ {
+  "name": "盤食小吃",
+  "rating": 4.6,
+  "reviews": 247,
+  "lat": 25.178321099999998,
+  "lng": 121.44762109999999,
+  "hex": "0x3442afa41ce4993f:0x20a3ff3fadd95e96",
+  "pid": "ChIJP5nkHKSvQjQRll7ZrT__oyA",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "新北市淡水區北新里北新路112號1樓"
+ },
+ {
+  "name": "好吃刈包糯米腸",
+  "rating": 4.5,
+  "reviews": 90,
+  "lat": 25.177787799999997,
+  "lng": 121.44921009999999,
+  "hex": "0x3442b00260a44935:0x8c65c93d22420499",
+  "pid": "ChIJNUmkYAKwQjQRmQRCIj3JZYw",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新北市淡水區北新里北新路182巷13號"
+ },
+ {
+  "name": "淡水經濟小吃",
+  "rating": 4.2,
+  "reviews": 352,
+  "lat": 25.1707602,
+  "lng": 121.44717999999999,
+  "hex": "0x3442aff821d6ae73:0xc788313e94181fca",
+  "pid": "ChIJc67WIfivQjQRyh8YlD4xiMc",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "新北市淡水區幸福里水源街一段122巷34號"
+ },
+ {
+  "name": "興福小吃",
+  "rating": 4.4,
+  "reviews": 99,
+  "lat": 25.1628169,
+  "lng": 121.49021049999999,
+  "hex": "0x3442af9ae9b73b6d:0xe2c54c6b9730e443",
+  "pid": "ChIJbTu36ZqvQjQRQ-Qwl2tMxeI",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "新北市淡水區 No. 31"
+ },
+ {
+  "name": "半坪屋手工糯米腸",
+  "rating": 4.1,
+  "reviews": 1337,
+  "lat": 25.1702564,
+  "lng": 121.4390694,
+  "hex": "0x3442a559a06b219d:0xa9db1674f95dd8c4",
+  "pid": "ChIJnSFroFmlQjQRxNhd-XQW26k",
+  "cats": [
+   "台灣餐廳",
+   "小吃店"
+  ],
+  "addr": "新北市淡水區民安里中正路135-3號阿婆鐵蛋巷子內號旁"
+ },
+ {
+  "name": "妙味香阿給",
+  "rating": 4.3,
+  "reviews": 170,
+  "lat": 25.1781155,
+  "lng": 121.445461,
+  "hex": "0x3442a555899f3425:0xd5b9bfa5b334eb1f",
+  "pid": "ChIJJTSfiVWlQjQRH-s0s6W_udU",
+  "cats": [
+   "餐廳",
+   "熟食店"
+  ],
+  "addr": "新北市淡水區水碓里北新路41號"
+ },
+ {
+  "name": "解懮食堂",
+  "rating": 4.6,
+  "reviews": 123,
+  "lat": 25.169912999999998,
+  "lng": 121.4398179,
+  "hex": "0x3442a51a166e8e97:0x3d6765b752f2bdfb",
+  "pid": "ChIJl45uFhqlQjQR-73yUrdlZz0",
+  "cats": [
+   "食堂與定食餐廳",
+   "中菜館"
+  ],
+  "addr": "新北市淡水區民安里中正路115號"
+ },
+ {
+  "name": "鮮來鮮道台灣傳統小吃",
+  "rating": 4.4,
+  "reviews": 175,
+  "lat": 25.1263149,
+  "lng": 121.45228189999999,
+  "hex": "0x3442afd2528888b5:0x90c186dac821fdac",
+  "pid": "ChIJtYiIUtKvQjQRrP0hyNqGwZA",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新北市八里區龍源里龍米路一段119號"
+ },
+ {
+  "name": "新翠園美食",
+  "rating": 4.2,
+  "reviews": 598,
+  "lat": 25.176100899999998,
+  "lng": 121.4264302,
+  "hex": "0x3442a5489ae3823d:0x52b8c8004f327a36",
+  "pid": "ChIJPYLjmkilQjQRNnoyTwDIuFI",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "新北市淡水區油車里中正路一段5號"
+ }
+]

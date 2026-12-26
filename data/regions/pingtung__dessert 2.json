@@ -1,0 +1,281 @@
+[
+ {
+  "name": "甜海子（枂可甜點）",
+  "rating": 4.9,
+  "reviews": 462,
+  "lat": 22.661952199999998,
+  "lng": 120.513593,
+  "hex": "0x346e17bfcb7758c1:0x208c77e0a3af9684",
+  "pid": "ChIJwVh3y78XbjQRhJavo-B3jCA",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市瑞光里安心四橫巷117號"
+ },
+ {
+  "name": "mimi köri cafe ミミ小秘密 (蛋糕甜點咖啡)不定休；6/24(三)店休一日",
+  "rating": 4.4,
+  "reviews": 6789,
+  "lat": 22.676119399999997,
+  "lng": 120.4996961,
+  "hex": "0x346e1793fa20a523:0xa653ff891a5ec423",
+  "pid": "ChIJI6Ug-pMXbjQRI8ReGon_U6Y",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市民享路173號"
+ },
+ {
+  "name": "[ No.6 Dessert ] 清風巷6號。甜點",
+  "rating": 4.9,
+  "reviews": 1161,
+  "lat": 22.676336499999998,
+  "lng": 120.5015202,
+  "hex": "0x346e17cb3442da81:0x89d717e38f8f4801",
+  "pid": "ChIJgdpCNMsXbjQRAUiPj-MX14k",
+  "cats": [
+   "甜品店",
+   "藝廊咖啡廳",
+   "餅店",
+   "咖啡店",
+   "茶藝館"
+  ],
+  "addr": "屏東縣屏東市豐田里廣東路258巷23號"
+ },
+ {
+  "name": "栗子LiZi cafe（甜點咖啡店)",
+  "rating": 4.8,
+  "reviews": 741,
+  "lat": 22.6761055,
+  "lng": 120.49968589999999,
+  "hex": "0x346e1787e48b152d:0xd8588e7074e15241",
+  "pid": "ChIJLRWL5IcXbjQRQVLhdHCOWNg",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市興樂里市民享路171號"
+ },
+ {
+  "name": "窗花手工甜點咖啡",
+  "rating": 4.8,
+  "reviews": 1611,
+  "lat": 22.6630976,
+  "lng": 120.505494,
+  "hex": "0x346e17f4c891f5b7:0xd7468d857b7f8e52",
+  "pid": "ChIJt_WRyPQXbjQRUo5_e4WNRtc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市瑞光里民生路57巷5號"
+ },
+ {
+  "name": "穗見食甜坊",
+  "rating": 4.8,
+  "reviews": 281,
+  "lat": 22.677459,
+  "lng": 120.4827852,
+  "hex": "0x346e171697e64f49:0x8577dddc6cb6a03c",
+  "pid": "ChIJSU_mlxYXbjQRPKC2bNzdd4U",
+  "cats": [
+   "甜品店",
+   "甜品自助餐",
+   "無酒精飲料店"
+  ],
+  "addr": "屏東縣屏東市永城里康定街27-1號"
+ },
+ {
+  "name": "屏東/本質咖啡BottomCoffee | 精品咖啡/甜點鹹點｜",
+  "rating": 4.8,
+  "reviews": 597,
+  "lat": 22.6641984,
+  "lng": 120.50279839999999,
+  "hex": "0x346e1735b2c4faaf:0x36e40be49af4d59c",
+  "pid": "ChIJr_rEsjUXbjQRnNX0muQL5DY",
+  "cats": [
+   "咖啡店",
+   "咖啡批發商",
+   "食品批發店"
+  ],
+  "addr": "屏東縣屏東市瑞光里民生路61巷10號"
+ },
+ {
+  "name": "YX.19永玖甜點(預約制無現貨）(屏東長治)",
+  "rating": 4.7,
+  "reviews": 75,
+  "lat": 22.6729599,
+  "lng": 120.51273409999999,
+  "hex": "0x346e1702352ec831:0xf607ba372b4372b0",
+  "pid": "ChIJMcguNQIXbjQRsHJDKze6B_Y",
+  "cats": [
+   "甜品店",
+   "朱古力店"
+  ],
+  "addr": "屏東縣長治鄉潭頭村永興路19號"
+ },
+ {
+  "name": "迷乳酪烘焙屋47743828/屏東美食 屏東甜點 屏東蛋糕 屏東伴手禮 里港美食 里港甜點 里港蛋糕 里港伴手禮",
+  "rating": 4.3,
+  "reviews": 415,
+  "lat": 22.7815711,
+  "lng": 120.48889949999999,
+  "hex": "0x346e15a5b46df497:0xb5aa8da9ffd0571c",
+  "pid": "ChIJl_RttKUVbjQRHFfQ_6mNqrU",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "屏東縣里港鄉過江村過江路67-27號"
+ },
+ {
+  "name": "KEKI DESSERT",
+  "rating": 4.8,
+  "reviews": 109,
+  "lat": 22.8863628,
+  "lng": 120.4809298,
+  "hex": "0x346e6bc3230379ff:0xfc1413219c04b264",
+  "pid": "ChIJ_3kDI8NrbjQRZLIEnCETFPw",
+  "cats": [
+   "甜品店",
+   "外帶咖啡專賣店",
+   "無酒精飲料店"
+  ],
+  "addr": "高雄市旗山區復新街66巷27號"
+ },
+ {
+  "name": "糰 手作 Dessert&Cafe",
+  "rating": 4.3,
+  "reviews": 588,
+  "lat": 22.686576799999997,
+  "lng": 120.4749428,
+  "hex": "0x346e178300000001:0x52974e7fb84b47a7",
+  "pid": "ChIJAQAAAIMXbjQRp0dLuH9Ol1I",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣屏東市崇蘭里崇朝一路112號一樓"
+ },
+ {
+  "name": "必勝烘焙研製所",
+  "rating": 4.9,
+  "reviews": 1522,
+  "lat": 22.677998,
+  "lng": 120.4840105,
+  "hex": "0x346e17f8cddf0f7d:0x973d30f1ecf06521",
+  "pid": "ChIJfQ_fzfgXbjQRIWXw7PEwPZc",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "食品及飲料顧問"
+  ],
+  "addr": "屏東縣屏東市永城里必勝巷1號"
+ },
+ {
+  "name": "吃貨胖子",
+  "rating": 4.4,
+  "reviews": 954,
+  "lat": 22.6753176,
+  "lng": 120.4908653,
+  "hex": "0x346e178982fd34c5:0x1da8932e3adde9ad",
+  "pid": "ChIJxTT9gokXbjQRrendOi6TqB0",
+  "cats": [
+   "甜品店",
+   "熟食店"
+  ],
+  "addr": "屏東縣屏東市公園里北平路2-1號"
+ },
+ {
+  "name": "暖日常 Warm Daily(無訂位，可預留甜點、外帶)",
+  "rating": 4.8,
+  "reviews": 772,
+  "lat": 22.676635299999997,
+  "lng": 120.4874198,
+  "hex": "0x346e17aa3eaee06b:0x2e359dbd7fc5981",
+  "pid": "ChIJa-CuPqoXbjQRgVn819tZ4wI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市大同里忠孝路161號"
+ },
+ {
+  "name": "沒有名字的甜點工作室",
+  "rating": 4.9,
+  "reviews": 316,
+  "lat": 22.5477946,
+  "lng": 120.5370076,
+  "hex": "0x346e21006a032de3:0x6e01bf01daf2bbaa",
+  "pid": "ChIJ4y0DagAhbjQRqrvy2gG_AW4",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣潮州鎮新榮里昌明路41號"
+ },
+ {
+  "name": "嘶內嗑布丁",
+  "rating": 4.9,
+  "reviews": 80,
+  "lat": 22.5747127,
+  "lng": 120.5245101,
+  "hex": "0x346e19a4972a0ef9:0x60e803038e292010",
+  "pid": "ChIJ-Q4ql6QZbjQRECApjgMD6GA",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣竹田鄉洲中路42-1號"
+ },
+ {
+  "name": "Bonbon cafe",
+  "rating": 4.5,
+  "reviews": 1338,
+  "lat": 22.6759272,
+  "lng": 120.5033517,
+  "hex": "0x346e17949ee7bb2f:0x27b6d6bfa2ec79fa",
+  "pid": "ChIJL7vnnpQXbjQR-nnsor_Wtic",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市豐田里建豐路253巷2弄15號"
+ },
+ {
+  "name": "滔滔甜點日常TOTAL DESSERT（預約制）",
+  "rating": 4.8,
+  "reviews": 34,
+  "lat": 22.648314,
+  "lng": 120.5500027,
+  "hex": "0x346e22b5692c99f1:0xffacb17f71031639",
+  "pid": "ChIJ8ZksabUibjQRORYDcX-xrP8",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": ", No. 433號永興巷竹圍村內埔鄉屏東縣912"
+ },
+ {
+  "name": "菜寮豆花",
+  "rating": 4.6,
+  "reviews": 278,
+  "lat": 22.8514339,
+  "lng": 120.60258429999999,
+  "hex": "0x346e40df342920d7:0x4577424083636d75",
+  "pid": "ChIJ1yApNN9AbjQRdW1jg0BCd0U",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣高樹鄉菜寮村向川路21號"
+ },
+ {
+  "name": "驛前大和頓物所",
+  "rating": 4.2,
+  "reviews": 12099,
+  "lat": 22.586586399999998,
+  "lng": 120.5402123,
+  "hex": "0x346e2212bb9477e9:0x14cb9469e87c8380",
+  "pid": "ChIJ6XeUuxIibjQRgIN86GmUyxQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣竹田鄉履豐村豐明路26號"
+ }
+]

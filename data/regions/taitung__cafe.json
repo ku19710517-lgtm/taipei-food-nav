@@ -1,0 +1,258 @@
+[
+ {
+  "name": "Princeken Coffee 普林斯肯咖啡館",
+  "rating": 4.7,
+  "reviews": 1316,
+  "lat": 22.7526746,
+  "lng": 121.14932209999999,
+  "hex": "0x346fb927c3f3255f:0x1d0c097fbdd0ff4f",
+  "pid": "ChIJXyXzwye5bzQRT__QvX8JDB0",
+  "cats": [
+   "咖啡店",
+   "早午餐餐廳",
+   "外帶咖啡專賣店"
+  ],
+  "addr": "臺東縣臺東市中山里光明路239號"
+ },
+ {
+  "name": "墾墨咖啡 Community Cafe'（Last Order 17:00)",
+  "rating": 4.5,
+  "reviews": 4983,
+  "lat": 22.775745,
+  "lng": 121.12844399999999,
+  "hex": "0x346fb97906949df5:0xb2174944687413d7",
+  "pid": "ChIJ9Z2UBnm5bzQR1xN0aERJF7I",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣臺東市台東市更生路1208號"
+ },
+ {
+  "name": "薄荷巴黎 Coffee House 台東咖啡店&民宿（台東縣合法民宿字第：1671）",
+  "rating": 4.8,
+  "reviews": 5088,
+  "lat": 22.762404,
+  "lng": 121.144449,
+  "hex": "0x346fb96bb9945ac7:0x13ccac44ecbe42b4",
+  "pid": "ChIJx1qUuWu5bzQRtEK-7ESszBM",
+  "cats": [
+   "咖啡店",
+   "民宿"
+  ],
+  "addr": "臺東縣臺東市民生里傳廣路234巷11號"
+ },
+ {
+  "name": "海特咖啡館",
+  "rating": 4.8,
+  "reviews": 2083,
+  "lat": 22.760894999999998,
+  "lng": 121.14319979999999,
+  "hex": "0x346fb94b34eedd77:0x912c578702286de6",
+  "pid": "ChIJd93uNEu5bzQR5m0oAodXLJE",
+  "cats": [
+   "咖啡店",
+   "早午餐餐廳",
+   "餐廳"
+  ],
+  "addr": "臺東縣臺東市民族里武昌街96號"
+ },
+ {
+  "name": "Mese Coffee 草月咖啡館",
+  "rating": 4.7,
+  "reviews": 1494,
+  "lat": 22.757817,
+  "lng": 121.15482619999999,
+  "hex": "0x346fb947381487d5:0xe49d5240e208ce63",
+  "pid": "ChIJ1YcUOEe5bzQRY84I4kBSneQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣臺東市中正里仁德街54號"
+ },
+ {
+  "name": "Blue coffee藍灣咖啡 中山店",
+  "rating": 4.6,
+  "reviews": 771,
+  "lat": 22.757570599999998,
+  "lng": 121.1527747,
+  "hex": "0x346fb95199b93bcd:0x680326c472716541",
+  "pid": "ChIJzTu5mVG5bzQRQWVxcsQmA2g",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣臺東市台東市中山路196號"
+ },
+ {
+  "name": "輕．咖啡",
+  "rating": 4.8,
+  "reviews": 362,
+  "lat": 22.7640739,
+  "lng": 121.1398603,
+  "hex": "0x346fb9b514d809a3:0x2d61b28ad41bfc77",
+  "pid": "ChIJownYFLW5bzQRd_wb1IqyYS0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣臺東市中心里更生路511號"
+ },
+ {
+  "name": "艾蘭哥爾藝文咖啡館",
+  "rating": 4.9,
+  "reviews": 1355,
+  "lat": 22.7641712,
+  "lng": 121.15032389999999,
+  "hex": "0x346fb99db73aa0cd:0xff12913793dd9be1",
+  "pid": "ChIJzaA6t525bzQR4ZvdkzeREv8",
+  "cats": [
+   "咖啡店",
+   "公司辦公室"
+  ],
+  "addr": "臺東縣臺東市新生里浙江路350號小文創教室1樓"
+ },
+ {
+  "name": "海玥咖啡廳",
+  "rating": 4.6,
+  "reviews": 725,
+  "lat": 22.8597957,
+  "lng": 121.1996161,
+  "hex": "0x346fa30071863cad:0x31665be267e8b0a0",
+  "pid": "ChIJrTyGcQCjbzQRoLDoZ-JbZjE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣東河鄉都蘭村31-1號"
+ },
+ {
+  "name": "MARGIN - coffee & apt （民宿訂房請點「網站」；咖啡廳營業時間如下）",
+  "rating": 4.8,
+  "reviews": 556,
+  "lat": 22.769937199999998,
+  "lng": 121.13374019999999,
+  "hex": "0x346fb94a4a3d18f3:0x9868c33c289763ce",
+  "pid": "ChIJ8xg9Skq5bzQRzmOXKDzDaJg",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣臺東市南榮里更生路849巷8號"
+ },
+ {
+  "name": "珈琲小美",
+  "rating": 4.9,
+  "reviews": 1223,
+  "lat": 22.7565861,
+  "lng": 121.15333059999999,
+  "hex": "0x346fb99d8684ca4f:0xf88da31ee8f0ed21",
+  "pid": "ChIJT8qEhp25bzQRIe3w6B6jjfg",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣臺東市中正里光明路65號"
+ },
+ {
+  "name": "2號咖啡",
+  "rating": 4.6,
+  "reviews": 826,
+  "lat": 22.752962099999998,
+  "lng": 121.1528829,
+  "hex": "0x346fb9c347c3bce9:0x355126df5b041b5",
+  "pid": "ChIJ6bzDR8O5bzQRtUGw9W0SVQM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣臺東市台東市福建路178號"
+ },
+ {
+  "name": "藍色海灣",
+  "rating": 4.7,
+  "reviews": 3529,
+  "lat": 22.8593004,
+  "lng": 121.2000504,
+  "hex": "0x346fa3d049767fcf:0x907d650928a98ead",
+  "pid": "ChIJz392SdCjbzQRrY6pKAllfZA",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "臺東縣東河鄉都蘭村1之2號"
+ },
+ {
+  "name": "青蔦菓子咖啡",
+  "rating": 4.7,
+  "reviews": 1352,
+  "lat": 22.7506021,
+  "lng": 121.14981929999999,
+  "hex": "0x346fb93f3b94ffb9:0xc06021caa3da0457",
+  "pid": "ChIJuf-UOz-5bzQRVwTao8ohYMA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣臺東市台東市中華路一段559巷4號"
+ },
+ {
+  "name": "山木 SunMoon",
+  "rating": 4.9,
+  "reviews": 691,
+  "lat": 22.732954799999998,
+  "lng": 121.1149446,
+  "hex": "0x346fb90e43db2643:0x6cc07376eac9d0ab",
+  "pid": "ChIJQybbQw65bzQRq9DJ6nZzwGw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣臺東市台東市中華路四段99號"
+ },
+ {
+  "name": "岸站咖啡",
+  "rating": 4.8,
+  "reviews": 1079,
+  "lat": 22.6928508,
+  "lng": 121.02110959999999,
+  "hex": "0x346fc916437bdfef:0x3c0338ec635a4600",
+  "pid": "ChIJ7997QxbJbzQRAEZaY-w4Azw",
+  "cats": [
+   "餐廳",
+   "貓咪咖啡廳",
+   "咖啡店"
+  ],
+  "addr": "臺東縣卑南鄉溫泉村龍泉路13之一號"
+ },
+ {
+  "name": "Cham café",
+  "rating": 4.1,
+  "reviews": 266,
+  "lat": 22.7927221,
+  "lng": 121.1244832,
+  "hex": "0x346fbb5a677f8d55:0x2d5a9e340806d14c",
+  "pid": "ChIJVY1_Z1q7bzQRTNEGCDSeWi0",
+  "cats": [
+   "咖啡店",
+   "輕食餐廳"
+  ],
+  "addr": "臺東縣臺東市岩灣里新站路260號1樓"
+ },
+ {
+  "name": "cheela 小屋咖啡館",
+  "rating": 4.4,
+  "reviews": 3678,
+  "lat": 22.758771,
+  "lng": 121.1405654,
+  "hex": "0x346fb913374ec96d:0xc41a014421778408",
+  "pid": "ChIJbclONxO5bzQRCIR3IUQBGsQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣臺東市民族里新生路395-1號"
+ },
+ {
+  "name": "可可娜咖啡",
+  "rating": 4.5,
+  "reviews": 10839,
+  "lat": 22.8370715,
+  "lng": 121.1865024,
+  "hex": "0x346fbda17254cddd:0xcf28f2ea460bfd61",
+  "pid": "ChIJ3c1UcqG9bzQRYf0LRuryKM8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣卑南鄉杉原22號"
+ }
+]

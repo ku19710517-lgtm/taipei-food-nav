@@ -1,0 +1,268 @@
+[
+ {
+  "name": "一畝石鍋 彰化店",
+  "rating": 4.8,
+  "reviews": 475,
+  "lat": 24.062656699999998,
+  "lng": 120.5430933,
+  "hex": "0x3469396260ecbc6f:0x20886753c6930d6d",
+  "pid": "ChIJb7zsYGI5aTQRbQ2TxlNniCA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市延平路288號"
+ },
+ {
+  "name": "樂釜 Love Hot Pot 極上鍋物(彰化店)",
+  "rating": 4.9,
+  "reviews": 1389,
+  "lat": 24.065665499999998,
+  "lng": 120.5353981,
+  "hex": "0x346939e99e07a555:0x32e35a5aa4882b9b",
+  "pid": "ChIJVaUHnuk5aTQRmyuIpFpa4zI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市南瑤里四維路69巷38號"
+ },
+ {
+  "name": "湯旺回轉火鍋彰化店",
+  "rating": 4.7,
+  "reviews": 223,
+  "lat": 24.0665366,
+  "lng": 120.53717909999999,
+  "hex": "0x3469392b7bc2dfa7:0x2fd93cf6e1f97cdf",
+  "pid": "ChIJp9_Ceys5aTQR33z54fY82S8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市南瑤里民族路37號"
+ },
+ {
+  "name": "五鮮級2.0自助吧吃到飽-彰化中正店",
+  "rating": 4.7,
+  "reviews": 555,
+  "lat": 24.066785,
+  "lng": 120.53507409999999,
+  "hex": "0x346939b471e58f47:0x3eb35bb11538620e",
+  "pid": "ChIJR4_lcbQ5aTQRDmI4FbFbsz4",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市南瑤里中正路二段687號"
+ },
+ {
+  "name": "億品鍋彰化中正店",
+  "rating": 4.8,
+  "reviews": 741,
+  "lat": 24.0666492,
+  "lng": 120.5347585,
+  "hex": "0x346939c8c5dfa631:0x53b7675caa155fdc",
+  "pid": "ChIJMabfxcg5aTQR3F8Vqlxnt1M",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市南瑤里中正路二段680-1號"
+ },
+ {
+  "name": "沐日食光",
+  "rating": 4.6,
+  "reviews": 735,
+  "lat": 24.0853835,
+  "lng": 120.55698269999999,
+  "hex": "0x34693974e463aa7f:0x7c5c816051982b5b",
+  "pid": "ChIJf6pj5HQ5aTQRWyuYUWCBXHw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市中山路三段148號"
+ },
+ {
+  "name": "這一小鍋 彰化旭光店(最後收客20:50）【呷Bar店】",
+  "rating": 4.9,
+  "reviews": 736,
+  "lat": 24.0708412,
+  "lng": 120.5448679,
+  "hex": "0x346939000b7b460d:0x430bc9a70b593f80",
+  "pid": "ChIJDUZ7CwA5aTQRgD9ZC6fJC0M",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市光南里旭光路257號"
+ },
+ {
+  "name": "十二段鍋物堂 | 彰化店",
+  "rating": 4.6,
+  "reviews": 3359,
+  "lat": 24.069493299999998,
+  "lng": 120.5478845,
+  "hex": "0x3469388c7f18280d:0x49a8b3b74b9a007e",
+  "pid": "ChIJDSgYf4w4aTQRfgCaS7ezqEk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市介壽里介壽北路113號"
+ },
+ {
+  "name": "不時不食清鍋物",
+  "rating": 4.5,
+  "reviews": 2201,
+  "lat": 24.080278,
+  "lng": 120.530062,
+  "hex": "0x3469389d182b7fd9:0x1244781334ec4b6f",
+  "pid": "ChIJ2X8rGJ04aTQRb0vsNBN4RBI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市西勢里金馬路三段441號"
+ },
+ {
+  "name": "鬥陣滾鍋物彰化店",
+  "rating": 4.7,
+  "reviews": 599,
+  "lat": 24.0765101,
+  "lng": 120.5440555,
+  "hex": "0x34693891e8ea3bc3:0xbf8df262feb63401",
+  "pid": "ChIJwzvq6JE4aTQRATS2_mLyjb8",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市大同里中山路二段429號"
+ },
+ {
+  "name": "燒瓶子。大肆の鍋 彰化店",
+  "rating": 4.9,
+  "reviews": 3835,
+  "lat": 24.066007,
+  "lng": 120.53558,
+  "hex": "0x346939b5c9c38e81:0x736cdcd68a54aaad",
+  "pid": "ChIJgY7DybU5aTQRrapUitbcbHM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市四維路69巷26號"
+ },
+ {
+  "name": "對馬涮涮屋 彰化店",
+  "rating": 4.5,
+  "reviews": 1523,
+  "lat": 24.0734712,
+  "lng": 120.5435581,
+  "hex": "0x346939ae4db72083:0x2930ae632db877f0",
+  "pid": "ChIJgyC3Ta45aTQR8He4LWOuMCk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市華北里中山路二段358號"
+ },
+ {
+  "name": "森饗鍋物 senn shabu彰化和美館｜胡椒豬肚｜秘製石頭鍋｜麻辣鍋｜酸菜白肉｜牛奶鍋｜假日下午不休息",
+  "rating": 4.9,
+  "reviews": 1195,
+  "lat": 24.1081139,
+  "lng": 120.4972117,
+  "hex": "0x34694788758805b1:0x3922ae51068e71f4",
+  "pid": "ChIJsQWIdYhHaTQR9HGOBlGuIjk",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "彰化縣和美鎮山犁里愛華路325號"
+ },
+ {
+  "name": "HOUSE V 好室鍋物-彰化店（21:30最後點餐時間）",
+  "rating": 4.6,
+  "reviews": 1607,
+  "lat": 24.0903551,
+  "lng": 120.538598,
+  "hex": "0x3469399d2d87a6c3:0x7a95e3d6183bccd7",
+  "pid": "ChIJw6aHLZ05aTQR18w7GNbjlXo",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "彰化縣彰化市新興里彰新路一段68-1號"
+ },
+ {
+  "name": "藝鍋物-永安店",
+  "rating": 4.7,
+  "reviews": 305,
+  "lat": 24.089167099999997,
+  "lng": 120.5437225,
+  "hex": "0x346939f4268800b1:0x533050f221b20d1a",
+  "pid": "ChIJsQCIJvQ5aTQRGg2yIfJQMFM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市下廍里永安街255號"
+ },
+ {
+  "name": "肉多多火鍋-彰化旭光店",
+  "rating": 4.7,
+  "reviews": 1119,
+  "lat": 24.0715625,
+  "lng": 120.54091079999999,
+  "hex": "0x346939473c030507:0x4de5bf39ba13c537",
+  "pid": "ChIJBwUDPEc5aTQRN8UTujm_5U0",
+  "cats": [
+   "火鍋餐廳",
+   "自助餐廳",
+   "餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市福安里旭光西路66號"
+ },
+ {
+  "name": "偷鍋和牛野菜放題-彰化和美店",
+  "rating": 4.6,
+  "reviews": 1472,
+  "lat": 24.109099699999998,
+  "lng": 120.4937997,
+  "hex": "0x346947d0c382d54f:0x92f9ab29c1c10e49",
+  "pid": "ChIJT9WCw9BHaTQRSQ7BwSmr-ZI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣和美鎮仁愛里道周路517號"
+ },
+ {
+  "name": "三代汕頭火鍋",
+  "rating": 4.9,
+  "reviews": 350,
+  "lat": 24.085582,
+  "lng": 120.57475099999999,
+  "hex": "0x3469390050f1a1cd:0x65b1777351eeeb2e",
+  "pid": "ChIJzaHxUAA5aTQRLuvuUXN3sWU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "彰化縣彰化市福山里彰南路一段390號"
+ },
+ {
+  "name": "禾聚鍋物/自助吧放題/彰化火鍋",
+  "rating": 4.7,
+  "reviews": 40,
+  "lat": 24.0664402,
+  "lng": 120.5357135,
+  "hex": "0x34693971e93e35c3:0x3d9bb4d959339010",
+  "pid": "ChIJwzU-6XE5aTQREJAzWdm0mz0",
+  "cats": [
+   "自助餐廳"
+  ],
+  "addr": "彰化縣彰化市四維路69巷16號1樓"
+ },
+ {
+  "name": "又小喜個人鍋物HOTPOT",
+  "rating": 4.9,
+  "reviews": 159,
+  "lat": 24.071994699999998,
+  "lng": 120.5480803,
+  "hex": "0x346939331bd8b445:0x68ee59fdef0014d6",
+  "pid": "ChIJRbTYGzM5aTQR1hQA7_1Z7mg",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "彰化縣彰化市華陽里介壽北路207號"
+ }
+]

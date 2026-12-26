@@ -1,0 +1,253 @@
+[
+ {
+  "name": "ラーメン 鷄白湯（不定休 請參照IG、FB）",
+  "rating": 4.8,
+  "reviews": 1111,
+  "lat": 24.8076668,
+  "lng": 120.96751959999999,
+  "hex": "0x346835cb1afa1fc3:0xda95a272f5693b5e",
+  "pid": "ChIJwx_6Gss1aDQRXjtp9XKildo",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "新竹市北區大同里世界街114號1樓"
+ },
+ {
+  "name": "麵屋杉玉｜𝐒𝐔𝐆𝐈𝐃𝐀𝐌𝐀",
+  "rating": 4.4,
+  "reviews": 1096,
+  "lat": 24.8056819,
+  "lng": 120.9688285,
+  "hex": "0x34683584fde4f933:0xcd16745eac02a213",
+  "pid": "ChIJM_nk_YQ1aDQRE6ICrF50Fs0",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新竹市東區中正里中央路98號"
+ },
+ {
+  "name": "横浜家系ラーメン拉麵家",
+  "rating": 4.2,
+  "reviews": 2480,
+  "lat": 24.8100328,
+  "lng": 120.97697009999999,
+  "hex": "0x346835866c833efd:0x34ecba118e6ae031",
+  "pid": "ChIJ_T6DbIY1aDQRMeBqjhG67DQ",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新竹市東區復中里民生路119號"
+ },
+ {
+  "name": "麵屋浩(不定休，營業日請看FB或IG)",
+  "rating": 4.4,
+  "reviews": 2970,
+  "lat": 24.8068851,
+  "lng": 120.9656859,
+  "hex": "0x346835c08e8bd04b:0x7f6e12580aa08af2",
+  "pid": "ChIJS9CLjsA1aDQR8oqgClgSbn8",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新竹市北區中興里北門街87號"
+ },
+ {
+  "name": "柒餓食肆",
+  "rating": 4.7,
+  "reviews": 1167,
+  "lat": 24.805495099999998,
+  "lng": 120.96818839999999,
+  "hex": "0x3468354f69775d51:0xcd7e05155d6c63be",
+  "pid": "ChIJUV13aU81aDQRvmNsXRUFfs0",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新竹市北區大同里大同路112號"
+ },
+ {
+  "name": "The pieces of Tori",
+  "rating": 4.6,
+  "reviews": 578,
+  "lat": 24.817659499999998,
+  "lng": 120.9750555,
+  "hex": "0x346835fb56e6bc7b:0x86b920e9317f21f8",
+  "pid": "ChIJe7zmVvs1aDQR-CF_MekguYY",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新竹市北區金華里光華東街84號"
+ },
+ {
+  "name": "麺宮浦島",
+  "rating": 4.5,
+  "reviews": 1406,
+  "lat": 24.811978399999997,
+  "lng": 120.9659844,
+  "hex": "0x346835ce5c5fb975:0xc3b64a3d4ec1c086",
+  "pid": "ChIJdblfXM41aDQRhsDBTj1KtsM",
+  "cats": [
+   "拉麵店",
+   "日本餐廳"
+  ],
+  "addr": "新竹市北區水田里北大路166巷65號"
+ },
+ {
+  "name": "夏川拉麵",
+  "rating": 4.4,
+  "reviews": 480,
+  "lat": 24.809298,
+  "lng": 120.959761,
+  "hex": "0x346835bebcea1ef3:0xe9f8fa2f7af6cda3",
+  "pid": "ChIJ8x7qvL41aDQRo832ei_6-Ok",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新竹市北區民富里西大路565號"
+ },
+ {
+  "name": "姥夥房-新竹水田店",
+  "rating": 4.6,
+  "reviews": 750,
+  "lat": 24.8098769,
+  "lng": 120.96744989999999,
+  "hex": "0x3468350e2b9fd1db:0x4a0e9d3cbca87b00",
+  "pid": "ChIJ29GfKw41aDQRAHuovDydDko",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新竹市北區水田里北大路166巷1弄3號"
+ },
+ {
+  "name": "麵堂拉麵專賣店",
+  "rating": 4.4,
+  "reviews": 2430,
+  "lat": 24.7958744,
+  "lng": 120.97437269999999,
+  "hex": "0x346835ef37761a1d:0x57fb157cfa9bf531",
+  "pid": "ChIJHRp2N-81aDQRMfWb-nwV-1c",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "新竹市東區南大里食品路223號"
+ },
+ {
+  "name": "鹿野土雞湯拉麵",
+  "rating": 4.4,
+  "reviews": 456,
+  "lat": 24.795966399999998,
+  "lng": 120.9749621,
+  "hex": "0x346837b6cec31cc3:0x8a034232df4c503e",
+  "pid": "ChIJwxzDzrY3aDQRPlBM3zJCA4o",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新竹市東區南大里東南街156號"
+ },
+ {
+  "name": "初原麵場(新竹關新店)",
+  "rating": 4.8,
+  "reviews": 2552,
+  "lat": 24.784139999999997,
+  "lng": 121.016004,
+  "hex": "0x346837d683cadd4f:0xea22e8c4324ca045",
+  "pid": "ChIJT93Kg9Y3aDQRRaBMMsToIuo",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新竹市東區關新里光復路一段362之20號"
+ },
+ {
+  "name": "大角拉麵 (新竹店)",
+  "rating": 4.4,
+  "reviews": 2433,
+  "lat": 24.8054603,
+  "lng": 120.96901109999999,
+  "hex": "0x34683556156fa04f:0x38f635f3e0f450b7",
+  "pid": "ChIJT6BvFVY1aDQRt1D04PM19jg",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新竹市東區中正里大同路86號, 東門市場#1022"
+ },
+ {
+  "name": "Hiro's らぁ麵 Kitchen 新竹本店",
+  "rating": 4.2,
+  "reviews": 905,
+  "lat": 24.8068796,
+  "lng": 120.9654044,
+  "hex": "0x3468352314039d3d:0xf85e2f39e702d707",
+  "pid": "ChIJPZ0DFCM1aDQRB9cC5zkvXvg",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": ", No. 76長安街中興里北區新竹市300"
+ },
+ {
+  "name": "大海拉麵",
+  "rating": 4.2,
+  "reviews": 1636,
+  "lat": 24.8095365,
+  "lng": 120.9737145,
+  "hex": "0x346835c4f953298d:0x994eee438e0fb711",
+  "pid": "ChIJjSlT-cQ1aDQREbcPjkPuTpk",
+  "cats": [
+   "拉麵店",
+   "日本餐廳"
+  ],
+  "addr": "新竹市東區復中里錦華街10巷19號"
+ },
+ {
+  "name": "築山拉麵-新竹金山店",
+  "rating": 4.9,
+  "reviews": 673,
+  "lat": 24.775646899999998,
+  "lng": 121.0265625,
+  "hex": "0x34683700429d0b45:0xc12b28040692962",
+  "pid": "ChIJRQudQgA3aDQRYilpQICyEgw",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新竹市東區金山里金山街193號"
+ },
+ {
+  "name": "太河拉麵",
+  "rating": 4.2,
+  "reviews": 1422,
+  "lat": 24.802806099999998,
+  "lng": 120.993591,
+  "hex": "0x346836715594908b:0x47975d3c47248d59",
+  "pid": "ChIJi5CUVXE2aDQRWY0kRzxdl0c",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新竹市東區武功里建功一路137號"
+ },
+ {
+  "name": "滝禾製麵所-新竹新莊店(拉麵專賣)",
+  "rating": 4.1,
+  "reviews": 2051,
+  "lat": 24.7876135,
+  "lng": 121.0172666,
+  "hex": "0x34683781716047f5:0x34d8e13fda66ec26",
+  "pid": "ChIJ9UdgcYE3aDQRJuxm2j_h2DQ",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "新竹市東區新莊街151號"
+ },
+ {
+  "name": "24h麻希達無人拉麵店 - 總部",
+  "rating": 4.4,
+  "reviews": 398,
+  "lat": 24.804373,
+  "lng": 120.972059,
+  "hex": "0x346835ff117d6337:0xc56d86782313cc02",
+  "pid": "ChIJN2N9Ef81aDQRAswTI3iGbcU",
+  "cats": [
+   "韓國餐廳"
+  ],
+  "addr": "新竹市東區育賢里東門街76號"
+ }
+]

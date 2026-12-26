@@ -1,0 +1,267 @@
+[
+ {
+  "name": "將屋拉麵斗六總店",
+  "rating": 4.8,
+  "reviews": 1166,
+  "lat": 23.7061034,
+  "lng": 120.53854159999999,
+  "hex": "0x346ec981b329a471:0x6f46dda7086f7081",
+  "pid": "ChIJcaQps4HJbjQRgXBvCKfdRm8",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "雲林縣斗六市鎮南里九如街75號雲林溪美食廣場集中攤販"
+ },
+ {
+  "name": "沐雲家拉麵（最後點餐時間為營業結束前30分鐘）",
+  "rating": 4.8,
+  "reviews": 255,
+  "lat": 23.7029973,
+  "lng": 120.5375129,
+  "hex": "0x346ec90020bfc44d:0xe2cef3f4d83d4a3",
+  "pid": "ChIJTcS_IADJbjQRo9SDTT_vLA4",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "雲林縣斗六市鎮南里永昌西街42-2號"
+ },
+ {
+  "name": "沐村拉麵",
+  "rating": 4.6,
+  "reviews": 570,
+  "lat": 23.7094778,
+  "lng": 120.5474206,
+  "hex": "0x346ec9636818d9a9:0xa7f4ec3dd3aca2af",
+  "pid": "ChIJqdkYaGPJbjQRr6Ks0z3s9Kc",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "雲林縣斗六市忠孝里大同路210-5號"
+ },
+ {
+  "name": "初八拉麵-斗六店",
+  "rating": 4.8,
+  "reviews": 1364,
+  "lat": 23.7130483,
+  "lng": 120.5410036,
+  "hex": "0x346ec9bd740b35e9:0xe91d4683dab5362d",
+  "pid": "ChIJ6TULdL3JbjQRLTa12oNGHek",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "雲林縣斗六市公誠里漢口路214號"
+ },
+ {
+  "name": "川賦拉麵-將屋拉麵二店",
+  "rating": 4.8,
+  "reviews": 661,
+  "lat": 23.7070272,
+  "lng": 120.43200759999999,
+  "hex": "0x346eb1fcf6165cf7:0x849e28b88c463ba2",
+  "pid": "ChIJ91wW9vyxbjQRojtGjLgonoQ",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "雲林縣虎尾鎮西安里中正路205號"
+ },
+ {
+  "name": "麵屋嗚嗚Menya WooWoo",
+  "rating": 4.3,
+  "reviews": 61,
+  "lat": 23.691792,
+  "lng": 120.52791549999999,
+  "hex": "0x346eb74b772d2199:0xa0cbfd4a92626d7d",
+  "pid": "ChIJmSEtd0u3bjQRfW1ikkr9y6A",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "雲林縣斗六市龍潭里龍潭北路16-6號"
+ },
+ {
+  "name": "麵屋三豚",
+  "rating": 4.6,
+  "reviews": 439,
+  "lat": 23.7091414,
+  "lng": 120.5381802,
+  "hex": "0x346ec9d3b20a167f:0x587f214f71ec4f92",
+  "pid": "ChIJfxYKstPJbjQRkk_scU8hf1g",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "雲林縣斗六市民生路48-1號"
+ },
+ {
+  "name": "圓拉麵√斗六全通股東紀念品√委託書徵求處",
+  "rating": 4.5,
+  "reviews": 474,
+  "lat": 23.7057649,
+  "lng": 120.53837759999999,
+  "hex": "0x346ec81dff0fca5d:0x181ac4b3745ea75b",
+  "pid": "ChIJXcoP_x3IbjQRW6dedLPEGhg",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "雲林縣斗六市鎮南里九如街4號"
+ },
+ {
+  "name": "川息拉麵丼飯 虎尾店",
+  "rating": 4.7,
+  "reviews": 890,
+  "lat": 23.7060885,
+  "lng": 120.42995239999999,
+  "hex": "0x346eb1b41faa510b:0xce358b57bbe0f922",
+  "pid": "ChIJC1GqH7SxbjQRIvngu1eLNc4",
+  "cats": [
+   "餐廳",
+   "亞洲菜餐廳",
+   "麵店"
+  ],
+  "addr": "雲林縣虎尾鎮立仁里林森路二段111號"
+ },
+ {
+  "name": "女巫湯麵",
+  "rating": 4.8,
+  "reviews": 1284,
+  "lat": 23.707886499999997,
+  "lng": 120.5375607,
+  "hex": "0x346ec9a20be2689d:0xe4b50822a412c199",
+  "pid": "ChIJnWjiC6LJbjQRmcESpCIIteQ",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "雲林縣斗六市中和里愛國街199號2樓"
+ },
+ {
+  "name": "澤町拉麵",
+  "rating": 4.1,
+  "reviews": 201,
+  "lat": 23.6924302,
+  "lng": 120.5311313,
+  "hex": "0x346ec80328ad94bd:0xa472ae77a27f4bef",
+  "pid": "ChIJvZStKAPIbjQR70t_oneucqQ",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "雲林縣斗六市龍潭里龍潭路3-6號號"
+ },
+ {
+  "name": "麵屋柴 雞白湯麵專賣店",
+  "rating": 4.4,
+  "reviews": 742,
+  "lat": 23.708865499999998,
+  "lng": 120.43419689999999,
+  "hex": "0x346eb193cf3bf4f3:0xf4c2bea5c7345c20",
+  "pid": "ChIJ8_Q7z5OxbjQRIFw0x6W-wvQ",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "雲林縣虎尾鎮中山里仁愛路61號"
+ },
+ {
+  "name": "岩葉拉麵 虎尾本舖",
+  "rating": 4.6,
+  "reviews": 406,
+  "lat": 23.7092015,
+  "lng": 120.4375805,
+  "hex": "0x346eb717dd4afd6f:0x1669295078f25797",
+  "pid": "ChIJb_1K3Re3bjQRl1fyeFApaRY",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "雲林縣虎尾鎮新興里和平路33號"
+ },
+ {
+  "name": "雲林100碗-中華麵そば-虎尾店",
+  "rating": 4.4,
+  "reviews": 1081,
+  "lat": 23.711608,
+  "lng": 120.4292473,
+  "hex": "0x346eb1e285e2c15b:0x3b985068c4bf7de9",
+  "pid": "ChIJW8HiheKxbjQR6X2_xGhQmDs",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "雲林縣虎尾鎮德興里西平路64號"
+ },
+ {
+  "name": "豚將日本拉麵 斗六店",
+  "rating": 4.3,
+  "reviews": 492,
+  "lat": 23.705384799999997,
+  "lng": 120.5349169,
+  "hex": "0x346ec82234415eb7:0x4f26d71fd9048724",
+  "pid": "ChIJt15BNCLIbjQRJIcE2R_XJk8",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "雲林縣斗六市鎮西里雲林路二段69號"
+ },
+ {
+  "name": "岩葉拉麵西螺店",
+  "rating": 4.5,
+  "reviews": 301,
+  "lat": 23.8000304,
+  "lng": 120.46408579999999,
+  "hex": "0x346eb43ec98ce127:0xe5f64ae388534a4",
+  "pid": "ChIJJ-GMyT60bjQRpDSFOK5kXw4",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "雲林縣西螺鎮廣福里中山路19號"
+ },
+ {
+  "name": "我的冰箱 拉麵•丼飯",
+  "rating": 4.9,
+  "reviews": 1016,
+  "lat": 23.7100887,
+  "lng": 120.4342112,
+  "hex": "0x346eb1da34669aed:0x5a721f9f9e43c3f2",
+  "pid": "ChIJ7ZpmNNqxbjQR8sNDnp8fclo",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "雲林縣虎尾鎮公安里新興路90號"
+ },
+ {
+  "name": "大丸豚骨拉麵",
+  "rating": 4.3,
+  "reviews": 100,
+  "lat": 23.703478999999998,
+  "lng": 120.54825109999999,
+  "hex": "0x346ec83f1cdef123:0xf6a19002afb547e5",
+  "pid": "ChIJI_HeHD_IbjQR5Ue1rwKQofY",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "雲林縣斗六市公正里莊敬路202號"
+ },
+ {
+  "name": "麵匡匡拉麵食堂 斗六民生南店",
+  "rating": 4.9,
+  "reviews": 783,
+  "lat": 23.70364,
+  "lng": 120.53719419999999,
+  "hex": "0x346ec99ad9bbd695:0xb4a28d03a9dfe9a1",
+  "pid": "ChIJlda72ZrJbjQRoenfqQONorQ",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "雲林縣斗六市鎮南里民生南路85號"
+ },
+ {
+  "name": "豚將拉麵西螺店",
+  "rating": 4.1,
+  "reviews": 425,
+  "lat": 23.8002899,
+  "lng": 120.46404799999999,
+  "hex": "0x346eb5d6e76f5d0f:0x1e68c90a7f352381",
+  "pid": "ChIJD11v59a1bjQRgSM1fwrJaB4",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "雲林縣西螺鎮中和里中山路12號"
+ }
+]

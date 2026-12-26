@@ -1,0 +1,260 @@
+[
+ {
+  "name": "竺町燒肉|苗栗",
+  "rating": 4.8,
+  "reviews": 681,
+  "lat": 24.5682351,
+  "lng": 120.82448839999999,
+  "hex": "0x3469adb07b46fd17:0x60b30b7bbdf66b4a",
+  "pid": "ChIJF_1Ge7CtaTQRSmv2vXsLs2A",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒類零售專賣",
+   "燒烤",
+   "酒吧扒房",
+   "燒烤場"
+  ],
+  "addr": "苗栗縣苗栗市上苗里中正路73號2樓"
+ },
+ {
+  "name": "芳燒肉（苗栗店）",
+  "rating": 4.9,
+  "reviews": 610,
+  "lat": 24.560627099999998,
+  "lng": 120.81441459999999,
+  "hex": "0x3469aba877ac816f:0x9fcfbfaf1dc79ca5",
+  "pid": "ChIJb4Gsd6iraTQRpZzHHa-_z58",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "苗栗縣苗栗市福麗里至公路279號"
+ },
+ {
+  "name": "山崁燒肉",
+  "rating": 4.7,
+  "reviews": 505,
+  "lat": 24.5657697,
+  "lng": 120.8187916,
+  "hex": "0x3469ad12c52ebf39:0xdb42e9861f93f820",
+  "pid": "ChIJOb8uxRKtaTQRIPiTH4bpQts",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "苗栗縣苗栗市建功里自治路141號1樓"
+ },
+ {
+  "name": "邊境串燒WildBBQ 苗栗",
+  "rating": 4.8,
+  "reviews": 334,
+  "lat": 24.5530293,
+  "lng": 120.817427,
+  "hex": "0x3469ab0003db1403:0x661c87b859b2e29c",
+  "pid": "ChIJAxTbAwCraTQRnOKyWbiHHGY",
+  "cats": [
+   "中東烤肉店",
+   "酒吧"
+  ],
+  "addr": "苗栗縣苗栗市高苗里中正路810號"
+ },
+ {
+  "name": "ㄧ本稻-烤肉飯專賣店",
+  "rating": 4.4,
+  "reviews": 82,
+  "lat": 24.5585523,
+  "lng": 120.8182267,
+  "hex": "0x3469ad160f6b243d:0x8206e7b9647697fa",
+  "pid": "ChIJPSRrDxataTQR-pd2ZLnnBoI",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "苗栗縣苗栗市至公路內B9.B10高架橋商場"
+ },
+ {
+  "name": "麒哥燒烤",
+  "rating": 4.8,
+  "reviews": 70,
+  "lat": 24.558539699999997,
+  "lng": 120.8185551,
+  "hex": "0x3469ab005d7cdb59:0xb37534c4c9382593",
+  "pid": "ChIJWdt8XQCraTQRkyU4ycQ0dbM",
+  "cats": [
+   "燒烤用品店"
+  ],
+  "addr": "苗栗縣苗栗市"
+ },
+ {
+  "name": "銅門燒烤🏮|串燒居酒屋",
+  "rating": 4.5,
+  "reviews": 362,
+  "lat": 24.5717177,
+  "lng": 120.8207903,
+  "hex": "0x3469ad4848f17ed9:0x32b1ca99c7e51bcd",
+  "pid": "ChIJ2X7xSEitaTQRzRvlx5nKsTI",
+  "cats": [
+   "居酒屋"
+  ],
+  "addr": "苗栗縣苗栗市北苗里英才路248號"
+ },
+ {
+  "name": "超有肉涮涮屋-苗栗店",
+  "rating": 4.9,
+  "reviews": 1631,
+  "lat": 24.558061,
+  "lng": 120.81664649999999,
+  "hex": "0x3469ab003d55a99f:0x8919fb7684a0bc81",
+  "pid": "ChIJn6lVPQCraTQRgbyghHb7GYk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市福麗里忠貞路16號"
+ },
+ {
+  "name": "烤狀元日式烤肉飯",
+  "rating": 4.2,
+  "reviews": 103,
+  "lat": 24.557417899999997,
+  "lng": 120.8156066,
+  "hex": "0x3469ab6da4d3c83d:0x68ed37f8c7946774",
+  "pid": "ChIJPcjTpG2raTQRdGeUx_g37Wg",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "苗栗縣苗栗市忠貞路35-1號"
+ },
+ {
+  "name": "日式燒肉丼",
+  "rating": 3.5,
+  "reviews": 27,
+  "lat": 24.5596012,
+  "lng": 120.8171821,
+  "hex": "0x3469ab0049a229ef:0xe4f73d3fdca0b7ed",
+  "pid": "ChIJ7ymiSQCraTQR7beg3D899-Q",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "苗栗縣苗栗市福麗里府前路166號"
+ },
+ {
+  "name": "上野烤肉飯-苗栗店",
+  "rating": 4.3,
+  "reviews": 394,
+  "lat": 24.568324,
+  "lng": 120.8244926,
+  "hex": "0x3469ad006037292f:0x29b77d3162ce2c05",
+  "pid": "ChIJLyk3YACtaTQRBSzOYjF9tyk",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "苗栗縣苗栗市上苗里中正路69號"
+ },
+ {
+  "name": "食翻天海鮮 熱炒 燒烤",
+  "rating": 4.6,
+  "reviews": 237,
+  "lat": 24.571159299999998,
+  "lng": 120.82092229999999,
+  "hex": "0x3469ad72f990923d:0xc2b5b36ca222244b",
+  "pid": "ChIJPZKQ-XKtaTQRSyQiomyztcI",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "苗栗縣苗栗市北苗里英才路220號"
+ },
+ {
+  "name": "苗栗花鳥和食美食餐廳",
+  "rating": 4.7,
+  "reviews": 2466,
+  "lat": 24.5658732,
+  "lng": 120.8182179,
+  "hex": "0x3469ad8f9f1b0535:0x3d9de31d12b35bb9",
+  "pid": "ChIJNQUbn4-taTQRuVuzEh3jnT0",
+  "cats": [
+   "海鮮丼餐廳",
+   "日本餐廳"
+  ],
+  "addr": "苗栗縣苗栗市建功里自治路155號"
+ },
+ {
+  "name": "虎烤蝦搞串燒",
+  "rating": 4.5,
+  "reviews": 237,
+  "lat": 24.572212399999998,
+  "lng": 120.8203867,
+  "hex": "0x3469ad3df75adf59:0x29f29ee2f3ebea1f",
+  "pid": "ChIJWd9a9z2taTQRH-rr8-Ke8ik",
+  "cats": [
+   "酒吧扒房",
+   "燒烤餐廳",
+   "啤酒館",
+   "餐廳"
+  ],
+  "addr": "苗栗縣苗栗市北苗里英才路237號"
+ },
+ {
+  "name": "燒夜串燒-苗栗店",
+  "rating": 4.8,
+  "reviews": 483,
+  "lat": 24.5567012,
+  "lng": 120.8160333,
+  "hex": "0x3469ab0d25d3c6e3:0xc231c70bf82782e4",
+  "pid": "ChIJ48bTJQ2raTQR5IIn-AvHMcI",
+  "cats": [
+   "中東烤肉店"
+  ],
+  "addr": "苗栗縣苗栗市玉苗里光復路196號"
+ },
+ {
+  "name": "花燒肉．個人燒肉【頭份店】",
+  "rating": 4.8,
+  "reviews": 389,
+  "lat": 24.6938469,
+  "lng": 120.9133954,
+  "hex": "0x34684d007905a9bf:0x964dd540f07185df",
+  "pid": "ChIJv6kFeQBNaDQR34Vx8EDVTZY",
+  "cats": [
+   "燒烤餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "苗栗縣頭份市建國里建國路38號"
+ },
+ {
+  "name": "苗栗花鳥豬排美食餐廳",
+  "rating": 4.4,
+  "reviews": 323,
+  "lat": 24.5659502,
+  "lng": 120.8199064,
+  "hex": "0x3469ad2e45e4415f:0xc1dd84d345414c69",
+  "pid": "ChIJX0HkRS6taTQRaUxBRdOE3cE",
+  "cats": [
+   "日式炸豬扒餐廳"
+  ],
+  "addr": "苗栗縣苗栗市北苗里自治路52巷7號"
+ },
+ {
+  "name": "小蒙牛頂級麻辣養生鍋-苗栗忠孝店(二代店)",
+  "rating": 4.9,
+  "reviews": 961,
+  "lat": 24.5651357,
+  "lng": 120.81862179999999,
+  "hex": "0x3469adb712435cfd:0x2a807391d2440eb1",
+  "pid": "ChIJ_VxDEretaTQRsQ5E0pFzgCo",
+  "cats": [
+   "火鍋餐廳",
+   "燒烤餐廳"
+  ],
+  "addr": "苗栗縣苗栗市建功里忠孝路18號"
+ },
+ {
+  "name": "青禾鍋物",
+  "rating": 4.8,
+  "reviews": 2799,
+  "lat": 24.5654242,
+  "lng": 120.8188373,
+  "hex": "0x3469ad10bdc971eb:0xff138b90d876bbcf",
+  "pid": "ChIJ63HJvRCtaTQRz7t22JCLE_8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "苗栗縣苗栗市建功里縣府路126號"
+ }
+]

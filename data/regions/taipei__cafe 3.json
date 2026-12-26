@@ -1,0 +1,258 @@
+[
+ {
+  "name": "Han Coffee Roasters",
+  "rating": 4.9,
+  "reviews": 511,
+  "lat": 25.0898625,
+  "lng": 121.5234486,
+  "hex": "0x3442afe5167638fd:0xe623728d70b4d811",
+  "pid": "ChIJ_Th2FuWvQjQREdi0cI1yI-Y",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "甜品店"
+  ],
+  "addr": "臺北市士林區義信里小西街32號"
+ },
+ {
+  "name": "谷門咖啡 God's Door Coffee",
+  "rating": 4.7,
+  "reviews": 856,
+  "lat": 25.1112513,
+  "lng": 121.5296298,
+  "hex": "0x3442afc389f90585:0xc832c3e424ee7d72",
+  "pid": "ChIJhQX5icOvQjQRcn3uJOTDMsg",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市士林區蘭雅里士東路120巷22弄2號"
+ },
+ {
+  "name": "泰谷咖啡",
+  "rating": 4.8,
+  "reviews": 50,
+  "lat": 25.095894299999998,
+  "lng": 121.5255176,
+  "hex": "0x3442afc27347c3b1:0xfbc1344205d2cb2a",
+  "pid": "ChIJscNHc8KvQjQRKsvSBUI0wfs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市士林區舊佳里福壽街11號"
+ },
+ {
+  "name": "Slope Cafe",
+  "rating": 4.4,
+  "reviews": 1226,
+  "lat": 25.1008048,
+  "lng": 121.55165079999999,
+  "hex": "0x3442ad252623563f:0xcaff7e0a50225088",
+  "pid": "ChIJP1YjJiWtQjQRiFAiUAp-_8o",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市士林區臨溪里至善路二段280號"
+ },
+ {
+  "name": "腳落咖啡",
+  "rating": 4.8,
+  "reviews": 1604,
+  "lat": 25.1175282,
+  "lng": 121.50993,
+  "hex": "0x3442afff9839cf65:0xf15e557414c2787a",
+  "pid": "ChIJZc85mP-vQjQRenjCFHRVXvE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市北投區石牌路一段39巷136號"
+ },
+ {
+  "name": "Parasite Coffee │深夜限定咖啡廳",
+  "rating": 4.7,
+  "reviews": 38,
+  "lat": 25.093396,
+  "lng": 121.52655,
+  "hex": "0x3442af428f15981f:0xd5b773254e640853",
+  "pid": "ChIJH5gVj0KvQjQRUwhkTiVzt9U",
+  "cats": [
+   "咖啡店",
+   "酒吧"
+  ],
+  "addr": "臺北市士林區福林里中山北路五段505巷44弄2號咖啡店內"
+ },
+ {
+  "name": "Mog cafe墨閣咖啡藝文空間",
+  "rating": 4.8,
+  "reviews": 747,
+  "lat": 25.101858699999998,
+  "lng": 121.52424119999999,
+  "hex": "0x3442af5a8d4ff9e1:0xb2ddec3ec445eade",
+  "pid": "ChIJ4flPjVqvQjQR3upFxD7s3bI",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "臺北市士林區德行里福國路31號"
+ },
+ {
+  "name": "Twi A Coffee Roasters 錘子咖啡 (士東店)",
+  "rating": 4.7,
+  "reviews": 257,
+  "lat": 25.1113929,
+  "lng": 121.5298327,
+  "hex": "0x3442af6cee0a7e51:0x208c8cbf6c680d74",
+  "pid": "ChIJUX4K7myvQjQRdA1obL-MjCA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市士林區三玉里忠誠路二段70巷11之1號"
+ },
+ {
+  "name": "有明心 Grass Mountain Coffee （大門口在巷子，面對公園）",
+  "rating": 4.6,
+  "reviews": 2268,
+  "lat": 25.092369599999998,
+  "lng": 121.5281814,
+  "hex": "0x3442ade78e1a2397:0xd41b7683e27bd05e",
+  "pid": "ChIJlyMajuetQjQRXtB74oN2G9Q",
+  "cats": [
+   "咖啡店",
+   "外帶咖啡專賣店",
+   "咖啡批發商"
+  ],
+  "addr": "臺北市士林區福林里中山北路五段472號"
+ },
+ {
+  "name": "COZY SUN DAY CAFE 日向咖啡 士林新光店",
+  "rating": 4.6,
+  "reviews": 462,
+  "lat": 25.0963902,
+  "lng": 121.5212523,
+  "hex": "0x3442a9586e90747f:0x643e2c38d83db3c3",
+  "pid": "ChIJf3SQblipQjQRw7M92DgsPmQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市士林區福佳里文昌路74號"
+ },
+ {
+  "name": "Oasis Coffee Roasting Lab",
+  "rating": 4.3,
+  "reviews": 965,
+  "lat": 25.1187962,
+  "lng": 121.5318946,
+  "hex": "0x3442af317f031c59:0x44ae7e9e45fb1afb",
+  "pid": "ChIJWRwDfzGvQjQR-xr7RZ5-rkQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市士林區天山里中山北路七段14巷15號一樓"
+ },
+ {
+  "name": "豆留森林",
+  "rating": 4.2,
+  "reviews": 27479,
+  "lat": 25.138217899999997,
+  "lng": 121.54668129999999,
+  "hex": "0x3442ad30683a33d7:0xdfc2a93d499bba71",
+  "pid": "ChIJ1zM6aDCtQjQRcbqbST2pwt8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市士林區陽明里格致路70號"
+ },
+ {
+  "name": "JIN Cafe(錦咖啡)",
+  "rating": 4.9,
+  "reviews": 229,
+  "lat": 25.0796286,
+  "lng": 121.557153,
+  "hex": "0x3442ade2e8fe05d9:0xb42cded9fc274b2d",
+  "pid": "ChIJ2QX-6OKtQjQRLUsn_NneLLQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中山區金泰里樂群二路150號"
+ },
+ {
+  "name": "藍儂說",
+  "rating": 4.8,
+  "reviews": 1472,
+  "lat": 25.116965699999998,
+  "lng": 121.5180015,
+  "hex": "0x3442aeaff3dc6c55:0x54cbf40c62886223",
+  "pid": "ChIJVWzc86-uQjQRI2KIYgz0y1Q",
+  "cats": [
+   "咖啡店",
+   "冰品飲料店"
+  ],
+  "addr": "臺北市北投區石牌路二段90巷26號一樓"
+ },
+ {
+  "name": "Coffee and Couple",
+  "rating": 4.4,
+  "reviews": 1990,
+  "lat": 25.094027999999998,
+  "lng": 121.525718,
+  "hex": "0x3442aea354f03ca9:0x2fa2636242f5ec56",
+  "pid": "ChIJqTzwVKOuQjQRVuz1QmJjoi8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市士林區福德里文林路404巷10號"
+ },
+ {
+  "name": "五年咖啡",
+  "rating": 4.3,
+  "reviews": 313,
+  "lat": 25.1173285,
+  "lng": 121.5257056,
+  "hex": "0x3442af007ed8c729:0xe533b14bc57a9241",
+  "pid": "ChIJKcfYfgCvQjQRQZJ6xUuxM-U",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市士林區中山北路六段441巷46弄3號"
+ },
+ {
+  "name": "穠咖啡 Nongcoffeeroaster（無訂位）",
+  "rating": 4.5,
+  "reviews": 1711,
+  "lat": 25.1105153,
+  "lng": 121.5208323,
+  "hex": "0x3442af1f198ab665:0x242d293d000e6b91",
+  "pid": "ChIJZbaKGR-vQjQRkWsOAD0pLSQ",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "臺北市北投區榮華里明德路146號"
+ },
+ {
+  "name": "愜意 Pleasant Café（不定期店休 請查看粉專發文）",
+  "rating": 4.5,
+  "reviews": 2570,
+  "lat": 25.120293699999998,
+  "lng": 121.53040539999999,
+  "hex": "0x3442a9cef138db13:0xfeef272b4ad8f1c8",
+  "pid": "ChIJE9s48c6pQjQRyPHYSisn7_4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市士林區天玉里天玉街38巷18弄22號1樓"
+ },
+ {
+  "name": "HUMAN BEAN ROASTER",
+  "rating": 4.9,
+  "reviews": 256,
+  "lat": 25.118060399999997,
+  "lng": 121.5070406,
+  "hex": "0x3442af000f1f407f:0x8ff9d89f397b1357",
+  "pid": "ChIJf0AfDwCvQjQRVxN7OZ_Y-Y8",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "臺北市北投區尊賢里尊賢街302巷5號"
+ }
+]

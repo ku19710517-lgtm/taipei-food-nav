@@ -1,0 +1,260 @@
+[
+ {
+  "name": "屏東/本質咖啡BottomCoffee | 精品咖啡/甜點鹹點｜",
+  "rating": 4.8,
+  "reviews": 597,
+  "lat": 22.6641984,
+  "lng": 120.50279839999999,
+  "hex": "0x346e1735b2c4faaf:0x36e40be49af4d59c",
+  "pid": "ChIJr_rEsjUXbjQRnNX0muQL5DY",
+  "cats": [
+   "咖啡店",
+   "咖啡批發商",
+   "食品批發店"
+  ],
+  "addr": "屏東縣屏東市瑞光里民生路61巷10號"
+ },
+ {
+  "name": "春若精品咖啡",
+  "rating": 4.6,
+  "reviews": 2848,
+  "lat": 22.6768632,
+  "lng": 120.48958739999999,
+  "hex": "0x346e179bbbc3ec17:0xb734127602c51f3b",
+  "pid": "ChIJF-zDu5sXbjQROx_FAnYSNLc",
+  "cats": [
+   "咖啡店",
+   "糕餅店",
+   "茶葉店"
+  ],
+  "addr": "屏東縣屏東市公園里天津街6號"
+ },
+ {
+  "name": "驛前大和頓物所",
+  "rating": 4.2,
+  "reviews": 12099,
+  "lat": 22.586586399999998,
+  "lng": 120.5402123,
+  "hex": "0x346e2212bb9477e9:0x14cb9469e87c8380",
+  "pid": "ChIJ6XeUuxIibjQRgIN86GmUyxQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣竹田鄉履豐村豐明路26號"
+ },
+ {
+  "name": "Paw Café｜自家烘焙咖啡甜點",
+  "rating": 4.6,
+  "reviews": 712,
+  "lat": 22.664279,
+  "lng": 120.502777,
+  "hex": "0x346e17f49acf4351:0x98a7a09359d637fd",
+  "pid": "ChIJUUPPmvQXbjQR_TfWWZOgp5g",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市瑞光里民生路61巷6號900"
+ },
+ {
+  "name": "驛前大和咖啡館",
+  "rating": 4.3,
+  "reviews": 5629,
+  "lat": 22.6701193,
+  "lng": 120.48674039999999,
+  "hex": "0x346e179c3af0da85:0xbb0c51e07146b22f",
+  "pid": "ChIJhdrwOpwXbjQRL7JGceBRDLs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市大同里民族路163號"
+ },
+ {
+  "name": "栗子LiZi cafe（甜點咖啡店)",
+  "rating": 4.8,
+  "reviews": 741,
+  "lat": 22.6761055,
+  "lng": 120.49968589999999,
+  "hex": "0x346e1787e48b152d:0xd8588e7074e15241",
+  "pid": "ChIJLRWL5IcXbjQRQVLhdHCOWNg",
+  "cats": [
+   "咖啡店",
+   "餅店",
+   "甜品店"
+  ],
+  "addr": "屏東縣屏東市興樂里市民享路171號"
+ },
+ {
+  "name": "MOUNTAIN COFFEE 山咖啡 ESPRESSO BAR",
+  "rating": 4.7,
+  "reviews": 1412,
+  "lat": 22.6820685,
+  "lng": 120.4818389,
+  "hex": "0x346e17510ac27815:0xf0514d9d1407d90a",
+  "pid": "ChIJFXjCClEXbjQRCtkHFJ1NUfA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市空翔里洛陽街65巷6號"
+ },
+ {
+  "name": "江果咖啡 Jungle cafe",
+  "rating": 4.8,
+  "reviews": 1214,
+  "lat": 22.6744845,
+  "lng": 120.484353,
+  "hex": "0x346e17fd1c445eb1:0x655dd1e72f922750",
+  "pid": "ChIJsV5EHP0XbjQRUCeSL-fRXWU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市光榮里成功路147號"
+ },
+ {
+  "name": "嵐咖啡館",
+  "rating": 4.7,
+  "reviews": 823,
+  "lat": 22.5750928,
+  "lng": 120.64977719999999,
+  "hex": "0x346e2444b3e66f81:0x6aaf29adaf32fb5f",
+  "pid": "ChIJgW_ms0QkbjQRX_syr60pr2o",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣泰武鄉武潭村老潭巷5號"
+ },
+ {
+  "name": "chillcafe 丘咖啡",
+  "rating": 4.7,
+  "reviews": 956,
+  "lat": 22.672864999999998,
+  "lng": 120.484696,
+  "hex": "0x346e17839b00826d:0xf177513899e750c0",
+  "pid": "ChIJbYIAm4MXbjQRwFDnmThRd_E",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市光榮里成都街1號"
+ },
+ {
+  "name": "沐涵軒莊園咖啡廳",
+  "rating": 4.8,
+  "reviews": 337,
+  "lat": 22.6734302,
+  "lng": 120.48612229999999,
+  "hex": "0x346e172a7c16277f:0x1b871a225baec2dc",
+  "pid": "ChIJfycWfCoXbjQR3MKuWyIahxs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市大同里信義路139號"
+ },
+ {
+  "name": "屏東咖啡園區",
+  "rating": 4.2,
+  "reviews": 3395,
+  "lat": 22.6041208,
+  "lng": 120.6109159,
+  "hex": "0x346e237ada64c86d:0x3a30f34594773e6",
+  "pid": "ChIJbchk2nojbjQR5nNHWTQPowM",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "咖啡批發商",
+   "餐廳"
+  ],
+  "addr": "屏東縣泰武鄉萬金村大武山一街5號"
+ },
+ {
+  "name": "嗜。咖啡 Addicted to Café",
+  "rating": 4.8,
+  "reviews": 2440,
+  "lat": 22.0042284,
+  "lng": 120.74341419999999,
+  "hex": "0x3471b153daa6de61:0xf93972218da74dd3",
+  "pid": "ChIJYd6m2lOxcTQR002njSFyOfk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣恆春鎮城西里中山路149號"
+ },
+ {
+  "name": "枋野秘境-海景咖啡",
+  "rating": 4.8,
+  "reviews": 3804,
+  "lat": 22.2915371,
+  "lng": 120.6436506,
+  "hex": "0x3471c4e81f8178e5:0xd69fd144e4f1d707",
+  "pid": "ChIJ5XiBH-jEcTQRB9fx5ETRn9Y",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣枋山鄉加祿村南和路90之2號"
+ },
+ {
+  "name": "方根發Coffee Bar (雙周二公休）",
+  "rating": 4.9,
+  "reviews": 240,
+  "lat": 22.6785923,
+  "lng": 120.48380709999999,
+  "hex": "0x346e17f9777cd10d:0x333d52db7f4b98e0",
+  "pid": "ChIJDdF8d_kXbjQR4JhLf9tSPTM",
+  "cats": [
+   "咖啡店",
+   "外帶咖啡專賣店"
+  ],
+  "addr": "屏東縣屏東市青島街112號後院"
+ },
+ {
+  "name": "手酒咖啡 soldier coffee",
+  "rating": 4.7,
+  "reviews": 575,
+  "lat": 22.6728316,
+  "lng": 120.489561,
+  "hex": "0x346e1784ce87a931:0x3106f357f449c480",
+  "pid": "ChIJMamHzoQXbjQRgMRJ9FfzBjE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣屏東市大同里福建路124號"
+ },
+ {
+  "name": "菸花嶼啡Aroma&Coffee｜屏東精品咖啡｜甜點｜香氣藝術療癒空間",
+  "rating": 4.9,
+  "reviews": 414,
+  "lat": 22.662475399999998,
+  "lng": 120.5049207,
+  "hex": "0x346e17440cd2e533:0xcab0f95bdc3118ac",
+  "pid": "ChIJM-XSDEQXbjQRrBgx3Fv5sMo",
+  "cats": [
+   "藝廊咖啡廳"
+  ],
+  "addr": "屏東縣屏東市瑞光里菸廠西巷4號"
+ },
+ {
+  "name": "植嶼咖啡 Native Gardener &Co. Coffee",
+  "rating": 4.7,
+  "reviews": 1360,
+  "lat": 22.550952199999998,
+  "lng": 120.544584,
+  "hex": "0x346e21efc0d5719b:0x2eb60d111db68c35",
+  "pid": "ChIJm3HVwO8hbjQRNYy2HRENti4",
+  "cats": [
+   "咖啡烘焙廠",
+   "咖啡店"
+  ],
+  "addr": "屏東縣潮州鎮光華里四維路39號"
+ },
+ {
+  "name": "老伯公咖啡",
+  "rating": 4.4,
+  "reviews": 616,
+  "lat": 22.825023899999998,
+  "lng": 120.58963329999999,
+  "hex": "0x346e409aa1253ebd:0x2609612f1fa31dbb",
+  "pid": "ChIJvT4loZpAbjQRux2jHy9hCSY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "屏東縣高樹鄉東興村武尚路26號"
+ }
+]

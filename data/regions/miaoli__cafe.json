@@ -1,0 +1,271 @@
+[
+ {
+  "name": "墨湘咖啡",
+  "rating": 4.9,
+  "reviews": 1097,
+  "lat": 24.5651178,
+  "lng": 120.81986029999999,
+  "hex": "0x3469ad09b9cbe903:0x7dfee6744dc218d9",
+  "pid": "ChIJA-nLuQmtaTQR2RjCTXTm_n0",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "餐廳"
+  ],
+  "addr": "苗栗縣苗栗市縣府路102號人面向青年創業指揮部大樓往左側走『最後方左側有顆一甲子大榕樹』1f"
+ },
+ {
+  "name": "庫魯咖啡烘焙（無供應甜點）Koorull Coffee Roastery",
+  "rating": 4.9,
+  "reviews": 310,
+  "lat": 24.552822799999998,
+  "lng": 120.81713579999999,
+  "hex": "0x3469ab7150103207:0x1bcb43fded0c05bb",
+  "pid": "ChIJBzIQUHGraTQRuwUM7f1Dyxs",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "蒸餾咖啡吧"
+  ],
+  "addr": "苗栗縣苗栗市高苗里中正路832號"
+ },
+ {
+  "name": "北川咖啡｜BEICHUAN_CAFE（營業時間依IG公告）",
+  "rating": 4.8,
+  "reviews": 795,
+  "lat": 24.6113738,
+  "lng": 120.81697489999999,
+  "hex": "0x3469ad05b8eb398f:0xc1d852180b19af63",
+  "pid": "ChIJjznruAWtaTQRY68ZCxhS2ME",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "苗栗縣後龍鎮東社路75之3號"
+ },
+ {
+  "name": "植感咖啡 BotanicalCafe",
+  "rating": 4.6,
+  "reviews": 2803,
+  "lat": 24.5674563,
+  "lng": 120.8209705,
+  "hex": "0x3469ac0e7e4244c7:0x2272c4f6cefaa3ae",
+  "pid": "ChIJx0RCfg6saTQRrqP6zvbEciI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "苗栗縣苗栗市北苗里英才路55號"
+ },
+ {
+  "name": "CYL Coffee 西楊黎咖啡 / 無訂位/一組上限6人",
+  "rating": 4.8,
+  "reviews": 763,
+  "lat": 24.573973499999997,
+  "lng": 120.829411,
+  "hex": "0x3469ad50c80aa3ef:0x7d7235c1b776681c",
+  "pid": "ChIJ76MKyFCtaTQRHGh2t8E1cn0",
+  "cats": [
+   "咖啡店",
+   "甜品店"
+  ],
+  "addr": "苗栗縣苗栗市嘉新里昭德12號1"
+ },
+ {
+  "name": "摩啡咖啡",
+  "rating": 4.9,
+  "reviews": 84,
+  "lat": 24.5860344,
+  "lng": 120.82491979999999,
+  "hex": "0x3469adb93da2759d:0x2e0f5d8bc0e2ac94",
+  "pid": "ChIJnXWiPbmtaTQRlKziwItdDy4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "苗栗縣苗栗市中華路649號"
+ },
+ {
+  "name": "Morement（公休日請看IG)",
+  "rating": 4.8,
+  "reviews": 565,
+  "lat": 24.565063799999997,
+  "lng": 120.82001819999999,
+  "hex": "0x3469adae31077a2d:0xef50da814da7041a",
+  "pid": "ChIJLXoHMa6taTQRGgSnTYHaUO8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "苗栗縣苗栗市建功里縣府路102號1樓101室"
+ },
+ {
+  "name": "LI CAFE （公休日不定時，請見instagram)",
+  "rating": 4.8,
+  "reviews": 168,
+  "lat": 24.5713509,
+  "lng": 120.8247581,
+  "hex": "0x3469ad003af52875:0x57626d564c72b4cb",
+  "pid": "ChIJdSj1OgCtaTQRy7RyTFZtYlc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "苗栗縣苗栗市北苗里中華路52號"
+ },
+ {
+  "name": "MODA & the MOON Cafe 碩玥咖啡廳",
+  "rating": 4.9,
+  "reviews": 3601,
+  "lat": 24.5182048,
+  "lng": 120.84425259999999,
+  "hex": "0x3469abd48e9da0a1:0xfbff7cea7da614a7",
+  "pid": "ChIJoaCdjtSraTQRpxSmfep8__s",
+  "cats": [
+   "早午餐餐廳",
+   "早餐店",
+   "咖啡店",
+   "午餐餐廳"
+  ],
+  "addr": "苗栗縣公館鄉仁安村122之10號"
+ },
+ {
+  "name": "B&B山風咖啡",
+  "rating": 4.7,
+  "reviews": 314,
+  "lat": 24.5513053,
+  "lng": 120.820915,
+  "hex": "0x3469abe9175ad1bd:0xf137349a7537041a",
+  "pid": "ChIJvdFaF-mraTQRGgQ3dZo0N_E",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "苗栗縣苗栗市勝利里新東街128號"
+ },
+ {
+  "name": "more cafe",
+  "rating": 4.5,
+  "reviews": 608,
+  "lat": 24.5633657,
+  "lng": 120.8190005,
+  "hex": "0x3469ac0919ff05df:0x8792ea6b00f566e",
+  "pid": "ChIJ3wX_GQmsaTQRblYPsKYueQg",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "苗栗縣苗栗市建功里民族路68-2號"
+ },
+ {
+  "name": "老家生活藝文空間（預約制）｜手作線香。慢活教育。",
+  "rating": 4.6,
+  "reviews": 2188,
+  "lat": 24.5577607,
+  "lng": 120.8216118,
+  "hex": "0x3469abf673bb2979:0xde8ca36fc1c0cf7d",
+  "pid": "ChIJeSm7c_araTQRfc_AwW-jjN4",
+  "cats": [
+   "藝術學校",
+   "教育中心"
+  ],
+  "addr": "苗栗縣苗栗市中苗里建台街1巷13號"
+ },
+ {
+  "name": "東海徐咖啡",
+  "rating": 4.6,
+  "reviews": 1979,
+  "lat": 24.565748199999998,
+  "lng": 120.82102069999999,
+  "hex": "0x3469abf0eacbcac7:0xbbb2c6e850350a9c",
+  "pid": "ChIJx8rL6vCraTQRnAo1UOjGsrs",
+  "cats": [
+   "咖啡店",
+   "酒類零售專賣",
+   "咖啡機供應商",
+   "咖啡烘焙廠",
+   "甜品餐廳",
+   "外送速遞餐廳"
+  ],
+  "addr": "苗栗縣苗栗市英才路12號政府文化觀光局 對面"
+ },
+ {
+  "name": "仨吳咖啡 Chase Coffee",
+  "rating": 4.9,
+  "reviews": 677,
+  "lat": 24.5571839,
+  "lng": 120.8204971,
+  "hex": "0x3469ab608ff172ef:0xc983c15fd3cd4626",
+  "pid": "ChIJ73Lxj2CraTQRJkbN01_Bg8k",
+  "cats": [
+   "輕食餐廳"
+  ],
+  "addr": "苗栗縣苗栗市青苗里中正路585號"
+ },
+ {
+  "name": "沛克咖啡店 Pergram Coffee Roasters",
+  "rating": 4.6,
+  "reviews": 2787,
+  "lat": 24.567359999999997,
+  "lng": 120.82326499999999,
+  "hex": "0x3469ad46ff40ea11:0xe7dec638614d17f7",
+  "pid": "ChIJEepA_0ataTQR9xdNYTjG3uc",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "苗栗縣苗栗市上苗里中山路108號1樓"
+ },
+ {
+  "name": "Y.J COFFEE 玉津咖啡-苗栗至公店",
+  "rating": 4.7,
+  "reviews": 747,
+  "lat": 24.559619899999998,
+  "lng": 120.8168025,
+  "hex": "0x3469abc013154af7:0x4cdc6df191523dc",
+  "pid": "ChIJ90oVE8CraTQR3CMVGd_GzQQ",
+  "cats": [
+   "咖啡店",
+   "餅店",
+   "甜品店",
+   "冰品飲料店"
+  ],
+  "addr": "苗栗縣苗栗市福麗里至公路180號"
+ },
+ {
+  "name": "窖咖啡",
+  "rating": 4.5,
+  "reviews": 281,
+  "lat": 24.562589799999998,
+  "lng": 120.8206151,
+  "hex": "0x3469ac097ad977fd:0x8b70e0592814ed00",
+  "pid": "ChIJ_XfZegmsaTQRAO0UKFngcIs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "苗栗縣苗栗市建功里長春街2號"
+ },
+ {
+  "name": "一味淨生活 pure life（苗栗客庄市場好咖啡）",
+  "rating": 4.9,
+  "reviews": 139,
+  "lat": 24.554342,
+  "lng": 120.817442,
+  "hex": "0x3469ab3a845377a3:0xf31911fbf9e9d490",
+  "pid": "ChIJo3dThDqraTQRkNTp-fsRGfM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "苗栗縣苗栗市綠苗里米市街66號"
+ },
+ {
+  "name": "周寓食樂空間",
+  "rating": 4.9,
+  "reviews": 873,
+  "lat": 24.566969,
+  "lng": 120.8269351,
+  "hex": "0x3469ad02203403af:0xc7b212c829b7fe36",
+  "pid": "ChIJrwM0IAKtaTQRNv63KcgSssc",
+  "cats": [
+   "餐廳",
+   "咖啡店",
+   "健康食品餐廳",
+   "午餐餐廳"
+  ],
+  "addr": "苗栗縣苗栗市玉清里玉興街10-1號"
+ }
+]

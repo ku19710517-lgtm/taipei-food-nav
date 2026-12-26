@@ -1,0 +1,252 @@
+[
+ {
+  "name": "雪之担仔鵝肉麵",
+  "rating": 4.6,
+  "reviews": 202,
+  "lat": 23.748202199999998,
+  "lng": 120.2552336,
+  "hex": "0x346eaf5391625bbd:0xba24e88049722e40",
+  "pid": "ChIJvVtikVOvbjQRQC5ySYDoJLo",
+  "cats": [
+   "小吃攤"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村中正路15號"
+ },
+ {
+  "name": "海珍米糕肉焿",
+  "rating": 4.4,
+  "reviews": 380,
+  "lat": 23.748573,
+  "lng": 120.25378149999999,
+  "hex": "0x346eaf5373f2f72f:0xc0cdfa3a65f70e56",
+  "pid": "ChIJL_fyc1OvbjQRVg73ZTr6zcA",
+  "cats": [
+   "早餐店"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村中正路83巷"
+ },
+ {
+  "name": "月霞米糕肉羹",
+  "rating": 4.3,
+  "reviews": 64,
+  "lat": 23.7480731,
+  "lng": 120.2539453,
+  "hex": "0x346eaf53785983fd:0x878cdb5f44178019",
+  "pid": "ChIJ_YNZeFOvbjQRGYAXRF_bjIc",
+  "cats": [
+   "早午餐餐廳",
+   "商店"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村表福路90號"
+ },
+ {
+  "name": "阿琴鵝肉攤",
+  "rating": 4.5,
+  "reviews": 92,
+  "lat": 23.7482825,
+  "lng": 120.25521789999999,
+  "hex": "0x346eafdef1fed807:0x578f31ae8079fdb",
+  "pid": "ChIJB9j-8d6vbjQR258H6BrzeAU",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村中正路15號"
+ },
+ {
+  "name": "來一碗美食館",
+  "rating": 4.8,
+  "reviews": 69,
+  "lat": 23.797664599999997,
+  "lng": 120.23142089999999,
+  "hex": "0x346ea9b7d746ebe3:0x8100da2ae67fadbf",
+  "pid": "ChIJ4-tG17epbjQRv61_5iraAIE",
+  "cats": [
+   "小餐館"
+  ],
+  "addr": "雲林縣麥寮鄉中興村仁德西路二段336號A15"
+ },
+ {
+  "name": "胖妞水餃之家",
+  "rating": 4.2,
+  "reviews": 36,
+  "lat": 23.789440199999998,
+  "lng": 120.23685839999999,
+  "hex": "0x346ea92782a87953:0xab234ef0638f04fa",
+  "pid": "ChIJU3mogiepbjQR-gSPY_BOI6s",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉127-3"
+ },
+ {
+  "name": "鎮南宮餐廳",
+  "rating": 4.6,
+  "reviews": 8,
+  "lat": 23.7470191,
+  "lng": 120.2514174,
+  "hex": "0x346eaff0f0b9bad1:0x97245723d1576bcc",
+  "pid": "ChIJ0bq58PCvbjQRzGtX0SNXJJc",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村新興路27號"
+ },
+ {
+  "name": "山寮麵店",
+  "rating": 4.7,
+  "reviews": 53,
+  "lat": 23.7520024,
+  "lng": 120.2874688,
+  "hex": "0x346eaf723db697b9:0xf0632c629d785cdc",
+  "pid": "ChIJuZe2PXKvbjQR3Fx4nWIsY_A",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "雲林縣麥寮鄉興華村山寮8鄰20-6號"
+ },
+ {
+  "name": "168麵館",
+  "rating": 4.3,
+  "reviews": 99,
+  "lat": 23.7485207,
+  "lng": 120.2570987,
+  "hex": "0x346eaf931e064ba7:0xaecb03695787c050",
+  "pid": "ChIJp0sGHpOvbjQRUMCHV2kDy64",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村中山路147號"
+ },
+ {
+  "name": "雲林縣麥寮鄉後安村",
+  "rating": 4.7,
+  "reviews": 2,
+  "lat": 23.7907235,
+  "lng": 120.23715849999999,
+  "hex": "0x346ea9421426175b:0x8f897d9eb6476e82",
+  "pid": "ChIJWxcmFEKpbjQRgm5Htp59iY8",
+  "cats": [
+   "早餐店"
+  ],
+  "addr": "113號"
+ },
+ {
+  "name": "阿燕美食",
+  "rating": 4.5,
+  "reviews": 27,
+  "lat": 23.7501131,
+  "lng": 120.25107709999999,
+  "hex": "0x346ea8accda67047:0xa39ce63ca4c9db7",
+  "pid": "ChIJR3CmzayobjQRt51MymPOOQo",
+  "cats": [
+   "小食/零食吧",
+   "麵店"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村中山路357號"
+ },
+ {
+  "name": "阿濃越台小吃",
+  "rating": 4.3,
+  "reviews": 101,
+  "lat": 23.7489749,
+  "lng": 120.25148689999999,
+  "hex": "0x346ea8acb2ddbd57:0xab4b10d4ec5b5541",
+  "pid": "ChIJV73dsqyobjQRQVVb7NQQS6s",
+  "cats": [
+   "越南餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村華興路42之3號"
+ },
+ {
+  "name": "客家小吃",
+  "rating": 4.3,
+  "reviews": 15,
+  "lat": 23.7953381,
+  "lng": 120.2808606,
+  "hex": "0x346eaffbcf09b357:0x3e83c932d3a9d771",
+  "pid": "ChIJV7MJz_uvbjQRcdep0zLJgz4",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "雲林縣麥寮鄉施厝村仁德路547號"
+ },
+ {
+  "name": "馬沙米糕肉焿",
+  "rating": 4.2,
+  "reviews": 233,
+  "lat": 23.748861299999998,
+  "lng": 120.25413209999999,
+  "hex": "0x346eaf539ff7c01f:0xaa2b1426aa3ff5ae",
+  "pid": "ChIJH8D3n1OvbjQRrvU_qiYUK6o",
+  "cats": [
+   "早午餐餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中正路72巷1號"
+ },
+ {
+  "name": "美食林後安總店",
+  "rating": 2.3,
+  "reviews": 9,
+  "lat": 23.787902799999998,
+  "lng": 120.23577309999999,
+  "hex": "0x346ea9bd0afcb0e5:0xf74a26d7a6230bf3",
+  "pid": "ChIJ5bD8Cr2pbjQR8wsjptcmSvc",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉後安村201之7號"
+ },
+ {
+  "name": "志明當歸鵝肉麵線",
+  "rating": 4.2,
+  "reviews": 202,
+  "lat": 23.748459999999998,
+  "lng": 120.25525499999999,
+  "hex": "0x346eaf539128498b:0x577e22eff331959f",
+  "pid": "ChIJi0kokVOvbjQRn5Ux8-8iflc",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中正路18號"
+ },
+ {
+  "name": "阿貴桶仔雞",
+  "rating": 4.6,
+  "reviews": 296,
+  "lat": 23.8082097,
+  "lng": 120.27895269999999,
+  "hex": "0x346eae96c1cb8445:0x382563f1a019a678",
+  "pid": "ChIJRYTLwZaubjQReKYZoPFjJTg",
+  "cats": [
+   "雞肉料理餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉新吉村25-10號"
+ },
+ {
+  "name": "百合米糕肉羹",
+  "rating": 4.5,
+  "reviews": 113,
+  "lat": 23.7479637,
+  "lng": 120.2527662,
+  "hex": "0x346eafa7b074875d:0x78974dbda02c23c7",
+  "pid": "ChIJXYd0sKevbjQRxyMsoL1Nl3g",
+  "cats": [
+   "早午餐餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村表福路125號"
+ },
+ {
+  "name": "麥寮蟹老闆油飯 紅蛋雞腿彌月油飯禮盒｜古早味油飯粽",
+  "rating": 4.3,
+  "reviews": 156,
+  "lat": 23.7496498,
+  "lng": 120.252945,
+  "hex": "0x346eaf5315d69b7d:0x1669fe925687bb4",
+  "pid": "ChIJfZvWFVOvbjQRtHtoJemfZgE",
+  "cats": [
+   "餐廳",
+   "外送速遞餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中山路330號"
+ }
+]

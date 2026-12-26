@@ -1,0 +1,244 @@
+[
+ {
+  "name": "御品家食品",
+  "rating": 4.6,
+  "reviews": 730,
+  "lat": 23.564183999999997,
+  "lng": 119.56470929999999,
+  "hex": "0x346c5a8cc0c5cfa9:0x8eb301742e4c6e51",
+  "pid": "ChIJqc_FwIxabDQRUW5MLnQBs44",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "澎湖縣馬公市中央里惠安路20號"
+ },
+ {
+  "name": "澎湖伯伴手禮坊",
+  "rating": 4.2,
+  "reviews": 895,
+  "lat": 23.570993899999998,
+  "lng": 119.57996689999999,
+  "hex": "0x346c5ae823f820ff:0x1f6bdaedc2f2eb0d",
+  "pid": "ChIJ_yD4I-habDQRDevywu3aax8",
+  "cats": [
+   "食品生產商",
+   "紀念品商店"
+  ],
+  "addr": "澎湖縣馬公市西文里中華路302號"
+ },
+ {
+  "name": "嚐藝手信 l 澎湖伴手禮",
+  "rating": 4.8,
+  "reviews": 21,
+  "lat": 23.565766399999998,
+  "lng": 119.5715743,
+  "hex": "0x346c5b5a0547c0ab:0x8079dfa459d14421",
+  "pid": "ChIJq8BHBVpbbDQRIUTRWaTfeYA",
+  "cats": [
+   "紀念品商店"
+  ],
+  "addr": "澎湖縣馬公市光復里興港北街1-1號"
+ },
+ {
+  "name": "信興名產",
+  "rating": 4.8,
+  "reviews": 947,
+  "lat": 23.5640321,
+  "lng": 119.56722149999999,
+  "hex": "0x346c5af2f3f9da71:0xeb41fc3dd5669fed",
+  "pid": "ChIJcdr58_JabDQR7Z9m1T38Qes",
+  "cats": [
+   "商店"
+  ],
+  "addr": "澎湖縣馬公市啟明里民權路6號"
+ },
+ {
+  "name": "萬泰食品",
+  "rating": 4.5,
+  "reviews": 390,
+  "lat": 23.5748131,
+  "lng": 119.5677959,
+  "hex": "0x346c5af009db26cd:0xe3964fe9b0f0d0d",
+  "pid": "ChIJzSbbCfBabDQRDQ0Pm_5kOQ4",
+  "cats": [
+   "紀念品商店",
+   "商店"
+  ],
+  "addr": "澎湖縣馬公市光榮里民族路142號"
+ },
+ {
+  "name": "麗洋手作伴手禮",
+  "rating": 4.3,
+  "reviews": 2302,
+  "lat": 23.5642778,
+  "lng": 119.56460779999999,
+  "hex": "0x346c5a8cc6e5c22b:0xc4481154ef09f0f4",
+  "pid": "ChIJK8LlxoxabDQR9PAJ71QRSMQ",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "澎湖縣馬公市中央里中央街6號"
+ },
+ {
+  "name": "三凱餅舖（澎湖古早風味伴手禮專賣店）",
+  "rating": 4.3,
+  "reviews": 216,
+  "lat": 23.547024,
+  "lng": 119.618612,
+  "hex": "0x346c4541033be78f:0x1a97a2e8ba2a9dcb",
+  "pid": "ChIJj-c7A0FFbDQRy50quuiilxo",
+  "cats": [
+   "中式糕餅店"
+  ],
+  "addr": "澎湖縣馬公市烏崁里103號~3"
+ },
+ {
+  "name": "玉春澎湖名產 伴手禮花生酥",
+  "rating": 4.7,
+  "reviews": 126,
+  "lat": 23.5979797,
+  "lng": 119.5056063,
+  "hex": "0x346c5984bfffffff:0x7b8bda32931833d1",
+  "pid": "ChIJ____v4RZbDQR0TMYkzLai3s",
+  "cats": [
+   "商店"
+  ],
+  "addr": "澎湖縣西嶼鄉池西村179-1號"
+ },
+ {
+  "name": "澎湖縣一條根合作社二崁批發門市（太祖堂）澎湖必買伴手禮 澎湖花火節",
+  "rating": 4.9,
+  "reviews": 273,
+  "lat": 23.6026038,
+  "lng": 119.52092139999999,
+  "hex": "0x346c5ba27f8b2437:0x4115ba6ce0c0ed3b",
+  "pid": "ChIJNySLf6JbbDQRO-3A4Gy6FUE",
+  "cats": [
+   "醫療用品店",
+   "保健與美容用品店",
+   "有機農場",
+   "農產品批發商"
+  ],
+  "addr": "澎湖縣西嶼鄉二崁村22號之一"
+ },
+ {
+  "name": "興盛製餅店",
+  "rating": 4.9,
+  "reviews": 395,
+  "lat": 23.5672715,
+  "lng": 119.5672903,
+  "hex": "0x346c5af2f43d4631:0x4bc6efde97197baa",
+  "pid": "ChIJMUY99PJabDQRqnsZl97vxks",
+  "cats": [
+   "精品店"
+  ],
+  "addr": "澎湖縣馬公市重慶里民生路5-2號"
+ },
+ {
+  "name": "佳味干貝醬-澎湖伴手禮 澎湖名產 澎湖伴手禮推薦 澎湖干貝醬 澎湖必買",
+  "rating": 4.9,
+  "reviews": 85,
+  "lat": 23.5967645,
+  "lng": 119.671178,
+  "hex": "0x346c458155c2ceb5:0xd9e844100c96c470",
+  "pid": "ChIJtc7CVYFFbDQRcMSWDBBE6Nk",
+  "cats": [
+   "食品製造供應",
+   "精品店"
+  ],
+  "addr": "澎湖縣湖西鄉北寮村41之5號"
+ },
+ {
+  "name": "盛興製餅舖",
+  "rating": 4.2,
+  "reviews": 465,
+  "lat": 23.565652999999998,
+  "lng": 119.5651549,
+  "hex": "0x346c5af32fd9ba91:0xddd6112b83f2dfc",
+  "pid": "ChIJkbrZL_NabDQR_C0_uBJh3Q0",
+  "cats": [
+   "餅店",
+   "糖果糕餅店",
+   "雜貨舖"
+  ],
+  "addr": "澎湖縣馬公市長安里仁愛路36號"
+ },
+ {
+  "name": "黑妞原味小舖",
+  "rating": 4.2,
+  "reviews": 719,
+  "lat": 23.5646998,
+  "lng": 119.5648356,
+  "hex": "0x346c5a8cced3f267:0x6fbcf2cc7385bf72",
+  "pid": "ChIJZ_LTzoxabDQRcr-Fc8zyvG8",
+  "cats": [
+   "商店"
+  ],
+  "addr": "澎湖縣馬公市中央街21號"
+ },
+ {
+  "name": "澎祖食品旗艦店-澎湖名產/伴手禮/海產/小管片",
+  "rating": 4.4,
+  "reviews": 51,
+  "lat": 23.5617141,
+  "lng": 119.581907,
+  "hex": "0x346c5ac1ae8ed40b:0xe977cafe32a8b22b",
+  "pid": "ChIJC9SOrsFabDQRK7KoMv7Kd-k",
+  "cats": [
+   "魚販"
+  ],
+  "addr": "澎湖縣馬公市東文里文學路259號"
+ },
+ {
+  "name": "泉利餅舗",
+  "rating": 4.2,
+  "reviews": 224,
+  "lat": 23.566706,
+  "lng": 119.56789099999999,
+  "hex": "0x346c5af28fa91b4d:0x2349cad742302f8c",
+  "pid": "ChIJTRupj_JabDQRjC8wQtfKSSM",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "澎湖縣馬公市重慶里民權路84號"
+ },
+ {
+  "name": "新孟成澎湖名產",
+  "rating": 4.5,
+  "reviews": 221,
+  "lat": 23.567127199999998,
+  "lng": 119.5681592,
+  "hex": "0x346c5af28791e135:0x956f2281b41c44dd",
+  "pid": "ChIJNeGRh_JabDQR3UQctIEib5U",
+  "cats": [
+   "魚販"
+  ],
+  "addr": "澎湖縣馬公市重慶里三民路41號"
+ },
+ {
+  "name": "春仁黑糖糕",
+  "rating": 4.4,
+  "reviews": 336,
+  "lat": 23.5667981,
+  "lng": 119.56848169999999,
+  "hex": "0x346c5af2813533a3:0xa8c12d1800c74376",
+  "pid": "ChIJozM1gfJabDQRdkPHABgtwag",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "澎湖縣馬公市重慶里三民路31號"
+ },
+ {
+  "name": "新臺澎海產總匯",
+  "rating": 4.6,
+  "reviews": 562,
+  "lat": 23.5672468,
+  "lng": 119.567197,
+  "hex": "0x346c5af37b6f78f5:0x3566c3b58c5ef256",
+  "pid": "ChIJ9Xhve_NabDQRVvJejLXDZjU",
+  "cats": [
+   "魚販"
+  ],
+  "addr": "澎湖縣馬公市中興里民生路13之4號"
+ }
+]

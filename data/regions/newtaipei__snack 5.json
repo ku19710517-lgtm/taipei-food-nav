@@ -1,0 +1,241 @@
+[
+ {
+  "name": "新莊夜市台南美食澎湖小吃",
+  "rating": 4.4,
+  "reviews": 119,
+  "lat": 25.019192,
+  "lng": 121.423407,
+  "hex": "0x3442a96f463fd8f3:0x98179f0cec10974e",
+  "pid": "ChIJ89g_Rm-pQjQRTpcQ7AyfF5g",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新北市新莊區成德里八德街163號"
+ },
+ {
+  "name": "江子翠鵝肉油雞專賣店",
+  "rating": 4.3,
+  "reviews": 715,
+  "lat": 25.0302622,
+  "lng": 121.43433259999999,
+  "hex": "0x3442a7e5fe4c70d9:0xee820bd6b9821193",
+  "pid": "ChIJ2XBM_uWnQjQRkxGCudYLgu4",
+  "cats": [
+   "小吃店",
+   "餐廳",
+   "台灣餐廳"
+  ],
+  "addr": "新北市新莊區福營里建國一路84號"
+ },
+ {
+  "name": "美蘭小吃",
+  "rating": 4.7,
+  "reviews": 145,
+  "lat": 25.0212808,
+  "lng": 121.4239745,
+  "hex": "0x3442a70c5eb5497f:0x5e5048e77fe6074e",
+  "pid": "ChIJf0m1XgynQjQRTgfmf-dIUF4",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新北市新莊區八德里八德街108巷2號"
+ },
+ {
+  "name": "巷內小吃",
+  "rating": 4.5,
+  "reviews": 140,
+  "lat": 25.040509699999998,
+  "lng": 121.445456,
+  "hex": "0x3442a7d11b3e086d:0x22469f2d4a2447c3",
+  "pid": "ChIJbQg-G9GnQjQRw0ckSi2fRiI",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新北市新莊區立泰里新泰路277巷2號"
+ },
+ {
+  "name": "蔣阿姨小吃黑白切",
+  "rating": 4.7,
+  "reviews": 91,
+  "lat": 25.067276099999997,
+  "lng": 121.4339387,
+  "hex": "0x3442a63002380c6b:0xbb768f269f5184c",
+  "pid": "ChIJaww4AjCmQjQRTBj1afJotws",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新北市五股區福德里成泰路一段35號"
+ },
+ {
+  "name": "豆輔庄 經典台味小吃 新莊總店",
+  "rating": 4.7,
+  "reviews": 224,
+  "lat": 25.0342584,
+  "lng": 121.4529292,
+  "hex": "0x3442a9303f15b9ed:0xc8618c9fb346afb2",
+  "pid": "ChIJ7bkVPzCpQjQRsq9Gs5-MYcg",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "新北市新莊區新莊路315號"
+ },
+ {
+  "name": "694滷肉飯 小吃店",
+  "rating": 4.3,
+  "reviews": 37,
+  "lat": 25.0279022,
+  "lng": 121.4180214,
+  "hex": "0x3442a795fb9717eb:0xc14bbd92951a0fe4",
+  "pid": "ChIJ6xeX-5WnQjQR5A8alZK9S8E",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "新北市新莊區丹鳳里中正路694巷3弄11號"
+ },
+ {
+  "name": "好來小吃店",
+  "rating": 4.6,
+  "reviews": 71,
+  "lat": 25.026533,
+  "lng": 121.4265049,
+  "hex": "0x3442a7f2715739a7:0xd80238cbfdac959",
+  "pid": "ChIJpzlXcfKnQjQRWcnav4wjgA0",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新北市新莊區後德里後港一路69號"
+ },
+ {
+  "name": "武前壹號麵線肉圓",
+  "rating": 4.6,
+  "reviews": 333,
+  "lat": 25.0334607,
+  "lng": 121.45024529999999,
+  "hex": "0x3442a9cbff567e0b:0xcf542cb174cafc0f",
+  "pid": "ChIJC35W_8upQjQRD_zKdLEsVM8",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新北市新莊區興漢里武前街1號"
+ },
+ {
+  "name": "小頭家平價滷味-新莊店",
+  "rating": 4.6,
+  "reviews": 147,
+  "lat": 25.0295514,
+  "lng": 121.4147134,
+  "hex": "0x3442a7980eb6a6d1:0xa64c6adfeb8de4cf",
+  "pid": "ChIJ0aa2DpinQjQRz-SN699qTKY",
+  "cats": [
+   "台灣餐廳",
+   "小食/零食吧"
+  ],
+  "addr": "新北市新莊區合鳳里天祥街109號1樓"
+ },
+ {
+  "name": "媽媽味傳統小吃",
+  "rating": 4.3,
+  "reviews": 431,
+  "lat": 25.045306099999998,
+  "lng": 121.4522162,
+  "hex": "0x3442a87bcf6c283d:0xcc23753e4578d4c3",
+  "pid": "ChIJPShsz3uoQjQRw9R4RT51I8w",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "新北市新莊區中和里中港路337號"
+ },
+ {
+  "name": "無招牌古早味小吃攤",
+  "rating": 4.6,
+  "reviews": 20,
+  "lat": 25.0465339,
+  "lng": 121.44381299999999,
+  "hex": "0x3442a7d7adff5951:0xfb0c7a296efeeaac",
+  "pid": "ChIJUVn_rdenQjQRrOr-bil6DPs",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "新北市新莊區立基里新泰路502巷41弄4號"
+ },
+ {
+  "name": "三舅媽的店",
+  "rating": 3.9,
+  "reviews": 41,
+  "lat": 25.034106899999998,
+  "lng": 121.4312222,
+  "hex": "0x3442a75337d572fb:0xb82608008eef5147",
+  "pid": "ChIJ-3LVN1OnQjQRR1HvjgAIJrg",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "新北市新莊區營盤里中正路514巷91-1號"
+ },
+ {
+  "name": "吃什麼麵店",
+  "rating": 4.8,
+  "reviews": 170,
+  "lat": 25.039637499999998,
+  "lng": 121.42364429999999,
+  "hex": "0x3442a70599c72daf:0xb9371e4602e28418",
+  "pid": "ChIJry3HmQWnQjQRGITiAkYeN7k",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新北市泰山區貴子里工專路13號"
+ },
+ {
+  "name": "云享小吃店",
+  "rating": 4.4,
+  "reviews": 1414,
+  "lat": 25.047439999999998,
+  "lng": 121.44763999999999,
+  "hex": "0x3442a9ee14fcfd71:0x5501b7632818efda",
+  "pid": "ChIJcf38FO6pQjQR2u8YKGO3AVU",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新北市新莊區中宏里中和街114號"
+ },
+ {
+  "name": "好口味美食(原陽明山文大好口味)",
+  "rating": 4.7,
+  "reviews": 223,
+  "lat": 25.020391999999998,
+  "lng": 121.41811799999999,
+  "hex": "0x3442a763f580870f:0x5dde5f67b5841516",
+  "pid": "ChIJD4eA9WOnQjQRFhWEtWdf3l0",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "新北市新莊區龍鳳里龍安路102號"
+ },
+ {
+  "name": "挑嘴鳳小吃店",
+  "rating": 4.2,
+  "reviews": 413,
+  "lat": 25.0366629,
+  "lng": 121.44614089999999,
+  "hex": "0x3442a8758dc5c687:0xca6cbaf22aeaa21e",
+  "pid": "ChIJh8bFjXWoQjQRHqLqKvK6bMo",
+  "cats": [
+   "熟食店",
+   "食品和飲品",
+   "小食/零食吧"
+  ],
+  "addr": "新北市新莊區全泰里建中街108號"
+ },
+ {
+  "name": "春禾經典小吃舖｜新莊",
+  "rating": 4.6,
+  "reviews": 152,
+  "lat": 25.053050199999998,
+  "lng": 121.44778939999999,
+  "hex": "0x3442a9006c6674f7:0x8bef05642940d776",
+  "pid": "ChIJ93RmbACpQjQRdtdAKWQF74s",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "新北市新莊區中原里中信街85號1樓"
+ }
+]

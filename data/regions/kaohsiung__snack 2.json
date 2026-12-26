@@ -1,0 +1,271 @@
+[
+ {
+  "name": "北港蔡三代筒仔米糕",
+  "rating": 4.4,
+  "reviews": 9091,
+  "lat": 22.631918499999998,
+  "lng": 120.28500469999999,
+  "hex": "0x346e046f904e0beb:0x15febbf4809543c7",
+  "pid": "ChIJ6wtOkG8EbjQRx0OVgPS7_hU",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "高雄市鹽埕區藍橋里河西路167號"
+ },
+ {
+  "name": "鴨肉珍 (總店)",
+  "rating": 4.3,
+  "reviews": 17003,
+  "lat": 22.624931699999998,
+  "lng": 120.2811655,
+  "hex": "0x346e04714dd04e2b:0x73e778451c95486f",
+  "pid": "ChIJK07QTXEEbjQRb0iVHEV453M",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "高雄市鹽埕區教仁里五福四路258號"
+ },
+ {
+  "name": "許記蒸餃",
+  "rating": 4.2,
+  "reviews": 1622,
+  "lat": 22.6373115,
+  "lng": 120.3053302,
+  "hex": "0x346e04f3254c7c5f:0xe136577d611e68af",
+  "pid": "ChIJX3xMJfMEbjQRr2geYX1XNuE",
+  "cats": [
+   "餃子店"
+  ],
+  "addr": "高雄市三民區林森一路306號"
+ },
+ {
+  "name": "阿進切仔麵",
+  "rating": 4.2,
+  "reviews": 5905,
+  "lat": 22.6248388,
+  "lng": 120.28261529999999,
+  "hex": "0x346e0476d6ab5c37:0xd69d7a1cb7739883",
+  "pid": "ChIJN1yr1nYEbjQRg5hztxx6ndY",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "高雄市鹽埕區新樂里瀨南街148號"
+ },
+ {
+  "name": "華新小吃店",
+  "rating": 4.4,
+  "reviews": 748,
+  "lat": 22.6363165,
+  "lng": 120.29842079999999,
+  "hex": "0x346e048a9124e3b9:0x5d839540c498ec58",
+  "pid": "ChIJueMkkYoEbjQRWOyYxECVg10",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "高雄市新興區建興里南台路182號"
+ },
+ {
+  "name": "蘭姐古早味傳統美食",
+  "rating": 4.2,
+  "reviews": 402,
+  "lat": 22.6202805,
+  "lng": 120.2867201,
+  "hex": "0x346e047819b44b59:0x9e1761f1d9386f01",
+  "pid": "ChIJWUu0GXgEbjQRAW842fFhF54",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "高雄市鹽埕區南端里大禮街12號"
+ },
+ {
+  "name": "冬粉王",
+  "rating": 4.1,
+  "reviews": 4347,
+  "lat": 22.6271961,
+  "lng": 120.2829129,
+  "hex": "0x346e047102b7faf5:0xf1e6a11993ea2dd6",
+  "pid": "ChIJ9fq3AnEEbjQR1i3qkxmh5vE",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "高雄市鹽埕區中原里七賢三路168號"
+ },
+ {
+  "name": "阿財雞絲麵",
+  "rating": 4.1,
+  "reviews": 4019,
+  "lat": 22.6295732,
+  "lng": 120.28352249999999,
+  "hex": "0x346e047031ab91f5:0x780f337480ed1766",
+  "pid": "ChIJ9ZGrMXAEbjQRZhftgHQzD3g",
+  "cats": [
+   "熟食店",
+   "中菜館",
+   "麵店"
+  ],
+  "addr": "高雄市鹽埕區壽星里壽星街11號"
+ },
+ {
+  "name": "加樂小廚-文化青年店",
+  "rating": 4.5,
+  "reviews": 1962,
+  "lat": 22.624426399999997,
+  "lng": 120.31573259999999,
+  "hex": "0x346e057484e1505f:0x9fb2e96b25ea117c",
+  "pid": "ChIJX1DhhHQFbjQRfBHqJWvpsp8",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "高雄市苓雅區青年一路1-18號"
+ },
+ {
+  "name": "55年老店豬血湯",
+  "rating": 4.3,
+  "reviews": 1517,
+  "lat": 22.628441799999997,
+  "lng": 120.29976149999999,
+  "hex": "0x346e04885d758523:0xe0264545f8a8e84a",
+  "pid": "ChIJI4V1XYgEbjQRSuio-EVFJuA",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "高雄市新興區榮治里大同一路221號"
+ },
+ {
+  "name": "陳家豬肉麵",
+  "rating": 4.4,
+  "reviews": 1890,
+  "lat": 22.6227481,
+  "lng": 120.2872615,
+  "hex": "0x346e0479c0a1fc45:0xeaaee9e2a94d0fe3",
+  "pid": "ChIJRfyhwHkEbjQR4w9NqeLpruo",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "高雄市鹽埕區育仁里新樂街67之2號"
+ },
+ {
+  "name": "豬舌冬粉(九如店)",
+  "rating": 4.4,
+  "reviews": 968,
+  "lat": 22.6412175,
+  "lng": 120.30518,
+  "hex": "0x346e04f3c521f94b:0x300f5865a7f34e7c",
+  "pid": "ChIJS_khxfMEbjQRfE7zp2VYDzA",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "高雄市三民區達仁里九如二路270號"
+ },
+ {
+  "name": "清溪小吃部",
+  "rating": 4.3,
+  "reviews": 2412,
+  "lat": 22.6376273,
+  "lng": 120.29421219999999,
+  "hex": "0x346e04608b42b029:0x914ce7ba1d689e7f",
+  "pid": "ChIJKbBCi2AEbjQRf55oHbrnTJE",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "高雄市三民區鳳北里三鳳中街80之1號"
+ },
+ {
+  "name": "阿萬意麵",
+  "rating": 4.1,
+  "reviews": 2181,
+  "lat": 22.635626,
+  "lng": 120.291647,
+  "hex": "0x346e04613499d847:0xc56b9d44e78d3b7d",
+  "pid": "ChIJR9iZNGEEbjQRfTuN50Sda8U",
+  "cats": [
+   "麵店",
+   "亞洲菜餐廳",
+   "中式麵食店",
+   "中菜館"
+  ],
+  "addr": "高雄市三民區鳳南里三民街184號"
+ },
+ {
+  "name": "塩埕鴨肉意麵",
+  "rating": 4.2,
+  "reviews": 2432,
+  "lat": 22.6230534,
+  "lng": 120.2864781,
+  "hex": "0x346e0479e7c41a55:0x26ae9b43677d86f6",
+  "pid": "ChIJVRrE53kEbjQR9oZ9Z0ObriY",
+  "cats": [
+   "麵店",
+   "台灣餐廳"
+  ],
+  "addr": "高雄市鹽埕區育仁里大智路126號"
+ },
+ {
+  "name": "新大港小吃攤",
+  "rating": 4.6,
+  "reviews": 23,
+  "lat": 22.6451061,
+  "lng": 120.3130118,
+  "hex": "0x346e04ef6f0fc1ff:0x99c09000dc5540b9",
+  "pid": "ChIJ_8EPb-8EbjQRuUBV3ACQwJk",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "高雄市三民區安生里孝順街332號"
+ },
+ {
+  "name": "吳記肉圓",
+  "rating": 4.4,
+  "reviews": 631,
+  "lat": 22.630401,
+  "lng": 120.29157699999999,
+  "hex": "0x346e04649de1a79f:0x742a2e960461e768",
+  "pid": "ChIJn6fhnWQEbjQRaOdhBJYuKnQ",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "高雄市前金區後金里榮安街126號"
+ },
+ {
+  "name": "萬記古早味小吃",
+  "rating": 4.6,
+  "reviews": 467,
+  "lat": 22.6165089,
+  "lng": 120.3381701,
+  "hex": "0x346e04adce91eda9:0x5fabaa890d2a79ff",
+  "pid": "ChIJqe2Rzq0EbjQR_3kqDYmqq18",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "高雄市鳳山區新強里輜汽路158號"
+ },
+ {
+  "name": "老巷子重慶特色小吃",
+  "rating": 4.6,
+  "reviews": 1316,
+  "lat": 22.668049999999997,
+  "lng": 120.3089619,
+  "hex": "0x346e05f6048eab8b:0xa80b735192d70bad",
+  "pid": "ChIJi6uOBPYFbjQRrQvXklFzC6g",
+  "cats": [
+   "餐廳",
+   "四川酒家"
+  ],
+  "addr": "高雄市左營區新中里新中街120號"
+ },
+ {
+  "name": "福哥小吃古早味",
+  "rating": 4.3,
+  "reviews": 533,
+  "lat": 22.636711,
+  "lng": 120.294883,
+  "hex": "0x346e04605aeb640f:0xa691db7bd6737213",
+  "pid": "ChIJD2TrWmAEbjQRE3Jz1nvbkaY",
+  "cats": [
+   "小餐館",
+   "美食廣場"
+  ],
+  "addr": "高雄市三民區興德里三民街58號"
+ }
+]

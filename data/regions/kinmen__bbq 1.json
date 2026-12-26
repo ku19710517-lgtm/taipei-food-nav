@@ -1,0 +1,245 @@
+[
+ {
+  "name": "一心炭火燒肉",
+  "rating": 4.8,
+  "reviews": 215,
+  "lat": 24.4207438,
+  "lng": 118.30309729999999,
+  "hex": "0x3414a312e4960ed1:0x96f5acae78806892",
+  "pid": "ChIJ0Q6W5BKjFDQRkmiAeK6s9ZY",
+  "cats": [
+   "燒烤",
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "金門縣金城鎮金水里後豐港42-3號"
+ },
+ {
+  "name": "肉坊｜肉肉放題計劃｜金湖店",
+  "rating": 4.6,
+  "reviews": 136,
+  "lat": 24.440205799999998,
+  "lng": 118.4077281,
+  "hex": "0x3414a500265bd179:0x34300774b8434212",
+  "pid": "ChIJedFbJgClFDQREkJDuHQHMDQ",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "金門縣金湖鎮新湖里43號2樓"
+ },
+ {
+  "name": "肉坊｜個人燒肉計畫｜金寧店",
+  "rating": 4.4,
+  "reviews": 407,
+  "lat": 24.4478236,
+  "lng": 118.31031379999999,
+  "hex": "0x3414a3de19c55a07:0x69664440b67a09ce",
+  "pid": "ChIJB1rFGd6jFDQRzgl6tkBEZmk",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "金門縣金寧鄉慈湖路二段118號"
+ },
+ {
+  "name": "金門戰地美食-俊輝燒烤-金城店",
+  "rating": 4.3,
+  "reviews": 1745,
+  "lat": 24.4350673,
+  "lng": 118.31629149999999,
+  "hex": "0x3414a35ec4bbee5b:0xcc9e1c4037b0076c",
+  "pid": "ChIJW-67xF6jFDQRbAewN0Acnsw",
+  "cats": [
+   "燒烤"
+  ],
+  "addr": "金門縣金城鎮西門里民權路98號"
+ },
+ {
+  "name": "浯島食肆",
+  "rating": 4.8,
+  "reviews": 135,
+  "lat": 24.4180165,
+  "lng": 118.3175955,
+  "hex": "0x3414a32d40a799ab:0x3ebbd3aa5efb1742",
+  "pid": "ChIJq5mnQC2jFDQRQhf7XqrTuz4",
+  "cats": [
+   "燒烤用品店"
+  ],
+  "addr": "金門縣金城鎮賢庵里浴井12號"
+ },
+ {
+  "name": "圓頭肉乾金門農牧美食概念館-名產伴手禮",
+  "rating": 4.7,
+  "reviews": 7814,
+  "lat": 24.4394173,
+  "lng": 118.3346169,
+  "hex": "0x3414a3f3614da7a5:0x9cf3368e64f069a5",
+  "pid": "ChIJpadNYfOjFDQRpWnwZI4285w",
+  "cats": [
+   "餐廳",
+   "商場"
+  ],
+  "addr": "金門縣金寧鄉伯玉路二段169號"
+ },
+ {
+  "name": "傑尼燒烤",
+  "rating": 4.5,
+  "reviews": 685,
+  "lat": 24.4336399,
+  "lng": 118.3179418,
+  "hex": "0x3414a346faac1873:0xe07bf233310e9431",
+  "pid": "ChIJcxis-kajFDQRMZQOMTPye-A",
+  "cats": [
+   "酒吧扒房",
+   "中東烤肉店"
+  ],
+  "addr": "金門縣金城鎮珠浦北路29巷5弄3號"
+ },
+ {
+  "name": "沼燒鳥",
+  "rating": 4.9,
+  "reviews": 284,
+  "lat": 24.4328313,
+  "lng": 118.3152782,
+  "hex": "0x3414a3877ea39fab:0xe8e567c3073552ba",
+  "pid": "ChIJq5-jfoejFDQRulI1B8Nn5eg",
+  "cats": [
+   "日式串燒餐廳"
+  ],
+  "addr": "金門縣金城鎮西門里光前路67號1樓"
+ },
+ {
+  "name": "雷斯燒烤",
+  "rating": 4.6,
+  "reviews": 91,
+  "lat": 24.429197799999997,
+  "lng": 118.24833699999999,
+  "hex": "0x341499332c408383:0x146b87eb304a7a78",
+  "pid": "ChIJg4NALDOZFDQReHpKMOuHaxQ",
+  "cats": [
+   "燒烤"
+  ],
+  "addr": "金門縣烈嶼鄉林湖村東林街53-1號"
+ },
+ {
+  "name": "輝哥烤肉-金門店",
+  "rating": 4.1,
+  "reviews": 27,
+  "lat": 24.431570699999998,
+  "lng": 118.31375109999999,
+  "hex": "0x3414a3dee71779bd:0x1376a323811b0a9e",
+  "pid": "ChIJvXkX596jFDQRngobgSOjdhM",
+  "cats": [
+   "燒烤場"
+  ],
+  "addr": "金門縣金城鎮南門里民權路11號"
+ },
+ {
+  "name": "鍋坊金門鍋物放題-火鍋吃到飽｜金門美食｜和牛｜酸白菜｜火鍋｜HOTPOT | KINMEN | ALLUCANEAT",
+  "rating": 4.6,
+  "reviews": 436,
+  "lat": 24.441491199999998,
+  "lng": 118.3215043,
+  "hex": "0x3414a39746bd9dd9:0x9db58de6656e3a35",
+  "pid": "ChIJ2Z29RpejFDQRNTpuZeaNtZ0",
+  "cats": [
+   "火鍋餐廳",
+   "自助餐廳"
+  ],
+  "addr": "金門縣金城鎮環島北路一段2巷29之1號"
+ },
+ {
+  "name": "水頭夯阿徠燒烤牛肉麵",
+  "rating": 4.9,
+  "reviews": 433,
+  "lat": 24.4110095,
+  "lng": 118.29705469999999,
+  "hex": "0x341498aadc7cd7a9:0x7eee53b3c7aa791b",
+  "pid": "ChIJqdd83KqYFDQRG3mqx7NT7n4",
+  "cats": [
+   "燒烤",
+   "熟食店"
+  ],
+  "addr": "金門縣金城鎮882號"
+ },
+ {
+  "name": "19house炙燒牛排金門店",
+  "rating": 4.8,
+  "reviews": 360,
+  "lat": 24.4378353,
+  "lng": 118.3285367,
+  "hex": "0x3414a3cb599b5387:0x1624bd714e1b4968",
+  "pid": "ChIJh1ObWcujFDQRaEkbTnG9JBY",
+  "cats": [
+   "餐廳",
+   "扒房"
+  ],
+  "addr": "金門縣金寧鄉榜林村伯玉路一段234號3樓"
+ },
+ {
+  "name": "韓國門",
+  "rating": 4.6,
+  "reviews": 223,
+  "lat": 24.416265799999998,
+  "lng": 118.3278472,
+  "hex": "0x3414a31c3934a64d:0x6488ed2959316b49",
+  "pid": "ChIJTaY0ORyjFDQRSWsxWSntiGQ",
+  "cats": [
+   "韓國餐廳"
+  ],
+  "addr": "金門縣金城鎮金山路665-1號"
+ },
+ {
+  "name": "早到晚到-金門店",
+  "rating": 4.7,
+  "reviews": 523,
+  "lat": 24.4421482,
+  "lng": 118.3273509,
+  "hex": "0x3414a339a65bf1b3:0xc1fcdd6053f2fc16",
+  "pid": "ChIJs_FbpjmjFDQRFvzyU2Dd_ME",
+  "cats": [
+   "餐廳",
+   "外送速遞餐廳"
+  ],
+  "addr": "金門縣金寧鄉金城鎮林湖路69號"
+ },
+ {
+  "name": "街口燒烤",
+  "rating": 4.6,
+  "reviews": 43,
+  "lat": 24.4395627,
+  "lng": 118.41693819999999,
+  "hex": "0x3414a5d9146da9c9:0xa34ec7f6c6955cde",
+  "pid": "ChIJyaltFNmlFDQR3lyVxvbHTqM",
+  "cats": [
+   "燒烤"
+  ],
+  "addr": "金門縣金湖鎮新市里復興路1-22號"
+ },
+ {
+  "name": "金門牛家莊",
+  "rating": 4.2,
+  "reviews": 5318,
+  "lat": 24.4309875,
+  "lng": 118.3141347,
+  "hex": "0x3414a26c5549df8b:0x98bad8024f9722c8",
+  "pid": "ChIJi99JVWyiFDQRyCKXTwLYupg",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金城鎮南門里民族路318巷5號"
+ },
+ {
+  "name": "不良燒烤",
+  "rating": 4.5,
+  "reviews": 159,
+  "lat": 24.4372103,
+  "lng": 118.3752677,
+  "hex": "0x3414a35ac9a0bb39:0xeb98ddfcd6472f36",
+  "pid": "ChIJObugyVqjFDQRNi9H1vzdmOs",
+  "cats": [
+   "燒烤",
+   "中菜館"
+  ],
+  "addr": "金門縣金湖鎮正義里尚義39之1號"
+ }
+]

@@ -1,0 +1,262 @@
+[
+ {
+  "name": "有囍鍋物 Yoshi よし",
+  "rating": 4.9,
+  "reviews": 223,
+  "lat": 23.7520901,
+  "lng": 120.25213629999999,
+  "hex": "0x346eaf29851ddeb7:0x7cdfec8e983d23e1",
+  "pid": "ChIJt94dhSmvbjQR4SM9mI7s33w",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中興路74號"
+ },
+ {
+  "name": "ㄧ畝石鍋 麥寮店",
+  "rating": 4.8,
+  "reviews": 463,
+  "lat": 23.750778099999998,
+  "lng": 120.2488807,
+  "hex": "0x346ea96116ddc329:0x750647f68d800764",
+  "pid": "ChIJKcPdFmGpbjQRZAeAjfZHBnU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中山路462-7號"
+ },
+ {
+  "name": "什浬鍋 Shihli Stone Hot Pot",
+  "rating": 4.9,
+  "reviews": 1133,
+  "lat": 23.750281299999997,
+  "lng": 120.2505815,
+  "hex": "0x346ea942de0dcafd:0x39d802d583813ca4",
+  "pid": "ChIJ_coN3kKpbjQRpDyBg9UC2Dk",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村中山路375號"
+ },
+ {
+  "name": "拾吾鍋物",
+  "rating": 4.5,
+  "reviews": 91,
+  "lat": 23.797046899999998,
+  "lng": 120.2650439,
+  "hex": "0x346eaf62e3856ba9:0x8cfd236067530a0",
+  "pid": "ChIJqWuF42KvbjQRoDB1BjbSzwg",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉三盛村仁德西路一段25號"
+ },
+ {
+  "name": "蜀留香老火鍋",
+  "rating": 4.9,
+  "reviews": 43,
+  "lat": 23.7956365,
+  "lng": 120.2793921,
+  "hex": "0x346eaf6a46e9c6ff:0xc3b12e421a1340a7",
+  "pid": "ChIJ_8bpRmqvbjQRp0ATGkIuscM",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "雲林縣麥寮鄉橋頭村仁德路7號"
+ },
+ {
+  "name": "麥寮鍋鍋熱火鍋店",
+  "rating": 4.9,
+  "reviews": 100,
+  "lat": 23.793326099999998,
+  "lng": 120.27559439999999,
+  "hex": "0x346eafaf2545a41d:0x6c6d3b9a2264bfbe",
+  "pid": "ChIJHaRFJa-vbjQRvr9kIpo7bWw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉橋頭村152之26號"
+ },
+ {
+  "name": "養鍋 Yang Guo 石頭涮涮鍋 麥寮旗艦店",
+  "rating": 4.7,
+  "reviews": 282,
+  "lat": 23.749746299999998,
+  "lng": 120.2525029,
+  "hex": "0x346eaf30db8a3aa1:0xb39d9d8c28208e2b",
+  "pid": "ChIJoTqK2zCvbjQRK44gKIydnbM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中山路350號"
+ },
+ {
+  "name": "拾吾貳鍋",
+  "rating": 4.5,
+  "reviews": 27,
+  "lat": 23.747715,
+  "lng": 120.2518355,
+  "hex": "0x346eaf4fdcd6e851:0x4820a60e19c6559",
+  "pid": "ChIJUejW3E-vbjQRWWWc4WAKggQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村華興路20巷19號"
+ },
+ {
+  "name": "羊老饕 吃到飽",
+  "rating": 4.6,
+  "reviews": 304,
+  "lat": 23.7517618,
+  "lng": 120.251539,
+  "hex": "0x346eafa7e20579ed:0x39b29fc8c4baae63",
+  "pid": "ChIJ7XkF4qevbjQRY666xMifsjk",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中興路51號"
+ },
+ {
+  "name": "好野鍋物",
+  "rating": 4.8,
+  "reviews": 6,
+  "lat": 23.7530404,
+  "lng": 120.25212789999999,
+  "hex": "0x346eaf5eeb12e1d1:0x2b5fe5d105ec5bc6",
+  "pid": "ChIJ0eES616vbjQRxlvsBdHlXys",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中興路"
+ },
+ {
+  "name": "三媽臭臭鍋雲林橋頭店",
+  "rating": 4.7,
+  "reviews": 207,
+  "lat": 23.7973122,
+  "lng": 120.2720409,
+  "hex": "0x346eafbdfc18f705:0x2b5bd5bd218a0c61",
+  "pid": "ChIJBfcY_L2vbjQRYQyKIb3VWys",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉橋頭村仁德路262號"
+ },
+ {
+  "name": "頂湯涮涮鍋",
+  "rating": 4.4,
+  "reviews": 171,
+  "lat": 23.7513851,
+  "lng": 120.2523911,
+  "hex": "0x346eaf52c36572b3:0x2c59c5b910bcd42b",
+  "pid": "ChIJs3Jlw1KvbjQRK9S8ELnFWSw",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村明德街87之19號"
+ },
+ {
+  "name": "什浬小鍋 SHIHLI UNIT",
+  "rating": 4.4,
+  "reviews": 92,
+  "lat": 23.751324999999998,
+  "lng": 120.2514185,
+  "hex": "0x346eaf146f4d265d:0x258f1b7f2a1fc9be",
+  "pid": "ChIJXSZNbxSvbjQRvskfKn8bjyU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥津村中興路39號"
+ },
+ {
+  "name": "桃金鍋物 - 雲林北港門市",
+  "rating": 4.9,
+  "reviews": 555,
+  "lat": 23.5688885,
+  "lng": 120.29958289999999,
+  "hex": "0x346ea31435900e47:0xe43d41d5b1bd6e1a",
+  "pid": "ChIJRw6QNRSjbjQRGm69sdVBPeQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣北港鎮華南路78號"
+ },
+ {
+  "name": "南台灣𩵚魠魚羹-麥寮店",
+  "rating": 4.3,
+  "reviews": 93,
+  "lat": 23.7510352,
+  "lng": 120.2564129,
+  "hex": "0x346eaf52a679d7ab:0x865e5b6941cecdda",
+  "pid": "ChIJq9d5plKvbjQR2s3OQWlbXoY",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉明德街8-1號"
+ },
+ {
+  "name": "讚不絕口－麥寮立鼎店/麥寮火鍋 麥寮美食",
+  "rating": 3.5,
+  "reviews": 23,
+  "lat": 23.750389,
+  "lng": 120.248668,
+  "hex": "0x346ea9f2fb632073:0xe88fb151522a03e0",
+  "pid": "ChIJcyBj-_KpbjQR4AMqUlGxj-g",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉麥豐村中山路431號"
+ },
+ {
+  "name": "大飯桶火鍋橋頭店",
+  "rating": 4.3,
+  "reviews": 45,
+  "lat": 23.7962237,
+  "lng": 120.2737023,
+  "hex": "0x346eaec2066615f3:0x5c2ed54de2078827",
+  "pid": "ChIJ8xVmBsKubjQRJ4gH4k3VLlw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣麥寮鄉橋頭村橋頭路222號"
+ },
+ {
+  "name": "鍋布峒和牛鍋物 －雲林最強火鍋斗六店 ~ 日本和牛、美國牛、新鮮海鮮 （特色美食 人氣口碑首選 聚餐推薦 ）",
+  "rating": 4.9,
+  "reviews": 2449,
+  "lat": 23.704852499999998,
+  "lng": 120.5497745,
+  "hex": "0x346ec9af6f797be1:0x164c60b8dc5dd8d0",
+  "pid": "ChIJ4Xt5b6_JbjQR0Nhd3LhgTBY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣斗六市成功里自強街69號"
+ },
+ {
+  "name": "嗨咿迴轉火鍋｜吃到飽",
+  "rating": 4.7,
+  "reviews": 822,
+  "lat": 23.703954799999998,
+  "lng": 120.53916609999999,
+  "hex": "0x346ec9c64b8e7d71:0xb9dcae9c75ef1232",
+  "pid": "ChIJcX2OS8bJbjQRMhLvdZyu3Lk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣斗六市中山路219之1號"
+ },
+ {
+  "name": "川玥 秘境鍋物 斗六店｜斗六火鍋・家庭聚餐首選",
+  "rating": 4.8,
+  "reviews": 3159,
+  "lat": 23.7027683,
+  "lng": 120.55304989999999,
+  "hex": "0x346ec989c558ac19:0x7e592b877a09313a",
+  "pid": "ChIJGaxYxYnJbjQROjEJeocrWX4",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "雲林縣斗六市成功里大學路二段16號"
+ }
+]

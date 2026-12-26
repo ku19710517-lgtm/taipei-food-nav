@@ -1,0 +1,262 @@
+[
+ {
+  "name": "極禾 鍋物職人-北市延平店",
+  "rating": 4.6,
+  "reviews": 223,
+  "lat": 25.0839723,
+  "lng": 121.510137,
+  "hex": "0x3442af9cce5bbfcd:0x89a707f2510751d3",
+  "pid": "ChIJzb9bzpyvQjQR01EHUfIHp4k",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市士林區葫東里延平北路五段216號"
+ },
+ {
+  "name": "川邸鍋物 劍潭店",
+  "rating": 4.7,
+  "reviews": 3126,
+  "lat": 25.0822899,
+  "lng": 121.5234821,
+  "hex": "0x3442a95f0561272d:0xce62345fe7a1cfe4",
+  "pid": "ChIJLSdhBV-pQjQR5M-h5180Ys4",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市士林區承德里承德路四段79號1樓"
+ },
+ {
+  "name": "樂釜 Love Hot Pot 極上鍋物(芝山店)",
+  "rating": 4.9,
+  "reviews": 2003,
+  "lat": 25.1022589,
+  "lng": 121.52399199999999,
+  "hex": "0x3442a97e37264765:0xbc40930ab3ae6d25",
+  "pid": "ChIJZUcmN36pQjQRJW2uswqTQLw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市士林區德行里福國路42號"
+ },
+ {
+  "name": "川邸鍋物專門（天母店）",
+  "rating": 4.8,
+  "reviews": 1004,
+  "lat": 25.1179001,
+  "lng": 121.53573229999999,
+  "hex": "0x3442ab4acbc29b15:0x8bc23841b3de20dc",
+  "pid": "ChIJFZvCy0qrQjQR3CDes0E4wos",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市士林區天母東路88號1樓"
+ },
+ {
+  "name": "煮顧喀”大碗公”",
+  "rating": 4.6,
+  "reviews": 63,
+  "lat": 25.081834,
+  "lng": 121.52029999999999,
+  "hex": "0x3442afa8b9e73745:0xf306eaeb2920845e",
+  "pid": "ChIJRTfnuaivQjQRXoQgKevqBvM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市士林區福華里承德路四段40巷133號"
+ },
+ {
+  "name": "這一小鍋 台北北護店(最後收客20:00)【呷Bar店】",
+  "rating": 4.5,
+  "reviews": 1797,
+  "lat": 25.118237999999998,
+  "lng": 121.5181758,
+  "hex": "0x3442afc7234e5a1f:0x3fbada0b26caaebc",
+  "pid": "ChIJH1pOI8evQjQRvK7KJgvauj8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市北投區振華里明德路365號2樓"
+ },
+ {
+  "name": "富樂臺式涮涮鍋",
+  "rating": 4.2,
+  "reviews": 5645,
+  "lat": 25.081999399999997,
+  "lng": 121.52346349999999,
+  "hex": "0x3442aeb24f6ab1a5:0x64ef13bea7b2d18",
+  "pid": "ChIJpbFqT7KuQjQRGC176jvxTgY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市士林區承德里承德路四段75-1號"
+ },
+ {
+  "name": "聚 日式鍋物 台北士林中正店",
+  "rating": 4.9,
+  "reviews": 6245,
+  "lat": 25.0955068,
+  "lng": 121.5275873,
+  "hex": "0x3442af0f2d717b03:0xbbed25e5b323cd7e",
+  "pid": "ChIJA3txLQ-vQjQRfs0js-Ul7bs",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市士林區福林里中正路179號"
+ },
+ {
+  "name": "闊 shabu shabu",
+  "rating": 4.7,
+  "reviews": 2091,
+  "lat": 25.079653,
+  "lng": 121.55883399999999,
+  "hex": "0x3442adf7a1d85159:0xade0c37c28f4eb6b",
+  "pid": "ChIJWVHYofetQjQRa-v0KHzD4K0",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺北市中山區金泰里樂群二路198號"
+ },
+ {
+  "name": "小聚人x涮涮鍋",
+  "rating": 4.9,
+  "reviews": 2295,
+  "lat": 25.097122,
+  "lng": 121.52395279999999,
+  "hex": "0x3442affe6f095d83:0xa096badda0af4d76",
+  "pid": "ChIJg10Jb_6vQjQRdk2voN26lqA",
+  "cats": [
+   "火鍋餐廳",
+   "飯盒供應商"
+  ],
+  "addr": "臺北市士林區福佳里文林路527號1樓"
+ },
+ {
+  "name": "藏王 極上鍋物 - 天母店",
+  "rating": 4.5,
+  "reviews": 2955,
+  "lat": 25.1118523,
+  "lng": 121.5314695,
+  "hex": "0x3442af2bc32a24f9:0xb9a46ef184384856",
+  "pid": "ChIJ-SQqwyuvQjQRVkg4hPFupLk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市士林區三玉里忠誠路二段55號三樓"
+ },
+ {
+  "name": "PON PIO 澎湃噢。火鍋天母店",
+  "rating": 4.8,
+  "reviews": 1122,
+  "lat": 25.109232799999997,
+  "lng": 121.53292929999999,
+  "hex": "0x3442ae833e4e2feb:0xa33e939dfc131511",
+  "pid": "ChIJ6y9OPoOuQjQRERUT_J2TPqM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市士林區聖山里德行東路228號"
+ },
+ {
+  "name": "李小娃庭院餐廳",
+  "rating": 4.7,
+  "reviews": 317,
+  "lat": 25.1384285,
+  "lng": 121.5324376,
+  "hex": "0x3442ab1079889e25:0x4ea4efb048e0162",
+  "pid": "ChIJJZ6IeRCrQjQRYgGOBPtO6gQ",
+  "cats": [
+   "火鍋餐廳",
+   "酒品專賣店"
+  ],
+  "addr": "臺北市北投區湖山里紗帽路"
+ },
+ {
+  "name": "一彤麻辣鴛鴦涮涮屋",
+  "rating": 4.8,
+  "reviews": 2138,
+  "lat": 25.1020884,
+  "lng": 121.52491839999999,
+  "hex": "0x3442af536a0566fb:0xd6c15c7b54dd7876",
+  "pid": "ChIJ-2YFalOvQjQRdnjdVHtcwdY",
+  "cats": [
+   "火鍋餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺北市士林區德行里福國路9號1樓"
+ },
+ {
+  "name": "鹿鼎季呷火鍋",
+  "rating": 4.7,
+  "reviews": 882,
+  "lat": 25.1161702,
+  "lng": 121.5179168,
+  "hex": "0x3442ade163fb687f:0xe765e13ef6075d19",
+  "pid": "ChIJf2j7Y-GtQjQRGV0H9j7hZec",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市北投區振華里裕民一路40巷11號"
+ },
+ {
+  "name": "草原風蒙古火鍋",
+  "rating": 4.8,
+  "reviews": 6211,
+  "lat": 25.0836582,
+  "lng": 121.5230213,
+  "hex": "0x3442aeb22bc93167:0x7b24ea99168174e8",
+  "pid": "ChIJZzHJK7KuQjQR6HSBFpnqJHs",
+  "cats": [
+   "火鍋餐廳",
+   "亞洲菜餐廳",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "臺北市士林區承德里後港街35號"
+ },
+ {
+  "name": "隱鍋 台北林森北路店",
+  "rating": 4.4,
+  "reviews": 3725,
+  "lat": 25.0569734,
+  "lng": 121.5262606,
+  "hex": "0x3442a9837277519b:0x41c5511d39dfc550",
+  "pid": "ChIJm1F3coOpQjQRUMXfOR1RxUE",
+  "cats": [
+   "火鍋餐廳",
+   "美食廣場",
+   "高級食材店",
+   "餐廳"
+  ],
+  "addr": "臺北市中山區中山里林森北路353巷20號1樓"
+ },
+ {
+  "name": "天鍋宴天母店",
+  "rating": 4.8,
+  "reviews": 3017,
+  "lat": 25.1222222,
+  "lng": 121.52666669999999,
+  "hex": "0x3442ae7d23587ecd:0x3262d04223f4efb2",
+  "pid": "ChIJzX5YI32uQjQRsu_0I0LQYjI",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳",
+   "海鮮餐廳",
+   "壽喜燒和日式火鍋餐廳"
+  ],
+  "addr": "臺北市士林區天玉里天母北路66-1號"
+ },
+ {
+  "name": "百鍋匯 北投美食",
+  "rating": 4.7,
+  "reviews": 263,
+  "lat": 25.139009599999998,
+  "lng": 121.48644569999999,
+  "hex": "0x3442af48e1f79c1b:0xa24b017a3381075c",
+  "pid": "ChIJG5z34UivQjQRXAeBM3oBS6I",
+  "cats": [
+   "火鍋餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺北市北投區桃源里新興路158巷14號"
+ }
+]

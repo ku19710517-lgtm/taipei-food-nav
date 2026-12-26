@@ -1,0 +1,257 @@
+[
+ {
+  "name": "麵屋心 拉麵沾麵專賣店",
+  "rating": 4.8,
+  "reviews": 476,
+  "lat": 23.9776717,
+  "lng": 121.6062642,
+  "hex": "0x34689f0021cec0a1:0x3e77bd2a1d4d4791",
+  "pid": "ChIJocDOIQCfaDQRkUdNHSq9dz4",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "花蓮縣花蓮市主商里博愛街150號"
+ },
+ {
+  "name": "前田商店·昭和ラーメン專門店",
+  "rating": 4.8,
+  "reviews": 491,
+  "lat": 23.981028499999997,
+  "lng": 121.6071236,
+  "hex": "0x34689f6fbcda2857:0x7ee582581aeebb13",
+  "pid": "ChIJVyjavG-faDQRE7vuGliC5X4",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "花蓮縣花蓮市國威里大同街54號"
+ },
+ {
+  "name": "ajussi-阿啾西拉麵圖書館-花蓮民國店",
+  "rating": 4.9,
+  "reviews": 339,
+  "lat": 23.9787562,
+  "lng": 121.60561129999999,
+  "hex": "0x34689f006e0bc29d:0x2f1be9863212bd18",
+  "pid": "ChIJncILbgCfaDQRGL0SMobpGy8",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "花蓮縣花蓮市國治里民國路32-3號1樓"
+ },
+ {
+  "name": "黑潮拉麵·炸串專賣店",
+  "rating": 4.4,
+  "reviews": 5446,
+  "lat": 23.9817352,
+  "lng": 121.60657739999999,
+  "hex": "0x34689f95115d8f55:0x4782b9bcf988407e",
+  "pid": "ChIJVY9dEZWfaDQRfkCI-by5gkc",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "花蓮縣花蓮市國威里復興街71號970"
+ },
+ {
+  "name": "倉麵屋",
+  "rating": 4.2,
+  "reviews": 763,
+  "lat": 23.9787404,
+  "lng": 121.60596849999999,
+  "hex": "0x34689fb84341b0b9:0xacce63bab43c337f",
+  "pid": "ChIJubBBQ7ifaDQRfzM8tLpjzqw",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "花蓮縣花蓮市國治里光復街81號"
+ },
+ {
+  "name": "匠心食堂拉麵",
+  "rating": 4.1,
+  "reviews": 2334,
+  "lat": 23.9816739,
+  "lng": 121.6090641,
+  "hex": "0x34689f968c6a8535:0xa225c7e524a3cb28",
+  "pid": "ChIJNYVqjJafaDQRKMujJOXHJaI",
+  "cats": [
+   "拉麵店",
+   "早午餐餐廳",
+   "甜品餐廳",
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國光里明禮路12號"
+ },
+ {
+  "name": "麵屋小田",
+  "rating": 4.4,
+  "reviews": 627,
+  "lat": 23.974954099999998,
+  "lng": 121.59684759999999,
+  "hex": "0x34689fa0a15e1985:0x9a60a99bdfaab455",
+  "pid": "ChIJhRleoaCfaDQRVbSq35upYJo",
+  "cats": [
+   "拉麵店",
+   "愛心食堂"
+  ],
+  "addr": "花蓮縣花蓮市主力里中華路344號"
+ },
+ {
+  "name": "麵屋真打",
+  "rating": 4.5,
+  "reviews": 552,
+  "lat": 23.975889799999997,
+  "lng": 121.60026959999999,
+  "hex": "0x34689f4d734b3ca3:0x32f895aca3e5340",
+  "pid": "ChIJozxLc02faDQRQFM-ylqJLwM",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "花蓮縣花蓮市主力里鎮國街60號"
+ },
+ {
+  "name": "麵匡匡拉麵食堂 花蓮中山店",
+  "rating": 4.5,
+  "reviews": 499,
+  "lat": 23.9807286,
+  "lng": 121.6065804,
+  "hex": "0x34689f0ba61e807b:0x9d3914c7464ede06",
+  "pid": "ChIJe4AepgufaDQRBt5ORscUOZ0",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "花蓮縣花蓮市國威里中山路280號"
+ },
+ {
+  "name": "豚將日本拉麵 花蓮店",
+  "rating": 3.8,
+  "reviews": 425,
+  "lat": 23.988353999999998,
+  "lng": 121.6007307,
+  "hex": "0x34689fb7590fc8e9:0xe9d552293ee39e6c",
+  "pid": "ChIJ6cgPWbefaDQRbJ7jPilS1ek",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "花蓮縣花蓮市國聯里中山路456號"
+ },
+ {
+  "name": "黑潮 KATSU",
+  "rating": 4.5,
+  "reviews": 653,
+  "lat": 23.976575999999998,
+  "lng": 121.60790499999999,
+  "hex": "0x34689f001e9b3ecb:0x61b857a99b7688a4",
+  "pid": "ChIJyz6bHgCfaDQRpIh2m6lXuGE",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主商里光復街50號"
+ },
+ {
+  "name": "128清燉牛羊肉拉麵店",
+  "rating": 4.6,
+  "reviews": 745,
+  "lat": 23.993675,
+  "lng": 121.63098099999999,
+  "hex": "0x34662080590031e3:0xc0c92f4676190e1e",
+  "pid": "ChIJ4zEAWYAgZjQRHg4ZdkYvycA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "花蓮縣花蓮市民運里民權路128號"
+ },
+ {
+  "name": "香人和風拉麵（不定時公休）",
+  "rating": 3.9,
+  "reviews": 338,
+  "lat": 23.973993,
+  "lng": 121.5947746,
+  "hex": "0x34689fc04171327d:0x70a3c46facb8d14c",
+  "pid": "ChIJfTJxQcCfaDQRTNG4rG_Eo3A",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主權里中原路599號"
+ },
+ {
+  "name": "九湯屋日本拉麵 花蓮林森店",
+  "rating": 4.1,
+  "reviews": 272,
+  "lat": 23.981492799999998,
+  "lng": 121.6052895,
+  "hex": "0x34689fc0aaebd605:0x8834bbdf9660945c",
+  "pid": "ChIJBdbrqsCfaDQRXJRglt-7NIg",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國華里林森路373號"
+ },
+ {
+  "name": "定置漁場三代目 The Fishery 花蓮總店",
+  "rating": 4.3,
+  "reviews": 10784,
+  "lat": 23.9828467,
+  "lng": 121.6061982,
+  "hex": "0x34689f4a22a3b849:0x43011e37712d2cf7",
+  "pid": "ChIJSbijIkqfaDQR9ywtcTceAUM",
+  "cats": [
+   "日本餐廳",
+   "麵店",
+   "餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國安里建國路23號1樓"
+ },
+ {
+  "name": "九湯屋日本拉麵 花蓮志學店",
+  "rating": 4.6,
+  "reviews": 43,
+  "lat": 23.906479299999997,
+  "lng": 121.5311795,
+  "hex": "0x3468a305e3f09243:0xfe15ec9e02038293",
+  "pid": "ChIJQ5Lw4wWjaDQRk4IDAp7sFf4",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "花蓮縣壽豐鄉志學村中正路74-1號"
+ },
+ {
+  "name": "鐵道麵館(牛肉麵.羊排麵.肉燥拌麵)",
+  "rating": 4.9,
+  "reviews": 212,
+  "lat": 23.977572199999997,
+  "lng": 121.6058963,
+  "hex": "0x34689f5c31107a4d:0x764e2f8098c819a",
+  "pid": "ChIJTXoQMVyfaDQRmoGMCfjiZAc",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "花蓮縣花蓮市主勤里節約街8號"
+ },
+ {
+  "name": "十六食堂",
+  "rating": 4.8,
+  "reviews": 318,
+  "lat": 23.989207999999998,
+  "lng": 121.606574,
+  "hex": "0x34689fb17e361aad:0xeb0f59b1db18048c",
+  "pid": "ChIJrRo2frGfaDQRjAQY27FZD-s",
+  "cats": [
+   "小餐館"
+  ],
+  "addr": "花蓮縣花蓮市國盛里國興五街16號"
+ },
+ {
+  "name": "花蓮鬼匠拉麵東大店",
+  "rating": 4.5,
+  "reviews": 203,
+  "lat": 23.973053699999998,
+  "lng": 121.6122527,
+  "hex": "0x34689fde0a2b2eb5:0xf904ed45c790d8a5",
+  "pid": "ChIJtS4rCt6faDQRpdiQx0XtBPk",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "花蓮縣花蓮市中山路福町夜市 入口處"
+ }
+]

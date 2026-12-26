@@ -1,0 +1,251 @@
+[
+ {
+  "name": "馥余煲湯鍋 屏東內埔本店",
+  "rating": 4.9,
+  "reviews": 2864,
+  "lat": 22.6215925,
+  "lng": 120.55950999999999,
+  "hex": "0x346e22e92a066e95:0xb8687b31b853fa3b",
+  "pid": "ChIJlW4GKukibjQRO_pTuDF7aLg",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣內埔鄉東寧村南寧路370號"
+ },
+ {
+  "name": "喬汕聖鍋物",
+  "rating": 4.6,
+  "reviews": 595,
+  "lat": 22.5474846,
+  "lng": 120.5341349,
+  "hex": "0x346e2119a6e171e9:0x3b9283c5706c07f",
+  "pid": "ChIJ6XHhphkhbjQRf8AGVzwouQM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣潮州鎮蓬萊里榮祥路6號"
+ },
+ {
+  "name": "好食臭臭鍋 萬丹店",
+  "rating": 4.9,
+  "reviews": 176,
+  "lat": 22.5936596,
+  "lng": 120.4890781,
+  "hex": "0x346e19574903ffb3:0xe4f79bdeecd11511",
+  "pid": "ChIJs_8DSVcZbjQRERXR7N6b9-Q",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣萬丹鄉萬全村萬丹路一段546號"
+ },
+ {
+  "name": "九街吊鍋-屏東總店",
+  "rating": 4.7,
+  "reviews": 665,
+  "lat": 22.6860416,
+  "lng": 120.50026199999999,
+  "hex": "0x346e17001a917383:0x24d9f15e93545fcd",
+  "pid": "ChIJg3ORGgAXbjQRzV9Uk17x2SQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣屏東市華山里華正路139-1號"
+ },
+ {
+  "name": "八山汕頭火鍋",
+  "rating": 4.8,
+  "reviews": 233,
+  "lat": 22.605948899999998,
+  "lng": 120.5623648,
+  "hex": "0x346e239ce0fd0461:0x6bd4197aa0b3a70",
+  "pid": "ChIJYQT94JwjbjQRcDoLqpdBvQY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣內埔鄉德美路326號"
+ },
+ {
+  "name": "新園汕頭火鍋/屏東夜市",
+  "rating": 4.5,
+  "reviews": 7561,
+  "lat": 22.670139499999998,
+  "lng": 120.49014059999999,
+  "hex": "0x346e1784517648cd:0xa6fe7d875c160ae8",
+  "pid": "ChIJzUh2UYQXbjQR6AoWXId9_qY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣屏東市金泉里興市巷13號"
+ },
+ {
+  "name": "東新汕頭火鍋/屏東火鍋/屏東美食/屏東必吃/屏東餐廳/附近美食/家庭聚餐",
+  "rating": 4.8,
+  "reviews": 1068,
+  "lat": 22.677335199999998,
+  "lng": 120.48397159999999,
+  "hex": "0x346e171f57fa79c3:0xfe25605cf17f622c",
+  "pid": "ChIJw3n6Vx8XbjQRLGJ_8VxgJf4",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "屏東縣屏東市永城里康定街11號"
+ },
+ {
+  "name": "藝鍋物 潮州店",
+  "rating": 4.4,
+  "reviews": 373,
+  "lat": 22.5521554,
+  "lng": 120.5397965,
+  "hex": "0x346e217f197e99db:0x6f428274b9f032ca",
+  "pid": "ChIJ25l-GX8hbjQRyjLwuXSCQm8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣潮州鎮新生里太平路2之5號"
+ },
+ {
+  "name": "隆興汕頭火鍋",
+  "rating": 4.4,
+  "reviews": 3538,
+  "lat": 22.668131499999998,
+  "lng": 120.49093479999999,
+  "hex": "0x346e1785d1efa70d:0xa103525af1a8b768",
+  "pid": "ChIJDafv0YUXbjQRaLeo8VpSA6E",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣屏東市謙正巷1-1號"
+ },
+ {
+  "name": "久違石頭火鍋屏東店",
+  "rating": 4.8,
+  "reviews": 1703,
+  "lat": 22.6868762,
+  "lng": 120.5025713,
+  "hex": "0x346e1735b5fd9cdd:0xb5f2613f49f836c4",
+  "pid": "ChIJ3Zz9tTUXbjQRxDb4ST9h8rU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣屏東市華正路46號"
+ },
+ {
+  "name": "嘉義老牌石頭火鍋屏東店",
+  "rating": 4.8,
+  "reviews": 501,
+  "lat": 22.666311699999998,
+  "lng": 120.48579959999999,
+  "hex": "0x346e17f3cd775c7b:0x668ab3b3bd88893d",
+  "pid": "ChIJe1x3zfMXbjQRPYmIvbOzimY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣屏東市建國里自由路70號"
+ },
+ {
+  "name": "牛大福｜屏東潮州 全牛料理、沙茶火鍋",
+  "rating": 4.6,
+  "reviews": 10582,
+  "lat": 22.554949,
+  "lng": 120.5372793,
+  "hex": "0x346e21e53d230a97:0x8a448d6ad24e6d1e",
+  "pid": "ChIJlwojPeUhbjQRHm1O0mqNRIo",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館",
+   "台灣餐廳"
+  ],
+  "addr": "屏東縣潮州鎮三和里太平路165號"
+ },
+ {
+  "name": "加富鍋物 JUST FOOD",
+  "rating": 4.9,
+  "reviews": 594,
+  "lat": 22.685764799999998,
+  "lng": 120.49591869999999,
+  "hex": "0x346e17bc1a5ac1ed:0xee59825e0fd54980",
+  "pid": "ChIJ7cFaGrwXbjQRgEnVD16CWe4",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣屏東市中正里廣東路698號"
+ },
+ {
+  "name": "老宅火烤·鍋物",
+  "rating": 4.3,
+  "reviews": 56,
+  "lat": 22.608428,
+  "lng": 120.5651353,
+  "hex": "0x346e2358b9533fcd:0xe78ff4b910ab5b76",
+  "pid": "ChIJzT9TuVgjbjQRdlurELn0j-c",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "屏東縣內埔鄉和興村埔興路137-1號"
+ },
+ {
+  "name": "蓁伙烤倆吃",
+  "rating": 4.7,
+  "reviews": 2919,
+  "lat": 22.552623999999998,
+  "lng": 120.540123,
+  "hex": "0x346e2164bf380b11:0xf02537fd27ccee1f",
+  "pid": "ChIJEQs4v2QhbjQRH-7MJ_03JfA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣潮州鎮三和里延平路39號"
+ },
+ {
+  "name": "隆賓汕頭火鍋",
+  "rating": 4.2,
+  "reviews": 2298,
+  "lat": 22.6700467,
+  "lng": 120.4900959,
+  "hex": "0x346e17845165f523:0xb1bc8351442f1468",
+  "pid": "ChIJI_VlUYQXbjQRaBQvRFGDvLE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣屏東市金泉里民族路興市巷7號"
+ },
+ {
+  "name": "大鍋頭海鮮鍋物-屏東店",
+  "rating": 4.3,
+  "reviews": 1512,
+  "lat": 22.6686868,
+  "lng": 120.4869006,
+  "hex": "0x346e17cc2239a495:0x3d897ef3f0e6647b",
+  "pid": "ChIJlaQ5IswXbjQRe2Tm8PN-iT0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣屏東市建國里公勇路62號1樓"
+ },
+ {
+  "name": "蔗家火鍋屏東廣東總店",
+  "rating": 4.7,
+  "reviews": 454,
+  "lat": 22.6817831,
+  "lng": 120.5000687,
+  "hex": "0x346e17994c644cab:0x3bdd1f3a17af1158",
+  "pid": "ChIJq0xkTJkXbjQRWBGvFzof3Ts",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "屏東縣屏東市廣東路425-1號"
+ },
+ {
+  "name": "億品鍋 潮州店",
+  "rating": 4.2,
+  "reviews": 379,
+  "lat": 22.5558268,
+  "lng": 120.5444502,
+  "hex": "0x346e21f1d9bafe75:0x738ffc20e9939b7d",
+  "pid": "ChIJdf662fEhbjQRfZuT6SD8j3M",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "屏東縣潮州鎮三共里朝昇路116號"
+ }
+]

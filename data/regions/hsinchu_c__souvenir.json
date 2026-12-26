@@ -1,0 +1,248 @@
+[
+ {
+  "name": "水豚麥伴城隍米窩/葡式蛋撻甜點/新竹必買伴手禮/冰淇淋",
+  "rating": 4.9,
+  "reviews": 176,
+  "lat": 24.804371099999997,
+  "lng": 120.9649098,
+  "hex": "0x34683553eff59a0f:0xd15897b7f966c7f2",
+  "pid": "ChIJD5r171M1aDQR8sdm-beXWNE",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "新竹市北區西門里中山路122號"
+ },
+ {
+  "name": "一百種味道 總店",
+  "rating": 4.4,
+  "reviews": 8841,
+  "lat": 24.801403099999998,
+  "lng": 120.96442169999999,
+  "hex": "0x34683595377e2401:0x15a033ddcacfe9e4",
+  "pid": "ChIJASR-N5U1aDQR5OnPyt0zoBU",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "新竹市北區興南里勝利路183號"
+ },
+ {
+  "name": "新復珍商行",
+  "rating": 3.8,
+  "reviews": 1888,
+  "lat": 24.804938399999998,
+  "lng": 120.9661581,
+  "hex": "0x346835c042027d3d:0xf26338c011c499d5",
+  "pid": "ChIJPX0CQsA1aDQR1ZnEEcA4Y_I",
+  "cats": [
+   "中式糕餅店",
+   "糖果糕餅店"
+  ],
+  "addr": "新竹市北區中山里北門街6號城隍廟邊"
+ },
+ {
+  "name": "淵明餅舖(借問站)",
+  "rating": 4.1,
+  "reviews": 1235,
+  "lat": 24.804495799999998,
+  "lng": 120.9651329,
+  "hex": "0x346835c006702357:0xf7476bf57b6aaf04",
+  "pid": "ChIJVyNwBsA1aDQRBK9qe_VrR_c",
+  "cats": [
+   "中式糕餅店",
+   "餅店",
+   "糕餅店"
+  ],
+  "addr": "新竹市北區西門里中山路112號"
+ },
+ {
+  "name": "彭成珍餅舖",
+  "rating": 4.5,
+  "reviews": 383,
+  "lat": 24.8030769,
+  "lng": 120.9651586,
+  "hex": "0x346835eab1b82207:0xe3aa10c1e9a7096c",
+  "pid": "ChIJByK4seo1aDQRbAmn6cEQquM",
+  "cats": [
+   "中式糕餅店",
+   "糕餅店"
+  ],
+  "addr": "新竹市北區中央里西安街5巷21號"
+ },
+ {
+  "name": "寶地花生醬",
+  "rating": 4.8,
+  "reviews": 259,
+  "lat": 24.8091485,
+  "lng": 120.9647304,
+  "hex": "0x346835971918cdef:0xe2bdc4db63d74fdd",
+  "pid": "ChIJ780YGZc1aDQR3U_XY9vEveI",
+  "cats": [
+   "天然食品店"
+  ],
+  "addr": "新竹市北區北門里城北街16號"
+ },
+ {
+  "name": "福源花生醬",
+  "rating": 4.1,
+  "reviews": 2263,
+  "lat": 24.808640399999998,
+  "lng": 120.97138679999999,
+  "hex": "0x346835c411191df5:0x6f73e62c59f43fe0",
+  "pid": "ChIJ9R0ZEcQ1aDQR4D_0WSzmc28",
+  "cats": [
+   "商店",
+   "食品調味料製造商",
+   "食品製造商"
+  ],
+  "addr": "新竹市東區親仁里東大路一段155號"
+ },
+ {
+  "name": "山田麻糬製造所",
+  "rating": 4.2,
+  "reviews": 5713,
+  "lat": 24.8020976,
+  "lng": 120.96671459999999,
+  "hex": "0x34683573756b09e1:0xc5e535ac1831771e",
+  "pid": "ChIJ4QlrdXM1aDQRHncxGKw15cU",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "新竹市東區關帝里文昌街85號"
+ },
+ {
+  "name": "德龍水潤餅",
+  "rating": 4.5,
+  "reviews": 916,
+  "lat": 24.8105822,
+  "lng": 120.95126529999999,
+  "hex": "0x346835a3104ccfef:0xc5c70af3fa84b271",
+  "pid": "ChIJ789MEKM1aDQRcbKE-vMKx8U",
+  "cats": [
+   "糖果糕餅店",
+   "糕餅店",
+   "餡餅店",
+   "商店"
+  ],
+  "addr": "新竹市北區新雅里成功路326號"
+ },
+ {
+  "name": "和益行百年老店：新竹米粉摃丸伴手禮",
+  "rating": 4.4,
+  "reviews": 8,
+  "lat": 24.804139,
+  "lng": 120.96493199999999,
+  "hex": "0x346835dc3aadac75:0x369b473c13a793a",
+  "pid": "ChIJdaytOtw1aDQROnk6wXO0aQM",
+  "cats": [
+   "超級市場"
+  ],
+  "addr": "新竹市北區中山路101號"
+ },
+ {
+  "name": "法樂公爵手工坊",
+  "rating": 4.8,
+  "reviews": 1091,
+  "lat": 24.832195499999997,
+  "lng": 121.0107913,
+  "hex": "0x346836fc8ad7f9fb:0xa7cb57811548e274",
+  "pid": "ChIJ-_nXivw2aDQRdOJIFYFXy6c",
+  "cats": [
+   "曲奇餅店"
+  ],
+  "addr": "新竹縣竹北市文化里文喜街33號"
+ },
+ {
+  "name": "艾立公主",
+  "rating": 4.8,
+  "reviews": 402,
+  "lat": 24.8101701,
+  "lng": 120.968127,
+  "hex": "0x34683572eefd395b:0x43c28f76c9fdd599",
+  "pid": "ChIJWzn97nI1aDQRmdX9yXaPwkM",
+  "cats": [
+   "杯子蛋糕店"
+  ],
+  "addr": "新竹市北區水田里北大路150號"
+ },
+ {
+  "name": "西大發",
+  "rating": 3.8,
+  "reviews": 4446,
+  "lat": 24.8047547,
+  "lng": 120.96548,
+  "hex": "0x346835bfd78382b1:0xd0a8fe01290c941b",
+  "pid": "ChIJsYKD1781aDQRG5QMKQH-qNA",
+  "cats": [
+   "中式包點店"
+  ],
+  "addr": "新竹市北區西門里長安街3號"
+ },
+ {
+  "name": "蓁古早味現烤蛋糕新竹店",
+  "rating": 4.7,
+  "reviews": 1365,
+  "lat": 24.8045141,
+  "lng": 120.9651566,
+  "hex": "0x34683594a5f77541:0x1a705514a161e246",
+  "pid": "ChIJQXX3pZQ1aDQRRuJhoRRVcBo",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "新竹市北區西門里中山路110號"
+ },
+ {
+  "name": "米玥麻糬堂-新竹動物園店",
+  "rating": 4.3,
+  "reviews": 743,
+  "lat": 24.7989104,
+  "lng": 120.9793696,
+  "hex": "0x34683560f1f9f815:0xd5c96c1a47128939",
+  "pid": "ChIJFfj58WA1aDQROYkSRxpsydU",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹市東區食品路59號"
+ },
+ {
+  "name": "糖村SUGAR&SPICE 新竹巨城店",
+  "rating": 4.9,
+  "reviews": 37,
+  "lat": 24.809486099999997,
+  "lng": 120.97472099999999,
+  "hex": "0x346835a87542a441:0xb1403229873de399",
+  "pid": "ChIJQaRCdag1aDQRmeM9hykyQLE",
+  "cats": [
+   "禮盒專賣店",
+   "餅店",
+   "糖果店"
+  ],
+  "addr": "新竹市東區復中里中央路229號新竹巨城購物中心B1F"
+ },
+ {
+  "name": "于塔厚布丁",
+  "rating": 4.5,
+  "reviews": 639,
+  "lat": 24.800752,
+  "lng": 120.9652041,
+  "hex": "0x346835bb76934f11:0xace0fbe31e703b00",
+  "pid": "ChIJEU-Tdrs1aDQRADtwHuP74Kw",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹市東區福德里勝利路151號"
+ },
+ {
+  "name": "新竹牧場",
+  "rating": 3.8,
+  "reviews": 534,
+  "lat": 24.805621799999997,
+  "lng": 120.9695093,
+  "hex": "0x346835b684dcab2b:0xd060e63b72c4177",
+  "pid": "ChIJK6vchLY1aDQRd0Est2MOBg0",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "新竹市東區中正里中正路106號"
+ }
+]

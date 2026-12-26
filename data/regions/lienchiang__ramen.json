@@ -1,0 +1,238 @@
+[
+ {
+  "name": "阿里巴巴拉麵館",
+  "rating": 3.9,
+  "reviews": 40,
+  "lat": 26.156437099999998,
+  "lng": 119.9516685,
+  "hex": "0x344171a4797cfceb:0xd67f599e02f5695e",
+  "pid": "ChIJ6_x8eaRxQTQRXmn1Ap5Zf9Y",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "連江縣南竿鄉介壽村339號"
+ },
+ {
+  "name": "饌食馬祖小吃",
+  "rating": 4.8,
+  "reviews": 264,
+  "lat": 26.2236893,
+  "lng": 119.9976734,
+  "hex": "0x34416581f515c655:0x27f87ceb453f706e",
+  "pid": "ChIJVcYV9YFlQTQRbnA_Ret8-Cc",
+  "cats": [
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "連江縣北竿鄉塘岐村 90號"
+ },
+ {
+  "name": "馬祖 南竿開心小館",
+  "rating": 4.1,
+  "reviews": 147,
+  "lat": 26.1525888,
+  "lng": 119.9375268,
+  "hex": "0x344171200a3bd2f9:0xd11cbf6336b234f3",
+  "pid": "ChIJ-dI7CiBxQTQR8zSyNmO_HNE",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉清水村117-3號"
+ },
+ {
+  "name": "依嬤的店",
+  "rating": 4.3,
+  "reviews": 5154,
+  "lat": 26.1634718,
+  "lng": 119.95286329999999,
+  "hex": "0x344170d93b05cd91:0xb6c60d27fa1d970a",
+  "pid": "ChIJkc0FO9lwQTQRCpcd-icNxrY",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "連江縣南竿鄉復興村72-1號"
+ },
+ {
+  "name": "鼎膳風味美食館",
+  "rating": 3.6,
+  "reviews": 40,
+  "lat": 26.1526358,
+  "lng": 119.9375771,
+  "hex": "0x344171d3a95fe8ad:0x8a0247bcb627fd16",
+  "pid": "ChIJrehfqdNxQTQRFv0ntrxHAoo",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉清水村98號"
+ },
+ {
+  "name": "萬家香二店",
+  "rating": 4.1,
+  "reviews": 1582,
+  "lat": 26.155679499999998,
+  "lng": 119.9522756,
+  "hex": "0x3441709215555523:0x5e24f4d388025783",
+  "pid": "ChIJI1VVFZJwQTQRg1cCiNP0JF4",
+  "cats": [
+   "中式麵食店",
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉介壽村162號"
+ },
+ {
+  "name": "你餓了嗎",
+  "rating": 4.4,
+  "reviews": 146,
+  "lat": 26.2236568,
+  "lng": 119.9978548,
+  "hex": "0x3441655d9d1cb8f9:0xf19ffbda169aa5aa",
+  "pid": "ChIJ-bgcnV1lQTQRqqWaFtr7n_E",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣塘岐村93號"
+ },
+ {
+  "name": "和田屋麵館",
+  "rating": 4.3,
+  "reviews": 701,
+  "lat": 26.159965,
+  "lng": 119.9189559,
+  "hex": "0x3441711a4a627d57:0x5891f8e60f6f962d",
+  "pid": "ChIJV31iShpxQTQRLZZvD-b4kVg",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "連江縣南竿鄉馬祖村７８號"
+ },
+ {
+  "name": "阿池現吃淡菜",
+  "rating": 4.8,
+  "reviews": 430,
+  "lat": 26.1675412,
+  "lng": 119.9192796,
+  "hex": "0x344171d5026c6791:0x9b1f9cfe99b4c273",
+  "pid": "ChIJkWdsAtVxQTQRc8K0mf6cH5s",
+  "cats": [
+   "海鮮餐廳"
+  ],
+  "addr": "連江縣南竿鄉四維村23之1號號"
+ },
+ {
+  "name": "四川麻辣店",
+  "rating": 4.3,
+  "reviews": 87,
+  "lat": 26.1579594,
+  "lng": 119.9524235,
+  "hex": "0x344171c4909ba6a1:0xd8011f120744a362",
+  "pid": "ChIJoaabkMRxQTQRYqNEBxIfAdg",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "連江縣南竿鄉介壽村67號"
+ },
+ {
+  "name": "嚐客 在地風味麵食",
+  "rating": 4.6,
+  "reviews": 148,
+  "lat": 26.2233418,
+  "lng": 119.9981153,
+  "hex": "0x344165152fa68f71:0x2b8d16adfdc1ca57",
+  "pid": "ChIJcY-mLxVlQTQRV8rB_a0WjSs",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣北竿鄉塘岐村中山路196號"
+ },
+ {
+  "name": "饌食地方小吃館",
+  "rating": 4.9,
+  "reviews": 106,
+  "lat": 26.2236257,
+  "lng": 119.9976767,
+  "hex": "0x34416ffe216340fd:0x716d1ca10aa2705c",
+  "pid": "ChIJ_UBjIf5vQTQRXHCiCqEcbXE",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣北竿鄉塘岐村90號"
+ },
+ {
+  "name": "台馬小吃",
+  "rating": 4.2,
+  "reviews": 225,
+  "lat": 26.156604599999998,
+  "lng": 119.95224499999999,
+  "hex": "0x344171059127ea79:0x28c5df740c1af77",
+  "pid": "ChIJeeonkQVxQTQRd6_BQPddjAI",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉介壽村介壽路201號"
+ },
+ {
+  "name": "馬路邊News餐廳",
+  "rating": 4.5,
+  "reviews": 159,
+  "lat": 26.152103399999998,
+  "lng": 119.9377899,
+  "hex": "0x3441710d122615d3:0xf01d2016c2b09f93",
+  "pid": "ChIJ0xUmEg1xQTQRk5-wwhYgHfA",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉161號1樓"
+ },
+ {
+  "name": "馬港香林小館",
+  "rating": 4.7,
+  "reviews": 702,
+  "lat": 26.1599599,
+  "lng": 119.918959,
+  "hex": "0x3441711a35c449d7:0xe6518180e24684e",
+  "pid": "ChIJ10nENRpxQTQRTmgkDhgYZQ4",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉馬祖村70號"
+ },
+ {
+  "name": "馬港美食街",
+  "rating": 4.2,
+  "reviews": 34,
+  "lat": 26.160255199999998,
+  "lng": 119.91910469999999,
+  "hex": "0x344171acf931336d:0x179f1b5d595512e8",
+  "pid": "ChIJbTMx-axxQTQR6BJVWV0bnxc",
+  "cats": [
+   "美食廣場"
+  ],
+  "addr": "連江縣南竿鄉馬祖村"
+ },
+ {
+  "name": "魚之鄉魚麵行",
+  "rating": 4.3,
+  "reviews": 1393,
+  "lat": 26.2229034,
+  "lng": 119.9973686,
+  "hex": "0x34416569d01a6b57:0x21436f57d38067d8",
+  "pid": "ChIJV2sa0GllQTQR2GeA01dvQyE",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "連江縣北竿鄉中山路149號"
+ },
+ {
+  "name": "醉仙樓",
+  "rating": 4.3,
+  "reviews": 270,
+  "lat": 26.1552628,
+  "lng": 119.9507955,
+  "hex": "0x3441708d5790622d:0xfae3e6cfb002d340",
+  "pid": "ChIJLWKQV41wQTQRQNMCsM_m4_o",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "連江縣南竿鄉介壽村336之9號"
+ }
+]

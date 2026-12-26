@@ -1,0 +1,217 @@
+[
+ {
+  "name": "未嚐甜點咖啡廳",
+  "rating": 4.7,
+  "reviews": 329,
+  "lat": 23.4685171,
+  "lng": 120.2973332,
+  "hex": "0x346e9b006cf3abbd:0x51b4574cb901c058",
+  "pid": "ChIJvavzbACbbjQRWMABuUxXtFE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣太保市東勢里故宮大道713號"
+ },
+ {
+  "name": "五歡喜甜點工作室",
+  "rating": 4.9,
+  "reviews": 413,
+  "lat": 23.5564187,
+  "lng": 120.32613839999999,
+  "hex": "0x346ea348b9659e93:0xcdf8a345be7a90bf",
+  "pid": "ChIJk55luUijbjQRv5B6vkWj-M0",
+  "cats": [
+   "甜品店",
+   "糕餅店"
+  ],
+  "addr": "嘉義縣新港鄉36號"
+ },
+ {
+  "name": "奧朵爾烘焙-太保門市",
+  "rating": 4.8,
+  "reviews": 774,
+  "lat": 23.4683285,
+  "lng": 120.29365039999999,
+  "hex": "0x346e9b59bf138fa7:0x3a27610f3998cc5f",
+  "pid": "ChIJp48Tv1mbbjQRX8yYOQ9hJzo",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "嘉義縣太保市太子大道211號"
+ },
+ {
+  "name": "飛茉莉蛋糕 Family cake",
+  "rating": 4.5,
+  "reviews": 567,
+  "lat": 23.5571126,
+  "lng": 120.3433525,
+  "hex": "0x346ea2acab83364b:0x487ab20ae8071696",
+  "pid": "ChIJSzaDq6yibjQRlhYH6Aqyekg",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "嘉義縣新港鄉福德村福德路100號"
+ },
+ {
+  "name": "少少甜點工作室（僅提供預定自取）",
+  "rating": 4.7,
+  "reviews": 11,
+  "lat": 23.4666636,
+  "lng": 120.24435629999999,
+  "hex": "0x346e9ddde5ec2ced:0xe955a9013ca0fb9e",
+  "pid": "ChIJ7Szs5d2dbjQRnvugPAGpVek",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "嘉義縣朴子市3樓328號"
+ },
+ {
+  "name": "Tinco 庭口金工 朴子店",
+  "rating": 4.8,
+  "reviews": 1700,
+  "lat": 23.467663299999998,
+  "lng": 120.24977469999999,
+  "hex": "0x346e9be9fc4dafed:0xf07f6f82fcc1b385",
+  "pid": "ChIJ7a9N_OmbbjQRhbPB_IJvf_A",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "珠寶店"
+  ],
+  "addr": "嘉義縣朴子市大鄉里山通路8號"
+ },
+ {
+  "name": "清木屋せいもくや",
+  "rating": 4.7,
+  "reviews": 8176,
+  "lat": 23.465537899999998,
+  "lng": 120.2454344,
+  "hex": "0x346e9c0b567356b5:0x4869ee54be9c83a6",
+  "pid": "ChIJtVZzVgucbjQRpoOcvlTuaUg",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "景點"
+  ],
+  "addr": "嘉義縣朴子市平和里市東路40號"
+ },
+ {
+  "name": "Matcha Prince茶茶王国のおうじちゃま X 家樂福影響力概念店(故宮南院聯名店)",
+  "rating": 4.9,
+  "reviews": 366,
+  "lat": 23.4731819,
+  "lng": 120.2929317,
+  "hex": "0x346e9bbd06e7cb73:0x85a87d051a7a22e9",
+  "pid": "ChIJc8vnBr2bbjQR6SJ6GgV9qIU",
+  "cats": [
+   "甜品店",
+   "精品店"
+  ],
+  "addr": "嘉義縣太保市東勢里故宮大道888號"
+ },
+ {
+  "name": "鉛花咖啡工作室（不安靜的咖啡廳）",
+  "rating": 4.9,
+  "reviews": 390,
+  "lat": 23.519588,
+  "lng": 120.2867246,
+  "hex": "0x621e922043ab7ff:0x7ae110c1090cd2d1",
+  "pid": "ChIJ_7c6BCLpIQYR0dIMCcEQ4Xo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣六腳鄉三義村58-8號"
+ },
+ {
+  "name": "繽菓市冰淇淋 Bingoo Ice Cream",
+  "rating": 4.9,
+  "reviews": 239,
+  "lat": 23.482992,
+  "lng": 120.2782405,
+  "hex": "0x346e99610e9f21cf:0xc1cf44ade6fc7923",
+  "pid": "ChIJzyGfDmGZbjQRI3n85q1Ez8E",
+  "cats": [
+   "雪糕店"
+  ],
+  "addr": "嘉義縣朴子市溪口里雙溪口147-6號"
+ },
+ {
+  "name": "尚一豆烘焙坊",
+  "rating": 4.6,
+  "reviews": 499,
+  "lat": 23.4431151,
+  "lng": 120.2969363,
+  "hex": "0x346e9a52aab9d93f:0x46fbc877030a9e5d",
+  "pid": "ChIJP9m5qlKabjQRXZ4KA3fI-0Y",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "嘉義縣太保市安仁里9號"
+ },
+ {
+  "name": "穩咖啡",
+  "rating": 4.7,
+  "reviews": 738,
+  "lat": 23.4818788,
+  "lng": 120.2797897,
+  "hex": "0x346e99ed4aca2e57:0xe8e162cc08390914",
+  "pid": "ChIJVy7KSu2ZbjQRFAk5CMxi4eg",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣朴子市溪口里215號附1號"
+ },
+ {
+  "name": "矮子咖啡 shorty kaffe （每月公休日不定，請看IG）",
+  "rating": 4.7,
+  "reviews": 511,
+  "lat": 23.4574486,
+  "lng": 120.297879,
+  "hex": "0x346e9b0023d46e09:0x672f046ea293acbb",
+  "pid": "ChIJCW7UIwCbbjQRu6yTom4EL2c",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義縣太保市安仁里文化北街30號"
+ },
+ {
+  "name": "春葵 書 咖啡",
+  "rating": 4.9,
+  "reviews": 1000,
+  "lat": 23.491450099999998,
+  "lng": 120.29215789999999,
+  "hex": "0x346e993877d3c779:0x161a9b6d829a5393",
+  "pid": "ChIJecfTdziZbjQRk1Oagm2bGhY",
+  "cats": [
+   "藝廊咖啡廳"
+  ],
+  "addr": "嘉義縣六腳鄉蒜頭村南宮路428號原140號"
+ },
+ {
+  "name": "甜水軒",
+  "rating": 4.8,
+  "reviews": 635,
+  "lat": 23.4565903,
+  "lng": 120.29831709999999,
+  "hex": "0x346e9a34d8d99f19:0x7984b94a8937de2a",
+  "pid": "ChIJGZ_Z2DSabjQRKt43iUq5hHk",
+  "cats": [
+   "冰品飲料店"
+  ],
+  "addr": "嘉義縣太保市安仁里祥和二路東段83號"
+ },
+ {
+  "name": "翌莎咖啡 水道頭店 ISA COFFEE｜北歐式淺焙．阿里山咖啡（週二公休）",
+  "rating": 4.7,
+  "reviews": 361,
+  "lat": 23.4679848,
+  "lng": 120.2491515,
+  "hex": "0x346e9d2e7b945cb1:0xf5e7d01993140e13",
+  "pid": "ChIJsVyUey6dbjQREw4UkxnQ5_U",
+  "cats": [
+   "咖啡烘焙廠",
+   "咖啡店"
+  ],
+  "addr": "嘉義縣朴子市安福里中正路17號"
+ }
+]

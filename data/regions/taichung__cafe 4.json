@@ -1,0 +1,274 @@
+[
+ {
+  "name": "SUMUGAGA COFFEE ROASTERS",
+  "rating": 4.7,
+  "reviews": 1229,
+  "lat": 24.135707999999997,
+  "lng": 120.6707239,
+  "hex": "0x34693d9e2b67448b:0x7f6b338a74ec1d64",
+  "pid": "ChIJi0RnK549aTQRZB3sdIoza38",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市西區東昇里大全街56-3號1樓"
+ },
+ {
+  "name": "Tamp Temper Taichung Coffee",
+  "rating": 4.8,
+  "reviews": 3302,
+  "lat": 24.146612899999997,
+  "lng": 120.67014379999999,
+  "hex": "0x34693d74f4e7d667:0x18124288a0f465a7",
+  "pid": "ChIJZ9bn9HQ9aTQRp2X0oIhCEhg",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市西區後龍里民權路286號"
+ },
+ {
+  "name": "Coffee Here",
+  "rating": 4.8,
+  "reviews": 966,
+  "lat": 24.155163299999998,
+  "lng": 120.6739873,
+  "hex": "0x34693d0034d09657:0x6b621c99dfcecf83",
+  "pid": "ChIJV5bQNAA9aTQRg8_O35kcYms",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市北區中達里篤行路316巷2號"
+ },
+ {
+  "name": "coffee stopover",
+  "rating": 4.7,
+  "reviews": 5385,
+  "lat": 24.1479617,
+  "lng": 120.6680133,
+  "hex": "0x34693d75a52cb74b:0xc4834a1007ee0690",
+  "pid": "ChIJS7cspXU9aTQRkAbuBxBKg8Q",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市西區後龍里民權路217巷24號"
+ },
+ {
+  "name": "single place coffee lab",
+  "rating": 4.7,
+  "reviews": 1470,
+  "lat": 24.1514913,
+  "lng": 120.68567949999999,
+  "hex": "0x34693d6881fbb605:0xb2537b721e1e6b1f",
+  "pid": "ChIJBbb7gWg9aTQRH2seHnJ7U7I",
+  "cats": [
+   "咖啡店",
+   "外帶咖啡專賣店",
+   "甜品店",
+   "蒸餾咖啡吧"
+  ],
+  "addr": "臺中市北區新北里一中街167巷3號"
+ },
+ {
+  "name": "奉咖啡",
+  "rating": 4.8,
+  "reviews": 1464,
+  "lat": 24.141934799999998,
+  "lng": 120.66918629999999,
+  "hex": "0x34693da725fe1241:0x9e3d2236b5ad3756",
+  "pid": "ChIJQRL-Jac9aTQRVjettTYiPZ4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市西區安龍里自立街106號"
+ },
+ {
+  "name": "孔雀咖啡 PEACOCKS COFFEE",
+  "rating": 4.6,
+  "reviews": 2942,
+  "lat": 24.1444114,
+  "lng": 120.67777389999999,
+  "hex": "0x34693d30328121ff:0x1d73b81e63ca8c99",
+  "pid": "ChIJ_yGBMjA9aTQRmYzKYx64cx0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市中區大誠街5號"
+ },
+ {
+  "name": "黝脈咖啡 Yourmind coffee",
+  "rating": 4.7,
+  "reviews": 4381,
+  "lat": 24.1313533,
+  "lng": 120.6840024,
+  "hex": "0x34693d6d17f2702f:0xcca1ee2e86663e94",
+  "pid": "ChIJL3DyF209aTQRlD5mhi7uocw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市南區城隍里台中路146巷2號  之6"
+ },
+ {
+  "name": "珘墨咖啡 weekend coffee（公休日以IG為主）",
+  "rating": 4.7,
+  "reviews": 1288,
+  "lat": 24.1668569,
+  "lng": 120.6862769,
+  "hex": "0x3469179d23c8ce05:0x526f6b6168d6e840",
+  "pid": "ChIJBc7II50XaTQRQOjWaGFrb1I",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市北區崇德里漢口路五段40號"
+ },
+ {
+  "name": "HAUSINC CAFE",
+  "rating": 4.6,
+  "reviews": 2788,
+  "lat": 24.1618912,
+  "lng": 120.6677514,
+  "hex": "0x34693d7f3dba41c5:0x42df6c39db254b4f",
+  "pid": "ChIJxUG6PX89aTQRT0sl2zls30I",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市北區健行里忠太西路39號"
+ },
+ {
+  "name": "ONIBUS COFFEE 台中",
+  "rating": 4.5,
+  "reviews": 1288,
+  "lat": 24.154719699999998,
+  "lng": 120.66480399999999,
+  "hex": "0x34693d000a8e81f1:0x57588d308b56c105",
+  "pid": "ChIJ8YGOCgA9aTQRBcFWizCNWFc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市北區淡溝里館前路37號1樓"
+ },
+ {
+  "name": "ONE NINTH CAFE - 9分之1咖啡",
+  "rating": 4.8,
+  "reviews": 1000,
+  "lat": 24.1356216,
+  "lng": 120.66594339999999,
+  "hex": "0x34693da7f5658d4f:0xd73ff3417f1bdab3",
+  "pid": "ChIJT41l9ac9aTQRs9obf0HzP9c",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市西區公民里五權路2-171號"
+ },
+ {
+  "name": "DM CAFE",
+  "rating": 4.7,
+  "reviews": 2303,
+  "lat": 24.1437688,
+  "lng": 120.6680648,
+  "hex": "0x34693d0ac4e7c1a9:0x11cc3287159e605a",
+  "pid": "ChIJqcHnxAo9aTQRWmCeFYcyzBE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市西區安龍里民生路225巷11號"
+ },
+ {
+  "name": "咖丘cafe chill",
+  "rating": 4.9,
+  "reviews": 736,
+  "lat": 24.1573589,
+  "lng": 120.6890557,
+  "hex": "0x34691964d12ac043:0x81b6301d0e1220d9",
+  "pid": "ChIJQ8Aq0WQZaTQR2SASDh0wtoE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市北區金龍里三民路三段317號"
+ },
+ {
+  "name": "有己咖啡",
+  "rating": 4.9,
+  "reviews": 1311,
+  "lat": 24.1618434,
+  "lng": 120.68359389999999,
+  "hex": "0x34693d73ac535a05:0x19d7f81dad588d93",
+  "pid": "ChIJBVpTrHM9aTQRk41YrR341xk",
+  "cats": [
+   "咖啡店",
+   "夜間學校",
+   "表演場地",
+   "攝影服務",
+   "酒吧",
+   "餐廳"
+  ],
+  "addr": "臺中市北區建興里大義街119號"
+ },
+ {
+  "name": "Coffee Industry-Café Sora︱台中咖啡︱選物",
+  "rating": 4.4,
+  "reviews": 1254,
+  "lat": 24.143520499999997,
+  "lng": 120.6700647,
+  "hex": "0x34693d0b376170c3:0x840259c78b7b77a9",
+  "pid": "ChIJw3BhNws9aTQRqXd7i8dZAoQ",
+  "cats": [
+   "咖啡店",
+   "鞋舖"
+  ],
+  "addr": "臺中市西區安龍里民生路179號"
+ },
+ {
+  "name": "喫茶Sénmi（藏身於老宅五樓的古董咖啡廳）",
+  "rating": 4.5,
+  "reviews": 1674,
+  "lat": 24.1391688,
+  "lng": 120.681923,
+  "hex": "0x34693d0013636475:0xb5dbc34ae3661241",
+  "pid": "ChIJdWRjEwA9aTQRQRJm40rD27U",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市中區公園里中山路76號5樓"
+ },
+ {
+  "name": "艦隊街咖啡",
+  "rating": 4.3,
+  "reviews": 2936,
+  "lat": 24.1377602,
+  "lng": 120.68201339999999,
+  "hex": "0x34693d13950dc87f:0x7b851cb4a8f7e567",
+  "pid": "ChIJf8gNlRM9aTQRZ-X3qLQchXs",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "臺中市中區繼光里民族路24號"
+ },
+ {
+  "name": "Brewsome Coffee 梅亭店",
+  "rating": 4.7,
+  "reviews": 1307,
+  "lat": 24.1604608,
+  "lng": 120.6777661,
+  "hex": "0x34693dd521a31305:0x11ceda1ebbcca461",
+  "pid": "ChIJBROjIdU9aTQRYaTMux7azhE",
+  "cats": [
+   "咖啡店",
+   "早午餐餐廳",
+   "咖啡烘焙廠"
+  ],
+  "addr": "臺中市北區賴村里梅亭街 No. 438號"
+ },
+ {
+  "name": "Raven Coffee 府後店｜台中咖啡廳",
+  "rating": 4.6,
+  "reviews": 849,
+  "lat": 24.1365215,
+  "lng": 120.67568999999999,
+  "hex": "0x34693d7f232e9313:0x9fd3cad0b28b7a8b",
+  "pid": "ChIJE5MuI389aTQRi3qLstDK058",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺中市西區利民里府後街30號"
+ }
+]

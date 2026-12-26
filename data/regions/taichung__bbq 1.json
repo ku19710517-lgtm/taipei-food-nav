@@ -1,0 +1,278 @@
+[
+ {
+  "name": "札卡燒肉-漢口店",
+  "rating": 4.8,
+  "reviews": 7006,
+  "lat": 24.1671755,
+  "lng": 120.6841771,
+  "hex": "0x3469170e56998ced:0x28aba1b4c3063a04",
+  "pid": "ChIJ7YyZVg4XaTQRBDoGw7Shqyg",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市北區漢口路四段387號"
+ },
+ {
+  "name": "老井極上燒肉 台中福科店",
+  "rating": 4.9,
+  "reviews": 14156,
+  "lat": 24.179364699999997,
+  "lng": 120.63662289999999,
+  "hex": "0x346917cd240951e5:0x161b6266fa104d1c",
+  "pid": "ChIJ5VEJJM0XaTQRHE0Q-mZiGxY",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "臺中市西屯區西墩里福科路18號"
+ },
+ {
+  "name": "三山燒肉 文心店",
+  "rating": 4.9,
+  "reviews": 26772,
+  "lat": 24.1534464,
+  "lng": 120.647047,
+  "hex": "0x34693dcead6eaf93:0x239a941f65be0744",
+  "pid": "ChIJk69urc49aTQRRAe-ZR-UmiM",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市南屯區溝墘里文心路一段536號"
+ },
+ {
+  "name": "敘禾燒肉專門店",
+  "rating": 4.7,
+  "reviews": 4783,
+  "lat": 24.134163299999997,
+  "lng": 120.66316619999999,
+  "hex": "0x3469ad34692e0bc3:0xfad8bead997af843",
+  "pid": "ChIJwwsuaTStaTQRQ_h6ma2-2Po",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤餐廳"
+  ],
+  "addr": "臺中市西區公舘里五權西三街111號"
+ },
+ {
+  "name": "澄居燒肉-公益店",
+  "rating": 4.8,
+  "reviews": 7644,
+  "lat": 24.1506538,
+  "lng": 120.6318079,
+  "hex": "0x34693d29c924ac97:0x727374f072bae3c8",
+  "pid": "ChIJl6wkySk9aTQRyOO6cvB0c3I",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房"
+  ],
+  "addr": "臺中市南屯區三和里公益路二段689號"
+ },
+ {
+  "name": "焼肉ショジョ Yakiniku SHOJO｜台中向上店｜西區日式餐廳平價美食 ｜聚餐慶生推薦",
+  "rating": 4.9,
+  "reviews": 3409,
+  "lat": 24.1473189,
+  "lng": 120.6576017,
+  "hex": "0x34693d5b6f6ae5a3:0x46213cbd5e4a288f",
+  "pid": "ChIJo-Vqb1s9aTQRjyhKXr08IUY",
+  "cats": [
+   "日式燒肉餐廳",
+   "居酒屋",
+   "日本餐廳"
+  ],
+  "addr": "臺中市西區公益里忠明南路253號"
+ },
+ {
+  "name": "昭日堂燒肉",
+  "rating": 4.6,
+  "reviews": 30112,
+  "lat": 24.1485096,
+  "lng": 120.6446752,
+  "hex": "0x34693db08a14f3bb:0x8dc6c38a8cb51c06",
+  "pid": "ChIJu_MUirA9aTQRBhy1jIrDxo0",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房",
+   "正宗日式料理餐廳"
+  ],
+  "addr": "臺中市南屯區惠中里大墩十一街345號1樓"
+ },
+ {
+  "name": "火火燒肉販賣所 台中公益總店",
+  "rating": 4.9,
+  "reviews": 7006,
+  "lat": 24.1510856,
+  "lng": 120.64522199999999,
+  "hex": "0x34693dc148304319:0x6dfc53b822cbe1b1",
+  "pid": "ChIJGUMwSME9aTQRseHLIrhT_G0",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤"
+  ],
+  "addr": "臺中市南屯區溝墘里公益路二段230號一樓"
+ },
+ {
+  "name": "老井極上燒肉 美村店",
+  "rating": 4.9,
+  "reviews": 39983,
+  "lat": 24.1471827,
+  "lng": 120.6618635,
+  "hex": "0x34693d7dac948a17:0x451f0d9f1842cb99",
+  "pid": "ChIJF4qUrH09aTQRmctCGJ8NH0U",
+  "cats": [
+   "燒烤餐廳",
+   "燒烤"
+  ],
+  "addr": "臺中市西區中興里美村路一段289號"
+ },
+ {
+  "name": "瓦庫燒肉",
+  "rating": 4.5,
+  "reviews": 18256,
+  "lat": 24.136171299999997,
+  "lng": 120.6821212,
+  "hex": "0x34693d115f536519:0xeac85f803ef5b668",
+  "pid": "ChIJGWVTXxE9aTQRaLb1PoBfyOo",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市中區綠川里民權路16號"
+ },
+ {
+  "name": "森森燒肉 台中公益店",
+  "rating": 4.9,
+  "reviews": 21958,
+  "lat": 24.1506667,
+  "lng": 120.6460168,
+  "hex": "0x34693d959f4a5481:0x2c0b4838dfcb1e93",
+  "pid": "ChIJgVRKn5U9aTQRkx7L3zhICyw",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "臺中市南屯區惠中里公益路二段211號"
+ },
+ {
+  "name": "焼肉スマイル（燒肉Smile）台中一中店",
+  "rating": 4.8,
+  "reviews": 26707,
+  "lat": 24.1488908,
+  "lng": 120.68650819999999,
+  "hex": "0x34693d4575686c8f:0xbbc8976554a3acc9",
+  "pid": "ChIJj2xodUU9aTQRyayjVGWXyLs",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "餐廳"
+  ],
+  "addr": "臺中市北區新北里育才街3號1樓"
+ },
+ {
+  "name": "焼肉ショジョ Yakiniku SHOJO｜台中公益店｜高級燒肉餐廳｜南屯區必吃美食推薦",
+  "rating": 4.8,
+  "reviews": 7223,
+  "lat": 24.1512823,
+  "lng": 120.62744629999999,
+  "hex": "0x34693d8754a2e493:0xcdb902bc8877c670",
+  "pid": "ChIJk-SiVIc9aTQRcMZ3iLwCuc0",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市南屯區新生里公益路二段919號"
+ },
+ {
+  "name": "精誠壹山｜海鮮燒肉專門",
+  "rating": 4.7,
+  "reviews": 5022,
+  "lat": 24.155732999999998,
+  "lng": 120.6565109,
+  "hex": "0x34693d27a8b249e9:0x3a79990d2ddcfac0",
+  "pid": "ChIJ6UmyqCc9aTQRwPrcLQ2ZeTo",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市西區精誠路13號"
+ },
+ {
+  "name": "燒肉眾精緻炭火燒肉 台中三民西店",
+  "rating": 4.7,
+  "reviews": 920,
+  "lat": 24.1297282,
+  "lng": 120.6566584,
+  "hex": "0x34693d68a7109039:0xc9b8e1613b5823f8",
+  "pid": "ChIJOZAQp2g9aTQR-CNYO2HhuMk",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市南區崇倫里三民西路321號"
+ },
+ {
+  "name": "羽悦YuJoy燒肉",
+  "rating": 4.8,
+  "reviews": 6248,
+  "lat": 24.148912799999998,
+  "lng": 120.6680566,
+  "hex": "0x34693d0054293e79:0x914221441ed59a7d",
+  "pid": "ChIJeT4pVAA9aTQRfZrVHkQhQpE",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤餐廳"
+  ],
+  "addr": "臺中市西區後龍里民權路229巷19號"
+ },
+ {
+  "name": "大股 熟成燒肉專門-台中公益店(原台中大安店)",
+  "rating": 4.8,
+  "reviews": 6181,
+  "lat": 24.1510265,
+  "lng": 120.65363099999999,
+  "hex": "0x34693dfedfc8552b:0xf126636de77ec142",
+  "pid": "ChIJK1XI3_49aTQRQsF-521jJvE",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房",
+   "餐廳"
+  ],
+  "addr": "臺中市西區公平里公益路282-2號2樓"
+ },
+ {
+  "name": "燒肉風間｜公益本店",
+  "rating": 4.6,
+  "reviews": 22443,
+  "lat": 24.150664,
+  "lng": 120.647533,
+  "hex": "0x34693d5f457ffa5d:0x19491ae308439052",
+  "pid": "ChIJXfp_RV89aTQRUpBDCOMaSRk",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市南屯區惠中里公益路二段171-1號"
+ },
+ {
+  "name": "燒肉中山｜台中大墩",
+  "rating": 4.8,
+  "reviews": 24475,
+  "lat": 24.1489422,
+  "lng": 120.6496978,
+  "hex": "0x34693d1f67081b9d:0x531f6284a6b81d00",
+  "pid": "ChIJnRsIZx89aTQRAB24poRiH1M",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市南屯區大墩路531號"
+ },
+ {
+  "name": "胡同裏燒肉 台中店",
+  "rating": 4.7,
+  "reviews": 1261,
+  "lat": 24.1210485,
+  "lng": 120.6535031,
+  "hex": "0x34693dfc69eae8d3:0xed0cf531e4aae6ee",
+  "pid": "ChIJ0-jqafw9aTQR7uaq5DH1DO0",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺中市南區樹德里德富路31號"
+ }
+]

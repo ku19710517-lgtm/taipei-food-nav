@@ -1,0 +1,204 @@
+[
+ {
+  "name": "三加一燒烤",
+  "rating": 4.9,
+  "reviews": 7,
+  "lat": 26.1666231,
+  "lng": 119.96074209999999,
+  "hex": "0x344171c23b73bec1:0x2775f94d1b27f044",
+  "pid": "ChIJwb5zO8JxQTQRRPAnG035dSc",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "連江縣南竿鄉復興村221之2號"
+ },
+ {
+  "name": "忠漁原味海鮮碳烤",
+  "rating": 4.3,
+  "reviews": 2352,
+  "lat": 26.2256188,
+  "lng": 119.9992003,
+  "hex": "0x34416514b575a467:0xfb30889ecd6cf1ce",
+  "pid": "ChIJZ6R1tRRlQTQRzvFszZ6IMPs",
+  "cats": [
+   "燒烤餐廳",
+   "船隻出租服務",
+   "娛樂機構"
+  ],
+  "addr": "連江縣北竿鄉塘岐村281-1號"
+ },
+ {
+  "name": "小木屋碳烤屋",
+  "rating": 4.4,
+  "reviews": 31,
+  "lat": 26.1710875,
+  "lng": 119.92551759999999,
+  "hex": "0x344171394f63e409:0x7ba64ab39d467900",
+  "pid": "ChIJCeRjTzlxQTQRAHlGnbNKpns",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉四維村59號"
+ },
+ {
+  "name": "奇浩燒烤",
+  "rating": 4.4,
+  "reviews": 29,
+  "lat": 26.1578974,
+  "lng": 119.9440771,
+  "hex": "0x344171aaf7db521f:0x60bc90c8e1242888",
+  "pid": "ChIJH1Lb96pxQTQRiCgk4ciQvGA",
+  "cats": [
+   "小餐館"
+  ],
+  "addr": "連江縣南竿鄉福沃村67號一樓"
+ },
+ {
+  "name": "萬家香二店",
+  "rating": 4.1,
+  "reviews": 1582,
+  "lat": 26.155679499999998,
+  "lng": 119.9522756,
+  "hex": "0x3441709215555523:0x5e24f4d388025783",
+  "pid": "ChIJI1VVFZJwQTQRg1cCiNP0JF4",
+  "cats": [
+   "中式麵食店",
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉介壽村162號"
+ },
+ {
+  "name": "蝦寮食堂",
+  "rating": 4.5,
+  "reviews": 6043,
+  "lat": 26.1629208,
+  "lng": 119.9523729,
+  "hex": "0x3441708b1127a499:0x3134df8e783d3464",
+  "pid": "ChIJmaQnEYtwQTQRZDQ9eI7fNDE",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "連江縣南竿鄉復興村136-1號"
+ },
+ {
+  "name": "甜甜屋",
+  "rating": 3.7,
+  "reviews": 134,
+  "lat": 26.1603596,
+  "lng": 119.9192188,
+  "hex": "0x34417115ecfc3701:0x86871466765629b7",
+  "pid": "ChIJATf87BVxQTQRtylWdmYUh4Y",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉馬祖村98號"
+ },
+ {
+  "name": "饌食馬祖小吃",
+  "rating": 4.8,
+  "reviews": 264,
+  "lat": 26.2236893,
+  "lng": 119.9976734,
+  "hex": "0x34416581f515c655:0x27f87ceb453f706e",
+  "pid": "ChIJVcYV9YFlQTQRbnA_Ret8-Cc",
+  "cats": [
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "連江縣北竿鄉塘岐村 90號"
+ },
+ {
+  "name": "頭號炸物",
+  "rating": 4.8,
+  "reviews": 38,
+  "lat": 26.142733,
+  "lng": 119.92534979999999,
+  "hex": "0x344171ce40cf87b1:0x44ef0e697db4767",
+  "pid": "ChIJsYfPQM5xQTQRZ0fbl-bwTgQ",
+  "cats": [
+   "炸物串與串炸餐廳"
+  ],
+  "addr": "連江縣仁愛村 8號 南竿鄉馬祖"
+ },
+ {
+  "name": "懿家小酒館",
+  "rating": 4.7,
+  "reviews": 614,
+  "lat": 26.159536799999998,
+  "lng": 119.91856469999999,
+  "hex": "0x344171fe714dd59b:0x5ebc7c8dd2debc55",
+  "pid": "ChIJm9VNcf5xQTQRVbze0o18vF4",
+  "cats": [
+   "小餐館"
+  ],
+  "addr": "連江縣南竿鄉馬祖村55號"
+ },
+ {
+  "name": "依嬤的店",
+  "rating": 4.3,
+  "reviews": 5154,
+  "lat": 26.1634718,
+  "lng": 119.95286329999999,
+  "hex": "0x344170d93b05cd91:0xb6c60d27fa1d970a",
+  "pid": "ChIJkc0FO9lwQTQRCpcd-icNxrY",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "連江縣南竿鄉復興村72-1號"
+ },
+ {
+  "name": "吉祥樓川菜海鮮餐廳",
+  "rating": 4.5,
+  "reviews": 281,
+  "lat": 26.1540267,
+  "lng": 119.952446,
+  "hex": "0x3441711926fd0bbf:0x9a10d6a076181df0",
+  "pid": "ChIJvwv9JhlxQTQR8B0YdqDWEJo",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉介壽村156之18號"
+ },
+ {
+  "name": "阿容的店 Natalie's Bar",
+  "rating": 4.7,
+  "reviews": 110,
+  "lat": 26.1554044,
+  "lng": 119.95157429999999,
+  "hex": "0x34417136a8fd6e6b:0x45840feed35066dd",
+  "pid": "ChIJa279qDZxQTQR3WZQ0-4PhEU",
+  "cats": [
+   "餐廳",
+   "酒樓",
+   "居酒屋",
+   "酒吧"
+  ],
+  "addr": "連江縣南竿鄉介壽村352號"
+ },
+ {
+  "name": "福德小館",
+  "rating": 4.6,
+  "reviews": 576,
+  "lat": 26.1565871,
+  "lng": 119.9523724,
+  "hex": "0x344171f5ccfd75d3:0x24f0adb4088b70ea",
+  "pid": "ChIJ03X9zPVxQTQR6nCLCLSt8CQ",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉介壽村207之3號號"
+ },
+ {
+  "name": "馬路邊News餐廳",
+  "rating": 4.5,
+  "reviews": 159,
+  "lat": 26.152103399999998,
+  "lng": 119.9377899,
+  "hex": "0x3441710d122615d3:0xf01d2016c2b09f93",
+  "pid": "ChIJ0xUmEg1xQTQRk5-wwhYgHfA",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉161號1樓"
+ }
+]

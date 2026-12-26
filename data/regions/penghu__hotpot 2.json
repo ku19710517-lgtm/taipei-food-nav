@@ -1,0 +1,253 @@
+[
+ {
+  "name": "海苑 活造鍋物｜生猛海鮮｜日本和牛｜無煙火鍋｜必吃美食｜澎湖必吃｜人氣餐廳",
+  "rating": 4.9,
+  "reviews": 1022,
+  "lat": 23.577087799999997,
+  "lng": 119.5725736,
+  "hex": "0x346c5b4c2a2ee76d:0x7aaea12b9bbf5c9e",
+  "pid": "ChIJbecuKkxbbDQRnly_myuhrno",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "澎湖縣馬公市光榮里三多路361號"
+ },
+ {
+  "name": "又又石頭火鍋",
+  "rating": 4.7,
+  "reviews": 108,
+  "lat": 23.5717935,
+  "lng": 119.57414569999999,
+  "hex": "0x346c5b2a44c1befd:0xb744b9a9ebc1bbcd",
+  "pid": "ChIJ_b7BRCpbbDQRzbvB66m5RLc",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市陽明里中華路173號"
+ },
+ {
+  "name": "新巴適經典麻辣鍋 澎湖店",
+  "rating": 4.8,
+  "reviews": 1045,
+  "lat": 23.5718285,
+  "lng": 119.578789,
+  "hex": "0x346c5b03a6bdfeb1:0x163f4cac140cd1d1",
+  "pid": "ChIJsf69pgNbbDQR0dEMFKxMPxY",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市朝陽里中華路329號"
+ },
+ {
+  "name": "聿 日式鍋物Yu Shabu Shabu",
+  "rating": 4.1,
+  "reviews": 313,
+  "lat": 23.567296,
+  "lng": 119.5727605,
+  "hex": "0x346c5b004b2e5f13:0x10374afc0b9def13",
+  "pid": "ChIJE18uSwBbbDQRE--dC_xKNxA",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "澎湖縣馬公市光復里同和路158號3 樓"
+ },
+ {
+  "name": "瓦鑫鍋屋",
+  "rating": 4.7,
+  "reviews": 678,
+  "lat": 23.5675974,
+  "lng": 119.5670493,
+  "hex": "0x346c5b0156624c9b:0xe8c3f29dcaa2e93b",
+  "pid": "ChIJm0xiVgFbbDQRO-miyp3yw-g",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "澎湖縣馬公市中興里民生路20號"
+ },
+ {
+  "name": "四角嶼鍋物",
+  "rating": 4.8,
+  "reviews": 372,
+  "lat": 23.5239706,
+  "lng": 119.6013717,
+  "hex": "0x346c5179398f81ef:0x591ad4612f316851",
+  "pid": "ChIJ74GPOXlRbDQRUWgxL2HUGlk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "澎湖縣馬公市鎖港里1378號"
+ },
+ {
+  "name": "怕辣x不辣 PALA BULA｜澎湖鴛鴦麻辣鍋｜",
+  "rating": 4.7,
+  "reviews": 152,
+  "lat": 23.5795527,
+  "lng": 119.5791409,
+  "hex": "0x346c5beb29956939:0xa20993983e46db4a",
+  "pid": "ChIJOWmVKetbbDQRSttGPpiTCaI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "澎湖縣馬公市西衛里光復路525號"
+ },
+ {
+  "name": "金東鍋物",
+  "rating": 4.8,
+  "reviews": 336,
+  "lat": 23.563726799999998,
+  "lng": 119.56441989999999,
+  "hex": "0x346c5b0067679911:0xbcb7dbed88d724d",
+  "pid": "ChIJEZlnZwBbbDQRTXKN2L59yws",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市中央里惠安一路一號一樓"
+ },
+ {
+  "name": "擄胃食堂個人精致鍋物 訂位専線",
+  "rating": 4.9,
+  "reviews": 1458,
+  "lat": 23.569011099999997,
+  "lng": 119.57298,
+  "hex": "0x346c5b9f2e0494d3:0xf2d65635d8867837",
+  "pid": "ChIJ05QELp9bbDQRN3iG2DVW1vI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "澎湖縣馬公市陽明里海埔路91號"
+ },
+ {
+  "name": "珍好味鍋物（馬公店）",
+  "rating": 4.8,
+  "reviews": 84,
+  "lat": 23.5720358,
+  "lng": 119.5753769,
+  "hex": "0x346c5b0027ff2049:0x7d669c67c6761f0a",
+  "pid": "ChIJSSD_JwBbbDQRCh92xmecZn0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "澎湖縣馬公市陽明里中華路219號"
+ },
+ {
+  "name": "錢都日式涮涮鍋-澎湖馬公店",
+  "rating": 4.5,
+  "reviews": 391,
+  "lat": 23.566954,
+  "lng": 119.5636653,
+  "hex": "0x346c5b009812506b:0x2c2d9ffded728c37",
+  "pid": "ChIJa1ASmABbbDQRN4xy7f2fLSw",
+  "cats": [
+   "涮涮鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市復興里復國路21-1號"
+ },
+ {
+  "name": "䱢鮮複合式鍋物",
+  "rating": 4.5,
+  "reviews": 49,
+  "lat": 23.5661684,
+  "lng": 119.56597769999999,
+  "hex": "0x346c5b05f6ece1bd:0xf6def3d034445689",
+  "pid": "ChIJveHs9gVbbDQRiVZENNDz3vY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "澎湖縣馬公市重慶里光明路20-1號"
+ },
+ {
+  "name": "巴適麻辣鍋",
+  "rating": 4.9,
+  "reviews": 1910,
+  "lat": 23.5718507,
+  "lng": 119.58135809999999,
+  "hex": "0x346c5b885014fe3b:0xf21147efbbe509f2",
+  "pid": "ChIJO_4UUIhbbDQR8gnlu-9HEfI",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "澎湖縣馬公市朝陽里六合路19號"
+ },
+ {
+  "name": "六扇門時尚湯鍋 澎湖馬公店",
+  "rating": 4.2,
+  "reviews": 506,
+  "lat": 23.566679399999998,
+  "lng": 119.5643712,
+  "hex": "0x346c5b041c9f68dd:0xda7c974b2511bc49",
+  "pid": "ChIJ3WifHARbbDQRSbwRJUuXfNo",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "澎湖縣馬公市長安里光明路52號"
+ },
+ {
+  "name": "湯錦鍋鍋燒專賣店",
+  "rating": 4.7,
+  "reviews": 71,
+  "lat": 23.5733781,
+  "lng": 119.5751889,
+  "hex": "0x346c5be3739066ab:0x3888f380152e0114",
+  "pid": "ChIJq2aQc-NbbDQRFAEuFYDziDg",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "澎湖縣馬公市朝陽里文林街1巷8號"
+ },
+ {
+  "name": "仁來灶咖 Ren-lai砂鍋/澎湖餐館",
+  "rating": 4.8,
+  "reviews": 82,
+  "lat": 23.5671361,
+  "lng": 119.5676451,
+  "hex": "0x346c5b212e8cfad5:0xc617c4bbca22f7db",
+  "pid": "ChIJ1fqMLiFbbDQR2_ciyrvEF8Y",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "澎湖縣馬公市重慶里重慶街60號"
+ },
+ {
+  "name": "檸檬香茅火鍋 澎湖店",
+  "rating": 4.3,
+  "reviews": 358,
+  "lat": 23.5629521,
+  "lng": 119.5653499,
+  "hex": "0x346c5b234975f893:0x77c732ccfdcf7ea5",
+  "pid": "ChIJk_h1SSNbbDQRpX7P_cwyx3c",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "澎湖縣馬公市啟明里臨海路30號4樓"
+ },
+ {
+  "name": "阿挺海鮮",
+  "rating": 4.6,
+  "reviews": 863,
+  "lat": 23.6529878,
+  "lng": 119.5172432,
+  "hex": "0x346c5c1b7a38452b:0xa43434f90d5fee91",
+  "pid": "ChIJK0U4ehtcbDQRke5fDfk0NKQ",
+  "cats": [
+   "海鮮餐廳",
+   "餐廳"
+  ],
+  "addr": "澎湖縣西嶼鄉11-2號"
+ },
+ {
+  "name": "好享吃小火鍋",
+  "rating": 4.6,
+  "reviews": 98,
+  "lat": 23.5673982,
+  "lng": 119.5663307,
+  "hex": "0x346c5af2f86049db:0xfd3a5fcb318a780c",
+  "pid": "ChIJ20lg-PJabDQRDHiKMctfOv0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "澎湖縣馬公市長安里建國路37號"
+ }
+]

@@ -1,0 +1,270 @@
+[
+ {
+  "name": "柒伍無煙燒肉",
+  "rating": 4.9,
+  "reviews": 5297,
+  "lat": 24.803180599999997,
+  "lng": 120.96967509999999,
+  "hex": "0x3468355459f4a43d:0x9f1c2c92abeb9ab7",
+  "pid": "ChIJPaT0WVQ1aDQRt5rrq5IsHJ8",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "新竹市東區大同路23號"
+ },
+ {
+  "name": "森森燒肉 新竹清大店",
+  "rating": 4.9,
+  "reviews": 7084,
+  "lat": 24.7980508,
+  "lng": 120.9944424,
+  "hex": "0x3468374abfbeeb39:0x3604b5cc9d9aab9",
+  "pid": "ChIJOeu-v0o3aDQRuarZyVxLYAM",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "新竹市東區光明里光復路二段151號"
+ },
+ {
+  "name": "拾勝·壹燒｜YAKINIKU",
+  "rating": 4.9,
+  "reviews": 376,
+  "lat": 24.8046816,
+  "lng": 120.9855652,
+  "hex": "0x3468354da9277885:0x42f366b32401c90e",
+  "pid": "ChIJhXgnqU01aDQRDskBJLNm80I",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "酒吧扒房",
+   "日本熟食店",
+   "日本餐廳",
+   "日式串燒餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹市東區東勢里忠孝路279-6號"
+ },
+ {
+  "name": "燒肉モルディブ馬爾地夫新竹本店",
+  "rating": 4.9,
+  "reviews": 2997,
+  "lat": 24.805694499999998,
+  "lng": 120.9612691,
+  "hex": "0x346835cf1c90687f:0x888cf6b98cd812b6",
+  "pid": "ChIJf2iQHM81aDQRthLYjLn2jIg",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新竹市北區潛園里北大路356號"
+ },
+ {
+  "name": "阿叔燒肉",
+  "rating": 4.7,
+  "reviews": 8496,
+  "lat": 24.8082788,
+  "lng": 120.9756276,
+  "hex": "0x346835c4c9003f85:0xc83ed7da9b7252dd",
+  "pid": "ChIJhT8AycQ1aDQR3VJym9rXPsg",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹市東區三民里三民路90號"
+ },
+ {
+  "name": "大和園燒肉屋",
+  "rating": 4.6,
+  "reviews": 3183,
+  "lat": 24.805951399999998,
+  "lng": 120.97065549999999,
+  "hex": "0x346835c3d82c6feb:0xdd6e71135bf63732",
+  "pid": "ChIJ628s2MM1aDQRMjf2WxNxbt0",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新竹市東區中正里中正路96巷30號"
+ },
+ {
+  "name": "阿叔燒肉（金城店）",
+  "rating": 4.8,
+  "reviews": 4840,
+  "lat": 24.7953695,
+  "lng": 121.0028782,
+  "hex": "0x346837005b177e55:0x199a9e274d7fbeab",
+  "pid": "ChIJVX4XWwA3aDQRq75_TSeemhk",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹市東區建功里金城二路12號"
+ },
+ {
+  "name": "大阪燒肉 燒魂Yakikon新竹店",
+  "rating": 4.8,
+  "reviews": 4838,
+  "lat": 24.802726,
+  "lng": 120.9698286,
+  "hex": "0x346835ea07eec6b9:0x8921232502b27bc3",
+  "pid": "ChIJucbuB-o1aDQRw3uyAiUjIYk",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新竹市東區成功里勝利路36號"
+ },
+ {
+  "name": "夯下去和牛燒肉放題-新竹經國店",
+  "rating": 4.4,
+  "reviews": 1696,
+  "lat": 24.813608799999997,
+  "lng": 120.96849619999999,
+  "hex": "0x346835bc6e2683bb:0x4877364a286d1841",
+  "pid": "ChIJu4Mmbrw1aDQRQRhtKEo2d0g",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "高級餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹市北區光田里經國路一段673號"
+ },
+ {
+  "name": "燒肉一森 新竹店",
+  "rating": 4.7,
+  "reviews": 134,
+  "lat": 24.8184202,
+  "lng": 120.97040779999999,
+  "hex": "0x346835002b4687ab:0x3ff59fcf9914274c",
+  "pid": "ChIJq4dGKwA1aDQRTCcUmc-f9T8",
+  "cats": [
+   "日式燒肉餐廳",
+   "日式串燒餐廳"
+  ],
+  "addr": "新竹市北區湳雅里湳雅街97號2 樓"
+ },
+ {
+  "name": "大丈夫燒肉居酒屋 Daijoubu Yakiniku-新竹燒肉推薦|深夜美食|熱門居酒屋|燒肉首選|熱門餐廳|居酒屋推薦",
+  "rating": 4.9,
+  "reviews": 743,
+  "lat": 24.8061799,
+  "lng": 120.9742665,
+  "hex": "0x346835da87a9ab55:0x4e63293584d0507c",
+  "pid": "ChIJVauph9o1aDQRfFDQhDUpY04",
+  "cats": [
+   "日式燒肉餐廳",
+   "正宗日式料理餐廳"
+  ],
+  "addr": "新竹市東區三民里民族路41號"
+ },
+ {
+  "name": "京座燒肉 新竹店 - 北海道成吉思汗烤肉",
+  "rating": 4.7,
+  "reviews": 476,
+  "lat": 24.8024634,
+  "lng": 120.98107949999999,
+  "hex": "0x3468355be590cd1d:0x68911f14f30a43d7",
+  "pid": "ChIJHc2Q5Vs1aDQR10MK8xQfkWg",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新竹市東區體育街60號"
+ },
+ {
+  "name": "東門燒肉霸",
+  "rating": 4.5,
+  "reviews": 1311,
+  "lat": 24.8050152,
+  "lng": 120.9688228,
+  "hex": "0x3468356f423f2fcb:0x528856ccbbac64df",
+  "pid": "ChIJyy8_Qm81aDQR32Ssu8xWiFI",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "新竹市東區中正里大同路86號1131室"
+ },
+ {
+  "name": "一悟燒肉 新竹金山店",
+  "rating": 4.8,
+  "reviews": 1116,
+  "lat": 24.777099,
+  "lng": 121.02117899999999,
+  "hex": "0x346837532bb98dd1:0x3a76ebbe19aca11f",
+  "pid": "ChIJ0Y25K1M3aDQRH6GsGb7rdjo",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房",
+   "餐廳"
+  ],
+  "addr": "新竹市東區金山里金山十街56號"
+ },
+ {
+  "name": "新橋燒肉屋 府後店",
+  "rating": 4.2,
+  "reviews": 4127,
+  "lat": 24.805253099999998,
+  "lng": 120.9705338,
+  "hex": "0x346835c18007af7d:0x99c7faacb5c15025",
+  "pid": "ChIJfa8HgME1aDQRJVDBtaz6x5k",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤餐廳"
+  ],
+  "addr": "新竹市東區中正里府後街9號"
+ },
+ {
+  "name": "源初燒肉屋",
+  "rating": 4.5,
+  "reviews": 1536,
+  "lat": 24.805060599999997,
+  "lng": 120.9681657,
+  "hex": "0x346835c0646d8855:0xc2008126b6c2ef0f",
+  "pid": "ChIJVYhtZMA1aDQRD-_CtiaBAMI",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳",
+   "日本餐廳"
+  ],
+  "addr": "新竹市北區東門里大同路77號"
+ },
+ {
+  "name": "孫太太。友道。燒肉",
+  "rating": 4.8,
+  "reviews": 1136,
+  "lat": 24.778646499999997,
+  "lng": 121.0202815,
+  "hex": "0x34683755cf09aa79:0x1504a02a55a1180c",
+  "pid": "ChIJeaoJz1U3aDQRDBihVSqgBBU",
+  "cats": [
+   "燒烤"
+  ],
+  "addr": "新竹市東區金山里金山七街12-5號"
+ },
+ {
+  "name": "一燒和牛專賣 - Ichiyaki",
+  "rating": 4.4,
+  "reviews": 2143,
+  "lat": 24.8089309,
+  "lng": 120.9775141,
+  "hex": "0x346835dae569711f:0xab7e9be91e7edf20",
+  "pid": "ChIJH3Fp5do1aDQRIN9-Humbfqs",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹市東區復中里三民路130號"
+ },
+ {
+  "name": "阿彤北和牛燒肉新竹總店",
+  "rating": 4.8,
+  "reviews": 3383,
+  "lat": 24.7874345,
+  "lng": 121.010241,
+  "hex": "0x346837ce86ab431b:0xa8b4078f4e027ccd",
+  "pid": "ChIJG0Orhs43aDQRzXwCTo8HtKg",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新竹市東區龍山里慈雲路8號"
+ }
+]

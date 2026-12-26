@@ -1,0 +1,250 @@
+[
+ {
+  "name": "傑初甜點",
+  "rating": 4.7,
+  "reviews": 100,
+  "lat": 23.906369899999998,
+  "lng": 120.6885032,
+  "hex": "0x346931eeebcfca75:0x8530b2c8da78307c",
+  "pid": "ChIJdcrP6-4xaTQRfDB42siyMIU",
+  "cats": [
+   "甜品店",
+   "法式糕餅店"
+  ],
+  "addr": "南投縣南投市龍泉里大同街18號"
+ },
+ {
+  "name": "郁膳坊咖啡甜點工作室",
+  "rating": 4.9,
+  "reviews": 214,
+  "lat": 23.900023599999997,
+  "lng": 120.68709129999999,
+  "hex": "0x346933d85808a6dd:0x53c6ce0dfad978b5",
+  "pid": "ChIJ3aYIWNgzaTQRtXjZ-g3OxlM",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣南投市三和里嘉和一路14號"
+ },
+ {
+  "name": "國王你好",
+  "rating": 4.6,
+  "reviews": 1504,
+  "lat": 23.9055112,
+  "lng": 120.6866788,
+  "hex": "0x3469318a84bbaf1d:0x94e2fa4d433e35ca",
+  "pid": "ChIJHa-7hIoxaTQRyjU-Q0364pQ",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "雪糕店"
+  ],
+  "addr": "南投縣南投市中山街6號"
+ },
+ {
+  "name": "奢口 Circle｜千層蛋糕專門店",
+  "rating": 4.4,
+  "reviews": 1191,
+  "lat": 23.866147899999998,
+  "lng": 120.6440585,
+  "hex": "0x3469330ca3c6a247:0xa526f113e9aec131",
+  "pid": "ChIJR6LGowwzaTQRMcGu6RPxJqU",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣名間鄉大坑村籃口巷20號"
+ },
+ {
+  "name": "Ugly cheese 醜乳酪（每日售完為止）。官方line預訂：@uglycheese",
+  "rating": 4.7,
+  "reviews": 380,
+  "lat": 23.9682381,
+  "lng": 120.6846511,
+  "hex": "0x34693d67b6bd1071:0x1c509ae202e5708d",
+  "pid": "ChIJcRC9tmc9aTQRjXDlAuKaUBw",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣草屯鎮山腳里新生路287號"
+ },
+ {
+  "name": "丘山茶 Hilltea",
+  "rating": 4.5,
+  "reviews": 4668,
+  "lat": 23.941948,
+  "lng": 120.7001768,
+  "hex": "0x346931cddb41fc1f:0xed409d478e22da9c",
+  "pid": "ChIJH_xB280xaTQRnNoijkedQO0",
+  "cats": [
+   "茶藝館",
+   "甜品餐廳"
+  ],
+  "addr": "南投縣南投市光明里光明一路38號"
+ },
+ {
+  "name": "塔塔加可可農園",
+  "rating": 4.8,
+  "reviews": 1146,
+  "lat": 23.8926585,
+  "lng": 120.6807659,
+  "hex": "0x3469338be4ba227f:0x349b5a962255c742",
+  "pid": "ChIJfyK65IszaTQRQsdVIpZamzQ",
+  "cats": [
+   "朱古力店"
+  ],
+  "addr": "南投縣南投市嘉興里樂利路16號"
+ },
+ {
+  "name": "喫茶 糕巢 Kissa Kimochiii",
+  "rating": 4.8,
+  "reviews": 496,
+  "lat": 23.947813,
+  "lng": 120.6878883,
+  "hex": "0x346931c286d11b65:0x7eb0e112a10353cd",
+  "pid": "ChIJZRvRhsIxaTQRzVMDoRLhsH4",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "酒吧"
+  ],
+  "addr": "南投縣南投市營北里營北路114號"
+ },
+ {
+  "name": "55號烘焙室(永續烘焙）",
+  "rating": 4.6,
+  "reviews": 1926,
+  "lat": 23.9422999,
+  "lng": 120.7009609,
+  "hex": "0x346931fa57a72c37:0xd03ed67fcc7f6da8",
+  "pid": "ChIJNyynV_oxaTQRqG1_zH_WPtA",
+  "cats": [
+   "甜品店",
+   "到會服務",
+   "外帶咖啡專賣店",
+   "咖啡店",
+   "餅店",
+   "禮盒專賣店"
+  ],
+  "addr": "南投縣南投市光明里光明一路55號"
+ },
+ {
+  "name": "SUNDaWN COFFEE ROASTER",
+  "rating": 4.9,
+  "reviews": 1848,
+  "lat": 23.9743338,
+  "lng": 120.68051519999999,
+  "hex": "0x3469317920794145:0x5c28674b71ef4eab",
+  "pid": "ChIJRUF5IHkxaTQRq07vcUtnKFw",
+  "cats": [
+   "甜品店",
+   "咖啡烘焙廠",
+   "外帶咖啡專賣店",
+   "咖啡批發商",
+   "咖啡店",
+   "糕餅店"
+  ],
+  "addr": "南投縣草屯鎮中山里草溪路906號"
+ },
+ {
+  "name": "慕尼黑巧克力工坊",
+  "rating": 4.5,
+  "reviews": 4183,
+  "lat": 23.9379806,
+  "lng": 120.6380114,
+  "hex": "0x346933e8a3792465:0x11320f34fa719ab7",
+  "pid": "ChIJZSR5o-gzaTQRt5px-jQPMhE",
+  "cats": [
+   "巧克力咖啡館",
+   "朱古力店",
+   "甜品餐廳"
+  ],
+  "addr": "南投縣南投市福山里八卦路324號"
+ },
+ {
+  "name": "禾木咖啡 Hōmu coffee",
+  "rating": 4.7,
+  "reviews": 781,
+  "lat": 23.944186499999997,
+  "lng": 120.6952201,
+  "hex": "0x34693150cf76abc3:0xed5b9693b5af1ae6",
+  "pid": "ChIJw6t2z1AxaTQR5hqvtZOWW-0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "南投縣南投市營北里中正路330-13號"
+ },
+ {
+  "name": "(無店面)台中/南投戚風蛋糕、鹽可頌、手作餅乾與巧克力蛋糕推薦-人火食",
+  "rating": 4.9,
+  "reviews": 49,
+  "lat": 24.160038699999998,
+  "lng": 120.982312,
+  "hex": "0x34693dfc6038e4bd:0xe7005c44727028a5",
+  "pid": "ChIJveQ4YPw9aTQRpShwckRcAOc",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "Service establishment",
+   "外送速遞餐廳",
+   "糕餅店"
+  ],
+  "addr": ""
+ },
+ {
+  "name": "貝拉義大利冰淇淋店 Bella Gelateria",
+  "rating": 4.9,
+  "reviews": 453,
+  "lat": 23.9135229,
+  "lng": 120.68783619999999,
+  "hex": "0x34693194f872d999:0xbc83d5b28d799a4d",
+  "pid": "ChIJmdly-JQxaTQRTZp5jbLVg7w",
+  "cats": [
+   "雪糕店",
+   "咖啡店",
+   "酒吧",
+   "西餐廳"
+  ],
+  "addr": "南投縣南投市平和里南陽路196巷12號"
+ },
+ {
+  "name": "什一堂烘焙坊(藍田酥餅伴手禮店）",
+  "rating": 4.1,
+  "reviews": 535,
+  "lat": 23.9080437,
+  "lng": 120.68516249999999,
+  "hex": "0x3469318a4c3c0e03:0xd78ece3251a3f302",
+  "pid": "ChIJAw48TIoxaTQRAvOjUTLOjtc",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "南投縣南投市彰仁里民族路319號"
+ },
+ {
+  "name": "吉利港式甜品（原燕麥荳荳）",
+  "rating": 4.8,
+  "reviews": 118,
+  "lat": 23.9034493,
+  "lng": 120.6858489,
+  "hex": "0x346937ed5ab3067d:0x678097be157caaa0",
+  "pid": "ChIJfQazWu03aTQRoKp8Fb6XgGc",
+  "cats": [
+   "甜品店",
+   "甜品餐廳",
+   "天然食品店"
+  ],
+  "addr": "南投縣南投市三興里彰南路一段975號"
+ },
+ {
+  "name": "英雄朱古力",
+  "rating": 4.5,
+  "reviews": 20,
+  "lat": 23.9123302,
+  "lng": 120.68407289999999,
+  "hex": "0x3469318c170b0341:0xbd6bf4baff2c446b",
+  "pid": "ChIJQQMLF4wxaTQRa0Qs_7r0a70",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "南投縣南投市康壽里藍田街20號"
+ }
+]

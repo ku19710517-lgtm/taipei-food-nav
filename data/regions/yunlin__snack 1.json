@@ -1,0 +1,259 @@
+[
+ {
+  "name": "土庫老店當歸鴨肉麵線",
+  "rating": 4.3,
+  "reviews": 2753,
+  "lat": 23.675794,
+  "lng": 120.3910126,
+  "hex": "0x346eba560d679b69:0xc03a3aa36bd6b890",
+  "pid": "ChIJaZtnDVa6bjQRkLjWa6M6OsA",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "雲林縣土庫鎮忠正里中山路157號"
+ },
+ {
+  "name": "老街碗粿",
+  "rating": 4.2,
+  "reviews": 4432,
+  "lat": 23.7082001,
+  "lng": 120.54147959999999,
+  "hex": "0x346ec83b6d4d6d65:0x84946171efc71597",
+  "pid": "ChIJZW1NbTvIbjQRlxXH73FhlIQ",
+  "cats": [
+   "熟食店",
+   "餐廳"
+  ],
+  "addr": "雲林縣斗六市中和里太平路122號"
+ },
+ {
+  "name": "魷魚興魷魚嘴羮",
+  "rating": 4.3,
+  "reviews": 4914,
+  "lat": 23.7089364,
+  "lng": 120.5444045,
+  "hex": "0x346ec83a32a9bc1d:0x7e374f557d02b46a",
+  "pid": "ChIJHbypMjrIbjQRarQCfVVPN34",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "雲林縣斗六市四維里中正路56號"
+ },
+ {
+  "name": "吳記肉圓",
+  "rating": 4.5,
+  "reviews": 5041,
+  "lat": 23.710210699999998,
+  "lng": 120.5414201,
+  "hex": "0x346ec83aefbeaa5b:0xcfabba672246d1f8",
+  "pid": "ChIJW6q-7zrIbjQR-NFGIme6q88",
+  "cats": [
+   "小吃攤"
+  ],
+  "addr": "雲林縣斗六市光興里愛國街21巷10號"
+ },
+ {
+  "name": "斗南米糕甲（無固定休息日）",
+  "rating": 4.4,
+  "reviews": 2882,
+  "lat": 23.6769531,
+  "lng": 120.4790967,
+  "hex": "0x346eb9cb783bd75f:0xd0ef4c3909a85820",
+  "pid": "ChIJX9c7eMu5bjQRIFioCTlM79A",
+  "cats": [
+   "台灣餐廳",
+   "中菜館"
+  ],
+  "addr": "雲林縣斗南鎮中天里中正路96號"
+ },
+ {
+  "name": "阿賜豬腳",
+  "rating": 4.4,
+  "reviews": 2075,
+  "lat": 23.7094207,
+  "lng": 120.5437034,
+  "hex": "0x346ec83bb4a502c1:0x52fe0bfdd194f759",
+  "pid": "ChIJwQKltDvIbjQRWfeU0f0L_lI",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "雲林縣斗六市四維里公正街23號"
+ },
+ {
+  "name": "深海深美食旗艦總店",
+  "rating": 4.6,
+  "reviews": 1008,
+  "lat": 23.7062113,
+  "lng": 120.5445962,
+  "hex": "0x346ec83bf89aca4b:0xf6fa98205a488ba8",
+  "pid": "ChIJS8qa-DvIbjQRqItIWiCY-vY",
+  "cats": [
+   "熟食店",
+   "亞洲菜餐廳",
+   "餐廳",
+   "麵店"
+  ],
+  "addr": "雲林縣斗六市公正里中正路143號"
+ },
+ {
+  "name": "雲林100碗-莿桐閣再來米糕 排骨麵",
+  "rating": 4.3,
+  "reviews": 273,
+  "lat": 23.7572643,
+  "lng": 120.49968349999999,
+  "hex": "0x346eb66bdc445845:0x7e6c143a0cd3b390",
+  "pid": "ChIJRVhE3Gu2bjQRkLPTDDoUbH4",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "雲林縣莿桐鄉莿桐村中正路123號"
+ },
+ {
+  "name": "金蓮生炒鴨肉羹（雲林美食）",
+  "rating": 4.5,
+  "reviews": 450,
+  "lat": 23.6618209,
+  "lng": 120.473445,
+  "hex": "0x346eb9c7ba086f97:0xa90f5898e5d663a2",
+  "pid": "ChIJl28Iuse5bjQRomPW5ZhYD6k",
+  "cats": [
+   "早午餐餐廳"
+  ],
+  "addr": "雲林縣大埤鄉豐田村大埤路11號"
+ },
+ {
+  "name": "阿海師鴨肉麵線",
+  "rating": 4.2,
+  "reviews": 3144,
+  "lat": 23.6770303,
+  "lng": 120.3910822,
+  "hex": "0x346eba5638797807:0xe80339f60b203b65",
+  "pid": "ChIJB3h5OFa6bjQRZTsgC_Y5A-g",
+  "cats": [
+   "麵店",
+   "中式麵食店",
+   "熟食店",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "雲林縣土庫鎮宮北里中正路137號"
+ },
+ {
+  "name": "雲林大埤殺豬",
+  "rating": 4.4,
+  "reviews": 264,
+  "lat": 23.6446439,
+  "lng": 120.42843479999999,
+  "hex": "0x346ebbec2fd8335f:0x3961230b61ce9e6c",
+  "pid": "ChIJXzPYL-y7bjQRbJ7OYQsjYTk",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "雲林縣大埤鄉南和村民生路31號"
+ },
+ {
+  "name": "珍和蟹老闆鴨肉焿油飯",
+  "rating": 4.2,
+  "reviews": 239,
+  "lat": 23.6760691,
+  "lng": 120.391475,
+  "hex": "0x346eb0ace3bd95e1:0xda28985a59ddac54",
+  "pid": "ChIJ4ZW946ywbjQRVKzdWVqYKNo",
+  "cats": [
+   "小吃攤",
+   "午餐餐廳"
+  ],
+  "addr": "雲林縣土庫鎮宮北里中山路156號"
+ },
+ {
+  "name": "琴連碗粿城",
+  "rating": 3.8,
+  "reviews": 1837,
+  "lat": 23.801809199999997,
+  "lng": 120.46271,
+  "hex": "0x346eb43f1e1209d9:0xd560d1e1dad3cf29",
+  "pid": "ChIJ2QkSHj-0bjQRKc_T2uHRYNU",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "雲林縣西螺鎮中和里延平路75號"
+ },
+ {
+  "name": "伍家虎尾鱔魚麵#虎尾美食#虎尾必吃#雲林美食#雲林必吃#虎尾小吃#雲林小吃",
+  "rating": 4.4,
+  "reviews": 341,
+  "lat": 23.7081298,
+  "lng": 120.43633659999999,
+  "hex": "0x346eb7534b452d19:0xc3cd59ef56a51df8",
+  "pid": "ChIJGS1FS1O3bjQR-B2lVu9ZzcM",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "雲林縣虎尾鎮新興里民生路50-1號"
+ },
+ {
+  "name": "虱目魚大王（雲林溪美食廣場34、36號）",
+  "rating": 4.7,
+  "reviews": 212,
+  "lat": 23.706236399999998,
+  "lng": 120.537821,
+  "hex": "0x346ec8233f47eb0f:0x9c2fd724dc23d99a",
+  "pid": "ChIJD-tHPyPIbjQRmtkj3CTXL5w",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "雲林縣斗六市鎮南里城頂街93號"
+ },
+ {
+  "name": "馬來西亞特色小吃-元長",
+  "rating": 4.4,
+  "reviews": 49,
+  "lat": 23.6496709,
+  "lng": 120.31342599999999,
+  "hex": "0x346ea59ad4e42273:0xf868bd9cb968ec23",
+  "pid": "ChIJcyLk1JqlbjQRI-xouZy9aPg",
+  "cats": [
+   "亞洲菜餐廳"
+  ],
+  "addr": "雲林縣元長鄉長南村中山路57號"
+ },
+ {
+  "name": "好食光麵館",
+  "rating": 4.8,
+  "reviews": 697,
+  "lat": 23.6458759,
+  "lng": 120.56173059999999,
+  "hex": "0x346ec7267e6b4511:0x4a58f9d41fc871d4",
+  "pid": "ChIJEUVrfibHbjQR1HHIH9T5WEo",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "雲林縣古坑鄉西平村中山路179號"
+ },
+ {
+  "name": "番薯仔炊飯",
+  "rating": 4.3,
+  "reviews": 994,
+  "lat": 23.708178399999998,
+  "lng": 120.54470189999999,
+  "hex": "0x346ec83bd09d0a19:0xcd6c0e2b90b2521f",
+  "pid": "ChIJGQqd0DvIbjQRH1KykCsObM0",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "雲林縣斗六市仁愛里中正路89號"
+ },
+ {
+  "name": "品鼎麵食小館",
+  "rating": 4.1,
+  "reviews": 102,
+  "lat": 23.7095338,
+  "lng": 120.54368939999999,
+  "hex": "0x346ec98dc3a3bbd5:0xd86ffa1f1211fb82",
+  "pid": "ChIJ1bujw43JbjQRgvsREh_6b9g",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "雲林縣斗六市四維里大同路78號"
+ }
+]

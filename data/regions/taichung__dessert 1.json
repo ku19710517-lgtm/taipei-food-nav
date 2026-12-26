@@ -1,0 +1,295 @@
+[
+ {
+  "name": "蒔初甜點惠中店 Originl'a Tart and Dessert （內用/預約取貨至18:00）",
+  "rating": 4.8,
+  "reviews": 1956,
+  "lat": 24.1479018,
+  "lng": 120.64039629999999,
+  "hex": "0x34693d2443f06347:0xda53859a54ed849d",
+  "pid": "ChIJR2PwQyQ9aTQRnYTtVJqFU9o",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺中市南屯區三厝里惠中路三段74號"
+ },
+ {
+  "name": "蒔初甜點五權店 Originl'a Tart & Dessert （內用/預約取貨至18:00）",
+  "rating": 4.3,
+  "reviews": 2596,
+  "lat": 24.1378883,
+  "lng": 120.65896269999999,
+  "hex": "0x34693dd0b2dc6ab3:0xe0f2d4bb6a8516a",
+  "pid": "ChIJs2rcstA9aTQRalGotkstDw4",
+  "cats": [
+   "甜品店",
+   "餐廳"
+  ],
+  "addr": "臺中市西區土庫里五權西六街69號"
+ },
+ {
+  "name": "窩巷甜點",
+  "rating": 4.4,
+  "reviews": 3100,
+  "lat": 24.1335479,
+  "lng": 120.66489899999999,
+  "hex": "0x34693d0eb9e3a57b:0x1f4a00a3f72564a0",
+  "pid": "ChIJe6XjuQ49aTQRoGQl96MASh8",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "外帶咖啡專賣店",
+   "禮盒專賣店",
+   "糕餅店",
+   "法式糕餅店"
+  ],
+  "addr": "臺中市西區柳川東路二段56號"
+ },
+ {
+  "name": "O.S. 甜點工坊",
+  "rating": 4.9,
+  "reviews": 1215,
+  "lat": 24.142553499999998,
+  "lng": 120.63330959999999,
+  "hex": "0x34693d326b9bed8d:0x9aa65072169594f6",
+  "pid": "ChIJje2bazI9aTQR9pSVFnJQppo",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺中市南屯區龍富十五路29號"
+ },
+ {
+  "name": "Glocke Bakery G貓甜點-貓咪中途甜點店 (甜點、咖啡、公益貓咪送養中心）",
+  "rating": 4.7,
+  "reviews": 2389,
+  "lat": 24.159967599999998,
+  "lng": 120.66775589999999,
+  "hex": "0x34693d78c6654cf7:0x5001859916e850c7",
+  "pid": "ChIJ90xlxng9aTQRx1DoFpmFAVA",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "餅店"
+  ],
+  "addr": "臺中市北區忠太西路10號"
+ },
+ {
+  "name": "回憶甜點 Memory",
+  "rating": 4.9,
+  "reviews": 731,
+  "lat": 24.1641992,
+  "lng": 120.6764465,
+  "hex": "0x346917dc84e9a6fd:0xc486a7c484a6bff3",
+  "pid": "ChIJ_abphNwXaTQR87-mhMSnhsQ",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "餅店"
+  ],
+  "addr": "臺中市北區賴福里梅川西路三段92號"
+ },
+ {
+  "name": "LIGAWA dessert 哩嘎哇",
+  "rating": 4.7,
+  "reviews": 1631,
+  "lat": 24.150658999999997,
+  "lng": 120.6967451,
+  "hex": "0x34693df444d36767:0x378d3f6fe2b5b762",
+  "pid": "ChIJZ2fTRPQ9aTQRYre14m8_jTc",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "臺中市東區合作里自強街6巷28號"
+ },
+ {
+  "name": "小鍋甜點咖啡（不開放訂位）",
+  "rating": 4.8,
+  "reviews": 1794,
+  "lat": 24.1407027,
+  "lng": 120.6799588,
+  "hex": "0x34693d23ff2e2f05:0x2e95de02d8467995",
+  "pid": "ChIJBS8u_yM9aTQRlXlG2ALelS4",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店",
+   "早午餐餐廳",
+   "意大利麵食店",
+   "餐廳",
+   "輕食餐廳"
+  ],
+  "addr": "臺中市中區光復里中山路164號"
+ },
+ {
+  "name": "Siang Hao Pâtisserie(沐楀）",
+  "rating": 4.3,
+  "reviews": 1941,
+  "lat": 24.1394429,
+  "lng": 120.66335699999999,
+  "hex": "0x34693d81506beebf:0x9bb3f1f802796fd3",
+  "pid": "ChIJv-5rUIE9aTQR0295Avjxs5s",
+  "cats": [
+   "法式糕餅店",
+   "咖啡店",
+   "甜品店",
+   "婚禮糕餅店"
+  ],
+  "addr": "臺中市西區五權一街64號2樓"
+ },
+ {
+  "name": "可可庫奇甜點工坊",
+  "rating": 4.6,
+  "reviews": 975,
+  "lat": 24.1531698,
+  "lng": 120.6850494,
+  "hex": "0x346917fb6c8fa171:0x78c51c4b88984b96",
+  "pid": "ChIJcaGPbPsXaTQRlkuYiEscxXg",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺中市北區三民路三段201巷7號404"
+ },
+ {
+  "name": "偷偷",
+  "rating": 4.2,
+  "reviews": 3003,
+  "lat": 24.157328999999997,
+  "lng": 120.65755999999999,
+  "hex": "0x34693d9b2bd5503d:0x721496f772a033dc",
+  "pid": "ChIJPVDVK5s9aTQR3DOgcveWFHI",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "糕餅店"
+  ],
+  "addr": "臺中市西區忠誠里精誠二街5號1樓"
+ },
+ {
+  "name": "Riri&Cat甜塔專賣外帶店",
+  "rating": 4.9,
+  "reviews": 1233,
+  "lat": 24.1514867,
+  "lng": 120.66075989999999,
+  "hex": "0x34693d8ee7dacdc9:0x792480495483c101",
+  "pid": "ChIJyc3a5449aTQRAcGDVEmAJHk",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺中市西區美村路一段118巷6號"
+ },
+ {
+  "name": "萊姆16手作甜點-Lime 16 Patisserie",
+  "rating": 4.6,
+  "reviews": 1347,
+  "lat": 24.170602199999998,
+  "lng": 120.6754667,
+  "hex": "0x3469179dbfecff8d:0x4b90872d0d556bec",
+  "pid": "ChIJjf_sv50XaTQR7GtVDS2HkEs",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺中市北區賴興里天津一街42號"
+ },
+ {
+  "name": "NewTro x Dessert 甜點咖啡（內用只供應到18:30）",
+  "rating": 4.7,
+  "reviews": 1419,
+  "lat": 24.141558399999997,
+  "lng": 120.67463339999999,
+  "hex": "0x34693d3125b3e251:0x3a68d1a8cb043f94",
+  "pid": "ChIJUeKzJTE9aTQRlD8Ey6jRaDo",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店",
+   "杯子蛋糕店",
+   "多功能室設施"
+  ],
+  "addr": "臺中市西區柳川西路二段189號"
+ },
+ {
+  "name": "兔子洞甜點工作室(國美店)",
+  "rating": 4.6,
+  "reviews": 2463,
+  "lat": 24.134067599999998,
+  "lng": 120.6643033,
+  "hex": "0x34693da86debcb5b:0x98e142eae3538d3d",
+  "pid": "ChIJW8vrbag9aTQRPY1T4-pC4Zg",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "甜品餐廳",
+   "糕餅店"
+  ],
+  "addr": "臺中市西區公舘里五權西一街127號"
+ },
+ {
+  "name": "花火甜點工場",
+  "rating": 4.7,
+  "reviews": 726,
+  "lat": 24.1747493,
+  "lng": 120.6881501,
+  "hex": "0x346917c288f28935:0xeb4f7a872bfc542f",
+  "pid": "ChIJNYnyiMIXaTQRL1T8K4d6T-s",
+  "cats": [
+   "甜品店",
+   "法式糕餅店"
+  ],
+  "addr": "臺中市北屯區平福里熱河路二段222號"
+ },
+ {
+  "name": "A B 法國人的甜點店",
+  "rating": 4.5,
+  "reviews": 1051,
+  "lat": 24.124937199999998,
+  "lng": 120.661239,
+  "hex": "0x34693dab4c5ebccb:0x9829944e0c89f4fe",
+  "pid": "ChIJy7xeTKs9aTQR_vSJDE6UKZg",
+  "cats": [
+   "甜品店",
+   "糕餅店"
+  ],
+  "addr": "臺中市南區福順里南陽街61號 No. 61號"
+ },
+ {
+  "name": "法芙妮｜烘焙甜點｜ 台中公益店",
+  "rating": 4.4,
+  "reviews": 3322,
+  "lat": 24.1506965,
+  "lng": 120.66436639999999,
+  "hex": "0x34693d8bd1936ae9:0x733c3800410aa5bf",
+  "pid": "ChIJ6WqT0Ys9aTQRv6UKQQA4PHM",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺中市西區民龍里公益路153號"
+ },
+ {
+  "name": "CJSJ 2.0",
+  "rating": 4.3,
+  "reviews": 7883,
+  "lat": 24.144766999999998,
+  "lng": 120.664102,
+  "hex": "0x34693da023705297:0x46a36571ccaf9748",
+  "pid": "ChIJl1JwI6A9aTQRSJevzHFlo0Y",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "早午餐餐廳"
+  ],
+  "addr": "臺中市西區昇平里向上路一段79巷82號"
+ },
+ {
+  "name": "蜜柑法式甜點麵包",
+  "rating": 4.3,
+  "reviews": 5070,
+  "lat": 24.1499223,
+  "lng": 120.6660824,
+  "hex": "0x34693d75f87f34e1:0xc102b4df9c93ecba",
+  "pid": "ChIJ4TR_-HU9aTQRuuyTnN-0AsE",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺中市西區民龍里模範街31巷16號"
+ }
+]

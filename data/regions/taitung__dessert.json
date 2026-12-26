@@ -1,0 +1,248 @@
+[
+ {
+  "name": "Dasu Biscuit◞大酥老公 台東伴手禮 咖啡店 奶油餅專賣",
+  "rating": 4.8,
+  "reviews": 513,
+  "lat": 22.7673786,
+  "lng": 121.13673639999999,
+  "hex": "0x346fb94264e8cef5:0x9287392f9048f6a8",
+  "pid": "ChIJ9c7oZEK5bzQRqPZIkC85h5I",
+  "cats": [
+   "甜品店",
+   "曲奇餅店",
+   "咖啡店",
+   "禮盒專賣店"
+  ],
+  "addr": "臺東縣臺東市馬蘭里更生路713號"
+ },
+ {
+  "name": "Ho Li_dessert舒芙蕾鬆餅專賣店",
+  "rating": 4.9,
+  "reviews": 411,
+  "lat": 22.7493493,
+  "lng": 121.1519225,
+  "hex": "0x346fb9ae53827d0d:0xac0a70ba38941ec2",
+  "pid": "ChIJDX2CU665bzQRwh6UOLpwCqw",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺東縣臺東市台東市新生路5號"
+ },
+ {
+  "name": "草町商號",
+  "rating": 4.8,
+  "reviews": 479,
+  "lat": 22.75763,
+  "lng": 121.1531268,
+  "hex": "0x346fb975185fe60b:0x69de4256979afc79",
+  "pid": "ChIJC-ZfGHW5bzQRefyal1ZC3mk",
+  "cats": [
+   "甜品店",
+   "餅店"
+  ],
+  "addr": "臺東縣臺東市中正里中山路205號"
+ },
+ {
+  "name": "豐谷里甜點站",
+  "rating": 4.8,
+  "reviews": 229,
+  "lat": 22.738745299999998,
+  "lng": 121.1264506,
+  "hex": "0x346fb8ff9ee314f7:0xf5f29d7699ad2770",
+  "pid": "ChIJ9xTjnv-4bzQRcCetmXad8vU",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "中式糕餅店",
+   "杯子蛋糕店"
+  ],
+  "addr": "臺東縣臺東市豐谷里中華路二段774號"
+ },
+ {
+  "name": "No.53 手作千層",
+  "rating": 4.8,
+  "reviews": 204,
+  "lat": 22.7462283,
+  "lng": 121.1336185,
+  "hex": "0x346fb9046729852f:0xca64eced38ba0f86",
+  "pid": "ChIJL4UpZwS5bzQRhg-6OO3sZMo",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺東縣臺東市豐谷里衡陽路151巷42弄3號"
+ },
+ {
+  "name": "山木 SunMoon",
+  "rating": 4.9,
+  "reviews": 691,
+  "lat": 22.732954799999998,
+  "lng": 121.1149446,
+  "hex": "0x346fb90e43db2643:0x6cc07376eac9d0ab",
+  "pid": "ChIJQybbQw65bzQRq9DJ6nZzwGw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣臺東市台東市中華路四段99號"
+ },
+ {
+  "name": "肯奇手作甜點工作室",
+  "rating": 4.7,
+  "reviews": 68,
+  "lat": 22.760707999999997,
+  "lng": 121.151885,
+  "hex": "0x346fb9effed4e319:0x5d2ea131101508e4",
+  "pid": "ChIJGePU_u-5bzQR5AgVEDGhLl0",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "臺東縣臺東市寶桑里博愛路150號"
+ },
+ {
+  "name": "鐵花-村長的家",
+  "rating": 4.6,
+  "reviews": 4416,
+  "lat": 22.7533018,
+  "lng": 121.1461047,
+  "hex": "0x346fb90069b64e5d:0x391aa537f8d59673",
+  "pid": "ChIJXU62aQC5bzQRc5bV-DelGjk",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "臺東縣臺東市文化里鐵花路350號"
+ },
+ {
+  "name": "梨迦初走",
+  "rating": 4.7,
+  "reviews": 1267,
+  "lat": 22.857072799999997,
+  "lng": 121.092918,
+  "hex": "0x346fbabda1319eed:0x369858ae0162892d",
+  "pid": "ChIJ7Z4xob26bzQRLYliAa5YmDY",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺東縣卑南鄉明峰村文泰路18號"
+ },
+ {
+  "name": "8號 手作",
+  "rating": 4.8,
+  "reviews": 259,
+  "lat": 22.756371599999998,
+  "lng": 121.147341,
+  "hex": "0x346fb98307cc5681:0x652ab8f0847c5ba2",
+  "pid": "ChIJgVbMB4O5bzQRolt8hPC4KmU",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺東縣臺東市民族里正氣路356巷8號"
+ },
+ {
+  "name": "Mese Coffee 草月咖啡館",
+  "rating": 4.7,
+  "reviews": 1494,
+  "lat": 22.757817,
+  "lng": 121.15482619999999,
+  "hex": "0x346fb947381487d5:0xe49d5240e208ce63",
+  "pid": "ChIJ1YcUOEe5bzQRY84I4kBSneQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺東縣臺東市中正里仁德街54號"
+ },
+ {
+  "name": "哩厚冰果室",
+  "rating": 4.5,
+  "reviews": 1583,
+  "lat": 22.75403,
+  "lng": 121.152013,
+  "hex": "0x346fb98b996a32a7:0xa2acfb58198b7962",
+  "pid": "ChIJpzJqmYu5bzQRYnmLGVj7rKI",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺東縣臺東市中山里大同路207號"
+ },
+ {
+  "name": "莫莫吾文",
+  "rating": 4.9,
+  "reviews": 133,
+  "lat": 22.7588796,
+  "lng": 121.1529838,
+  "hex": "0x346fb9e704914c19:0x60a10b51b44fef43",
+  "pid": "ChIJGUyRBOe5bzQRQ-9PtFELoWA",
+  "cats": [
+   "甜品店",
+   "餅店"
+  ],
+  "addr": "臺東縣臺東市文化里中山路154巷29號"
+ },
+ {
+  "name": "薄荷巴黎 Coffee House 台東咖啡店&民宿（台東縣合法民宿字第：1671）",
+  "rating": 4.8,
+  "reviews": 5088,
+  "lat": 22.762404,
+  "lng": 121.144449,
+  "hex": "0x346fb96bb9945ac7:0x13ccac44ecbe42b4",
+  "pid": "ChIJx1qUuWu5bzQRtEK-7ESszBM",
+  "cats": [
+   "咖啡店",
+   "民宿"
+  ],
+  "addr": "臺東縣臺東市民生里傳廣路234巷11號"
+ },
+ {
+  "name": "甜圈圈（台東店）",
+  "rating": 4.6,
+  "reviews": 12,
+  "lat": 22.7519784,
+  "lng": 121.1521653,
+  "hex": "0x346fb98947fa1b51:0xba9df24c34bd2450",
+  "pid": "ChIJURv6R4m5bzQRUCS9NEzynbo",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺東縣臺東市成功里正氣路157號"
+ },
+ {
+  "name": "台東熊店+",
+  "rating": 4.8,
+  "reviews": 255,
+  "lat": 22.7579748,
+  "lng": 121.142978,
+  "hex": "0x346fb940cdc8b739:0x16cb6def696d1522",
+  "pid": "ChIJObfIzUC5bzQRIhVtae9tyxY",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺東縣臺東市民族里傳廣路69巷34號"
+ },
+ {
+  "name": "Jin chu x HR's bakery Piazza Mano",
+  "rating": 4.6,
+  "reviews": 148,
+  "lat": 22.7520371,
+  "lng": 121.1578091,
+  "hex": "0x346fb97b76391b25:0x9f57e9dae66ae111",
+  "pid": "ChIJJRs5dnu5bzQREeFq5trpV58",
+  "cats": [
+   "早午餐餐廳",
+   "咖啡店",
+   "餅店",
+   "糕餅店"
+  ],
+  "addr": "臺東縣臺東市成功里中正路35號"
+ },
+ {
+  "name": "小手綿綿手作烘焙工作室",
+  "rating": 4.9,
+  "reviews": 45,
+  "lat": 22.7554561,
+  "lng": 121.15717529999999,
+  "hex": "0x346fb9abb3e17a73:0x65aa1e7e146939f",
+  "pid": "ChIJc3rhs6u5bzQRn5NG4eehWgY",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "臺東縣臺東市台東市仁愛街15-1號"
+ }
+]

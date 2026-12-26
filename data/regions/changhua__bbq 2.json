@@ -1,0 +1,228 @@
+[
+ {
+  "name": "敘敘究燒肉專門店",
+  "rating": 4.9,
+  "reviews": 2328,
+  "lat": 24.0643237,
+  "lng": 120.434732,
+  "hex": "0x346945fa7860200f:0x47a6cebbb3094b25",
+  "pid": "ChIJDyBgePpFaTQRJUsJs7vOpkc",
+  "cats": [
+   "酒吧扒房"
+  ],
+  "addr": "彰化縣鹿港鎮埔崙里鹿草路一段277號"
+ },
+ {
+  "name": "寬燒肉-鹿港總店",
+  "rating": 4.8,
+  "reviews": 925,
+  "lat": 24.0539055,
+  "lng": 120.44197519999999,
+  "hex": "0x34694764cb4409e7:0xfd6487a5e0ae14c2",
+  "pid": "ChIJ5wlEy2RHaTQRwhSu4KWHZP0",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "彰化縣鹿港鎮橋頭村平和路340號"
+ },
+ {
+  "name": "脂本燒肉 ZHIBEN YKNK 彰化店",
+  "rating": 4.9,
+  "reviews": 2187,
+  "lat": 24.0836453,
+  "lng": 120.53748499999999,
+  "hex": "0x346939204779c175:0x98930b26284b4eef",
+  "pid": "ChIJdcF5RyA5aTQR705LKCYLk5g",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "彰化縣彰化市忠孝里辭修路199號"
+ },
+ {
+  "name": "茶六燒肉堂 鹿港店",
+  "rating": 4.9,
+  "reviews": 6958,
+  "lat": 24.057339499999998,
+  "lng": 120.44014589999999,
+  "hex": "0x346947d250815a0b:0xb977e019d1842ce4",
+  "pid": "ChIJC1qBUNJHaTQR5CyE0Rngd7k",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "彰化縣鹿港鎮永安里中正路306號"
+ },
+ {
+  "name": "瘋燒肉-鹿港旗艦店",
+  "rating": 4.4,
+  "reviews": 245,
+  "lat": 24.0639191,
+  "lng": 120.4285938,
+  "hex": "0x34694545284a0f5d:0xf4346da0d8f8b807",
+  "pid": "ChIJXQ9KKEVFaTQRB7j42KBtNPQ",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "彰化縣鹿港鎮東石里永康路255號"
+ },
+ {
+  "name": "焼肉スマイル（燒肉Smile）彰化中山店",
+  "rating": 4.8,
+  "reviews": 5984,
+  "lat": 24.0729035,
+  "lng": 120.5433059,
+  "hex": "0x346939f0ea95d84b:0x44e1c40a1c2aaffc",
+  "pid": "ChIJS9iV6vA5aTQR_K8qHArE4UQ",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤",
+   "餐廳"
+  ],
+  "addr": "彰化縣彰化市中山路二段332號"
+ },
+ {
+  "name": "燒肉ROCK鹿港店",
+  "rating": 4.3,
+  "reviews": 760,
+  "lat": 24.0611219,
+  "lng": 120.4435795,
+  "hex": "0x346947d3e5025d79:0x116859c44983bf38",
+  "pid": "ChIJeV0C5dNHaTQROL-DScRZaBE",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "彰化縣鹿港鎮頂厝里港后路61-1號"
+ },
+ {
+  "name": "野村燒肉-彰化店",
+  "rating": 4.6,
+  "reviews": 479,
+  "lat": 24.0666698,
+  "lng": 120.5346335,
+  "hex": "0x3469398787262b4d:0x35c41cde00997151",
+  "pid": "ChIJTSsmh4c5aTQRUXGZAN4cxDU",
+  "cats": [
+   "日式串燒餐廳"
+  ],
+  "addr": "彰化縣彰化市南瑤里中正路二段682號"
+ },
+ {
+  "name": "寬燒肉和美店/彰化燒肉店/日式燒肉/清酒/個人燒烤/北海道鄉村料理",
+  "rating": 4.6,
+  "reviews": 277,
+  "lat": 24.107819,
+  "lng": 120.49417129999999,
+  "hex": "0x346947a6e1d8eaff:0x50402684910bca29",
+  "pid": "ChIJ_-rY4aZHaTQRKcoLkYQmQFA",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "彰化縣和美鎮仁愛里鹿和路六段293號"
+ },
+ {
+  "name": "燒肉肉",
+  "rating": 4.9,
+  "reviews": 512,
+  "lat": 24.0792933,
+  "lng": 120.540506,
+  "hex": "0x346939bc508beb73:0x5ec16361c8f35126",
+  "pid": "ChIJc-uLULw5aTQRJlHzyGFjwV4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "彰化縣彰化市光華里陳稜路165號"
+ },
+ {
+  "name": "銀禾苑燒肉",
+  "rating": 4.9,
+  "reviews": 530,
+  "lat": 24.0739087,
+  "lng": 120.5355278,
+  "hex": "0x3469390067cf1159:0x2bded0749c431adf",
+  "pid": "ChIJWRHPZwA5aTQR3xpDnHTQ3is",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "彰化縣彰化市西安里華山路273巷56號"
+ },
+ {
+  "name": "山美燒肉",
+  "rating": 4.5,
+  "reviews": 459,
+  "lat": 24.0762693,
+  "lng": 120.53715659999999,
+  "hex": "0x346939f0e0166947:0x33d5cd8e91616862",
+  "pid": "ChIJR2kW4PA5aTQRYmhhkY7N1TM",
+  "cats": [
+   "日式燒肉餐廳",
+   "燒烤餐廳"
+  ],
+  "addr": "彰化縣彰化市富貴里中正路二段241號"
+ },
+ {
+  "name": "依舊燒肉",
+  "rating": 4.7,
+  "reviews": 915,
+  "lat": 24.0768921,
+  "lng": 120.54266279999999,
+  "hex": "0x34693960eedc58bb:0xf021ef32994501a4",
+  "pid": "ChIJu1jc7mA5aTQRpAFFmTLvIfA",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "彰化縣彰化市大同里民生路93號"
+ },
+ {
+  "name": "京座燒肉 彰化總店",
+  "rating": 4.4,
+  "reviews": 449,
+  "lat": 24.073825,
+  "lng": 120.542475,
+  "hex": "0x3469398accff93c7:0x8eb1249629807ec4",
+  "pid": "ChIJx5P_zIo5aTQRxH6AKZYksY4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "彰化縣彰化市福安里民生南路74-3號"
+ },
+ {
+  "name": "玖燒 炭烤",
+  "rating": 4.9,
+  "reviews": 162,
+  "lat": 24.0529373,
+  "lng": 120.4330777,
+  "hex": "0x346945df70ad7107:0xa976ca630b6ca122",
+  "pid": "ChIJB3GtcN9FaTQRIqFsC2PKdqk",
+  "cats": [
+   "燒烤"
+  ],
+  "addr": "彰化縣鹿港鎮菜園里菜園路126號"
+ },
+ {
+  "name": "木沐燒肉店",
+  "rating": 4.9,
+  "reviews": 3069,
+  "lat": 23.9677096,
+  "lng": 120.5622322,
+  "hex": "0x34693789a19534a1:0x2bf109b8f82a0a34",
+  "pid": "ChIJoTSVoYk3aTQRNAoq-LgJ8Ss",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房"
+  ],
+  "addr": "彰化縣員林市南興里員林大道六段36、38、40號"
+ },
+ {
+  "name": "櫻之屋 日本料理 炭火燒烤",
+  "rating": 4.2,
+  "reviews": 672,
+  "lat": 24.0559613,
+  "lng": 120.43806479999999,
+  "hex": "0x34694607d7a88d87:0xf0a480f416adc026",
+  "pid": "ChIJh42o1wdGaTQRJsCtFvSApPA",
+  "cats": [
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "彰化縣鹿港鎮永安里復興路272號"
+ }
+]

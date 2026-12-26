@@ -1,0 +1,273 @@
+[
+ {
+  "name": "日遲咖啡",
+  "rating": 4.3,
+  "reviews": 3950,
+  "lat": 24.812614,
+  "lng": 121.0308089,
+  "hex": "0x346837d960e8c7d7:0x6c818d5ccb9dbce9",
+  "pid": "ChIJ18foYNk3aDQR6bydy1yNgWw",
+  "cats": [
+   "咖啡店",
+   "糕餅店"
+  ],
+  "addr": "新竹縣竹北市中興里嘉豐六路一段62號"
+ },
+ {
+  "name": "COCA COFFEE 渴口手沖咖啡",
+  "rating": 4.6,
+  "reviews": 1554,
+  "lat": 24.8054427,
+  "lng": 121.0413303,
+  "hex": "0x346837ad4b5089eb:0x82bcf7c65ce69fde",
+  "pid": "ChIJ64lQS603aDQR3p_mXMb3vII",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市隘口里文興路二段300號旁空地"
+ },
+ {
+  "name": "有田咖啡 Youtian Cafe",
+  "rating": 4.6,
+  "reviews": 5701,
+  "lat": 24.803023,
+  "lng": 121.0486342,
+  "hex": "0x346837ef7bc0b96d:0x9555adfa8882c5e3",
+  "pid": "ChIJbbnAe-83aDQR48WCiPqtVZU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市隘口里東興路二段2巷82號 82號"
+ },
+ {
+  "name": "沐嶼咖啡",
+  "rating": 4.7,
+  "reviews": 332,
+  "lat": 24.813490299999998,
+  "lng": 121.0291798,
+  "hex": "0x3468377b04fef36f:0xebcebb6197c1b4d1",
+  "pid": "ChIJb_P-BHs3aDQR0bTBl2G7zus",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市中興里嘉豐五路一段158號"
+ },
+ {
+  "name": "如•珈琲 無訂位",
+  "rating": 4.6,
+  "reviews": 352,
+  "lat": 24.8065738,
+  "lng": 121.03467099999999,
+  "hex": "0x346837818c159a9d:0x1d932e8de88f41f3",
+  "pid": "ChIJnZoVjIE3aDQR80GP6I0ukx0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市東平里嘉豐十一路二段33號1樓"
+ },
+ {
+  "name": "J6覓境咖啡",
+  "rating": 4.5,
+  "reviews": 2020,
+  "lat": 24.8097155,
+  "lng": 121.0562001,
+  "hex": "0x346837d2b4857e35:0x2edfd2b2e452b635",
+  "pid": "ChIJNX6FtNI3aDQRNbZS5LLS3y4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣芎林鄉下山村七鄰81號"
+ },
+ {
+  "name": "生生Kapi• （公休、營業時間可以至IG、FB貼文查看）",
+  "rating": 4.3,
+  "reviews": 539,
+  "lat": 24.822428799999997,
+  "lng": 121.03499599999999,
+  "hex": "0x346837a75a39644b:0x422a82cf36df1cc7",
+  "pid": "ChIJS2Q5Wqc3aDQRxxzfNs-CKkI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市東興里勝利八街二段117號"
+ },
+ {
+  "name": "提燈咖啡 LIGHT UP CAFE(不接受網路訂位 勿信詐騙) | 早午餐咖啡廳",
+  "rating": 4.6,
+  "reviews": 610,
+  "lat": 24.813425799999997,
+  "lng": 121.03297859999999,
+  "hex": "0x34683749d9a07265:0x86089fdd4fd19d54",
+  "pid": "ChIJZXKg2Uk3aDQRVJ3RT92fCIY",
+  "cats": [
+   "早午餐餐廳",
+   "藝廊咖啡廳",
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市復興一街169號"
+ },
+ {
+  "name": "窩在焙裡 咖啡廳",
+  "rating": 4.6,
+  "reviews": 210,
+  "lat": 24.8351185,
+  "lng": 121.0118073,
+  "hex": "0x346837904b1f9a69:0xbf5b2f64cc81fcd0",
+  "pid": "ChIJaZofS5A3aDQR0PyBzGQvW78",
+  "cats": [
+   "咖啡店",
+   "早午餐餐廳",
+   "甜品店"
+  ],
+  "addr": "新竹縣竹北市竹仁里中正東路317巷2號"
+ },
+ {
+  "name": "山穴XXCoffee（營業時間依IG為主）",
+  "rating": 4.8,
+  "reviews": 1012,
+  "lat": 24.776726399999998,
+  "lng": 121.03046219999999,
+  "hex": "0x346837a448a5a431:0x3dde1c80d39408ad",
+  "pid": "ChIJMaSlSKQ3aDQRrQiU04Ac3j0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹東鎮柯湖路一段121巷10號"
+ },
+ {
+  "name": "B . COFFEE dax",
+  "rating": 4.6,
+  "reviews": 833,
+  "lat": 24.8404421,
+  "lng": 121.00238999999999,
+  "hex": "0x3468377a07392b4b:0x4adc266ad5404aed",
+  "pid": "ChIJSys5B3o3aDQR7UpA1Wom3Eo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市新社里華興街142巷5號"
+ },
+ {
+  "name": "sumdao café",
+  "rating": 4.4,
+  "reviews": 1810,
+  "lat": 24.821942999999997,
+  "lng": 121.0081774,
+  "hex": "0x3468370e0736dc53:0xe96a29c422190632",
+  "pid": "ChIJU9w2Bw43aDQRMgYZIsQpauk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市科大一路36號"
+ },
+ {
+  "name": "自然產販豆所 coffee & roaster (無訂位／營業時間依IG為主)",
+  "rating": 4.8,
+  "reviews": 1361,
+  "lat": 24.8065812,
+  "lng": 120.9651638,
+  "hex": "0x3468372281e586a7:0xd82fd76d2b8809d9",
+  "pid": "ChIJp4blgSI3aDQR2QmIK23XL9g",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "新竹市北區仁德里長安街79號"
+ },
+ {
+  "name": "Share Day Coffee",
+  "rating": 4.9,
+  "reviews": 331,
+  "lat": 24.8317896,
+  "lng": 121.0200534,
+  "hex": "0x3468374a43043a57:0x5a08621db97e364d",
+  "pid": "ChIJVzoEQ0o3aDQRTTZ-uR1iCFo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市興安里文仁街32號"
+ },
+ {
+  "name": "5.15 Cafe 桌遊咖啡館｜咖啡．甜點",
+  "rating": 4.8,
+  "reviews": 725,
+  "lat": 24.819522499999998,
+  "lng": 121.024355,
+  "hex": "0x346837b5e01f0a7d:0x7910bf5fe2297f74",
+  "pid": "ChIJfQof4LU3aDQRdH8p4l-_EHk",
+  "cats": [
+   "咖啡店",
+   "紙版遊戲俱樂部",
+   "咖啡烘焙廠",
+   "甜品店"
+  ],
+  "addr": "新竹縣竹北市鹿場里成功二街96號2F"
+ },
+ {
+  "name": "草嚮咖啡",
+  "rating": 4.8,
+  "reviews": 163,
+  "lat": 24.8255525,
+  "lng": 121.08090399999999,
+  "hex": "0x34683752d9b7d50d:0xb08ae2f9b7665e44",
+  "pid": "ChIJDdW32VI3aDQRRF5mt_niirA",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣新埔鎮田新里福德街115號"
+ },
+ {
+  "name": "COFFEE OWNER",
+  "rating": 4.5,
+  "reviews": 1011,
+  "lat": 24.814720899999998,
+  "lng": 121.0286307,
+  "hex": "0x346836fec7453915:0xb1fbb7d8d28b73a9",
+  "pid": "ChIJFTlFx_42aDQRqXOL0ti3-7E",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市中興里福興東路二段109號"
+ },
+ {
+  "name": "冰藍沁禾咖啡館 BLCH Coffee Roasters（店休日詳粉絲頁，六、日、國定假日無訂位）",
+  "rating": 4.8,
+  "reviews": 1241,
+  "lat": 24.8180887,
+  "lng": 121.02853929999999,
+  "hex": "0x3468373465ee23a7:0x207655e159e0c20c",
+  "pid": "ChIJpyPuZTQ3aDQRDMLgWeFVdiA",
+  "cats": [
+   "咖啡店",
+   "早午餐餐廳",
+   "甜品店"
+  ],
+  "addr": "新竹縣竹北市嘉興路239之2號"
+ },
+ {
+  "name": "Go Art Cafe",
+  "rating": 3.9,
+  "reviews": 594,
+  "lat": 24.816046399999998,
+  "lng": 121.028717,
+  "hex": "0x346837e51dc143e5:0xea3f52d5913296e2",
+  "pid": "ChIJ5UPBHeU3aDQR4pYykdVSP-o",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市中興里嘉豐一街73號"
+ },
+ {
+  "name": "Spot Coffee Roasters (營業時間請參考IG公告）",
+  "rating": 4.3,
+  "reviews": 1798,
+  "lat": 24.8294946,
+  "lng": 121.0264991,
+  "hex": "0x346836e6e91baf5b:0x7d11d731c29e8a5f",
+  "pid": "ChIJW68b6eY2aDQRX4qewjHXEX0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市北興里莊敬北路286號"
+ }
+]

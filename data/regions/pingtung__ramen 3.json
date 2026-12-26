@@ -1,0 +1,271 @@
+[
+ {
+  "name": "豬豬の拉麵屋-屏東店 (本店目前由一人作業，尖峰時段可能需等候較長時間。",
+  "rating": 4.8,
+  "reviews": 91,
+  "lat": 22.6710426,
+  "lng": 120.49867019999999,
+  "hex": "0x346e1701074d61a1:0xe29171689db5b337",
+  "pid": "ChIJoWFNBwEXbjQRN7O1nWhxkeI",
+  "cats": [
+   "日本餐廳",
+   "小吃攤"
+  ],
+  "addr": "屏東縣屏東市林森路21-3號"
+ },
+ {
+  "name": "拉麵山田",
+  "rating": 4.4,
+  "reviews": 801,
+  "lat": 22.6126489,
+  "lng": 120.5683136,
+  "hex": "0x346e22fcbbb3514d:0xe813a55976544a25",
+  "pid": "ChIJTVGzu_wibjQRJUpUdlmlE-g",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "屏東縣內埔鄉內埔村崇聖路4號"
+ },
+ {
+  "name": "九湯屋日本拉麵 屏東內埔店",
+  "rating": 3.8,
+  "reviews": 79,
+  "lat": 22.614828799999998,
+  "lng": 120.5661908,
+  "hex": "0x346e236406e03c69:0x89dbb22cb1839b63",
+  "pid": "ChIJaTzgBmQjbjQRY5uDsSyy24k",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "屏東縣內埔鄉內田村廣濟路263號"
+ },
+ {
+  "name": "九州豚骨拉麵",
+  "rating": 4.2,
+  "reviews": 1121,
+  "lat": 22.662157099999998,
+  "lng": 120.5076146,
+  "hex": "0x346e178b7a5d5055:0x8e017f1b1f32a7e5",
+  "pid": "ChIJVVBdeosXbjQR5acyHxt_AY4",
+  "cats": [
+   "拉麵店",
+   "日本餐廳"
+  ],
+  "addr": "屏東縣屏東市瑞光里民生路2-69號"
+ },
+ {
+  "name": "橫濱九田日式拉麵 屏東店",
+  "rating": 4.4,
+  "reviews": 487,
+  "lat": 22.668692999999998,
+  "lng": 120.4867434,
+  "hex": "0x346e17bfa7799253:0x3e392ff63f2ae98c",
+  "pid": "ChIJU5J5p78XbjQRjOkqP_YvOT4",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "屏東縣屏東市建國里公勇路62號1樓"
+ },
+ {
+  "name": "目黑拉麵-潮州店",
+  "rating": 4.7,
+  "reviews": 202,
+  "lat": 22.543549799999997,
+  "lng": 120.53721159999999,
+  "hex": "0x346e2134f843a489:0x6166a27d8040f33e",
+  "pid": "ChIJiaRD-DQhbjQRPvNAgH2iZmE",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "屏東縣潮州鎮永春里光春路64號"
+ },
+ {
+  "name": "拉麵 橫山家 屏東店",
+  "rating": 4.3,
+  "reviews": 1181,
+  "lat": 22.6769028,
+  "lng": 120.5013493,
+  "hex": "0x346e170539330acd:0x34ad994cd035b5dd",
+  "pid": "ChIJzQozOQUXbjQR3bU10EyZrTQ",
+  "cats": [
+   "拉麵店",
+   "熟食店",
+   "正宗日式料理餐廳",
+   "餐廳"
+  ],
+  "addr": "屏東縣屏東市豐田里建豐路315號"
+ },
+ {
+  "name": "頑骨拉麵",
+  "rating": 4.6,
+  "reviews": 313,
+  "lat": 22.547986899999998,
+  "lng": 120.54266229999999,
+  "hex": "0x346e210075e22289:0x3c48cf1371fc568c",
+  "pid": "ChIJiSLidQAhbjQRjFb8cRPPSDw",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "屏東縣潮州鎮光華里南進路21號"
+ },
+ {
+  "name": "梓村麵屋（拉麵）",
+  "rating": 4.4,
+  "reviews": 1240,
+  "lat": 22.672577,
+  "lng": 120.4898758,
+  "hex": "0x346e1764b8acf705:0xeed555d368e4a094",
+  "pid": "ChIJBfesuGQXbjQRlKDkaNNV1e4",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "屏東縣屏東市平和里福建路77號"
+ },
+ {
+  "name": "八幡拉麵",
+  "rating": 4.6,
+  "reviews": 1393,
+  "lat": 22.670229199999998,
+  "lng": 120.4945054,
+  "hex": "0x346e178f97635c25:0x9742989354bd3022",
+  "pid": "ChIJJVxjl48XbjQRIjC9VJOYQpc",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "屏東縣屏東市楠樹里廈門街1-1號"
+ },
+ {
+  "name": "0",
+  "rating": 4.9,
+  "reviews": 41,
+  "lat": 22.548609,
+  "lng": 120.5426435,
+  "hex": "0x346e210071d23435:0xee7419362ff1e8d3",
+  "pid": "ChIJNTTScQAhbjQR0-jxLzYZdO4",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "屏東縣潮州鎮光華里南進路27-6號"
+ },
+ {
+  "name": "飲川堂",
+  "rating": 4.6,
+  "reviews": 406,
+  "lat": 22.6179325,
+  "lng": 120.56575269999999,
+  "hex": "0x346e23728071dd41:0x494392ffaa04a979",
+  "pid": "ChIJQd1xgHIjbjQReakEqv-SQ0k",
+  "cats": [
+   "拉麵店",
+   "冰品飲料店",
+   "餐廳"
+  ],
+  "addr": "屏東縣內埔鄉東寧村北寧路14號"
+ },
+ {
+  "name": "景賀拉麵-屏東店",
+  "rating": 4.1,
+  "reviews": 470,
+  "lat": 22.6874874,
+  "lng": 120.48524479999999,
+  "hex": "0x346e17a1064cc34b:0x506ee6d339c32d3f",
+  "pid": "ChIJS8NMBqEXbjQRPy3DOdPmblA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "屏東縣屏東市勝利里廣東路989號"
+ },
+ {
+  "name": "目黑拉麵",
+  "rating": 4.3,
+  "reviews": 1426,
+  "lat": 22.6691364,
+  "lng": 120.496156,
+  "hex": "0x346e178f00166263:0x44ca4f6e99a49146",
+  "pid": "ChIJY2IWAI8XbjQRRpGkmW5PykQ",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "屏東縣屏東市橋北里民和路21號900"
+ },
+ {
+  "name": "嘉德和食小作",
+  "rating": 4.1,
+  "reviews": 130,
+  "lat": 22.6164639,
+  "lng": 120.56771289999999,
+  "hex": "0x346e22f9be5d28db:0x8899f56feaf57989",
+  "pid": "ChIJ2yhdvvkibjQRiXn16m_1mYg",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "屏東縣內埔鄉內埔村光明路292巷42號"
+ },
+ {
+  "name": "九湯屋日本拉麵-潮州店",
+  "rating": 4.3,
+  "reviews": 258,
+  "lat": 22.5485682,
+  "lng": 120.5380825,
+  "hex": "0x346e21eff02dce2d:0x6edbfd3eb62745d5",
+  "pid": "ChIJLc4t8O8hbjQR1UUntj79224",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "屏東縣潮州鎮新榮里新生路51號"
+ },
+ {
+  "name": "九湯屋日本拉麵 屏東夜市店",
+  "rating": 4.4,
+  "reviews": 329,
+  "lat": 22.6700442,
+  "lng": 120.49121679999999,
+  "hex": "0x346e1785b1511187:0xf703068addba15a1",
+  "pid": "ChIJhxFRsYUXbjQRoRW63YoGA_c",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "屏東縣屏東市金泉里民權路22—1號"
+ },
+ {
+  "name": "麵屋春鳴",
+  "rating": 4.6,
+  "reviews": 221,
+  "lat": 22.686940399999997,
+  "lng": 120.4920691,
+  "hex": "0x346e17d23af76843:0x8d878992c78e50ef",
+  "pid": "ChIJQ2j3OtIXbjQR71COx5KJh40",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "屏東縣屏東市北勢里信義路282號"
+ },
+ {
+  "name": "幸屏洋食",
+  "rating": 4.8,
+  "reviews": 499,
+  "lat": 22.676819899999998,
+  "lng": 120.50160899999999,
+  "hex": "0x346e17eaf63f7c5b:0xe1850f204e985e97",
+  "pid": "ChIJW3w_9uoXbjQRl16YTiAPheE",
+  "cats": [
+   "拉麵店",
+   "日式咖哩餐廳",
+   "餐廳"
+  ],
+  "addr": "屏東縣屏東市豐田里建豐路299號"
+ },
+ {
+  "name": "潮州鼎昌號",
+  "rating": 4.1,
+  "reviews": 2512,
+  "lat": 22.5523724,
+  "lng": 120.54244829999999,
+  "hex": "0x346e21efbb5e2167:0xf59ffec50cff9356",
+  "pid": "ChIJZyFeu-8hbjQRVpP_DMX-n_U",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "屏東縣潮州鎮三共里文化路42號"
+ }
+]

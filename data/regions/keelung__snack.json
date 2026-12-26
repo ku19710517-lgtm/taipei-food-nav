@@ -1,0 +1,220 @@
+[
+ {
+  "name": "基隆 孝三 大腸圈",
+  "rating": 4.2,
+  "reviews": 6396,
+  "lat": 25.130979099999998,
+  "lng": 121.73942819999999,
+  "hex": "0x345d4e1506c67801:0x752163740deec4af",
+  "pid": "ChIJAXjGBhVOXTQRr8TuDXRjIXU",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "基隆市仁愛區文昌里孝三路99巷3號"
+ },
+ {
+  "name": "天一香肉焿順",
+  "rating": 4.3,
+  "reviews": 5454,
+  "lat": 25.1283219,
+  "lng": 121.7432051,
+  "hex": "0x345d4e3e19dd262b:0x5978419f31c63a2a",
+  "pid": "ChIJKybdGT5OXTQRKjrGMZ9BeFk",
+  "cats": [
+   "熟食店",
+   "台灣餐廳"
+  ],
+  "addr": "基隆市仁愛區玉田里仁三路27-1號"
+ },
+ {
+  "name": "基隆廟口小吃街",
+  "rating": 4.2,
+  "reviews": 107599,
+  "lat": 25.1282405,
+  "lng": 121.7435579,
+  "hex": "0x345d4e3e159d9663:0x1d84dd13f992491e",
+  "pid": "ChIJY5adFT5OXTQRHkmS-RPdhB0",
+  "cats": [
+   "夜市",
+   "旅遊景點"
+  ],
+  "addr": "基隆市仁愛區玉田里仁三路"
+ },
+ {
+  "name": "金蠔呷小吃店",
+  "rating": 4.4,
+  "reviews": 840,
+  "lat": 25.134480099999998,
+  "lng": 121.7473301,
+  "hex": "0x345d4f41f810e453:0x38d00de384f47b8c",
+  "pid": "ChIJU-QQ-EFPXTQRjHv0hOMN0Dg",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "基隆市中正區義二路179巷1號"
+ },
+ {
+  "name": "基隆 三沙灣麵線羹",
+  "rating": 4.2,
+  "reviews": 1399,
+  "lat": 25.137671899999997,
+  "lng": 121.7514358,
+  "hex": "0x345d4e44375ec243:0xbae6b6d05a0a2aa4",
+  "pid": "ChIJQ8JeN0ROXTQRpCoKWtC25ro",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "基隆市中正區正船里中船路104號"
+ },
+ {
+  "name": "雙連鹹湯圓(基隆店)",
+  "rating": 4.8,
+  "reviews": 115,
+  "lat": 25.127815899999998,
+  "lng": 121.7417833,
+  "hex": "0x345d4f9b7c9694af:0x94b7ebf94153b87",
+  "pid": "ChIJr5SWfJtPXTQRhzsVlL9-Swk",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "基隆市仁愛區博愛里仁四路33號"
+ },
+ {
+  "name": "金龍肉焿",
+  "rating": 4.1,
+  "reviews": 6514,
+  "lat": 25.137671899999997,
+  "lng": 121.7514358,
+  "hex": "0x345d4e45b1a92b59:0xc7f8b27e7ae2d9e6",
+  "pid": "ChIJWSupsUVOXTQR5tnien6y-Mc",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "基隆市中正區正船里中船路94號"
+ },
+ {
+  "name": "長腳麵食",
+  "rating": 4.1,
+  "reviews": 5092,
+  "lat": 25.1308746,
+  "lng": 121.739572,
+  "hex": "0x345d4e1501658adb:0xc7473ce0f30ad3a1",
+  "pid": "ChIJ24plARVOXTQRodMK8-A8R8c",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "基隆市仁愛區文昌里孝三路99巷1號"
+ },
+ {
+  "name": "呷霸美食小吃",
+  "rating": 4.9,
+  "reviews": 374,
+  "lat": 25.1537866,
+  "lng": 121.6969493,
+  "hex": "0x345d4d3f70bc1c43:0xfea5d371a94d9d19",
+  "pid": "ChIJQxy8cD9NXTQRGZ1NqXHTpf4",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "基隆市安樂區內寮里基金三路71之3號"
+ },
+ {
+  "name": "台灣小吃 旗魚麵線，旗魚湯",
+  "rating": 4.3,
+  "reviews": 657,
+  "lat": 25.1333661,
+  "lng": 121.74684789999999,
+  "hex": "0x345d4e40c2eed645:0x35396095db2d9192",
+  "pid": "ChIJRdbuwkBOXTQRkpEt25VgOTU",
+  "cats": [
+   "麵店",
+   "咖啡店",
+   "食品和飲品"
+  ],
+  "addr": "基隆市中正區正義里信四路2之3號"
+ },
+ {
+  "name": "基隆簡家蚵仔煎",
+  "rating": 3.8,
+  "reviews": 1745,
+  "lat": 25.130767499999997,
+  "lng": 121.73955289999999,
+  "hex": "0x345d4e150106381f:0xb46b1f6ea255da9f",
+  "pid": "ChIJHzgGARVOXTQRn9pVom4fa7Q",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "基隆市仁愛區文昌里孝三路93號"
+ },
+ {
+  "name": "三角窗麵擔",
+  "rating": 4.3,
+  "reviews": 2073,
+  "lat": 25.1296216,
+  "lng": 121.73885059999999,
+  "hex": "0x345d4e144824f3d7:0xf6a7e232d01c79fa",
+  "pid": "ChIJ1_MkSBROXTQR-nkc0DLip_Y",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "基隆市仁愛區文昌里忠三路52號"
+ },
+ {
+  "name": "海路小廚",
+  "rating": 4.6,
+  "reviews": 739,
+  "lat": 25.1547961,
+  "lng": 121.77092309999999,
+  "hex": "0x345d4fea3dd8e68d:0xb6a340912da4a41",
+  "pid": "ChIJjebYPepPXTQRQUraEgk0ags",
+  "cats": [
+   "小吃店",
+   "麵店",
+   "設攤服務"
+  ],
+  "addr": "基隆市中正區海濱里正濱路116巷5弄1號後門"
+ },
+ {
+  "name": "遠東賴家水煎包",
+  "rating": 4.3,
+  "reviews": 2745,
+  "lat": 25.1294704,
+  "lng": 121.73882929999999,
+  "hex": "0x345d4e14385b4147:0x13281e54fda0cb52",
+  "pid": "ChIJR0FbOBROXTQRUsug_VQeKBM",
+  "cats": [
+   "中式包點店"
+  ],
+  "addr": "基隆市仁愛區明德里忠三路91號"
+ },
+ {
+  "name": "海關口小吃店",
+  "rating": 4.8,
+  "reviews": 52,
+  "lat": 25.1271098,
+  "lng": 121.7507242,
+  "hex": "0x345d4f6f06ec6f6b:0xb3d4840bb8804b86",
+  "pid": "ChIJa2_sBm9PXTQRhkuAuAuE1LM",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "基隆市仁愛區水錦里劉銘傳路28號"
+ },
+ {
+  "name": "仁愛市場",
+  "rating": 4.1,
+  "reviews": 16699,
+  "lat": 25.128054,
+  "lng": 121.74107099999999,
+  "hex": "0x345d4e15fe9d9c39:0x2dc9cc506b6e642b",
+  "pid": "ChIJOZyd_hVOXTQRK2Rua1DMyS0",
+  "cats": [
+   "傳統市場",
+   "街市",
+   "旅遊景點"
+  ],
+  "addr": "基隆市仁愛區仁德里愛三路21號"
+ }
+]

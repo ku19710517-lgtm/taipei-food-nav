@@ -1,0 +1,252 @@
+[
+ {
+  "name": "花磚甜點",
+  "rating": 4.7,
+  "reviews": 955,
+  "lat": 25.115112999999997,
+  "lng": 121.53235889999999,
+  "hex": "0x3442af204f59de2d:0xc94e334e4fef3933",
+  "pid": "ChIJLd5ZTyCvQjQRMznvT04zTsk",
+  "cats": [
+   "甜品店",
+   "禮盒專賣店"
+  ],
+  "addr": "臺北市士林區忠誠路二段154巷7號1樓"
+ },
+ {
+  "name": "もち吉 台灣本店 吉仙餅 Mochikichi 日本仙貝米菓伴手禮專賣店",
+  "rating": 4.8,
+  "reviews": 377,
+  "lat": 25.080852999999998,
+  "lng": 121.5683888,
+  "hex": "0x3442adbfce39e519:0x71ae22866aff216c",
+  "pid": "ChIJGeU5zr-tQjQRbCH_aoYirnE",
+  "cats": [
+   "食品供應商",
+   "進口商"
+  ],
+  "addr": "臺北市內湖區西湖里瑞光路583巷32號"
+ },
+ {
+  "name": "利亞德Candy's手工牛軋糖",
+  "rating": 4.8,
+  "reviews": 206,
+  "lat": 25.080070499999998,
+  "lng": 121.5218001,
+  "hex": "0x3442aeb33da39c3b:0xefa2106febc8719d",
+  "pid": "ChIJO5yjPbOuQjQRnXHI628Qou8",
+  "cats": [
+   "甜品店",
+   "糖果店"
+  ],
+  "addr": "臺北市士林區明勝里承德路四段16號"
+ },
+ {
+  "name": "多坊手信Doofun",
+  "rating": 4.7,
+  "reviews": 144,
+  "lat": 25.041082,
+  "lng": 121.546674,
+  "hex": "0x3442abd075e594c3:0xc3198f30a3bb4070",
+  "pid": "ChIJw5TlddCrQjQRcEC7ozCPGcM",
+  "cats": [
+   "餅店",
+   "精品店"
+  ],
+  "addr": "臺北市大安區大安路一段83巷5號1樓"
+ },
+ {
+  "name": "郭元益 士林總店",
+  "rating": 4.9,
+  "reviews": 1015,
+  "lat": 25.0974149,
+  "lng": 121.5241334,
+  "hex": "0x3442aebcb9606839:0xae81ab886adf64a1",
+  "pid": "ChIJOWhgubyuQjQRoWTfaoirga4",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "臺北市士林區舊佳里文林路546號"
+ },
+ {
+  "name": "BearQueen 熊后｜台北赤峰街伴手禮・企業送禮",
+  "rating": 4.9,
+  "reviews": 366,
+  "lat": 25.054913199999998,
+  "lng": 121.5196624,
+  "hex": "0x252f865d77e7a083:0xf9faebad5eb5e471",
+  "pid": "ChIJg6Dnd12GLyURceS1Xq3r-vk",
+  "cats": [
+   "曲奇餅店",
+   "甜品店",
+   "禮盒專賣店",
+   "精品店"
+  ],
+  "addr": "臺北市大同區光能里赤峰街43號"
+ },
+ {
+  "name": "元氣的家-幸福手作蛋捲",
+  "rating": 4.9,
+  "reviews": 483,
+  "lat": 25.131397699999997,
+  "lng": 121.4996958,
+  "hex": "0x3442ae046d33e4b3:0x9a1ca62cb20a51f1",
+  "pid": "ChIJs-QzbQSuQjQR8VEKsiymHJo",
+  "cats": [
+   "曲奇餅店"
+  ],
+  "addr": "臺北市北投區中央里光明路2巷13-1號"
+ },
+ {
+  "name": "Pâtisserie Francis旋轉木馬點心坊",
+  "rating": 4.3,
+  "reviews": 557,
+  "lat": 25.0834111,
+  "lng": 121.55209669999999,
+  "hex": "0x3442ac11c7237081:0xc49596d323b88eab",
+  "pid": "ChIJgXAjxxGsQjQRq464I9OWlcQ",
+  "cats": [
+   "甜品店",
+   "禮盒專賣店"
+  ],
+  "addr": "臺北市中山區成功里明水路672巷46號"
+ },
+ {
+  "name": "君城本家延平總店",
+  "rating": 4.1,
+  "reviews": 248,
+  "lat": 25.085090299999997,
+  "lng": 121.5096219,
+  "hex": "0x3442aecb976a28dd:0xc45e15ac09b0c423",
+  "pid": "ChIJ3Shql8uuQjQRI8SwCawVXsQ",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "臺北市士林區葫蘆里延平北路五段261號"
+ },
+ {
+  "name": "廣欣休閒食品專賣店 台灣特產伴手禮 北士科旗艦店",
+  "rating": 4.8,
+  "reviews": 440,
+  "lat": 25.1116697,
+  "lng": 121.5162653,
+  "hex": "0x3442ae929cb038c9:0xdf1455b1acdcd07c",
+  "pid": "ChIJyTiwnJKuQjQRfNDcrLFVFN8",
+  "cats": [
+   "糖果店"
+  ],
+  "addr": "臺北市北投區西安街一段281巷12號一樓"
+ },
+ {
+  "name": "芝玫蛋糕 ｜天母店",
+  "rating": 4.5,
+  "reviews": 1246,
+  "lat": 25.1075897,
+  "lng": 121.52766659999999,
+  "hex": "0x3442ae9aef5363f3:0xef6c629125ca586",
+  "pid": "ChIJ82NT75quQjQRhqVcEinG9g4",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "臺北市士林區蘭雅里德行東路89號"
+ },
+ {
+  "name": "初心菓寮",
+  "rating": 4.6,
+  "reviews": 4789,
+  "lat": 25.078224,
+  "lng": 121.58213599999999,
+  "hex": "0x3442ac89bfbbe063:0xa2ae99da1424ba5c",
+  "pid": "ChIJY-C7v4msQjQRXLokFNqZrqI",
+  "cats": [
+   "日式糖果店",
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市內湖區瑞陽里文德路86號"
+ },
+ {
+  "name": "巧裕樂牛軋糖-北投創始店(CIAOYULE)",
+  "rating": 4.9,
+  "reviews": 284,
+  "lat": 25.1301684,
+  "lng": 121.5009628,
+  "hex": "0x3442ae573e00c0d7:0x28994aba9670236c",
+  "pid": "ChIJ18AAPleuQjQRbCNwlrpKmSg",
+  "cats": [
+   "糖果店"
+  ],
+  "addr": "臺北市北投區中央里中央南路一段128號1樓"
+ },
+ {
+  "name": "慶祝 celebrate baking 烘焙",
+  "rating": 4.5,
+  "reviews": 1097,
+  "lat": 25.1021029,
+  "lng": 121.52498899999999,
+  "hex": "0x3442afb8da7493eb:0xb926f10c1804655d",
+  "pid": "ChIJ65N02rivQjQRXWUEGAzxJrk",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "臺北市士林區德行里福國路5號7號"
+ },
+ {
+  "name": "Library Angte 紅茶圖圕館",
+  "rating": 4.7,
+  "reviews": 859,
+  "lat": 25.1090125,
+  "lng": 121.5241439,
+  "hex": "0x3442af32c6ee6c35:0xcf83dd2553ef3701",
+  "pid": "ChIJNWzuxjKvQjQRATfvUyXdg88",
+  "cats": [
+   "精品店"
+  ],
+  "addr": "臺北市士林區蘭興里克強路16號"
+ },
+ {
+  "name": "一之軒 幸福烘焙 士林店",
+  "rating": 4.7,
+  "reviews": 856,
+  "lat": 25.095022999999998,
+  "lng": 121.52533299999999,
+  "hex": "0x3442aebc9845186d:0x32f40e81d20ca556",
+  "pid": "ChIJbRhFmLyuQjQRVqUM0oEO9DI",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "臺北市士林區福德里中正路249-1號士林捷運站1號出口"
+ },
+ {
+  "name": "龍鳳堂蛋黃酥-中山店",
+  "rating": 4.3,
+  "reviews": 188,
+  "lat": 25.0804622,
+  "lng": 121.47034559999999,
+  "hex": "0x3442a8c8765de749:0x1ab10575743d7d64",
+  "pid": "ChIJSedddsioQjQRZH09dHUFsRo",
+  "cats": [
+   "中式糕餅店"
+  ],
+  "addr": "新北市蘆洲區中華里中山二路194號"
+ },
+ {
+  "name": "Pâtisserie Mon Cœur甜心嚐甜點坊｜@813sgqtl",
+  "rating": 4.7,
+  "reviews": 614,
+  "lat": 25.0817159,
+  "lng": 121.58851999999999,
+  "hex": "0x3442ad6b492aa97f:0x8f0b60b8826997d3",
+  "pid": "ChIJf6kqSWutQjQR05dpgrhgC48",
+  "cats": [
+   "餅店",
+   "甜品店",
+   "禮盒專賣店",
+   "精品店",
+   "外送速遞餐廳",
+   "派對籌辦人",
+   "法式糕餅店"
+  ],
+  "addr": "臺北市內湖區內湖路二段209號"
+ }
+]

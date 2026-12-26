@@ -1,0 +1,274 @@
+[
+ {
+  "name": "燒肉好室",
+  "rating": 4.6,
+  "reviews": 523,
+  "lat": 24.7498735,
+  "lng": 121.77430199999999,
+  "hex": "0x3467e5328100b4d7:0xff35c289e958de15",
+  "pid": "ChIJ17QAgTLlZzQRFd5Y6YnCNf8",
+  "cats": [
+   "燒烤"
+  ],
+  "addr": "宜蘭縣宜蘭市東港路一段467號"
+ },
+ {
+  "name": "糧2燒肉-宜蘭旗艦店",
+  "rating": 4.8,
+  "reviews": 1533,
+  "lat": 24.7476363,
+  "lng": 121.7620829,
+  "hex": "0x3467e5909711799f:0xe35116e71b400ab6",
+  "pid": "ChIJn3kRl5DlZzQRtgpAG-cWUeM",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市東村里女中路一段307號"
+ },
+ {
+  "name": "燒肉吉室",
+  "rating": 4.5,
+  "reviews": 3054,
+  "lat": 24.747669199999997,
+  "lng": 121.7623493,
+  "hex": "0x3467e5c87aa54669:0x29a90919b7584451",
+  "pid": "ChIJaUalesjlZzQRUURYtxkJqSk",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市東村里女中路一段295號"
+ },
+ {
+  "name": "宜蘭天滿燒肉",
+  "rating": 4.5,
+  "reviews": 482,
+  "lat": 24.671744,
+  "lng": 121.75134329999999,
+  "hex": "0x3467e70079467cb3:0x3231d5f6a4e37b26",
+  "pid": "ChIJs3xGeQDnZzQRJnvjpPbVMTI",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "宜蘭縣冬山鄉廣興村廣興路90巷61之1號2樓"
+ },
+ {
+  "name": "Oh my!原燒 宜蘭新月店",
+  "rating": 4.9,
+  "reviews": 4371,
+  "lat": 24.7545485,
+  "lng": 121.75054069999999,
+  "hex": "0x3467e5a4aa33acc7:0x3ff8a65b0a932159",
+  "pid": "ChIJx6wzqqTlZzQRWSGTClum-D8",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市南門里民權路二段38巷6號4樓"
+ },
+ {
+  "name": "胡同裏燒肉 宜蘭店",
+  "rating": 4.6,
+  "reviews": 489,
+  "lat": 24.6865906,
+  "lng": 121.7727556,
+  "hex": "0x3467e5003caa23fb:0xbfcf361e85e2e907",
+  "pid": "ChIJ-yOqPADlZzQRB-nihR42z78",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "宜蘭縣五結鄉四結村中正路一段2巷75弄26號1樓"
+ },
+ {
+  "name": "1919 Smoked BBQ 原燒料理",
+  "rating": 4.8,
+  "reviews": 1302,
+  "lat": 24.7562863,
+  "lng": 121.7583444,
+  "hex": "0x3467e5f9c7ba45ad:0x3c22b58c055aee6a",
+  "pid": "ChIJrUW6x_nlZzQRau5aBYy1Ijw",
+  "cats": [
+   "美式餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市大新里宜興路一段298-1號"
+ },
+ {
+  "name": "台越燒烤-礁溪美食 龍潭小吃 礁溪越南料理 礁溪火鍋 礁溪宵夜 礁溪熱炒",
+  "rating": 4.8,
+  "reviews": 170,
+  "lat": 24.77938,
+  "lng": 121.7410276,
+  "hex": "0x3467fb00546c2cf9:0x6341070197f37daf",
+  "pid": "ChIJ-SxsVAD7ZzQRr33zlwEHQWM",
+  "cats": [
+   "亞洲 Fusion 菜餐廳",
+   "啤酒館",
+   "美食廣場",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣礁溪鄉大坡路106號"
+ },
+ {
+  "name": "上野烤肉飯-宜蘭店",
+  "rating": 4.7,
+  "reviews": 243,
+  "lat": 24.749139099999997,
+  "lng": 121.7476861,
+  "hex": "0x3467e50017e4159d:0x8cfce2a0739d3977",
+  "pid": "ChIJnRXkFwDlZzQRdzmdc6Di_Iw",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市文化里復興路二段78號"
+ },
+ {
+  "name": "愛知味自助式吃到飽燒烤店",
+  "rating": 4.2,
+  "reviews": 2238,
+  "lat": 24.754544199999998,
+  "lng": 121.7719266,
+  "hex": "0x3467e5245e1f6235:0x85c7bb0c1fb0b6a8",
+  "pid": "ChIJNWIfXiTlZzQRqLawHwy7x4U",
+  "cats": [
+   "日式串燒餐廳",
+   "酒吧扒房",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市延平里環市東路二段708號"
+ },
+ {
+  "name": "夯Bar 串燒碳烤宜蘭店",
+  "rating": 4.6,
+  "reviews": 151,
+  "lat": 24.7488836,
+  "lng": 121.75101719999999,
+  "hex": "0x3467e523d4f5a55d:0x777a5a014e95b668",
+  "pid": "ChIJXaX11CPlZzQRaLaVTgFaenc",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市復興里健康路二段135號"
+ },
+ {
+  "name": "路邊烤肉 wildbbq | 宜蘭舊城 | 蘭城新月",
+  "rating": 4.6,
+  "reviews": 630,
+  "lat": 24.757244699999998,
+  "lng": 121.7565403,
+  "hex": "0x3467e5b88b2e6731:0xe75f9bd1c9e6d44e",
+  "pid": "ChIJMWcui7jlZzQRTtTmydGbX-c",
+  "cats": [
+   "日式串燒餐廳",
+   "酒吧扒房",
+   "中東烤肉店",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市大新里舊城東路32號"
+ },
+ {
+  "name": "舊丘串燒-宜蘭",
+  "rating": 4.6,
+  "reviews": 555,
+  "lat": 24.7560608,
+  "lng": 121.7489765,
+  "hex": "0x3467e5564742af23:0x139c2e66ef183d91",
+  "pid": "ChIJI69CR1blZzQRkT0Y72YunBM",
+  "cats": [
+   "酒吧扒房"
+  ],
+  "addr": "宜蘭縣宜蘭市南門里三清路10號"
+ },
+ {
+  "name": "新買醉餐酒館-宜蘭旗艦店",
+  "rating": 4.9,
+  "reviews": 13662,
+  "lat": 24.7497339,
+  "lng": 121.74536719999999,
+  "hex": "0x3467fbe7892df11d:0xb6b302444c20f8bf",
+  "pid": "ChIJHfEtief7ZzQRv_ggTEQCs7Y",
+  "cats": [
+   "小餐館",
+   "酒吧扒房",
+   "雞尾酒酒吧",
+   "火鍋餐廳",
+   "居酒屋",
+   "現場音樂酒吧",
+   "酒吧",
+   "海鮮餐廳",
+   "台灣餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市復興路二段168號"
+ },
+ {
+  "name": "直男燒肉專門店(羅東店)",
+  "rating": 4.8,
+  "reviews": 1741,
+  "lat": 24.667848,
+  "lng": 121.77265,
+  "hex": "0x3467e7055a1951e5:0x15c85b1dd7747b41",
+  "pid": "ChIJ5VEZWgXnZzQRQXt01x1byBU",
+  "cats": [
+   "日式燒肉餐廳",
+   "牛丼餐廳",
+   "居酒屋",
+   "日式串燒餐廳"
+  ],
+  "addr": "宜蘭縣冬山鄉冬山路三段692號1樓"
+ },
+ {
+  "name": "宅男個人燒肉",
+  "rating": 4.9,
+  "reviews": 876,
+  "lat": 24.675468199999997,
+  "lng": 121.7702242,
+  "hex": "0x3467e774b1437453:0xda4788e64bcdccf1",
+  "pid": "ChIJU3RDsXTnZzQR8czNS-aIR9o",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "宜蘭縣羅東鎮中山里民權路52號"
+ },
+ {
+  "name": "豚兵衛 燒肉Yaki",
+  "rating": 4.5,
+  "reviews": 1331,
+  "lat": 24.828616,
+  "lng": 121.7740532,
+  "hex": "0x3467e4dd5ce24533:0xcd75d1479676bf57",
+  "pid": "ChIJM0XiXN3kZzQRV792lkfRdc0",
+  "cats": [
+   "日式燒肉餐廳",
+   "內臟燒肉餐廳"
+  ],
+  "addr": "宜蘭縣礁溪鄉德陽村礁溪路五段166號"
+ },
+ {
+  "name": "麻辣囍室",
+  "rating": 4.8,
+  "reviews": 2208,
+  "lat": 24.7475933,
+  "lng": 121.761782,
+  "hex": "0x3467e5869909bacf:0xab26c8c430b9d32e",
+  "pid": "ChIJz7oJmYblZzQRLtO5MMTIJqs",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市東村里女中路一段315號"
+ },
+ {
+  "name": "海世界複合式碳烤",
+  "rating": 4.3,
+  "reviews": 15719,
+  "lat": 24.7422398,
+  "lng": 121.79420089999999,
+  "hex": "0x3467e543d06b94d5:0x97ba073961414fca",
+  "pid": "ChIJ1ZRr0EPlZzQRyk9BYTkHupc",
+  "cats": [
+   "燒烤餐廳",
+   "亞洲菜餐廳",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣壯圍鄉古結村古結路49號"
+ }
+]

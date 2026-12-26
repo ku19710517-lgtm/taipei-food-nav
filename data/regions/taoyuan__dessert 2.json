@@ -1,0 +1,258 @@
+[
+ {
+  "name": "日子裡的·甜點工作室(售完提早打烊）",
+  "rating": 4.9,
+  "reviews": 338,
+  "lat": 24.9945719,
+  "lng": 121.2962249,
+  "hex": "0x34681f527bc4aabf:0xf48d844ca9ce86af",
+  "pid": "ChIJv6rEe1IfaDQRr4bOqUyEjfQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區中正里廈門街136號"
+ },
+ {
+  "name": "LT Pâtisserie 甜點專門店(週一週二純取貨)",
+  "rating": 4.7,
+  "reviews": 344,
+  "lat": 24.9907205,
+  "lng": 121.3100298,
+  "hex": "0x3468237b32b36c81:0x2e5c36753fb2a34c",
+  "pid": "ChIJgWyzMnsjaDQRTKOyP3U2XC4",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區文化里中華路66號1樓"
+ },
+ {
+  "name": "NIJI Pâtisserie & Café 之虹甜點咖啡（不接受當日和國定假日預約)",
+  "rating": 4.8,
+  "reviews": 529,
+  "lat": 24.9961208,
+  "lng": 121.31738159999999,
+  "hex": "0x34681f7d433075f9:0x85e68bd5fdb89fa7",
+  "pid": "ChIJ-XUwQ30faDQRp5-4_dWL5oU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市桃園區成功里中央街31號1樓"
+ },
+ {
+  "name": "簡法甜點 MOINS Pâtisserie",
+  "rating": 4.9,
+  "reviews": 662,
+  "lat": 25.0164647,
+  "lng": 121.3046924,
+  "hex": "0x34681f6a35eabdef:0xd45d6adc6b62b0ae",
+  "pid": "ChIJ773qNWofaDQRrrBia9xqXdQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區經國里天祥三街10號1樓"
+ },
+ {
+  "name": "老咩 手作甜點",
+  "rating": 4.7,
+  "reviews": 767,
+  "lat": 25.0142506,
+  "lng": 121.31195009999999,
+  "hex": "0x34681e4c2dce00d1:0x68b91b382afd0dff",
+  "pid": "ChIJ0QDOLUweaDQR_w39KjgbuWg",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區大業路一段404號"
+ },
+ {
+  "name": "小初心法式甜點",
+  "rating": 4.4,
+  "reviews": 1366,
+  "lat": 24.9866627,
+  "lng": 121.28854349999999,
+  "hex": "0x34681f15a7c84407:0x43f9cecf5c3c74a6",
+  "pid": "ChIJB0TIpxUfaDQRpnQ8XM_O-UM",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區中泰里國聖一街111號"
+ },
+ {
+  "name": "喵甜點可麗露丨外帶甜點門丨𝗟𝗜𝗡𝗘 @𝟵𝟵𝟵𝗪𝗚𝗜𝗤𝗛",
+  "rating": 4.9,
+  "reviews": 3890,
+  "lat": 25.0046011,
+  "lng": 121.30495379999999,
+  "hex": "0x34681fbfe0572e4d:0x8b104ebf23086ec6",
+  "pid": "ChIJTS5X4L8faDQRxm4II79OEIs",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區東埔里中正路600號4樓"
+ },
+ {
+  "name": "微楓甜點",
+  "rating": 4.6,
+  "reviews": 612,
+  "lat": 24.9840596,
+  "lng": 121.2726928,
+  "hex": "0x34681f5c979a2d65:0x1e54d77f6fae8d82",
+  "pid": "ChIJZS2al1wfaDQRgo2ub3_XVB4",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區龍壽里龍泉六街18號"
+ },
+ {
+  "name": "Aposo 艾波索 法式甜點 桃園大興店",
+  "rating": 4.8,
+  "reviews": 176,
+  "lat": 25.010864599999998,
+  "lng": 121.2978019,
+  "hex": "0x34681f55d1b46afb:0x1730d9d723545c57",
+  "pid": "ChIJ-2q00VUfaDQRV1xUI9fZMBc",
+  "cats": [
+   "法式糕餅店",
+   "餅店",
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區大興西路二段103號"
+ },
+ {
+  "name": "JA 甜點",
+  "rating": 4.9,
+  "reviews": 241,
+  "lat": 24.9620464,
+  "lng": 121.29350679999999,
+  "hex": "0x346819007c02663b:0xc79dc883055ec1cd",
+  "pid": "ChIJO2YCfAAZaDQRzcFeBYPIncc",
+  "cats": [
+   "甜品店",
+   "早午餐餐廳",
+   "咖啡店"
+  ],
+  "addr": "桃園市桃園區中德里國際一路32號"
+ },
+ {
+  "name": "波咖甜食所｜深夜vegan甜點",
+  "rating": 4.8,
+  "reviews": 399,
+  "lat": 25.014976599999997,
+  "lng": 121.3159776,
+  "hex": "0x34681f40524e3a6b:0x92a2fca46f3918a5",
+  "pid": "ChIJazpOUkAfaDQRpRg5b6T8opI",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "桃園市桃園區會稽里興一街65巷23號"
+ },
+ {
+  "name": "艾蕾蒂巴黎甜點-桃園美食 中壢甜點 中壢下午茶 桃園咖啡廳 中壢必吃 中壢可麗露 中壢達克瓦茲 八德甜點",
+  "rating": 4.6,
+  "reviews": 916,
+  "lat": 24.9278582,
+  "lng": 121.25951049999999,
+  "hex": "0x3468223e3da2afaf:0x829cc4f52b693ea7",
+  "pid": "ChIJr6-iPT4iaDQRpz5pK_XEnII",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市八德區龍友里新生路318號之1"
+ },
+ {
+  "name": "lindajia甜點工作室(預約方式以IG公告為主)",
+  "rating": 4.7,
+  "reviews": 430,
+  "lat": 25.014508199999998,
+  "lng": 121.3034349,
+  "hex": "0x34681f17a3f2c00f:0xe362afb242bf5169",
+  "pid": "ChIJD8DyoxcfaDQRaVG_QrKvYuM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市桃園區同安里同安街183巷1弄8號1樓"
+ },
+ {
+  "name": "秋 穗",
+  "rating": 4.6,
+  "reviews": 1517,
+  "lat": 25.0080036,
+  "lng": 121.30093439999999,
+  "hex": "0x34681f16322d640b:0xb5d01fec6f8fd9e1",
+  "pid": "ChIJC2QtMhYfaDQR4dmPb-wf0LU",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市桃園區慈文里慈光街164巷16號"
+ },
+ {
+  "name": "Pani_怕尼甜點店",
+  "rating": 4.9,
+  "reviews": 98,
+  "lat": 24.988208099999998,
+  "lng": 121.3434609,
+  "hex": "0x34681f797242d61f:0xbc32692fa96b24f7",
+  "pid": "ChIJH9ZCcnkfaDQR9yRrqS9pMrw",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "桃園市龜山區大同里德明路43號"
+ },
+ {
+  "name": "艾米媞甜點工坊",
+  "rating": 4.6,
+  "reviews": 353,
+  "lat": 24.990603699999998,
+  "lng": 121.2781751,
+  "hex": "0x34681f691259b74b:0x39b571eb688aa7c2",
+  "pid": "ChIJS7dZEmkfaDQRwqeKaOtxtTk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "桃園市桃園區龍安里國強一街460號"
+ },
+ {
+  "name": "𝗠𝗲𝗹𝗹𝗼𝘄𝗲𝗱 𝗠𝗲. 美若靡商行",
+  "rating": 4.9,
+  "reviews": 659,
+  "lat": 25.014163099999998,
+  "lng": 121.31464179999999,
+  "hex": "0x34681fe2c204ef81:0xfdad50d72b8a6e19",
+  "pid": "ChIJge8EwuIfaDQRGW6KK9dQrf0",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "外帶咖啡專賣店",
+   "咖啡店",
+   "糕餅店"
+  ],
+  "addr": "桃園市桃園區寶山里會稽一街82巷10號1樓"
+ },
+ {
+  "name": "往往法式甜點店",
+  "rating": 4.8,
+  "reviews": 1483,
+  "lat": 24.9458479,
+  "lng": 121.22562719999999,
+  "hex": "0x34682327f0e92701:0xfefe116ade540e",
+  "pid": "ChIJASfp8CcjaDQRDlTeahH-_gA",
+  "cats": [
+   "法式糕餅店"
+  ],
+  "addr": "桃園市中壢區新興里少康一街12號"
+ },
+ {
+  "name": "Nakano甜點沙龍 法式甜點",
+  "rating": 4.1,
+  "reviews": 3063,
+  "lat": 25.0144478,
+  "lng": 121.30267789999999,
+  "hex": "0x34681fb21dde20c1:0xc24a78876825aa50",
+  "pid": "ChIJwSDeHbIfaDQRUKolaId4SsI",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "桃園市桃園區同安里新埔六街40號"
+ }
+]

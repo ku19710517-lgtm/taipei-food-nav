@@ -1,0 +1,271 @@
+[
+ {
+  "name": "一百種味道 總店",
+  "rating": 4.4,
+  "reviews": 8841,
+  "lat": 24.801403099999998,
+  "lng": 120.96442169999999,
+  "hex": "0x34683595377e2401:0x15a033ddcacfe9e4",
+  "pid": "ChIJASR-N5U1aDQR5OnPyt0zoBU",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "新竹市北區興南里勝利路183號"
+ },
+ {
+  "name": "小墊子咖啡甜點 ImMat Cafe",
+  "rating": 4.4,
+  "reviews": 3659,
+  "lat": 24.8099131,
+  "lng": 120.97916889999999,
+  "hex": "0x346835daf12b8f07:0xbc37f0ad830438cd",
+  "pid": "ChIJB48r8do1aDQRzTgEg63wN7w",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "新竹市東區三民里三民路154號"
+ },
+ {
+  "name": "慢慢甜點",
+  "rating": 4.4,
+  "reviews": 1156,
+  "lat": 24.801929299999998,
+  "lng": 120.9662499,
+  "hex": "0x346835eae9e184af:0x74e4cc482d16b107",
+  "pid": "ChIJr4Th6eo1aDQRB7EWLUjM5HQ",
+  "cats": [
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "新竹市東區關帝里文昌街103號"
+ },
+ {
+  "name": "一百種味道 -三民店",
+  "rating": 4.4,
+  "reviews": 7619,
+  "lat": 24.8087333,
+  "lng": 120.9753551,
+  "hex": "0x346835fa314d4a6f:0xc9e78b05562e4ee0",
+  "pid": "ChIJb0pNMfo1aDQR4E4uVgWL58k",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹市東區復中里三民路35號"
+ },
+ {
+  "name": "波藤甜點",
+  "rating": 4.8,
+  "reviews": 795,
+  "lat": 24.805737699999998,
+  "lng": 120.9620891,
+  "hex": "0x346835ecb62f1e25:0x86d57201f603cd0b",
+  "pid": "ChIJJR4vtuw1aDQRC80D9gFy1YY",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "新竹市北區潛園里北大路323號"
+ },
+ {
+  "name": "Schäfer希福甜點咖啡",
+  "rating": 4.5,
+  "reviews": 787,
+  "lat": 24.802000099999997,
+  "lng": 120.9640596,
+  "hex": "0x346835952fc43ac5:0x377bba0935e97818",
+  "pid": "ChIJxTrEL5U1aDQRGHjpNQm6ezc",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "甜品餐廳"
+  ],
+  "addr": "新竹市北區石坊里西門街94號"
+ },
+ {
+  "name": "那顆桔子",
+  "rating": 4.7,
+  "reviews": 1186,
+  "lat": 24.8070105,
+  "lng": 120.96670189999999,
+  "hex": "0x3468359523fc604b:0x2f53139128ad8949",
+  "pid": "ChIJS2D8I5U1aDQRSYmtKJETUy8",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "新竹市北區中山里中山路40巷26號"
+ },
+ {
+  "name": "種甜（週三週四公休，不定休請查看FB或IG貼文公告）",
+  "rating": 4.4,
+  "reviews": 2227,
+  "lat": 24.8064601,
+  "lng": 120.9757477,
+  "hex": "0x346835a1d6173add:0x8f27286c8eb63ab6",
+  "pid": "ChIJ3ToX1qE1aDQRtjq2jmwoJ48",
+  "cats": [
+   "甜品店",
+   "餐廳"
+  ],
+  "addr": "新竹市東區三民里民族路66巷4號"
+ },
+ {
+  "name": "艾比兒甜點-東門三樓",
+  "rating": 4.8,
+  "reviews": 1322,
+  "lat": 24.805366499999998,
+  "lng": 120.9688491,
+  "hex": "0x3468355168b47127:0xb6b835923c15a1f9",
+  "pid": "ChIJJ3G0aFE1aDQR-aEVPJI1uLY",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹市東區中正里大同路86號東門市場三樓3120室"
+ },
+ {
+  "name": "MANO MANO | 竹科門市",
+  "rating": 4.4,
+  "reviews": 1963,
+  "lat": 24.7865707,
+  "lng": 121.0150283,
+  "hex": "0x3468372d28663a4f:0x9b1a38cb21a0dd9a",
+  "pid": "ChIJTzpmKC03aDQRmt2gIcs4Gps",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "餅店",
+   "到會服務",
+   "禮盒專賣店"
+  ],
+  "addr": "新竹市東區新莊里長春街77號"
+ },
+ {
+  "name": "有圓甜點 you&_Pâtisserie",
+  "rating": 4.7,
+  "reviews": 253,
+  "lat": 24.7993933,
+  "lng": 120.98116739999999,
+  "hex": "0x346835000e98ee9f:0x6e88e7d4b0128f6d",
+  "pid": "ChIJn-6YDgA1aDQRbY8SsNTniG4",
+  "cats": [
+   "法式糕餅店",
+   "咖啡店"
+  ],
+  "addr": "新竹市東區綠水里博愛街97巷1-1號"
+ },
+ {
+  "name": "Midori Pastry 綠境甜點工作室(僅供取貨，無對外營業)",
+  "rating": 4.6,
+  "reviews": 314,
+  "lat": 24.8020493,
+  "lng": 120.96065639999999,
+  "hex": "0x34683512f692e6c1:0x5e7f876efb98df13",
+  "pid": "ChIJweaS9hI1aDQRE9-Y-26Hf14",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹市北區中山路312巷7號一樓"
+ },
+ {
+  "name": "Bliss捲捲",
+  "rating": 4.8,
+  "reviews": 1398,
+  "lat": 24.846407799999998,
+  "lng": 120.9253828,
+  "hex": "0x346835ec98b97347:0x8bc40a8922417e64",
+  "pid": "ChIJR3O5mOw1aDQRZH5BIokKxIs",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "新竹市北區東大路四段315號店面B"
+ },
+ {
+  "name": "給冷鴿手作甜點-新竹店",
+  "rating": 4.6,
+  "reviews": 252,
+  "lat": 24.8053164,
+  "lng": 120.9646216,
+  "hex": "0x3468350044bda995:0x6f01c9d6740832b9",
+  "pid": "ChIJlam9RAA1aDQRuTIIdNbJAW8",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹市北區西門里江山街6號"
+ },
+ {
+  "name": "芙甜點",
+  "rating": 4.7,
+  "reviews": 461,
+  "lat": 24.801801299999997,
+  "lng": 120.96366139999999,
+  "hex": "0x3468350070d3c15b:0xe36cd974297ba830",
+  "pid": "ChIJW8HTcAA1aDQRMKh7KXTZbOM",
+  "cats": [
+   "甜品店",
+   "餅店"
+  ],
+  "addr": "新竹市北區興南里西門街106號"
+ },
+ {
+  "name": "Aposo 艾波索 法式甜點 新竹關新店",
+  "rating": 4.8,
+  "reviews": 471,
+  "lat": 24.786716,
+  "lng": 121.01832499999999,
+  "hex": "0x346837570451a4b3:0xaac8c56510e6b713",
+  "pid": "ChIJs6RRBFc3aDQRE7fmEGXFyKo",
+  "cats": [
+   "法式糕餅店",
+   "餅店",
+   "甜品店"
+  ],
+  "addr": "新竹市東區關新里關新北路12號"
+ },
+ {
+  "name": "LADY KELLY 新竹巨城店",
+  "rating": 4.9,
+  "reviews": 230,
+  "lat": 24.809486099999997,
+  "lng": 120.97472099999999,
+  "hex": "0x3468353b23871d75:0x2ba2759120138713",
+  "pid": "ChIJdR2HIzs1aDQRE4cTIJF1ois",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹市東區復中里中央路229號無印良品正對面B1"
+ },
+ {
+  "name": "Cake wei 私宅甜點",
+  "rating": 4.4,
+  "reviews": 428,
+  "lat": 24.802901,
+  "lng": 120.982265,
+  "hex": "0x346835de86ac890f:0xe7d136518d370273",
+  "pid": "ChIJD4msht41aDQRcwI3jVE20ec",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "新竹市東區光復路二段880號"
+ },
+ {
+  "name": "青田手作 咖啡甜點",
+  "rating": 4.8,
+  "reviews": 501,
+  "lat": 24.7989277,
+  "lng": 120.97162639999999,
+  "hex": "0x3468376af28e50e1:0x6722005eddb6f36b",
+  "pid": "ChIJ4VCO8mo3aDQRa_O23V4AImc",
+  "cats": [
+   "甜品店",
+   "外帶咖啡專賣店",
+   "咖啡店",
+   "杯子蛋糕店",
+   "餅店"
+  ],
+  "addr": "新竹市東區竹蓮里南大路306號"
+ }
+]

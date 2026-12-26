@@ -1,0 +1,232 @@
+[
+ {
+  "name": "實心蛋捲 北屯旗艦店",
+  "rating": 4.9,
+  "reviews": 984,
+  "lat": 24.173944499999998,
+  "lng": 120.70891599999999,
+  "hex": "0x346917c9cebcd5cd:0x9d7b7678fb4e9367",
+  "pid": "ChIJzdW8zskXaTQRZ5NO-3h2e50",
+  "cats": [
+   "精品店",
+   "餅店"
+  ],
+  "addr": "臺中市北屯區東光里旱溪西路三段266號"
+ },
+ {
+  "name": "台中伴手禮、手工餅乾推薦∣雙晨幸福杏仁瓦片",
+  "rating": 4.9,
+  "reviews": 202,
+  "lat": 24.1616671,
+  "lng": 120.65389309999999,
+  "hex": "0x34693d51984e9ab7:0xfda93fe4966801eb",
+  "pid": "ChIJt5pOmFE9aTQR6wFoluQ_qf0",
+  "cats": [
+   "曲奇餅店",
+   "餅店",
+   "食品供應商"
+  ],
+  "addr": "臺中市西屯區何安里何厝街31號"
+ },
+ {
+  "name": "法布甜-台中大墩創始店(附停車場)",
+  "rating": 4.7,
+  "reviews": 1506,
+  "lat": 24.160011599999997,
+  "lng": 120.6523567,
+  "hex": "0x34693d8fc7d66721:0x11230a24b2af8632",
+  "pid": "ChIJIWfWx489aTQRMoavsiQKIxE",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺中市西屯區何成里大墩路979號"
+ },
+ {
+  "name": "熊介巧 台中十大伴手禮首獎",
+  "rating": 4.9,
+  "reviews": 1005,
+  "lat": 24.148920699999998,
+  "lng": 120.7008353,
+  "hex": "0x34693d91fe5ec20d:0x411ce1f95e7422c2",
+  "pid": "ChIJDcJe_pE9aTQRwiJ0XvnhHEE",
+  "cats": [
+   "曲奇餅店",
+   "餅店",
+   "精品店"
+  ],
+  "addr": "臺中市太平區新福里中山路四段260巷12號"
+ },
+ {
+  "name": "拾個月Dear Crème 台中新光門市｜手工伴手禮 生日蛋糕",
+  "rating": 4.8,
+  "reviews": 19,
+  "lat": 24.164767299999998,
+  "lng": 120.64347479999999,
+  "hex": "0x34693d610aaa73b1:0xbf1881b96495f3f7",
+  "pid": "ChIJsXOqCmE9aTQR9_OVZLmBGL8",
+  "cats": [
+   "禮盒專賣店"
+  ],
+  "addr": "臺中市西屯區惠來里臺灣大道三段301號B2F"
+ },
+ {
+  "name": "曉翮流域 滿餡蛋捲 厚餡夾心 專賣店-台中伴手禮",
+  "rating": 4.6,
+  "reviews": 592,
+  "lat": 24.1759979,
+  "lng": 120.6576939,
+  "hex": "0x3469179fe308fa3b:0x5da5f24c493be31e",
+  "pid": "ChIJO_oI458XaTQRHuM7SUzypV0",
+  "cats": [
+   "精品店",
+   "糖果糕餅店",
+   "曲奇餅店",
+   "糕餅店"
+  ],
+  "addr": "臺中市西屯區大河里河南路二段91-2號"
+ },
+ {
+  "name": "似錦堂手工蛋捲-台中站前店",
+  "rating": 4.8,
+  "reviews": 143,
+  "lat": 24.1361915,
+  "lng": 120.6816952,
+  "hex": "0x34693d23f9a9fe8b:0x69bc349b2331d2d9",
+  "pid": "ChIJi_6p-SM9aTQR2dIxI5s0vGk",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "臺中市西區民生里民權路31號"
+ },
+ {
+  "name": "三廣餅鋪",
+  "rating": 4.9,
+  "reviews": 633,
+  "lat": 24.1454815,
+  "lng": 120.6584645,
+  "hex": "0x34693da26a194c41:0x265c66bdd8c7aba7",
+  "pid": "ChIJQUwZaqI9aTQRp6vH2L1mXCY",
+  "cats": [
+   "中式糕餅店",
+   "餅店",
+   "糖果糕餅店",
+   "商店"
+  ],
+  "addr": "臺中市西區昇平里昇平街165號"
+ },
+ {
+  "name": "紅髮斑斑 蝴蝶酥 台中伴手禮",
+  "rating": 4.7,
+  "reviews": 1862,
+  "lat": 24.1449574,
+  "lng": 120.6424656,
+  "hex": "0x3469174a87659dc9:0x4ab256762025182e",
+  "pid": "ChIJyZ1lh0oXaTQRLhglIHZWsko",
+  "cats": [
+   "曲奇餅店",
+   "椒鹽脆餅店"
+  ],
+  "addr": "臺中市南屯區惠中里大觀路21號"
+ },
+ {
+  "name": "丰丹嚴選本舖(河南總店)",
+  "rating": 4.7,
+  "reviews": 523,
+  "lat": 24.172739399999998,
+  "lng": 120.66017769999999,
+  "hex": "0x34693d9419545621:0x46e1f662f559adb9",
+  "pid": "ChIJIVZUGZQ9aTQRua1Z9WL24UY",
+  "cats": [
+   "中式糕餅店",
+   "糖果糕餅店",
+   "糕餅店"
+  ],
+  "addr": "臺中市西屯區大河里河南路二段27號"
+ },
+ {
+  "name": "陳允寶泉 自由總店",
+  "rating": 4.6,
+  "reviews": 1562,
+  "lat": 24.1395172,
+  "lng": 120.6818107,
+  "hex": "0x34693d130d43d72f:0x893b0c9f1934afb9",
+  "pid": "ChIJL9dDDRM9aTQRua80GZ8MO4k",
+  "cats": [
+   "糕餅店",
+   "台灣餐廳"
+  ],
+  "addr": "臺中市中區公園里自由路二段36號"
+ },
+ {
+  "name": "元明商店-心型太陽餅(市府店)假日不打烊",
+  "rating": 4.9,
+  "reviews": 425,
+  "lat": 24.164398,
+  "lng": 120.6470105,
+  "hex": "0x34693dad6414dd15:0xbc340ad0a180942b",
+  "pid": "ChIJFd0UZK09aTQRK5SAodAKNLw",
+  "cats": [
+   "糕餅店",
+   "餅店",
+   "禮盒專賣店",
+   "旅遊景點",
+   "婚禮糕餅店"
+  ],
+  "addr": "臺中市西屯區惠來里臺灣大道三段162號"
+ },
+ {
+  "name": "酒飽甜製菓所",
+  "rating": 4.4,
+  "reviews": 306,
+  "lat": 24.1717998,
+  "lng": 120.6624963,
+  "hex": "0x34682188df4661ad:0xba1c0f7971b79812",
+  "pid": "ChIJrWFG34ghaDQREpi3cXkPHLo",
+  "cats": [
+   "精品店",
+   "餅店"
+  ],
+  "addr": "臺中市西屯區何源里文心路三段378號"
+ },
+ {
+  "name": "嘉味軒",
+  "rating": 4.6,
+  "reviews": 1662,
+  "lat": 24.148019899999998,
+  "lng": 120.667014,
+  "hex": "0x34693d759c9d8e8b:0xd0c0d70701a6fc33",
+  "pid": "ChIJi46dnHU9aTQRM_ymAQfXwNA",
+  "cats": [
+   "餅店",
+   "糕餅店"
+  ],
+  "addr": "臺中市西區雙龍里模範街12巷5號"
+ },
+ {
+  "name": "豐鑫蜜麻花｜台中名產 伴手禮",
+  "rating": 4.8,
+  "reviews": 91,
+  "lat": 24.1737535,
+  "lng": 120.6783354,
+  "hex": "0x346917dabaf0fc2f:0xb92193ef7ce1fbf3",
+  "pid": "ChIJL_zwutoXaTQR8_vhfO-TIbk",
+  "cats": [
+   "曲奇餅店"
+  ],
+  "addr": "臺中市北屯區平和里遼陽一街67號"
+ },
+ {
+  "name": "日錦製造所",
+  "rating": 4.5,
+  "reviews": 71,
+  "lat": 24.148149999999998,
+  "lng": 120.6541745,
+  "hex": "0x34693d37107599e1:0xde2b9b37658def4e",
+  "pid": "ChIJ4Zl1EDc9aTQRTu-NZTebK94",
+  "cats": [
+   "精品店",
+   "甜品店"
+  ],
+  "addr": "臺中市西區公正里大同街246號"
+ }
+]

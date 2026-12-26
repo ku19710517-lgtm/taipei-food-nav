@@ -1,0 +1,289 @@
+[
+ {
+  "name": "芝柏拉 日式甜點 Zhibola",
+  "rating": 4.7,
+  "reviews": 360,
+  "lat": 23.475598599999998,
+  "lng": 120.4447878,
+  "hex": "0x346e95cbe98b4347:0x4ab0bbb2c1f169f",
+  "pid": "ChIJR0OL6cuVbjQRnxYfLLsLqwQ",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "嘉義市西區西榮里民族路642之1號"
+ },
+ {
+  "name": "SweetFarm 點。甜點",
+  "rating": 4.8,
+  "reviews": 1114,
+  "lat": 23.482679299999997,
+  "lng": 120.4514157,
+  "hex": "0x346e94330a805edb:0xec2f00ef9e72a3cd",
+  "pid": "ChIJ216ACjOUbjQRzaNynu8AL-w",
+  "cats": [
+   "法式糕餅店",
+   "餅店",
+   "禮盒專賣店",
+   "精品店"
+  ],
+  "addr": "嘉義市東區北門里民權路300-3號"
+ },
+ {
+  "name": "常常甜點（法式甜點、鹹派）",
+  "rating": 4.7,
+  "reviews": 1945,
+  "lat": 23.4889227,
+  "lng": 120.4535002,
+  "hex": "0x346e95cb8cc51a07:0x5d19cc86a3b50c7d",
+  "pid": "ChIJBxrFjMuVbjQRfQy1o4bMGV0",
+  "cats": [
+   "甜品店",
+   "到會服務",
+   "咖啡店",
+   "酒樓",
+   "餡餅店"
+  ],
+  "addr": "嘉義市東區林森里忠孝路344號"
+ },
+ {
+  "name": "山腳甜食",
+  "rating": 4.9,
+  "reviews": 1061,
+  "lat": 23.4768321,
+  "lng": 120.44298979999999,
+  "hex": "0x346e95e7a99ba01d:0x1ab553da5fbd5c6",
+  "pid": "ChIJHaCbqeeVbjQRxtX7pT1VqwE",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "嘉義市西區書院里蘭井街431號"
+ },
+ {
+  "name": "饗芙甜點",
+  "rating": 4.7,
+  "reviews": 874,
+  "lat": 23.482803099999998,
+  "lng": 120.44659519999999,
+  "hex": "0x346e955b9a640f87:0x3f57b65957896198",
+  "pid": "ChIJhw9kmluVbjQRmGGJV1m2Vz8",
+  "cats": [
+   "甜品店",
+   "早午餐餐廳"
+  ],
+  "addr": "嘉義市西區長榮街290號"
+ },
+ {
+  "name": "蕾洛卡甜點專賣店（嘉義客製化造型蛋糕）",
+  "rating": 4.9,
+  "reviews": 1031,
+  "lat": 23.475724099999997,
+  "lng": 120.4481964,
+  "hex": "0x346e958876157cfb:0x6ab834f7c55c9764",
+  "pid": "ChIJ-3wVdoiVbjQRZJdcxfc0uGo",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "杯子蛋糕店"
+  ],
+  "addr": "嘉義市西區文化里民族路515號"
+ },
+ {
+  "name": "22cake二十二甜點（公休日以IG為主）",
+  "rating": 4.9,
+  "reviews": 68,
+  "lat": 23.4746439,
+  "lng": 120.4413039,
+  "hex": "0x346e9500773f4fd9:0x76b8cef2d62684bc",
+  "pid": "ChIJ2U8_dwCVbjQRvIQm1vLOuHY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "嘉義市西區永和里廣寧街32號"
+ },
+ {
+  "name": "木更 MUGN",
+  "rating": 4.6,
+  "reviews": 4470,
+  "lat": 23.4805045,
+  "lng": 120.4519814,
+  "hex": "0x346e94368ad752a1:0x44af0f6b62ae71a1",
+  "pid": "ChIJoVLXijaUbjQRoXGuYmsPr0Q",
+  "cats": [
+   "甜品店",
+   "設計公司",
+   "咖啡店",
+   "現場音樂表演場地"
+  ],
+  "addr": "嘉義市東區成仁街189號"
+ },
+ {
+  "name": "初禾甜點．咖啡 - 回嘉店",
+  "rating": 4.2,
+  "reviews": 469,
+  "lat": 23.4702707,
+  "lng": 120.44730349999999,
+  "hex": "0x346e9424aad72081:0xac0b921a2fb8c6d",
+  "pid": "ChIJgSDXqiSUbjQRbYz7oiG5wAo",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "嘉義市西區育英里民生南路137號"
+ },
+ {
+  "name": "狸小路手作烘焙 嘉義門市",
+  "rating": 4.5,
+  "reviews": 289,
+  "lat": 23.476147899999997,
+  "lng": 120.4523959,
+  "hex": "0x346e95deefb05717:0x715425207e7f0db8",
+  "pid": "ChIJF1ew796VbjQRuA1_fiAlVHE",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "嘉義市東區民族路327號"
+ },
+ {
+  "name": "傲漫手感烘焙工作坊",
+  "rating": 4.8,
+  "reviews": 1222,
+  "lat": 23.4807512,
+  "lng": 120.45951989999999,
+  "hex": "0x346e96a260d90027:0x9bacf6d9abaa3f25",
+  "pid": "ChIJJwDZYKKWbjQRJT-qq9n2rJs",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "嘉義市東區東興里公明路102-1號"
+ },
+ {
+  "name": "玖零甜食所",
+  "rating": 4.4,
+  "reviews": 214,
+  "lat": 23.4778946,
+  "lng": 120.4471312,
+  "hex": "0x346e95eaaea23b43:0x8e9e1729bafca98b",
+  "pid": "ChIJQzuiruqVbjQRi6n8uikXno4",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "嘉義市西區西榮里光彩街447號"
+ },
+ {
+  "name": "靛製所甜點工作室（沒有對外營業）",
+  "rating": 4.6,
+  "reviews": 339,
+  "lat": 23.495923899999998,
+  "lng": 120.46428429999999,
+  "hex": "0x346e9510296c78f7:0x47bb06404ff541e8",
+  "pid": "ChIJ93hsKRCVbjQR6EH1T0AGu0c",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "嘉義市東區新店里義教街179號"
+ },
+ {
+  "name": "Fortune Choice 擇好運｜芙甜嚴選｜",
+  "rating": 4.2,
+  "reviews": 1765,
+  "lat": 23.4835308,
+  "lng": 120.4539155,
+  "hex": "0x346e94338ea0fb71:0xcbd1b992647843f6",
+  "pid": "ChIJcfugjjOUbjQR9kN4ZJK50cs",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "到會服務"
+  ],
+  "addr": "嘉義市東區林森里忠孝路228號"
+ },
+ {
+  "name": "秣馬鯛魚燒・嘉義",
+  "rating": 4.9,
+  "reviews": 1293,
+  "lat": 23.4805899,
+  "lng": 120.44479009999999,
+  "hex": "0x346e95fe03111745:0x7d18d3d4c4527455",
+  "pid": "ChIJRRcRA_6VbjQRVXRSxNTTGH0",
+  "cats": [
+   "甜品店",
+   "甜品餐廳"
+  ],
+  "addr": "嘉義市西區番社里北榮街166-1號"
+ },
+ {
+  "name": "好悠甜點製所",
+  "rating": 4.7,
+  "reviews": 152,
+  "lat": 23.4788723,
+  "lng": 120.4496034,
+  "hex": "0x346e95f6018ec01d:0xb048c4f0e790912f",
+  "pid": "ChIJHcCOAfaVbjQRL5GQ5_DESLA",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "嘉義市西區文化里中正路420號"
+ },
+ {
+  "name": "小狐狸 Coffee",
+  "rating": 4.7,
+  "reviews": 912,
+  "lat": 23.4752589,
+  "lng": 120.4579388,
+  "hex": "0x346e952f23e9b7df:0xbf63dc933d0b5097",
+  "pid": "ChIJ37fpIy-VbjQRl1ALPZPcY78",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "嘉義市東區朝陽里和平路48號"
+ },
+ {
+  "name": "老院子1951",
+  "rating": 4.5,
+  "reviews": 2791,
+  "lat": 23.4811108,
+  "lng": 120.45181699999999,
+  "hex": "0x346e9433ec7961f9:0x9f9f6e18b123a4c9",
+  "pid": "ChIJ-WF57DOUbjQRyaQjsRhun58",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "麵店",
+   "冰品飲料店",
+   "餐廳"
+  ],
+  "addr": "嘉義市東區中山路202號成仁街201號旁店面入口：1樓"
+ },
+ {
+  "name": "兩 顆蛋Egg Egg Dessert （FB目前無法回覆訊息）",
+  "rating": 4.6,
+  "reviews": 992,
+  "lat": 23.4779342,
+  "lng": 120.45390069999999,
+  "hex": "0x346e95437ae635b3:0xd978307c5c8c6ea7",
+  "pid": "ChIJszXmekOVbjQRp26MXHwweNk",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "嘉義市東區民族里蘭井街108號"
+ },
+ {
+  "name": "正方芳Cafe",
+  "rating": 4.9,
+  "reviews": 514,
+  "lat": 23.4869476,
+  "lng": 120.4565519,
+  "hex": "0x346e9553d69ad68f:0xfccfc8af5d677928",
+  "pid": "ChIJj9aa1lOVbjQRKHlnXa_Iz_w",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店",
+   "果汁店"
+  ],
+  "addr": "嘉義市東區林森里林森東路103號"
+ }
+]

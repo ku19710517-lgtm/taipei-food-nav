@@ -1,0 +1,266 @@
+[
+ {
+  "name": "阿莉莉台灣小吃-餐廳",
+  "rating": 4.7,
+  "reviews": 3647,
+  "lat": 24.785061499999998,
+  "lng": 121.0094319,
+  "hex": "0x346837d83cf5acff:0x97ee568659f62ac9",
+  "pid": "ChIJ_6z1PNg3aDQRySr2WYZW7pc",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹市東區科園里裕民街7號"
+ },
+ {
+  "name": "阿香小吃（滿千元可外送）",
+  "rating": 4.2,
+  "reviews": 1815,
+  "lat": 24.811449099999997,
+  "lng": 120.9560451,
+  "hex": "0x346835bb7fa36f49:0x76549357f0f1bfba",
+  "pid": "ChIJSW-jf7s1aDQRur_x8FeTVHY",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新竹市北區磐石里西大路705號"
+ },
+ {
+  "name": "享來初",
+  "rating": 4.3,
+  "reviews": 4857,
+  "lat": 24.8048127,
+  "lng": 120.96898909999999,
+  "hex": "0x346835bf63e1fbc7:0xc51b86ecd8ea1906",
+  "pid": "ChIJx_vhY781aDQRBhnq2OyGG8U",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新竹市北區東門市場1060號攤位號"
+ },
+ {
+  "name": "蔣好的味道 台越特色小館 民族店",
+  "rating": 4.3,
+  "reviews": 888,
+  "lat": 24.808023799999997,
+  "lng": 120.9775828,
+  "hex": "0x346835fb5382d56d:0x4c3e2aa90a1f62e4",
+  "pid": "ChIJbdWCU_s1aDQR5GIfCqkqPkw",
+  "cats": [
+   "越式河粉餐廳",
+   "中式麵食店",
+   "粥餐廳"
+  ],
+  "addr": "新竹市東區民族路126號"
+ },
+ {
+  "name": "一私麵宅新竹店",
+  "rating": 4.3,
+  "reviews": 1550,
+  "lat": 24.7957845,
+  "lng": 120.97561689999999,
+  "hex": "0x3468356137e29df5:0xafdf85c37e3e51f8",
+  "pid": "ChIJ9Z3iN2E1aDQR-FE-fsOF368",
+  "cats": [
+   "麵店",
+   "熟食店"
+  ],
+  "addr": "新竹市東區頂竹里東南街223號"
+ },
+ {
+  "name": "榕樹下麵店",
+  "rating": 4.1,
+  "reviews": 733,
+  "lat": 24.799863799999997,
+  "lng": 120.9650116,
+  "hex": "0x346835eb37c5969b:0xcc566a2646846970",
+  "pid": "ChIJm5bFN-s1aDQRcGmERiZqVsw",
+  "cats": [
+   "熟食店",
+   "麵店"
+  ],
+  "addr": "新竹市東區福德里德高街22號"
+ },
+ {
+  "name": "尚尚黃古早味小吃店",
+  "rating": 4.4,
+  "reviews": 768,
+  "lat": 24.8081946,
+  "lng": 120.9614558,
+  "hex": "0x3468366d54709dd7:0xd2ce222821b3c055",
+  "pid": "ChIJ151wVG02aDQRVcCzISgiztI",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新竹市北區新民里民富街148號"
+ },
+ {
+  "name": "石記魚丸",
+  "rating": 4.2,
+  "reviews": 1614,
+  "lat": 24.7976304,
+  "lng": 120.9671803,
+  "hex": "0x346835ec841dcc8b:0x592e3b348240f405",
+  "pid": "ChIJi8wdhOw1aDQRBfRAgjQ7Llk",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新竹市東區振興里興學街44號"
+ },
+ {
+  "name": "葉記大粒粉圓-新竹市",
+  "rating": 4.1,
+  "reviews": 1704,
+  "lat": 24.809655499999998,
+  "lng": 120.96436109999999,
+  "hex": "0x346835c08ed7e097:0x7c665c18f9a18907",
+  "pid": "ChIJl-DXjsA1aDQRB4mh-RhcZnw",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "新竹市北區北門里城北街46號"
+ },
+ {
+  "name": "東南小吃",
+  "rating": 4.6,
+  "reviews": 51,
+  "lat": 24.7981174,
+  "lng": 120.97393699999999,
+  "hex": "0x346835005ea5c9d5:0x2c9e0a47dac7f5b9",
+  "pid": "ChIJ1cmlXgA1aDQRufXH2kcKniw",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "新竹市東區頂竹里東南街109號"
+ },
+ {
+  "name": "石家魚丸",
+  "rating": 4.2,
+  "reviews": 4134,
+  "lat": 24.797790199999998,
+  "lng": 120.96785919999999,
+  "hex": "0x346835ec841dcc8b:0x3151f3c44b4407fb",
+  "pid": "ChIJi8wdhOw1aDQR-wdES8TzUTE",
+  "cats": [
+   "熟食店",
+   "台灣餐廳"
+  ],
+  "addr": "新竹市東區興學街27號2９號"
+ },
+ {
+  "name": "葫蘆仔米粉湯",
+  "rating": 4.7,
+  "reviews": 220,
+  "lat": 24.8167755,
+  "lng": 120.9783523,
+  "hex": "0x346835470d5188d3:0xbecee14b63026128",
+  "pid": "ChIJ04hRDUc1aDQRKGECY0vhzr4",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "新竹市北區金華里經國路一段454巷90號"
+ },
+ {
+  "name": "公園黑乾麵",
+  "rating": 4.1,
+  "reviews": 2819,
+  "lat": 24.802661999999998,
+  "lng": 120.980532,
+  "hex": "0x346835ddca1e71fb:0xc2ae6fcecb44d062",
+  "pid": "ChIJ-3Eeyt01aDQRYtBEy85vrsI",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "新竹市東區公園里體育街82號"
+ },
+ {
+  "name": "新竹市城隍廟小吃",
+  "rating": 4.3,
+  "reviews": 16782,
+  "lat": 24.804381,
+  "lng": 120.9656054,
+  "hex": "0x346835c010543a25:0xc06a66d03f2eecd",
+  "pid": "ChIJJTpUEMA1aDQRze7yA22mBgw",
+  "cats": [
+   "夜市",
+   "小吃攤",
+   "旅遊景點"
+  ],
+  "addr": "新竹市北區中央里中山路75號"
+ },
+ {
+  "name": "新竹城隍廟第一家",
+  "rating": 4.5,
+  "reviews": 506,
+  "lat": 24.8044977,
+  "lng": 120.9654255,
+  "hex": "0x346835c01a3e900d:0x841c491947f3088",
+  "pid": "ChIJDZA-GsA1aDQRiDB_lJHEQQg",
+  "cats": [
+   "餐廳",
+   "台灣餐廳"
+  ],
+  "addr": "新竹市北區中央里中山路77號"
+ },
+ {
+  "name": "豐華小吃",
+  "rating": 4.1,
+  "reviews": 2000,
+  "lat": 24.810623,
+  "lng": 120.97641859999999,
+  "hex": "0x34683586370678c5:0x30d87aa50edbf300",
+  "pid": "ChIJxXgGN4Y1aDQRAPPbDqV62DA",
+  "cats": [
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "新竹市東區復中里民生路147號"
+ },
+ {
+  "name": "許二姊",
+  "rating": 3.9,
+  "reviews": 17896,
+  "lat": 24.8056834,
+  "lng": 120.96577909999999,
+  "hex": "0x346835c05d8f8f45:0x1568c18a89051c2b",
+  "pid": "ChIJRY-PXcA1aDQRKxwFiYrBaBU",
+  "cats": [
+   "台灣餐廳",
+   "中式麵食店",
+   "熟食店",
+   "麵店",
+   "餐廳"
+  ],
+  "addr": "新竹市北區中興里北門街35號"
+ },
+ {
+  "name": "大拇指小館",
+  "rating": 4.1,
+  "reviews": 2051,
+  "lat": 24.7918314,
+  "lng": 121.0036282,
+  "hex": "0x34683613ab702e1f:0xbf2ba2981197697",
+  "pid": "ChIJHy5wqxM2aDQRl3YZgSm68gs",
+  "cats": [
+   "中菜館",
+   "餐廳",
+   "小食/零食吧"
+  ],
+  "addr": "新竹市東區立功里光復路二段52號"
+ },
+ {
+  "name": "北門炸粿",
+  "rating": 4.2,
+  "reviews": 2329,
+  "lat": 24.8090509,
+  "lng": 120.9646583,
+  "hex": "0x346835bf558c226b:0xae23a5374c62405",
+  "pid": "ChIJayKMVb81aDQRBSTGdFM64go",
+  "cats": [
+   "餐廳",
+   "熟食店"
+  ],
+  "addr": "新竹市北區長和里城北街15號"
+ }
+]

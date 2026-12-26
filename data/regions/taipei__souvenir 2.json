@@ -1,0 +1,281 @@
+[
+ {
+  "name": "多坊手信Doofun",
+  "rating": 4.7,
+  "reviews": 144,
+  "lat": 25.041082,
+  "lng": 121.546674,
+  "hex": "0x3442abd075e594c3:0xc3198f30a3bb4070",
+  "pid": "ChIJw5TlddCrQjQRcEC7ozCPGcM",
+  "cats": [
+   "餅店",
+   "精品店"
+  ],
+  "addr": "臺北市大安區大安路一段83巷5號1樓"
+ },
+ {
+  "name": "三統漢菓子 信義永春總店",
+  "rating": 4.6,
+  "reviews": 1327,
+  "lat": 25.042151999999998,
+  "lng": 121.578063,
+  "hex": "0x3442ab9f336f6e89:0xe7328025db53de67",
+  "pid": "ChIJiW5vM5-rQjQRZ95T2yWAMuc",
+  "cats": [
+   "中式糕餅店",
+   "餅店",
+   "糖果糕餅店",
+   "外送速遞餐廳",
+   "堅果店",
+   "旅遊景點",
+   "婚禮糕餅店"
+  ],
+  "addr": "臺北市信義區永春里松山路315-5號"
+ },
+ {
+  "name": "佳德鳳梨酥",
+  "rating": 4.2,
+  "reviews": 12210,
+  "lat": 25.0512434,
+  "lng": 121.56144069999999,
+  "hex": "0x3442ab94e6c63c77:0xb57fea257fc2bff2",
+  "pid": "ChIJdzzG5pSrQjQR8r_CfyXqf7U",
+  "cats": [
+   "餅店",
+   "糖果糕餅店",
+   "中式糕餅店"
+  ],
+  "addr": "臺北市松山區吉祥里南京東路五段88號"
+ },
+ {
+  "name": "帕米貝可千層蝴蝶酥 | 伴手禮・喜餅・婚禮小物・甜點",
+  "rating": 4.8,
+  "reviews": 545,
+  "lat": 25.0430367,
+  "lng": 121.5418234,
+  "hex": "0x3442abca1311a3fb:0xe0855ac1042f1ee0",
+  "pid": "ChIJ-6MRE8qrQjQR4B4vBMFaheA",
+  "cats": [
+   "糕餅店",
+   "曲奇餅店",
+   "甜品店",
+   "禮盒專賣店",
+   "法式糕餅店",
+   "椒鹽脆餅店",
+   "婚禮糕餅店"
+  ],
+  "addr": "臺北市大安區誠安里忠孝東路三段251巷7弄5號"
+ },
+ {
+  "name": "糖村SUGAR&SPICE-台北敦南店",
+  "rating": 4.4,
+  "reviews": 674,
+  "lat": 25.043734,
+  "lng": 121.54845789999999,
+  "hex": "0x3442abc4d356599f:0xc5eb0acedf728d7",
+  "pid": "ChIJn1lW08SrQjQR1yj37aywXgw",
+  "cats": [
+   "禮盒專賣店",
+   "糖果店",
+   "糕餅店"
+  ],
+  "addr": "臺北市大安區光武里敦化南路1段158號"
+ },
+ {
+  "name": "初心菓寮",
+  "rating": 4.6,
+  "reviews": 4789,
+  "lat": 25.078224,
+  "lng": 121.58213599999999,
+  "hex": "0x3442ac89bfbbe063:0xa2ae99da1424ba5c",
+  "pid": "ChIJY-C7v4msQjQRXLokFNqZrqI",
+  "cats": [
+   "日式糖果店",
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市內湖區瑞陽里文德路86號"
+ },
+ {
+  "name": "but.we love butter",
+  "rating": 4.5,
+  "reviews": 7207,
+  "lat": 25.059718399999998,
+  "lng": 121.5520347,
+  "hex": "0x3442abee47f7e1a3:0x4cbf177d90a57186",
+  "pid": "ChIJo-H3R-6rQjQRhnGlkH0Xv0w",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "臺北市松山區精忠里富錦街102號"
+ },
+ {
+  "name": "The MAPLE MANIA 楓糖男孩",
+  "rating": 4.8,
+  "reviews": 132,
+  "lat": 25.038224099999997,
+  "lng": 121.5667909,
+  "hex": "0x3442ab21be4958ff:0x4cbfdd3d8b015c87",
+  "pid": "ChIJ_1hJviGrQjQRh1wBiz3dv0w",
+  "cats": [
+   "精品店",
+   "甜品店",
+   "雪糕店"
+  ],
+  "addr": "臺北市信義區松高路12號B2F"
+ },
+ {
+  "name": "御華興食品-饒河旗艦店 | 台北伴手禮 台北訂婚喜餅 台北麵龜壽桃 台北麵包蛋糕 台北會議餐盒 台北Bakery",
+  "rating": 4.3,
+  "reviews": 1447,
+  "lat": 25.050859799999998,
+  "lng": 121.57665759999999,
+  "hex": "0x3442ab9c011058f5:0x1478fa3613abdc54",
+  "pid": "ChIJ9VgQAZyrQjQRVNyrEzb6eBQ",
+  "cats": [
+   "中式糕餅店",
+   "餅店",
+   "商店"
+  ],
+  "addr": "臺北市松山區慈祐里饒河街217號"
+ },
+ {
+  "name": "羽曦堂 Yoo Shee Tea",
+  "rating": 4.9,
+  "reviews": 253,
+  "lat": 25.0396368,
+  "lng": 121.5666636,
+  "hex": "0x3442abb34e33453f:0x761500eb2655b9f9",
+  "pid": "ChIJP0UzTrOrQjQR-blVJusAFXY",
+  "cats": [
+   "禮盒專賣店",
+   "糕餅店",
+   "紀念品商店",
+   "茶葉店"
+  ],
+  "addr": "臺北市信義區興雅里松高路19號 B1"
+ },
+ {
+  "name": "三統漢菓子 遠東SOGO台北忠孝店",
+  "rating": 4.9,
+  "reviews": 167,
+  "lat": 25.0421272,
+  "lng": 121.5449393,
+  "hex": "0x3442abb8779e5cf5:0x84a941ae03f61428",
+  "pid": "ChIJ9Vyed7irQjQRKBT2A65BqYQ",
+  "cats": [
+   "糕餅店"
+  ],
+  "addr": "臺北市大安區光武里忠孝東路四段45號b2 樓"
+ },
+ {
+  "name": "媽咪里啦手工餅乾專賣店 Cookie Talks",
+  "rating": 4.6,
+  "reviews": 368,
+  "lat": 25.0412438,
+  "lng": 121.5452892,
+  "hex": "0x3442abd081cf4183:0x8788466f1104a350",
+  "pid": "ChIJg0HPgdCrQjQRUKMEEW9GiIc",
+  "cats": [
+   "曲奇餅店"
+  ],
+  "addr": "臺北市大安區仁愛里忠孝東路四段60-2號"
+ },
+ {
+  "name": "もち吉 台灣本店 吉仙餅 Mochikichi 日本仙貝米菓伴手禮專賣店",
+  "rating": 4.8,
+  "reviews": 377,
+  "lat": 25.080852999999998,
+  "lng": 121.5683888,
+  "hex": "0x3442adbfce39e519:0x71ae22866aff216c",
+  "pid": "ChIJGeU5zr-tQjQRbCH_aoYirnE",
+  "cats": [
+   "食品供應商",
+   "進口商"
+  ],
+  "addr": "臺北市內湖區西湖里瑞光路583巷32號"
+ },
+ {
+  "name": "青鳥旅行 - 台北統一時代B2店",
+  "rating": 4.9,
+  "reviews": 168,
+  "lat": 25.0405935,
+  "lng": 121.56546929999999,
+  "hex": "0x3442ab2268053207:0xbdbe88ead4c157dd",
+  "pid": "ChIJBzIFaCKrQjQR3VfB1OqIvr0",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市信義區興雅里忠孝東路五段8號"
+ },
+ {
+  "name": "青鳥旅行-捷運忠孝復興店",
+  "rating": 4.9,
+  "reviews": 84,
+  "lat": 25.041227499999998,
+  "lng": 121.54348999999999,
+  "hex": "0x3442ab6218a26105:0xb0e067bb9a50fd65",
+  "pid": "ChIJBWGiGGKrQjQRZf1Qmrtn4LA",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市大安區義村里忠孝東路三段302號B1(2號出口"
+ },
+ {
+  "name": "糖村SUGAR&SPICE-台北瑞光店",
+  "rating": 4.8,
+  "reviews": 268,
+  "lat": 25.078087699999998,
+  "lng": 121.57049289999999,
+  "hex": "0x3442ac6cbabf0905:0x72d387d6d941137e",
+  "pid": "ChIJBQm_umysQjQRfhNB2daH03I",
+  "cats": [
+   "糖果店",
+   "餅店",
+   "曲奇餅店",
+   "禮盒專賣店"
+  ],
+  "addr": "臺北市內湖區港墘里瑞光路408號1樓"
+ },
+ {
+  "name": "承繼品牌概念店",
+  "rating": 4.6,
+  "reviews": 1785,
+  "lat": 25.0559841,
+  "lng": 121.54640339999999,
+  "hex": "0x3442ab6aaa0212bd:0xe94936248716f87c",
+  "pid": "ChIJvRICqmqrQjQRfPgWhyQ2Sek",
+  "cats": [
+   "法式糕餅店",
+   "甜品店"
+  ],
+  "addr": "臺北市松山區松基里興安街222號1樓"
+ },
+ {
+  "name": "御菓子花雨",
+  "rating": 4.7,
+  "reviews": 1842,
+  "lat": 25.042799199999997,
+  "lng": 121.563175,
+  "hex": "0x3442ab5854d56f91:0x48223bbb8bbe2f01",
+  "pid": "ChIJkW_VVFirQjQRAS--i7s7Ikg",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市信義區新仁里忠孝東路四段553巷16弄3號"
+ },
+ {
+  "name": "裕珍馨 台北旗艦店",
+  "rating": 4.2,
+  "reviews": 672,
+  "lat": 25.051261999999998,
+  "lng": 121.557026,
+  "hex": "0x3442abeaf7f074ef:0x7900accc0f6371d1",
+  "pid": "ChIJ73Tw9-qrQjQR0XFjD8ysAHk",
+  "cats": [
+   "糖果糕餅店",
+   "商店"
+  ],
+  "addr": "臺北市松山區南京東路四段180號"
+ }
+]

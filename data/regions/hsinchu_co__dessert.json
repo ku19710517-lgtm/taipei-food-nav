@@ -1,0 +1,268 @@
+[
+ {
+  "name": "洞作-一人作業，建議私訊專頁預訂",
+  "rating": 4.7,
+  "reviews": 934,
+  "lat": 24.8109584,
+  "lng": 121.02109689999999,
+  "hex": "0x3468374c11d951a7:0x6719e90d991cc622",
+  "pid": "ChIJp1HZEUw3aDQRIsYcmQ3pGWc",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店",
+   "三文治店"
+  ],
+  "addr": "新竹縣竹北市鹿場里成功十六街57號"
+ },
+ {
+  "name": "咖喀角甜點",
+  "rating": 4.9,
+  "reviews": 607,
+  "lat": 24.865383299999998,
+  "lng": 120.9854811,
+  "hex": "0x346833288814c595:0xb2cf5dc8c2c9cf05",
+  "pid": "ChIJlcUUiCgzaDQRBc_Jwshdz7I",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "新竹縣新豐鄉松柏村坪頂三街88號"
+ },
+ {
+  "name": "欣悅甜法式點心Tres Joyeux",
+  "rating": 4.4,
+  "reviews": 2165,
+  "lat": 24.7919424,
+  "lng": 121.0646391,
+  "hex": "0x34683730548481f1:0xcabd538c74c42de9",
+  "pid": "ChIJ8YGEVDA3aDQR6S3EdIxTvco",
+  "cats": [
+   "法式糕餅店",
+   "到會服務",
+   "咖啡店"
+  ],
+  "addr": "新竹縣芎林鄉下山村文山路1202巷37號"
+ },
+ {
+  "name": "L’idée Sweet 時甜（竹北店）",
+  "rating": 4.1,
+  "reviews": 955,
+  "lat": 24.8130529,
+  "lng": 121.0354407,
+  "hex": "0x346837e3fa893fa3:0xd1eb9d5c9203b857",
+  "pid": "ChIJoz-J-uM3aDQRV7gDklyd69E",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹縣竹北市東興里光明六路東二段355號"
+ },
+ {
+  "name": "斡角烘焙工作室（假日無內用，內用低消每人飲料一杯）",
+  "rating": 4.7,
+  "reviews": 433,
+  "lat": 24.8138944,
+  "lng": 121.0266339,
+  "hex": "0x34683795ad830f69:0xc649ed72e3164e9d",
+  "pid": "ChIJaQ-DrZU3aDQRnU4W43LtScY",
+  "cats": [
+   "甜品店",
+   "餐廳",
+   "糕餅店"
+  ],
+  "addr": "新竹縣竹北市中興里嘉豐一街151號"
+ },
+ {
+  "name": "Cremeux 葵沐法式手工甜點",
+  "rating": 4.9,
+  "reviews": 654,
+  "lat": 24.8721183,
+  "lng": 121.01042319999999,
+  "hex": "0x346831453439857d:0xe21bd61db08671ad",
+  "pid": "ChIJfYU5NEUxaDQRrXGGsB3WG-I",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "禮盒專賣店",
+   "法式糕餅店",
+   "三文治店"
+  ],
+  "addr": "新竹縣湖口鄉鳳凰村仁愛路162號"
+ },
+ {
+  "name": "64 by 64A Sweets 法式甜點",
+  "rating": 4.7,
+  "reviews": 558,
+  "lat": 24.8269347,
+  "lng": 121.03046859999999,
+  "hex": "0x3468374d7dfa7f19:0x65f6874df0e55d9f",
+  "pid": "ChIJGX_6fU03aDQRn13l8E2H9mU",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹縣竹北市北興里莊敬六街252號"
+ },
+ {
+  "name": "Aposo 艾波索 法式甜點 新竹關新店",
+  "rating": 4.8,
+  "reviews": 471,
+  "lat": 24.786716,
+  "lng": 121.01832499999999,
+  "hex": "0x346837570451a4b3:0xaac8c56510e6b713",
+  "pid": "ChIJs6RRBFc3aDQRE7fmEGXFyKo",
+  "cats": [
+   "法式糕餅店",
+   "餅店",
+   "甜品店"
+  ],
+  "addr": "新竹市東區關新里關新北路12號"
+ },
+ {
+  "name": "The Secret 謐謐（竹北嘉豐店）",
+  "rating": 4.4,
+  "reviews": 2583,
+  "lat": 24.8078938,
+  "lng": 121.0326054,
+  "hex": "0x346835a211baca09:0xed980f1217341b1c",
+  "pid": "ChIJCcq6EaI1aDQRHBs0FxIPmO0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市東平里嘉豐南路二段11號"
+ },
+ {
+  "name": "Fale ｜Fale in Joy 竹北店",
+  "rating": 4.5,
+  "reviews": 242,
+  "lat": 24.8259208,
+  "lng": 121.0298863,
+  "hex": "0x346837c21434aa09:0x4b009a3de3c16923",
+  "pid": "ChIJCao0FMI3aDQRI2nB4z2aAEs",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹縣竹北市北興里莊敬六街198號1 樓"
+ },
+ {
+  "name": "Bisou Bisou 甜點店",
+  "rating": 4.2,
+  "reviews": 965,
+  "lat": 24.8107686,
+  "lng": 121.02689819999999,
+  "hex": "0x346836f8a04defe7:0xc8fb2388bd42fe31",
+  "pid": "ChIJ5-9NoPg2aDQRMf5CvYgj-8g",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹縣竹北市東平里嘉豐五路二段18號"
+ },
+ {
+  "name": "路菓·if",
+  "rating": 4.7,
+  "reviews": 407,
+  "lat": 24.817625699999997,
+  "lng": 121.0280586,
+  "hex": "0x3468311bb8625177:0xde1c2a4e2cc8571f",
+  "pid": "ChIJd1FiuBsxaDQRH1fILE4qHN4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹縣竹北市十興里嘉興路215號"
+ },
+ {
+  "name": "MANO MANO | 勝利旗艦門市",
+  "rating": 4.6,
+  "reviews": 825,
+  "lat": 24.824947299999998,
+  "lng": 121.0295233,
+  "hex": "0x3468374d4131db01:0x7c8ad7056979660",
+  "pid": "ChIJAdsxQU03aDQRYJaXVnCtyAc",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "到會服務",
+   "禮盒專賣店"
+  ],
+  "addr": "新竹縣竹北市北興里莊敬六街160號"
+ },
+ {
+  "name": "Mitsu 蜜",
+  "rating": 4.7,
+  "reviews": 573,
+  "lat": 24.8308817,
+  "lng": 121.0155238,
+  "hex": "0x3468371fd22484a9:0x3b0a46af8cfe2859",
+  "pid": "ChIJqYQk0h83aDQRWSj-jK9GCjs",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹縣竹北市文化里文義街171號"
+ },
+ {
+  "name": "種甜（週三週四公休，不定休請查看FB或IG貼文公告）",
+  "rating": 4.4,
+  "reviews": 2227,
+  "lat": 24.8064601,
+  "lng": 120.9757477,
+  "hex": "0x346835a1d6173add:0x8f27286c8eb63ab6",
+  "pid": "ChIJ3ToX1qE1aDQRtjq2jmwoJ48",
+  "cats": [
+   "甜品店",
+   "餐廳"
+  ],
+  "addr": "新竹市東區三民里民族路66巷4號"
+ },
+ {
+  "name": "木木•卷卷甜點mumu pastry｜竹北勝利門市",
+  "rating": 4.7,
+  "reviews": 485,
+  "lat": 24.824438699999998,
+  "lng": 121.02565919999999,
+  "hex": "0x34683734b128f549:0xa5c89c91c1fb09f1",
+  "pid": "ChIJSfUosTQ3aDQR8Qn7wZGcyKU",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹縣竹北市十興里勝利五路43號"
+ },
+ {
+  "name": "哈甜豬 Honey Piggy",
+  "rating": 4.6,
+  "reviews": 2448,
+  "lat": 24.8404788,
+  "lng": 121.00122929999999,
+  "hex": "0x346836bd1b4624d7:0x3c32e65da45d4078",
+  "pid": "ChIJ1yRGG702aDQReEBdpF3mMjw",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹縣竹北市新國里中正西路73號"
+ },
+ {
+  "name": "波藤甜點",
+  "rating": 4.8,
+  "reviews": 795,
+  "lat": 24.805737699999998,
+  "lng": 120.9620891,
+  "hex": "0x346835ecb62f1e25:0x86d57201f603cd0b",
+  "pid": "ChIJJR4vtuw1aDQRC80D9gFy1YY",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "新竹市北區潛園里北大路323號"
+ },
+ {
+  "name": "OOTT Dessert｜Party | Workshop",
+  "rating": 4.8,
+  "reviews": 262,
+  "lat": 24.812016,
+  "lng": 121.0210814,
+  "hex": "0x3468374fbef8de4f:0xdbedd30d157d9313",
+  "pid": "ChIJT974vk83aDQRE5N9FQ3T7ds",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新竹縣竹北市鹿場里成功十五街25號"
+ }
+]

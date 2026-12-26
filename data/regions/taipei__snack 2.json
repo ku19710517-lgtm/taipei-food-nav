@@ -1,0 +1,242 @@
+[
+ {
+  "name": "食三碗手工麵線",
+  "rating": 4.6,
+  "reviews": 2259,
+  "lat": 25.0423774,
+  "lng": 121.54627409999999,
+  "hex": "0x3442abda8d928cef:0xf6a74eee8af9d36e",
+  "pid": "ChIJ74ySjdqrQjQRbtP5iu5Op_Y",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "臺北市大安區光武里大安路一段71號"
+ },
+ {
+  "name": "胡饕米粉湯美食小吃 台北市府店",
+  "rating": 4.1,
+  "reviews": 4101,
+  "lat": 25.0424245,
+  "lng": 121.5685637,
+  "hex": "0x3442ab44526e439f:0xcc932495838be4a5",
+  "pid": "ChIJn0NuUkSrQjQRpeSLg5Ukk8w",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "臺北市信義區興雅里永吉路30巷158弄3號"
+ },
+ {
+  "name": "東發號 油飯・麵線",
+  "rating": 3.6,
+  "reviews": 4706,
+  "lat": 25.0504794,
+  "lng": 121.5748546,
+  "hex": "0x3442ab9981eaaaaf:0x3ef05befffcc9184",
+  "pid": "ChIJr6rqgZmrQjQRhJHM_-9b8D4",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "臺北市松山區慈祐里饒河街143號"
+ },
+ {
+  "name": "彭記小吃店",
+  "rating": 4.4,
+  "reviews": 61,
+  "lat": 25.0476922,
+  "lng": 121.55240479999999,
+  "hex": "0x3442abc3b4bbc96f:0x5358b2eb996905ec",
+  "pid": "ChIJb8m7tMOrQjQR7AVpmeuyWFM",
+  "cats": [
+   "熟食店",
+   "餐廳"
+  ],
+  "addr": "臺北市松山區敦化里八德路三段74巷12號"
+ },
+ {
+  "name": "鵝董",
+  "rating": 4.7,
+  "reviews": 1329,
+  "lat": 25.047935499999998,
+  "lng": 121.55547689999999,
+  "hex": "0x3442abba4ef3e7cb:0x9fb1fdd675bf6b0b",
+  "pid": "ChIJy-fzTrqrQjQRC2u_ddb9sZ8",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "臺北市松山區復建里八德路三段168號"
+ },
+ {
+  "name": "北港小吃",
+  "rating": 3.9,
+  "reviews": 892,
+  "lat": 25.0377784,
+  "lng": 121.57777999999999,
+  "hex": "0x3442aba697d6d1eb:0x8942097ca4eaac33",
+  "pid": "ChIJ69HWl6arQjQRM6zqpHwJQok",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺北市信義區國業里松山路540巷2之3號"
+ },
+ {
+  "name": "沈嬤古早味美食",
+  "rating": 4.6,
+  "reviews": 218,
+  "lat": 25.0816923,
+  "lng": 121.5908286,
+  "hex": "0x3442ad59c69b1f35:0x2a4f36bfa05e9bf3",
+  "pid": "ChIJNR-bxlmtQjQR85teoL82Tyo",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "臺北市內湖區內湖里成功路三段174巷33弄5號"
+ },
+ {
+  "name": "隨意小吃",
+  "rating": 3.6,
+  "reviews": 1003,
+  "lat": 25.0426906,
+  "lng": 121.5520202,
+  "hex": "0x3442abc44d6f82a5:0x587a9f986b42921",
+  "pid": "ChIJpYJvTcSrQjQRISm0hvmphwU",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "臺北市大安區建安里敦化南路一段187巷53號"
+ },
+ {
+  "name": "東引小吃店-內湖店",
+  "rating": 4.5,
+  "reviews": 536,
+  "lat": 25.075638899999998,
+  "lng": 121.5763836,
+  "hex": "0x3442ad0003c35de9:0x895fcf75123b316b",
+  "pid": "ChIJ6V3DAwCtQjQRazE7EnXPX4k",
+  "cats": [
+   "台灣餐廳",
+   "麵店",
+   "餐廳",
+   "小食/零食吧"
+  ],
+  "addr": "臺北市內湖區港墘里瑞光路293號"
+ },
+ {
+  "name": "阿芬小吃",
+  "rating": 4.3,
+  "reviews": 646,
+  "lat": 25.036879,
+  "lng": 121.56059239999999,
+  "hex": "0x3442abb7ef54a4a3:0x1339f55d0fc8a851",
+  "pid": "ChIJo6RU77erQjQRUajID131ORM",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "臺北市信義區正和里光復南路417巷219號"
+ },
+ {
+  "name": "吳哥窟風味小吃｜歡迎團體便當🍱｜家庭聚會🎂｜",
+  "rating": 4.1,
+  "reviews": 1194,
+  "lat": 25.0544104,
+  "lng": 121.5458487,
+  "hex": "0x3442abe700d253e5:0xad023bcabec3ba9",
+  "pid": "ChIJ5VPSAOerQjQRqTvsq7wj0Ao",
+  "cats": [
+   "柬埔寨餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市松山區中正里長春路454-2號"
+ },
+ {
+  "name": "Yumsem宴先韓式紫菜包飯.얌샘김밥- 台北東區店",
+  "rating": 4.5,
+  "reviews": 1812,
+  "lat": 25.0436484,
+  "lng": 121.5455393,
+  "hex": "0x3442ab2d04a835a5:0x5c867a84a1140942",
+  "pid": "ChIJpTWoBC2rQjQRQgkUoYR6hlw",
+  "cats": [
+   "韓國餐廳"
+  ],
+  "addr": "臺北市大安區光武里復興南路一段107巷25-2號"
+ },
+ {
+  "name": "阿布拉小吃店",
+  "rating": 4.3,
+  "reviews": 311,
+  "lat": 25.0501641,
+  "lng": 121.57590599999999,
+  "hex": "0x3442aba4ca0dd393:0x9eee5aa672155254",
+  "pid": "ChIJk9MNyqSrQjQRVFIVcqZa7p4",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "臺北市松山區八德路四段673號巷4號"
+ },
+ {
+  "name": "正純小吃店",
+  "rating": 4.5,
+  "reviews": 314,
+  "lat": 25.0441641,
+  "lng": 121.5741094,
+  "hex": "0x3442abaa0d296799:0x6a18d529dd6a9405",
+  "pid": "ChIJmWcpDaqrQjQRBZRq3SnVGGo",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "臺北市信義區永吉路278巷37弄1號"
+ },
+ {
+  "name": "羅家小吃",
+  "rating": 3.6,
+  "reviews": 177,
+  "lat": 25.0520681,
+  "lng": 121.55739399999999,
+  "hex": "0x3442abebc96a7f79:0x6bed65734f41dd4d",
+  "pid": "ChIJeX9qyeurQjQRTd1BT3Nl7Ws",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺北市松山區東光里光復北路119號"
+ },
+ {
+  "name": "廣記小吃店",
+  "rating": 4.5,
+  "reviews": 135,
+  "lat": 25.037442799999997,
+  "lng": 121.54429599999999,
+  "hex": "0x3442ab2cfeb0faf9:0xaf198ee8f1e0c48d",
+  "pid": "ChIJ-fqw_iyrQjQRjcTg8eiOGa8",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "臺北市大安區仁慈里仁愛路四段8巷4號"
+ },
+ {
+  "name": "藍天小吃店",
+  "rating": 4.1,
+  "reviews": 513,
+  "lat": 25.0579015,
+  "lng": 121.5606878,
+  "hex": "0x140dd0ef911bd1b3:0x46b61a6f5338296a",
+  "pid": "ChIJs9Ebke_QDRQRaik4U28atkY",
+  "cats": [
+   "餐廳",
+   "亞洲菜餐廳"
+  ],
+  "addr": "臺北市松山區介壽里新中街4巷1號"
+ },
+ {
+  "name": "肥花小吃",
+  "rating": 4.3,
+  "reviews": 127,
+  "lat": 25.044147,
+  "lng": 121.54637989999999,
+  "hex": "0x3442abdb02d84fd7:0x8c622c5ca3d74cc6",
+  "pid": "ChIJ10_YAturQjQRxkzXo1wsYow",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "臺北市大安區光武里大安路一段31巷1號"
+ }
+]

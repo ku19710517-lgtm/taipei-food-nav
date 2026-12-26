@@ -1,0 +1,240 @@
+[
+ {
+  "name": "南洋風高腳屋",
+  "rating": 4.1,
+  "reviews": 28142,
+  "lat": 22.6188371,
+  "lng": 120.5458204,
+  "hex": "0x346e228e01429c07:0x51664543fba798a7",
+  "pid": "ChIJB5xCAY4ibjQRp5in-0NFZlE",
+  "cats": [
+   "泰國餐廳",
+   "餐廳"
+  ],
+  "addr": "屏東縣內埔鄉富田村富豐路306號"
+ },
+ {
+  "name": "劉家 蝦公粄",
+  "rating": 4.4,
+  "reviews": 994,
+  "lat": 22.6128435,
+  "lng": 120.56658499999999,
+  "hex": "0x346e22fc841e0f03:0x72c46ac4c42653f3",
+  "pid": "ChIJAw8ehPwibjQR81MmxMRqxHI",
+  "cats": [
+   "熟食店",
+   "餐廳"
+  ],
+  "addr": "屏東縣內埔鄉內田村廣濟路171號"
+ },
+ {
+  "name": "瑜香小吃",
+  "rating": 4.5,
+  "reviews": 128,
+  "lat": 22.611575199999997,
+  "lng": 120.56902799999999,
+  "hex": "0x346e22fc8f0be7e9:0x1511a5e6f4f6df10",
+  "pid": "ChIJ6ecLj_wibjQREN_29OalERU",
+  "cats": [
+   "客家菜館"
+  ],
+  "addr": "屏東縣內埔鄉內埔村文化路318號"
+ },
+ {
+  "name": "(黃)萬丹紅豆餅",
+  "rating": 4.3,
+  "reviews": 11315,
+  "lat": 22.583620099999997,
+  "lng": 120.48776249999999,
+  "hex": "0x346e18d13ec8142b:0x32d40b3f1db461e7",
+  "pid": "ChIJKxTIPtEYbjQR52G0HT8L1DI",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "屏東縣萬丹鄉萬惠村中興路二段631號"
+ },
+ {
+  "name": "萬丹阿國臭豆腐 萬丹店",
+  "rating": 4.2,
+  "reviews": 3078,
+  "lat": 22.592188399999998,
+  "lng": 120.48884749999999,
+  "hex": "0x346e18dbc759e4d5:0x47944d3583b6f7cd",
+  "pid": "ChIJ1eRZx9sYbjQRzfe2gzVNlEc",
+  "cats": [
+   "豆腐餐廳",
+   "炸物串與串炸餐廳"
+  ],
+  "addr": "屏東縣萬丹鄉萬全村萬丹路一段381號"
+ },
+ {
+  "name": "惜緣亭-米販部",
+  "rating": 4.5,
+  "reviews": 2916,
+  "lat": 22.5868187,
+  "lng": 120.5445383,
+  "hex": "0x346e17157cf9072b:0xc4d0a02e94a9c680",
+  "pid": "ChIJKwf5fBUXbjQRgMaplC6g0MQ",
+  "cats": [
+   "餐廳",
+   "客家菜館"
+  ],
+  "addr": "屏東縣竹田鄉竹田村中正路116號"
+ },
+ {
+  "name": "潮州鼎昌號",
+  "rating": 4.1,
+  "reviews": 2512,
+  "lat": 22.5523724,
+  "lng": 120.54244829999999,
+  "hex": "0x346e21efbb5e2167:0xf59ffec50cff9356",
+  "pid": "ChIJZyFeu-8hbjQRVpP_DMX-n_U",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "屏東縣潮州鎮三共里文化路42號"
+ },
+ {
+  "name": "家鄉水餃",
+  "rating": 4.6,
+  "reviews": 429,
+  "lat": 22.5753243,
+  "lng": 120.5681692,
+  "hex": "0x346e236be8735655:0xebf86cbb37d7420d",
+  "pid": "ChIJVVZz6GsjbjQRDULXN7ts-Os",
+  "cats": [
+   "餃子店"
+  ],
+  "addr": "屏東縣萬巒鄉萬巒村褒忠路186號"
+ },
+ {
+  "name": "萬泰豬腳大王",
+  "rating": 4.5,
+  "reviews": 4148,
+  "lat": 22.574350499999998,
+  "lng": 120.5691665,
+  "hex": "0x346e230ee5034a13:0x2ea80213cb251e9d",
+  "pid": "ChIJE0oD5Q4jbjQRnR4lyxMCqC4",
+  "cats": [
+   "熟食店",
+   "客家菜館"
+  ],
+  "addr": "屏東縣萬巒鄉村民和路32-1號"
+ },
+ {
+  "name": "陳家五層粿 粉腸大腸",
+  "rating": 4.5,
+  "reviews": 124,
+  "lat": 22.588291899999998,
+  "lng": 120.486885,
+  "hex": "0x346e19f959ce0b85:0xde1cf279c46e8c23",
+  "pid": "ChIJhQvOWfkZbjQRI4xuxHnyHN4",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "屏東縣萬丹鄉萬後村西環路540號"
+ },
+ {
+  "name": "林家豬腳-屏東萬巒豬腳",
+  "rating": 4.3,
+  "reviews": 6499,
+  "lat": 22.5742185,
+  "lng": 120.56877019999999,
+  "hex": "0x346e2233d212c72d:0xc447b8329bab05c4",
+  "pid": "ChIJLccS0jMibjQRxAWrmzK4R8Q",
+  "cats": [
+   "餐廳",
+   "配送服務",
+   "美食廣場",
+   "客家菜館",
+   "中菜館",
+   "小食/零食吧",
+   "旅遊景點"
+  ],
+  "addr": "屏東縣萬巒鄉民和路1-4號"
+ },
+ {
+  "name": "萬丹無名飯湯",
+  "rating": 4.2,
+  "reviews": 1378,
+  "lat": 22.566878499999998,
+  "lng": 120.46385679999999,
+  "hex": "0x346e1ec6a5376461:0xb3cf8016768d97c9",
+  "pid": "ChIJYWQ3pcYebjQRyZeNdhaAz7M",
+  "cats": [
+   "熟食店",
+   "餐廳"
+  ],
+  "addr": "屏東縣萬丹鄉灣內村灣內路252號"
+ },
+ {
+  "name": "香緣麵食館",
+  "rating": 4.7,
+  "reviews": 57,
+  "lat": 22.586845699999998,
+  "lng": 120.4881619,
+  "hex": "0x346e190ed644a857:0x129bf10d2c2ae236",
+  "pid": "ChIJV6hE1g4ZbjQRNuIqLA3xmxI",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "屏東縣萬丹鄉萬後村萬壽路二段247號"
+ },
+ {
+  "name": "萬丹阿慧飯湯",
+  "rating": 4.4,
+  "reviews": 1668,
+  "lat": 22.5885757,
+  "lng": 120.49141739999999,
+  "hex": "0x346e18daec4c4101:0xb82b9fa6df8623b2",
+  "pid": "ChIJAUFM7NoYbjQRsiOG36afK7g",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "屏東縣萬丹鄉萬全村成功街2號"
+ },
+ {
+  "name": "萬丹菜頭粿",
+  "rating": 4.4,
+  "reviews": 418,
+  "lat": 22.589105,
+  "lng": 120.489313,
+  "hex": "0x346e18da64dbc48f:0xcd36908dfac7367d",
+  "pid": "ChIJj8TbZNoYbjQRfTbH-o2QNs0",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "屏東縣萬丹鄉萬全村萬丹路一段235號"
+ },
+ {
+  "name": "屏東傳統肉圓（大昌路 - 社皮店）",
+  "rating": 4.6,
+  "reviews": 64,
+  "lat": 22.6166794,
+  "lng": 120.46764759999999,
+  "hex": "0x346e19c2cdce3099:0xe3ff77cb92645724",
+  "pid": "ChIJmTDOzcIZbjQRJFdkkst3_-M",
+  "cats": [
+   "早午餐餐廳"
+  ],
+  "addr": "屏東縣萬丹鄉社皮村大昌路622號"
+ },
+ {
+  "name": "吃味鮮小吃店",
+  "rating": 4.2,
+  "reviews": 34,
+  "lat": 22.5921426,
+  "lng": 120.4891021,
+  "hex": "0x346e18db92b9e07d:0xa2a2f1dd422cbefa",
+  "pid": "ChIJfeC5ktsYbjQR-r4sQt3xoqI",
+  "cats": [
+   "熟食店",
+   "中式麵食店",
+   "中菜館",
+   "外送速遞餐廳",
+   "麵店",
+   "粥餐廳"
+  ],
+  "addr": "屏東縣萬丹鄉萬全村萬丹路一段452號"
+ }
+]

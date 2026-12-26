@@ -1,0 +1,243 @@
+[
+ {
+  "name": "彰化杉行碗粿",
+  "rating": 4.2,
+  "reviews": 2552,
+  "lat": 24.0828256,
+  "lng": 120.5413707,
+  "hex": "0x346938973dc01653:0xf2ae8c11b438da0c",
+  "pid": "ChIJUxbAPZc4aTQRDNo4tBGMrvI",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "彰化縣彰化市信義里成功路312號"
+ },
+ {
+  "name": "正彰化肉圓",
+  "rating": 4.1,
+  "reviews": 2620,
+  "lat": 24.0793443,
+  "lng": 120.5394505,
+  "hex": "0x3469389a7fa3efb7:0x32d5da68dca0c8f4",
+  "pid": "ChIJt--jf5o4aTQR9Mig3Gja1TI",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "彰化縣彰化市中央里陳稜路203號"
+ },
+ {
+  "name": "彰化老担阿璋肉圓",
+  "rating": 4.2,
+  "reviews": 21169,
+  "lat": 24.0795711,
+  "lng": 120.5392806,
+  "hex": "0x3469389a7fa3efb7:0xebfb037632ebf6db",
+  "pid": "ChIJt--jf5o4aTQR2_brMnYD--s",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "彰化縣彰化市長樂里長安街144號"
+ },
+ {
+  "name": "雲南小吃",
+  "rating": 4.7,
+  "reviews": 253,
+  "lat": 24.0829556,
+  "lng": 120.5587221,
+  "hex": "0x346939d5d2d7ce19:0x69f4fdceb71e6ea5",
+  "pid": "ChIJGc7X0tU5aTQRpW4et8799Gk",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "彰化縣彰化市復興里進德路2巷3號"
+ },
+ {
+  "name": "阿三肉圓",
+  "rating": 4.3,
+  "reviews": 21073,
+  "lat": 24.0854344,
+  "lng": 120.54322889999999,
+  "hex": "0x3469389638ee0feb:0xfe4657b14b513b28",
+  "pid": "ChIJ6w_uOJY4aTQRKDtRS7FXRv4",
+  "cats": [
+   "小食/零食吧",
+   "小吃攤",
+   "餐廳"
+  ],
+  "addr": "彰化縣彰化市民生里三民路242號"
+ },
+ {
+  "name": "彰化涼圓 創始店-南郭路",
+  "rating": 4.4,
+  "reviews": 1091,
+  "lat": 24.0742943,
+  "lng": 120.548026,
+  "hex": "0x3469388d8241b9a5:0xd40a97aafb5680ed",
+  "pid": "ChIJpblBgo04aTQR7YBW-6qXCtQ",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "彰化縣彰化市華陽里南郭路一段182號"
+ },
+ {
+  "name": "堂記 圓仔湯 糯米炸",
+  "rating": 4.4,
+  "reviews": 1688,
+  "lat": 24.0793796,
+  "lng": 120.5392796,
+  "hex": "0x3469389a807007cd:0x4c49a24c8488799d",
+  "pid": "ChIJzQdwgJo4aTQRnXmIhEyiSUw",
+  "cats": [
+   "熟食店",
+   "甜品店"
+  ],
+  "addr": "彰化縣彰化市中央里長安街146號"
+ },
+ {
+  "name": "孔廟南投意麵",
+  "rating": 4.4,
+  "reviews": 535,
+  "lat": 24.0782551,
+  "lng": 120.5436105,
+  "hex": "0x34693891a195158b:0xdbd1ac667370e0d2",
+  "pid": "ChIJixWVoZE4aTQR0uBwc2as0ds",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "彰化縣彰化市永福里中華路34號"
+ },
+ {
+  "name": "珍巧味手工美食",
+  "rating": 4.6,
+  "reviews": 70,
+  "lat": 24.089598799999997,
+  "lng": 120.5378121,
+  "hex": "0x346939a15d163cb7:0x55f0fd1bdf92181",
+  "pid": "ChIJtzwWXaE5aTQRgSH5vdEPXwU",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "彰化縣彰化市新興里自強路7-11號"
+ },
+ {
+  "name": "鄧家古早味小吃店",
+  "rating": 4.6,
+  "reviews": 94,
+  "lat": 24.080724,
+  "lng": 120.5396641,
+  "hex": "0x34693903bc4775fb:0xbc49742f53cff16d",
+  "pid": "ChIJ-3VHvAM5aTQRbfHPUy90Sbw",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "彰化縣彰化市長安街81號"
+ },
+ {
+  "name": "車路口肉羹 60年老店",
+  "rating": 4.4,
+  "reviews": 1405,
+  "lat": 24.083304,
+  "lng": 120.54545499999999,
+  "hex": "0x346938942b6d3d79:0x8e3de8679fa65b33",
+  "pid": "ChIJeT1tK5Q4aTQRM1umn2foPY4",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "彰化縣彰化市信義里中正路一段314號"
+ },
+ {
+  "name": "貓鼠麵",
+  "rating": 3.7,
+  "reviews": 3491,
+  "lat": 24.079434499999998,
+  "lng": 120.5388875,
+  "hex": "0x3469389a8776f2d3:0x77d86425d70ee2e5",
+  "pid": "ChIJ0_J2h5o4aTQR5eIO1yVk2Hc",
+  "cats": [
+   "麵店",
+   "中式麵食店"
+  ],
+  "addr": "彰化縣彰化市中央里陳稜路223號"
+ },
+ {
+  "name": "古月館糯米炸",
+  "rating": 4.3,
+  "reviews": 2137,
+  "lat": 24.0772996,
+  "lng": 120.5430081,
+  "hex": "0x34693891c851f5af:0x558037842b771b55",
+  "pid": "ChIJr_VRyJE4aTQRVRt3K4Q3gFU",
+  "cats": [
+   "小吃攤"
+  ],
+  "addr": "彰化縣彰化市大同里太平街50號"
+ },
+ {
+  "name": "東鍋韓越小吃",
+  "rating": 4.7,
+  "reviews": 407,
+  "lat": 24.079904,
+  "lng": 120.53849,
+  "hex": "0x346939448907b601:0xdd62dfcdf25267d8",
+  "pid": "ChIJAbYHiUQ5aTQR2GdS8s3fYt0",
+  "cats": [
+   "越南餐廳",
+   "餐廳"
+  ],
+  "addr": "彰化縣彰化市長樂里永興街92號"
+ },
+ {
+  "name": "民權小吃",
+  "rating": 4.5,
+  "reviews": 213,
+  "lat": 24.0794018,
+  "lng": 120.5386185,
+  "hex": "0x3469388fdc64c72d:0x8a436602355f4c53",
+  "pid": "ChIJLcdk3I84aTQRU0xfNQJmQ4o",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "彰化縣彰化市中央里陳稜路233號"
+ },
+ {
+  "name": "巷弄美食-古早味肉角飯/傳統肉粽/手工水餃",
+  "rating": 4.7,
+  "reviews": 14,
+  "lat": 24.0856802,
+  "lng": 120.54210619999999,
+  "hex": "0x3469393e8673f895:0x7246031a33b2558f",
+  "pid": "ChIJlfhzhj45aTQRj1WyMxoDRnI",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "彰化縣彰化市興北里民生路420號之2"
+ },
+ {
+  "name": "傳統美食",
+  "rating": 4.6,
+  "reviews": 11,
+  "lat": 24.0751761,
+  "lng": 120.54247269999999,
+  "hex": "0x346939f36b1fc59f:0x3c7c24d35a461e57",
+  "pid": "ChIJn8Ufa_M5aTQRVx5GWtMkfDw",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "彰化縣彰化市永生里民生路25號"
+ },
+ {
+  "name": "郭媽媽滷肉飯",
+  "rating": 4.5,
+  "reviews": 1084,
+  "lat": 24.0810805,
+  "lng": 120.5397021,
+  "hex": "0x34693890a698ea4b:0x3186ec4b72e041b3",
+  "pid": "ChIJS-qYppA4aTQRs0HgckvshjE",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "彰化縣彰化市長樂里長安街74號"
+ }
+]

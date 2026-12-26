@@ -1,0 +1,213 @@
+[
+ {
+  "name": "鼎味鍋物 時尚小火鍋 馬祖店",
+  "rating": 4.2,
+  "reviews": 143,
+  "lat": 26.159303599999998,
+  "lng": 119.9522628,
+  "hex": "0x344171a89abc3c53:0x30d27ec28d3ce13",
+  "pid": "ChIJUzy8mqhxQTQRE87TKOwnDQM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "連江縣南竿鄉介壽村47-16號"
+ },
+ {
+  "name": "呷壹鼎臭臭鍋",
+  "rating": 3.8,
+  "reviews": 41,
+  "lat": 26.1525805,
+  "lng": 119.9380283,
+  "hex": "0x344171f43fffca53:0x898ef3ecc4f0adbe",
+  "pid": "ChIJU8r_P_RxQTQRvq3wxOzzjok",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉清水村94號"
+ },
+ {
+  "name": "福來舖 麻辣個人鍋 馬祖店",
+  "rating": 4.6,
+  "reviews": 202,
+  "lat": 26.1561651,
+  "lng": 119.9521803,
+  "hex": "0x3441713a9820202f:0x6b6aa01f42a9eec5",
+  "pid": "ChIJLyAgmDpxQTQRxe6pQh-gams",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉介壽村177號"
+ },
+ {
+  "name": "馬路邊News餐廳",
+  "rating": 4.5,
+  "reviews": 159,
+  "lat": 26.152103399999998,
+  "lng": 119.9377899,
+  "hex": "0x3441710d122615d3:0xf01d2016c2b09f93",
+  "pid": "ChIJ0xUmEg1xQTQRk5-wwhYgHfA",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉161號1樓"
+ },
+ {
+  "name": "錢鍋飲食店",
+  "rating": 4.1,
+  "reviews": 96,
+  "lat": 26.1587848,
+  "lng": 119.95224759999999,
+  "hex": "0x3441708cc890b62b:0x2f246785b994c43d",
+  "pid": "ChIJK7aQyIxwQTQRPcSUuYVnJC8",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉介壽村47號之2、1樓"
+ },
+ {
+  "name": "神辳居婚宴會館",
+  "rating": 4.2,
+  "reviews": 383,
+  "lat": 26.1491372,
+  "lng": 119.9384345,
+  "hex": "0x34417111625071bb:0x117fbd47f6bbfdcc",
+  "pid": "ChIJu3FQYhFxQTQRzP279ke9fxE",
+  "cats": [
+   "海鮮餐廳"
+  ],
+  "addr": "連江縣南竿鄉清水村86-3號"
+ },
+ {
+  "name": "四川麻辣店",
+  "rating": 4.3,
+  "reviews": 87,
+  "lat": 26.1579594,
+  "lng": 119.9524235,
+  "hex": "0x344171c4909ba6a1:0xd8011f120744a362",
+  "pid": "ChIJoaabkMRxQTQRYqNEBxIfAdg",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "連江縣南竿鄉介壽村67號"
+ },
+ {
+  "name": "福德小館",
+  "rating": 4.6,
+  "reviews": 576,
+  "lat": 26.1565871,
+  "lng": 119.9523724,
+  "hex": "0x344171f5ccfd75d3:0x24f0adb4088b70ea",
+  "pid": "ChIJ03X9zPVxQTQR6nCLCLSt8CQ",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉介壽村207之3號號"
+ },
+ {
+  "name": "悠而行旅",
+  "rating": 4.9,
+  "reviews": 128,
+  "lat": 26.160259,
+  "lng": 119.91963159999999,
+  "hex": "0x344171ec8bea5f69:0xa14d80e83c8cdbd0",
+  "pid": "ChIJaV_qi-xxQTQR0NuMPOiATaE",
+  "cats": [
+   "民宿"
+  ],
+  "addr": "連江縣南竿鄉馬祖村11號2樓"
+ },
+ {
+  "name": "華記麻辣火鍋",
+  "rating": 3.9,
+  "reviews": 144,
+  "lat": 26.1566264,
+  "lng": 119.9523612,
+  "hex": "0x3441713a104d8d19:0x7ccc74c0b895968f",
+  "pid": "ChIJGY1NEDpxQTQRj5aVuMB0zHw",
+  "cats": [
+   "火鍋餐廳",
+   "麵店"
+  ],
+  "addr": "連江縣南竿鄉介壽村107-5號1F"
+ },
+ {
+  "name": "鼎膳風味美食館",
+  "rating": 3.6,
+  "reviews": 40,
+  "lat": 26.1526358,
+  "lng": 119.9375771,
+  "hex": "0x344171d3a95fe8ad:0x8a0247bcb627fd16",
+  "pid": "ChIJrehfqdNxQTQRFv0ntrxHAoo",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉清水村98號"
+ },
+ {
+  "name": "甜甜屋",
+  "rating": 3.7,
+  "reviews": 134,
+  "lat": 26.1603596,
+  "lng": 119.9192188,
+  "hex": "0x34417115ecfc3701:0x86871466765629b7",
+  "pid": "ChIJATf87BVxQTQRtylWdmYUh4Y",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉馬祖村98號"
+ },
+ {
+  "name": "力安複合式餐坊",
+  "rating": 3.5,
+  "reviews": 94,
+  "lat": 26.1602964,
+  "lng": 119.9195771,
+  "hex": "0x3441711a4b38776f:0x5a3f209a7ddb98be",
+  "pid": "ChIJb3c4SxpxQTQRvpjbfZogP1o",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉馬祖村11號3樓"
+ },
+ {
+  "name": "馬祖藥燉排骨、土虱",
+  "rating": 4.5,
+  "reviews": 27,
+  "lat": 26.1525061,
+  "lng": 119.93756309999999,
+  "hex": "0x344171d2b539f183:0xc64ab812ca96570a",
+  "pid": "ChIJg_E5tdJxQTQRCleWyhK4SsY",
+  "cats": [
+   "餐廳",
+   "熟食店"
+  ],
+  "addr": "連江縣南竿鄉清水村117-4號"
+ },
+ {
+  "name": "蝦寮食堂",
+  "rating": 4.5,
+  "reviews": 6043,
+  "lat": 26.1629208,
+  "lng": 119.9523729,
+  "hex": "0x3441708b1127a499:0x3134df8e783d3464",
+  "pid": "ChIJmaQnEYtwQTQRZDQ9eI7fNDE",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "連江縣南竿鄉復興村136-1號"
+ },
+ {
+  "name": "双子星日式涮涮鍋",
+  "rating": 4.4,
+  "reviews": 38,
+  "lat": 26.2249499,
+  "lng": 119.9976365,
+  "hex": "0x34416514b7bbf2b9:0xf439b95c8855c3bf",
+  "pid": "ChIJufK7txRlQTQRv8NViFy5OfQ",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣北竿鄉塘岐村249號"
+ }
+]

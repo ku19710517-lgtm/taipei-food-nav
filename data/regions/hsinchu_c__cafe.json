@@ -1,0 +1,275 @@
+[
+ {
+  "name": "somewhere cafe",
+  "rating": 4.6,
+  "reviews": 576,
+  "lat": 24.8101773,
+  "lng": 120.97804909999999,
+  "hex": "0x346835755af5c2e5:0x6aff6eba5ce1fbcb",
+  "pid": "ChIJ5cL1WnU1aDQRy_vhXLpu_2o",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹市東區復中里中央路310號"
+ },
+ {
+  "name": "自然產販豆所 coffee & roaster (無訂位／營業時間依IG為主)",
+  "rating": 4.8,
+  "reviews": 1361,
+  "lat": 24.8065812,
+  "lng": 120.9651638,
+  "hex": "0x3468372281e586a7:0xd82fd76d2b8809d9",
+  "pid": "ChIJp4blgSI3aDQR2QmIK23XL9g",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "新竹市北區仁德里長安街79號"
+ },
+ {
+  "name": "洞心咖啡廳",
+  "rating": 4.8,
+  "reviews": 418,
+  "lat": 24.795053499999998,
+  "lng": 120.9779442,
+  "hex": "0x346835470d9533ff:0x6521289360a11af7",
+  "pid": "ChIJ_zOVDUc1aDQR9xqhYJMoIWU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹市東區建華里学府路61巷5-1號"
+ },
+ {
+  "name": "FOXLOVE COFFEE 咖啡廳",
+  "rating": 4.9,
+  "reviews": 1077,
+  "lat": 24.7975516,
+  "lng": 120.9621578,
+  "hex": "0x346835032a49066f:0x98905eb83797da46",
+  "pid": "ChIJbwZJKgM1aDQRRtqXN7hekJg",
+  "cats": [
+   "咖啡店",
+   "輕食餐廳",
+   "無酒精飲料店"
+  ],
+  "addr": "新竹市北區台溪里林森路281號"
+ },
+ {
+  "name": "Hidden off",
+  "rating": 4.7,
+  "reviews": 1652,
+  "lat": 24.8079581,
+  "lng": 120.9668323,
+  "hex": "0x346835b18c4a84ef:0x169d90e5e1609a9a",
+  "pid": "ChIJ74RKjLE1aDQRmppg4eWQnRY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹市北區建興街13號"
+ },
+ {
+  "name": "23 Coffee Roasters Dongda「無訂位服務」",
+  "rating": 4.5,
+  "reviews": 640,
+  "lat": 24.809752399999997,
+  "lng": 120.97111869999999,
+  "hex": "0x34683566403c2a0f:0x7c317eb4c851ed2d",
+  "pid": "ChIJDyo8QGY1aDQRLe1RyLR-MXw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹市東區錦華里東大路一段196號"
+ },
+ {
+  "name": "那家咖啡館｜冰滴．手沖專売",
+  "rating": 4.8,
+  "reviews": 3504,
+  "lat": 24.803297,
+  "lng": 120.966478,
+  "hex": "0x3468355acbc5f393:0xc49a4436ad3b9531",
+  "pid": "ChIJk_PFy1o1aDQRMZU7rTZEmsQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹市北區關帝里西門街1號３樓"
+ },
+ {
+  "name": "臺階咖啡Stage Café",
+  "rating": 4.7,
+  "reviews": 638,
+  "lat": 24.8141645,
+  "lng": 120.9681069,
+  "hex": "0x346835c704c0cde5:0x9bf0af7ff3d2dde",
+  "pid": "ChIJ5c3ABMc1aDQR3i09__cKvwk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹市北區光田里經國路一段838巷4號"
+ },
+ {
+  "name": "墨咖啡 INK COFFEE",
+  "rating": 4.5,
+  "reviews": 4819,
+  "lat": 24.799274,
+  "lng": 120.96433379999999,
+  "hex": "0x34683594addad9dd:0xc3c5505321b1caf5",
+  "pid": "ChIJ3dnarZQ1aDQR9cqxIVNQxcM",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹市東區福德里林森路180號"
+ },
+ {
+  "name": "貳參咖啡二店",
+  "rating": 4.5,
+  "reviews": 500,
+  "lat": 24.8097964,
+  "lng": 120.9711931,
+  "hex": "0x3468359580b85d11:0x5f5190d6fbf646c9",
+  "pid": "ChIJEV24gJU1aDQRyUb2-9aQUV8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹市東區錦華里東大路一段196號"
+ },
+ {
+  "name": "Deja vu即視感咖啡店",
+  "rating": 4.5,
+  "reviews": 1346,
+  "lat": 24.803045899999997,
+  "lng": 120.9755713,
+  "hex": "0x3468354075169c77:0xca0ac8f2bc736a18",
+  "pid": "ChIJd5wWdUA1aDQRGGpzvPLICso",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹市東區公園里東大路一段37號"
+ },
+ {
+  "name": "Oaf coffee stand",
+  "rating": 4.9,
+  "reviews": 461,
+  "lat": 24.810009299999997,
+  "lng": 120.9777103,
+  "hex": "0x346835d26f2bc0f3:0x12bc53dc9c113eb2",
+  "pid": "ChIJ88Arb9I1aDQRsj4RnNxTvBI",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "外帶咖啡專賣店",
+   "咖啡批發商"
+  ],
+  "addr": "新竹市東區復中里中央路294號"
+ },
+ {
+  "name": "貳參咖啡-西門店",
+  "rating": 4.7,
+  "reviews": 4639,
+  "lat": 24.801119,
+  "lng": 120.96261559999999,
+  "hex": "0x34683594e5995683:0xbfa69249c8f926c6",
+  "pid": "ChIJg1aZ5ZQ1aDQRxib5yEmSpr8",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹市北區西門街152號"
+ },
+ {
+  "name": "波藤甜點",
+  "rating": 4.8,
+  "reviews": 795,
+  "lat": 24.805737699999998,
+  "lng": 120.9620891,
+  "hex": "0x346835ecb62f1e25:0x86d57201f603cd0b",
+  "pid": "ChIJJR4vtuw1aDQRC80D9gFy1YY",
+  "cats": [
+   "甜品店",
+   "咖啡店"
+  ],
+  "addr": "新竹市北區潛園里北大路323號"
+ },
+ {
+  "name": "我的悠閒時光下午茶",
+  "rating": 4.8,
+  "reviews": 252,
+  "lat": 24.7977524,
+  "lng": 120.95947989999999,
+  "hex": "0x3468354fe1a96729:0xeefbb622ae55a5f1",
+  "pid": "ChIJKWep4U81aDQR8aVVriK2--4",
+  "cats": [
+   "咖啡店",
+   "午餐餐廳"
+  ],
+  "addr": "新竹市北區育英里育英路49巷1號"
+ },
+ {
+  "name": "一想一響咖啡",
+  "rating": 4.2,
+  "reviews": 3575,
+  "lat": 24.8085247,
+  "lng": 120.97893069999999,
+  "hex": "0x346835dbaa841117:0xc500923497bd720e",
+  "pid": "ChIJFxGEqts1aDQRDnK9lzSSAMU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹市東區三民里民生路58巷8號"
+ },
+ {
+  "name": "Jiumu Coffee Roasters九慕咖啡",
+  "rating": 4.5,
+  "reviews": 3098,
+  "lat": 24.8049455,
+  "lng": 120.97012649999999,
+  "hex": "0x346835c18285d5ef:0xa81f78014251a6b1",
+  "pid": "ChIJ79WFgsE1aDQRsaZRQgF4H6g",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "咖啡批發商",
+   "蒸餾咖啡吧",
+   "酒吧"
+  ],
+  "addr": "新竹市東區中正里中正路60號"
+ },
+ {
+  "name": "微生咖啡",
+  "rating": 4.4,
+  "reviews": 6266,
+  "lat": 24.8073311,
+  "lng": 120.974516,
+  "hex": "0x346835d10b40b093:0x2a7beb57a247a870",
+  "pid": "ChIJk7BAC9E1aDQRcKhHolfreyo",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹市東區民權路111巷23號"
+ },
+ {
+  "name": "hsïa (café) 夏．咖啡",
+  "rating": 4.5,
+  "reviews": 853,
+  "lat": 24.8093452,
+  "lng": 120.9695048,
+  "hex": "0x3468350017280391:0x4d20fa48a777c04b",
+  "pid": "ChIJkQMoFwA1aDQRS8B3p0j6IE0",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "新竹市東區親仁里仁愛街103號"
+ },
+ {
+  "name": "寶地咖啡甜點店 ⛁ Baodi Coffee Bar",
+  "rating": 4.5,
+  "reviews": 1806,
+  "lat": 24.804561,
+  "lng": 120.9680624,
+  "hex": "0x346835230aa2bb0f:0xc30792d1b7d0389d",
+  "pid": "ChIJD7uiCiM1aDQRnTjQt9GSB8M",
+  "cats": [
+   "咖啡店",
+   "甜品店"
+  ],
+  "addr": "新竹市東區東門里東前街18號"
+ }
+]

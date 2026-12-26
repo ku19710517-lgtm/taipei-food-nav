@@ -1,0 +1,273 @@
+[
+ {
+  "name": "真涮吃到飽火鍋（總部）",
+  "rating": 4.8,
+  "reviews": 3838,
+  "lat": 24.835090899999997,
+  "lng": 121.0120872,
+  "hex": "0x346837ec31579417:0xc489f8a77723a7dd",
+  "pid": "ChIJF5RXMew3aDQR3acjd6f4icQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹縣竹北市竹仁里中正東路307號"
+ },
+ {
+  "name": "山城海鍋物",
+  "rating": 4.8,
+  "reviews": 543,
+  "lat": 24.8354109,
+  "lng": 121.01828769999999,
+  "hex": "0x34683703402c5eab:0x62a371bc857d453f",
+  "pid": "ChIJq14sQAM3aDQRP0V9hbxxo2I",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹縣竹北市竹仁里中正東路58號"
+ },
+ {
+  "name": "漢朝鍋物",
+  "rating": 4.7,
+  "reviews": 802,
+  "lat": 24.8167832,
+  "lng": 121.0208577,
+  "hex": "0x346837c0c8ce58a7:0x248dc18ebcdd2445",
+  "pid": "ChIJp1jOyMA3aDQRRSTdvI7BjSQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹縣竹北市鹿場里成功八路231號"
+ },
+ {
+  "name": "同樂食鍋竹北自強店（最後收客21:30）",
+  "rating": 4.8,
+  "reviews": 5111,
+  "lat": 24.815894,
+  "lng": 121.02535839999999,
+  "hex": "0x34683706ec5c7c05:0x61642f1aba6726f8",
+  "pid": "ChIJBXxc7AY3aDQR-CZnuhovZGE",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹縣竹北市鹿場里自強南路111號"
+ },
+ {
+  "name": "沐府.Nabemono-龍山店",
+  "rating": 4.9,
+  "reviews": 4187,
+  "lat": 24.7903445,
+  "lng": 121.0105329,
+  "hex": "0x34683777e784b859:0x44d0d05b28ad178c",
+  "pid": "ChIJWbiE53c3aDQRjBetKFvQ0EQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹市東區龍山里龍山西路66號"
+ },
+ {
+  "name": "滾滾風居GUNGUN FONDUE",
+  "rating": 4.8,
+  "reviews": 2101,
+  "lat": 24.82403,
+  "lng": 121.0260256,
+  "hex": "0x346837d8b06ac16f:0x2cbaa41cba610c66",
+  "pid": "ChIJb8FqsNg3aDQRZgxhuhykuiw",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹縣竹北市十興里勝利五路50號"
+ },
+ {
+  "name": "狂一鍋－竹北自強店－鹹香湯頭專門店",
+  "rating": 4.7,
+  "reviews": 1745,
+  "lat": 24.814314099999997,
+  "lng": 121.02364779999999,
+  "hex": "0x346837c4fc1c8435:0xc745b51f04fea713",
+  "pid": "ChIJNYQc_MQ3aDQRE6f-BB-1Rcc",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹縣竹北市鹿場里自強南路220號2樓"
+ },
+ {
+  "name": "築間鍋物燒肉放題 竹北享平方店",
+  "rating": 4.5,
+  "reviews": 651,
+  "lat": 24.8188908,
+  "lng": 121.02715939999999,
+  "hex": "0x34683702f5378d51:0x6e49320db97a9f03",
+  "pid": "ChIJUY039QI3aDQRA596uQ0ySW4",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹縣竹北市鹿場里自強南路36號2樓"
+ },
+ {
+  "name": "堺坊 ShabuShabu 有機農場-竹北火鍋 餐廳",
+  "rating": 4.9,
+  "reviews": 13111,
+  "lat": 24.8317421,
+  "lng": 121.00751969999999,
+  "hex": "0x346836947e0f69b7:0x49e07d7f1cb2637a",
+  "pid": "ChIJt2kPfpQ2aDQRemOyHH994Ek",
+  "cats": [
+   "火鍋餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "新竹縣竹北市北崙里光明二街79號"
+ },
+ {
+  "name": "沐府.Nabemono-高鐵店",
+  "rating": 4.9,
+  "reviews": 1632,
+  "lat": 24.806071799999998,
+  "lng": 121.03434689999999,
+  "hex": "0x346837004ac42333:0x514319f7dc73f700",
+  "pid": "ChIJMyPESgA3aDQRAPdz3PcZQ1E",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹縣竹北市東平里六家一路二段90號"
+ },
+ {
+  "name": "提鼎精緻鍋物-竹北人氣鍋物|特色鍋物|台式火鍋|必吃火鍋|聚餐餐廳|在地推薦火鍋|必吃涮涮鍋|精緻鍋物",
+  "rating": 4.6,
+  "reviews": 346,
+  "lat": 24.799318799999998,
+  "lng": 121.0434978,
+  "hex": "0x3468370d98f7fab7:0xf39ad8b2a70ac588",
+  "pid": "ChIJt_r3mA03aDQRiMUKp7LYmvM",
+  "cats": [
+   "火鍋餐廳",
+   "海鮮餐廳",
+   "涮涮鍋餐廳",
+   "台灣餐廳"
+  ],
+  "addr": "新竹縣竹北市隘口里 堤頂街 18號"
+ },
+ {
+  "name": "大湖口石頭火鍋城",
+  "rating": 4.6,
+  "reviews": 474,
+  "lat": 24.8929457,
+  "lng": 121.04157989999999,
+  "hex": "0x3468312187222c47:0xe582356b4deac27b",
+  "pid": "ChIJRywihyExaDQRe8LqTWs1guU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹縣湖口鄉中山路一段508號"
+ },
+ {
+  "name": "校長鍋物",
+  "rating": 4.8,
+  "reviews": 797,
+  "lat": 24.814414199999998,
+  "lng": 121.02424219999999,
+  "hex": "0x34683729963286eb:0x82c2e1d93c5b5e64",
+  "pid": "ChIJ64Yylik3aDQRZF5bPNnhwoI",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "新竹縣竹北市鹿場里自強南路169號"
+ },
+ {
+  "name": "玖享聚·鍋物/美食餐廳",
+  "rating": 4.7,
+  "reviews": 1472,
+  "lat": 24.827909,
+  "lng": 121.0277531,
+  "hex": "0x3468372226b705c3:0x62b727adc2e93ea6",
+  "pid": "ChIJwwW3JiI3aDQRpj7pwq0nt2I",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹縣竹北市北興里勝利十二街80號"
+ },
+ {
+  "name": "炊煙鍋物-竹北成功店",
+  "rating": 4.9,
+  "reviews": 880,
+  "lat": 24.8156848,
+  "lng": 121.0213198,
+  "hex": "0x346837036f235d89:0xa8fff1fb7142cb14",
+  "pid": "ChIJiV0jbwM3aDQRFMtCcfvx_6g",
+  "cats": [
+   "火鍋餐廳",
+   "自助餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "新竹縣竹北市成功十街58號"
+ },
+ {
+  "name": "深紅海鮮鍋物 新竹竹北店 活體現撈專門",
+  "rating": 4.7,
+  "reviews": 2958,
+  "lat": 24.8311043,
+  "lng": 121.01025759999999,
+  "hex": "0x3468376193f45f5f:0x15038483de64e829",
+  "pid": "ChIJX1_0k2E3aDQRKehk3oOEAxU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹縣竹北市文化里文喜街13號"
+ },
+ {
+  "name": "初十火鍋",
+  "rating": 4.7,
+  "reviews": 385,
+  "lat": 24.8130977,
+  "lng": 121.02137289999999,
+  "hex": "0x3468376c4b59d449:0xb33090053697dc30",
+  "pid": "ChIJSdRZS2w3aDQRMNyXNgWQMLM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹縣竹北市鹿場里成功十二街20號"
+ },
+ {
+  "name": "五鮮級2.0自助吧吃到飽 竹北環北店",
+  "rating": 4.5,
+  "reviews": 1018,
+  "lat": 24.83657,
+  "lng": 120.9974031,
+  "hex": "0x34683774bf8703c9:0xc2edd90363cfb468",
+  "pid": "ChIJyQOHv3Q3aDQRaLTPYwPZ7cI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹縣竹北市新國里環北路五段275號"
+ },
+ {
+  "name": "深深蔓逸品鍋物 博愛店",
+  "rating": 4.5,
+  "reviews": 1468,
+  "lat": 24.8339312,
+  "lng": 121.0068742,
+  "hex": "0x346837b5bba95109:0x5d9d87cb28a06c0d",
+  "pid": "ChIJCVGpu7U3aDQRDWygKMuHnV0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "新竹縣竹北市北崙里博愛街265號"
+ },
+ {
+  "name": "嗑肉石鍋-竹北莊敬店(二代店)",
+  "rating": 4.7,
+  "reviews": 2951,
+  "lat": 24.8279498,
+  "lng": 121.02920809999999,
+  "hex": "0x3468378d30281c53:0xefbfe3059119c9c3",
+  "pid": "ChIJUxwoMI03aDQRw8kZkQXjv-8",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "新竹縣竹北市北興里莊敬五街243號"
+ }
+]

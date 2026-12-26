@@ -1,0 +1,282 @@
+[
+ {
+  "name": "汶傳統米食坊",
+  "rating": 4.8,
+  "reviews": 1077,
+  "lat": 23.9628871,
+  "lng": 120.9641565,
+  "hex": "0x3468d9ce6f258277:0x578ac55dabfe677",
+  "pid": "ChIJd4Ilb87ZaDQRd-a_2lWseAU",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "南投縣埔里鎮清新里河南路No. 241號"
+ },
+ {
+  "name": "蘇媽媽湯圓",
+  "rating": 4.1,
+  "reviews": 12055,
+  "lat": 23.9667097,
+  "lng": 120.9628264,
+  "hex": "0x3468d9a22696671d:0x677e7387774d8852",
+  "pid": "ChIJHWeWJqLZaDQRUohNd4dzfmc",
+  "cats": [
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮薰化里中山路三段118號"
+ },
+ {
+  "name": "有麵子麵館",
+  "rating": 4.8,
+  "reviews": 839,
+  "lat": 23.970525799999997,
+  "lng": 120.9679668,
+  "hex": "0x3468d9ab8ce3461f:0x78fae1ba8517de18",
+  "pid": "ChIJH0bjjKvZaDQRGN4Xhbrh-ng",
+  "cats": [
+   "中式麵食店",
+   "台灣餐廳"
+  ],
+  "addr": "南投縣埔里鎮北門里北環路216號"
+ },
+ {
+  "name": "阿開肉圓埔里創始店",
+  "rating": 4.3,
+  "reviews": 2026,
+  "lat": 23.961783099999998,
+  "lng": 120.9679166,
+  "hex": "0x3468d999cbb53ae1:0x88a5f8870e49c524",
+  "pid": "ChIJ4Tq1y5nZaDQRJMVJDof4pYg",
+  "cats": [
+   "餐廳",
+   "小食/零食吧"
+  ],
+  "addr": "南投縣埔里鎮同聲里南盛街41號"
+ },
+ {
+  "name": "埔里施家肉丸",
+  "rating": 4.3,
+  "reviews": 1297,
+  "lat": 23.9619645,
+  "lng": 120.969528,
+  "hex": "0x3468d99991aa4517:0xf10bc8f46e3b4fd0",
+  "pid": "ChIJF0WqkZnZaDQR0E87bvTIC_E",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "南投縣埔里鎮東門里民富路26號"
+ },
+ {
+  "name": "小醬.古早麵.臭豆腐",
+  "rating": 4.7,
+  "reviews": 3413,
+  "lat": 23.9645184,
+  "lng": 120.9684671,
+  "hex": "0x3468d9993d0bb4a7:0xd75ba46a1533a110",
+  "pid": "ChIJp7QLPZnZaDQREKEzFWqkW9c",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮東門里東榮路147號"
+ },
+ {
+  "name": "南投埔里張蒸餃大王 美食小吃",
+  "rating": 4.3,
+  "reviews": 659,
+  "lat": 23.9623852,
+  "lng": 120.9677487,
+  "hex": "0x3468d99900000001:0x4edc2419382369f7",
+  "pid": "ChIJAQAAAJnZaDQR92kjOBkk3E4",
+  "cats": [
+   "餃子店"
+  ],
+  "addr": "南投縣埔里鎮東華路與號第三夜市中間"
+ },
+ {
+  "name": "游記扣仔嗲",
+  "rating": 4.4,
+  "reviews": 1264,
+  "lat": 23.9600661,
+  "lng": 120.96781349999999,
+  "hex": "0x3468d99779e5edc1:0xfef023104c11679b",
+  "pid": "ChIJwe3leZfZaDQRm2cRTBAj8P4",
+  "cats": [
+   "海鮮餐廳"
+  ],
+  "addr": "南投縣埔里鎮同聲里隆生路80號"
+ },
+ {
+  "name": "阿甲肉丸（當日限量賣完為止）",
+  "rating": 4.4,
+  "reviews": 1606,
+  "lat": 23.966686499999998,
+  "lng": 120.96703529999999,
+  "hex": "0x3468d99f2f781c73:0xb5f1dfc6afa461d5",
+  "pid": "ChIJcxx4L5_ZaDQR1WGkr8bf8bU",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "南投縣埔里鎮西門里西安路一段149號"
+ },
+ {
+  "name": "埔里美食 家味香客家廚房",
+  "rating": 4.6,
+  "reviews": 2200,
+  "lat": 23.978606,
+  "lng": 120.992549,
+  "hex": "0x3468d9a1ef3b49f1:0x5e034268b4dd4b87",
+  "pid": "ChIJ8Uk776HZaDQRh0vdtGhCA14",
+  "cats": [
+   "客家菜館",
+   "亞洲菜餐廳",
+   "中菜館",
+   "餐廳",
+   "台灣餐廳"
+  ],
+  "addr": "南投縣埔里鎮蜈蚣里中山路一段237-8號"
+ },
+ {
+  "name": "胡國雄古早麵",
+  "rating": 3.9,
+  "reviews": 11738,
+  "lat": 23.970657799999998,
+  "lng": 120.9666481,
+  "hex": "0x3468d9a1ef0728ef:0x2c36f18581644d62",
+  "pid": "ChIJ7ygH76HZaDQRYk1kgYXxNiw",
+  "cats": [
+   "麵店",
+   "餐廳"
+  ],
+  "addr": "南投縣埔里鎮西門里仁愛路319號"
+ },
+ {
+  "name": "阿英越南小吃",
+  "rating": 4.5,
+  "reviews": 463,
+  "lat": 23.8980851,
+  "lng": 120.9352127,
+  "hex": "0x3468d7ac04d9dedb:0xafae2b449378137b",
+  "pid": "ChIJ297ZBKzXaDQRexN4k0Qrrq8",
+  "cats": [
+   "越南餐廳"
+  ],
+  "addr": "南投縣魚池鄉魚池村魚池街523號"
+ },
+ {
+  "name": "亞標小吃部",
+  "rating": 4.3,
+  "reviews": 2924,
+  "lat": 23.9629099,
+  "lng": 120.9629811,
+  "hex": "0x3468d9a2c15cf799:0x8eb64c6f6700100c",
+  "pid": "ChIJmfdcwaLZaDQRDBAAZ29Mto4",
+  "cats": [
+   "中式麵食店",
+   "麵店"
+  ],
+  "addr": "南投縣埔里鎮清新里育英街13號"
+ },
+ {
+  "name": "【山園小棧】在地人飯麵/便當",
+  "rating": 4.8,
+  "reviews": 871,
+  "lat": 23.942594999999997,
+  "lng": 120.9290084,
+  "hex": "0x3468d826753c080b:0x1ed5b8875ae518e4",
+  "pid": "ChIJCwg8dSbYaDQR5BjlWoe41R4",
+  "cats": [
+   "餐廳",
+   "食堂與定食餐廳",
+   "雞肉料理餐廳",
+   "雞翼餐廳",
+   "中式麵食店",
+   "炸雞外帶",
+   "中菜館",
+   "外送速遞餐廳",
+   "素食餐廳"
+  ],
+  "addr": "南投縣埔里鎮桃米里桃米路33之1號山園小棧"
+ },
+ {
+  "name": "國宴小吃(肉燥曾)",
+  "rating": 4.2,
+  "reviews": 674,
+  "lat": 23.8968171,
+  "lng": 120.93781419999999,
+  "hex": "0x3468d7abc0c87dd9:0xc78e9bc3229c161d",
+  "pid": "ChIJ2X3IwKvXaDQRHRacIsObjsc",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "南投縣魚池鄉魚池村魚池街336號"
+ },
+ {
+  "name": "麻吉鹹湯圓｜滷肉飯、乾麵、餛飩湯麵。埔里小吃",
+  "rating": 4.8,
+  "reviews": 220,
+  "lat": 23.963705299999997,
+  "lng": 120.9659332,
+  "hex": "0x3468d9474b0533f3:0x6d695756bcf7da63",
+  "pid": "ChIJ8zMFS0fZaDQRY9r3vFZXaW0",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "南投縣埔里鎮南門里南盛街158號"
+ },
+ {
+  "name": "普里鹹油條(埔里旗艦總店）",
+  "rating": 4.4,
+  "reviews": 3479,
+  "lat": 23.9598571,
+  "lng": 120.9703607,
+  "hex": "0x3468d990ab02593b:0x9d02eab412233c0e",
+  "pid": "ChIJO1kCq5DZaDQRDjwjErTqAp0",
+  "cats": [
+   "早餐店",
+   "台灣餐廳"
+  ],
+  "addr": "南投縣埔里鎮杷城里南興街9之10號"
+ },
+ {
+  "name": "好厝邊小吃，埔里在地美食",
+  "rating": 4.8,
+  "reviews": 165,
+  "lat": 23.9679303,
+  "lng": 120.9525955,
+  "hex": "0x3468d9dcfcf25865:0x92beb94375586501",
+  "pid": "ChIJZVjy_NzZaDQRAWVYdUO5vpI",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "南投縣埔里鎮大城里南安路767號"
+ },
+ {
+  "name": "紅美小吃部",
+  "rating": 4.7,
+  "reviews": 792,
+  "lat": 23.954560299999997,
+  "lng": 120.9789392,
+  "hex": "0x3468d9bb94efd0cf:0x5c5189306ab911cf",
+  "pid": "ChIJz9DvlLvZaDQRzxG5ajCJUVw",
+  "cats": [
+   "越南餐廳",
+   "中菜館"
+  ],
+  "addr": "南投縣埔里鎮慈恩街209號"
+ },
+ {
+  "name": "阿成小吃",
+  "rating": 4.5,
+  "reviews": 675,
+  "lat": 24.0394038,
+  "lng": 120.85517449999999,
+  "hex": "0x3469212b784eb975:0xb3c500c633c4405f",
+  "pid": "ChIJdblOeCshaTQRX0DEM8YAxbM",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "南投縣國姓鄉國姓村中興路241號"
+ }
+]

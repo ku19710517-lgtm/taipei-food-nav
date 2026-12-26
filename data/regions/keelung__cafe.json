@@ -1,0 +1,257 @@
+[
+ {
+  "name": "Dreamers Coffee Roasters 基隆店",
+  "rating": 4.6,
+  "reviews": 580,
+  "lat": 25.131435,
+  "lng": 121.7444543,
+  "hex": "0x345d4fd0d625bf0f:0x7af84d5e4010b6b0",
+  "pid": "ChIJD78l1tBPXTQRsLYQQF5N-Ho",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市中正區信一路181號義一路側門入口1樓"
+ },
+ {
+  "name": "萬祝號",
+  "rating": 4.7,
+  "reviews": 3845,
+  "lat": 25.149915999999997,
+  "lng": 121.7649974,
+  "hex": "0x345d4f3a60e8ed39:0x2cea92012e8aa39",
+  "pid": "ChIJOe3oYDpPXTQROaroEiCpzgI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市中正區中濱里中正路560號"
+ },
+ {
+  "name": "拾壹咖啡",
+  "rating": 4.9,
+  "reviews": 249,
+  "lat": 25.127009599999997,
+  "lng": 121.7478728,
+  "hex": "0x345d4ff9ddb73dff:0x7e95875f1ef026e0",
+  "pid": "ChIJ_z233flPXTQR4CbwHl-HlX4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市仁愛區智仁里仁二路119巷8號"
+ },
+ {
+  "name": "四季喫茶店｜Sukui Café",
+  "rating": 4.8,
+  "reviews": 1264,
+  "lat": 25.127734099999998,
+  "lng": 121.7451789,
+  "hex": "0x345d4f582336da0b:0xccf8a2c344074907",
+  "pid": "ChIJC9o2I1hPXTQRB0kHRMOi-Mw",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "基隆市仁愛區忠勇里愛五路6巷2號"
+ },
+ {
+  "name": "Yaong Caffe & YNV",
+  "rating": 4.9,
+  "reviews": 2588,
+  "lat": 25.1288044,
+  "lng": 121.7426498,
+  "hex": "0x345d4f9c155cf0b1:0x8de157ece5585058",
+  "pid": "ChIJsfBcFZxPXTQRWFBY5exX4Y0",
+  "cats": [
+   "咖啡店",
+   "貓咪咖啡廳",
+   "時裝配飾店"
+  ],
+  "addr": "基隆市仁愛區仁德里仁三路68號2樓"
+ },
+ {
+  "name": "隱山所",
+  "rating": 4.8,
+  "reviews": 2749,
+  "lat": 25.1231942,
+  "lng": 121.7354036,
+  "hex": "0x345d4fb693469d99:0x87b6bfd1d313b49e",
+  "pid": "ChIJmZ1Gk7ZPXTQRnrQT09G_toc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市仁愛區書院里獅球路48巷116號"
+ },
+ {
+  "name": "波隆咖啡 BOLONG CAFE",
+  "rating": 4.9,
+  "reviews": 382,
+  "lat": 25.1401532,
+  "lng": 121.7394111,
+  "hex": "0x345d4f3e2f18ff2d:0x895d5993bf42c62",
+  "pid": "ChIJLf8YLz5PXTQRYiz0O5nVlQg",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠",
+   "甜品餐廳"
+  ],
+  "addr": "基隆市中山區仁正里中山二路99號"
+ },
+ {
+  "name": "A.J.C Cafe(營業時間詳見粉絲專頁）",
+  "rating": 4.9,
+  "reviews": 457,
+  "lat": 25.1290081,
+  "lng": 121.73956899999999,
+  "hex": "0x345d4f4ee8c8a0db:0xdec374d25fea0489",
+  "pid": "ChIJ26DI6E5PXTQRiQTqX9J0w94",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市仁愛區明德里忠三路45號2樓"
+ },
+ {
+  "name": "三奇壹號咖啡館&築甜製菓 (基隆好食城店)",
+  "rating": 4.6,
+  "reviews": 1339,
+  "lat": 25.1334308,
+  "lng": 121.74449999999999,
+  "hex": "0x345d4ff115ea920f:0xe007740ec77cdd3e",
+  "pid": "ChIJD5LqFfFPXTQRPt18xw50B-A",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市中正區港通里中正路3號2F-候船室AREA-A基隆好食城2樓"
+ },
+ {
+  "name": "café clay 就日",
+  "rating": 4.8,
+  "reviews": 634,
+  "lat": 25.1303883,
+  "lng": 121.74036819999999,
+  "hex": "0x345d4f0a659a8489:0xcacd2f91edb53a54",
+  "pid": "ChIJiYSaZQpPXTQRVDq17ZEvzco",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市仁愛區孝二路93巷1號3樓"
+ },
+ {
+  "name": "After5步驟六基隆店",
+  "rating": 4.7,
+  "reviews": 1420,
+  "lat": 25.131499599999998,
+  "lng": 121.75133779999999,
+  "hex": "0x345d4f003220e5df:0xdeab6b3f5454ab13",
+  "pid": "ChIJ3-UgMgBPXTQRE6tUVD9rq94",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市信義區仁義里義六路67巷1號"
+ },
+ {
+  "name": "NONNONSAID CAFE/儂儂說甜點專門店",
+  "rating": 4.9,
+  "reviews": 1838,
+  "lat": 25.1242366,
+  "lng": 121.7429895,
+  "hex": "0x345d4fd618805f3f:0x6b1f11a85a4e0caf",
+  "pid": "ChIJP1-AGNZPXTQRrwxOWqgRH2s",
+  "cats": [
+   "咖啡店",
+   "早午餐餐廳",
+   "甜品店"
+  ],
+  "addr": "基隆市仁愛區誠仁里南榮路163號"
+ },
+ {
+  "name": "喜舍咖啡",
+  "rating": 4.9,
+  "reviews": 401,
+  "lat": 25.152121899999997,
+  "lng": 121.7701271,
+  "hex": "0x345d4ffcc050222d:0xdcfd421acc2d1ce9",
+  "pid": "ChIJLSJQwPxPXTQR6RwtzBpC_dw",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "基隆市中正區正濱里正濱路1-2號"
+ },
+ {
+  "name": "啾啾咖啡",
+  "rating": 4.6,
+  "reviews": 4166,
+  "lat": 25.1641683,
+  "lng": 121.7072393,
+  "hex": "0x345d4c2c590f9bff:0x66af71b96f4a3e8",
+  "pid": "ChIJ_5sPWSxMXTQR6KP0lhv3agY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市安樂區內寮里湖海路二段101號"
+ },
+ {
+  "name": "貓町珈琲 Cattown : Coffee Stand （WiFi free 週日只提供咖啡）",
+  "rating": 4.6,
+  "reviews": 1849,
+  "lat": 25.1305153,
+  "lng": 121.74545359999999,
+  "hex": "0x345d4e3e25d2b15d:0x406bab364aa4cb85",
+  "pid": "ChIJXbHSJT5OXTQRhcukSjara0A",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市中正區德義里義二路2巷4號"
+ },
+ {
+  "name": "渡邊珈琲製造所",
+  "rating": 4.6,
+  "reviews": 1743,
+  "lat": 25.1296447,
+  "lng": 121.74756789999999,
+  "hex": "0x345d4f8186040601:0xdb107439261bd0e3",
+  "pid": "ChIJAQYEhoFPXTQR49AbJjl0ENs",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市信義區仁壽里義三路4巷23號"
+ },
+ {
+  "name": "夏隆咖啡 Shalom Cafe",
+  "rating": 4.6,
+  "reviews": 1325,
+  "lat": 25.131655499999997,
+  "lng": 121.7515734,
+  "hex": "0x345d4e47982470f1:0x52d2eb54ec831a85",
+  "pid": "ChIJ8XAkmEdOXTQRhRqD7FTr0lI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市信義區仁義里義六路38號"
+ },
+ {
+  "name": "橡果",
+  "rating": 4.8,
+  "reviews": 1473,
+  "lat": 25.1302709,
+  "lng": 121.74081559999999,
+  "hex": "0x345d4f66d64a4e55:0xbd9b223dae4285d8",
+  "pid": "ChIJVU5K1mZPXTQR2IVCrj0im70",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市仁愛區新店里孝二路98號"
+ },
+ {
+  "name": "海恩咖啡 自家焙煎🎨",
+  "rating": 4.9,
+  "reviews": 505,
+  "lat": 25.1292244,
+  "lng": 121.7504307,
+  "hex": "0x345d4ff6c085aec3:0x1a22ddbd91fd17ff",
+  "pid": "ChIJw66FwPZPXTQR_xf9kb3dIho",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "基隆市信義區仁義里信一路96巷11號1樓"
+ }
+]

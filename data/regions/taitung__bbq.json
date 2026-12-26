@@ -1,0 +1,256 @@
+[
+ {
+  "name": "燒肉MEN -YAKINIKU.MEN ⎥日式燒肉⎪台東餐廳⎪生日優惠 | 推薦餐廳 | 親子友善 |",
+  "rating": 4.7,
+  "reviews": 973,
+  "lat": 22.762159699999998,
+  "lng": 121.1430055,
+  "hex": "0x346fb946d96afd89:0xfd3e011581a88368",
+  "pid": "ChIJif1q2Ua5bzQRaIOogRUBPv0",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺東縣臺東市台東市更生路410號"
+ },
+ {
+  "name": "屋賀爺燒肉餐廳(台東美食總店)",
+  "rating": 4.9,
+  "reviews": 4963,
+  "lat": 22.7563981,
+  "lng": 121.152473,
+  "hex": "0x346fb99327aae7ed:0x8d327a8838725755",
+  "pid": "ChIJ7eeqJ5O5bzQRVVdyOIh6Mo0",
+  "cats": [
+   "日式燒肉餐廳",
+   "餐廳"
+  ],
+  "addr": "臺東縣臺東市台東市中正路281號"
+ },
+ {
+  "name": "樂烤和牛-台東店｜台東美食｜燒烤吃到飽",
+  "rating": 4.5,
+  "reviews": 676,
+  "lat": 22.7519612,
+  "lng": 121.14865499999999,
+  "hex": "0x346fb9ae8d6e669f:0x90b70603925f5594",
+  "pid": "ChIJn2Zuja65bzQRlFVfkgMGt5A",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺東縣臺東市中山里光明路271號"
+ },
+ {
+  "name": "井碳吉炭火燒肉餐廳 ｜ 台東美食",
+  "rating": 4.9,
+  "reviews": 1261,
+  "lat": 22.7564729,
+  "lng": 121.148106,
+  "hex": "0x346fb9914e341115:0xdd913ae0e3a5be69",
+  "pid": "ChIJFRE0TpG5bzQRab6l4-A6kd0",
+  "cats": [
+   "日式燒肉餐廳",
+   "酒吧扒房",
+   "食堂與定食餐廳"
+  ],
+  "addr": "臺東縣臺東市民族里博愛路321號右半部"
+ },
+ {
+  "name": "路易奇電力公司 台東電廠",
+  "rating": 4.9,
+  "reviews": 2592,
+  "lat": 22.757190899999998,
+  "lng": 121.1480613,
+  "hex": "0x346fb9b2752e12d5:0xe8f7bcb83b2fced",
+  "pid": "ChIJ1RIudbK5bzQR7fyyg8t7jw4",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺東縣臺東市民族里博愛路362巷7號1樓"
+ },
+ {
+  "name": "炭炙郎 日式燒肉店 TANJIROU YAKINIKU",
+  "rating": 4.2,
+  "reviews": 57,
+  "lat": 22.7552484,
+  "lng": 121.14485219999999,
+  "hex": "0x346fb92d772a029d:0x6f1f4e240cd8dc33",
+  "pid": "ChIJnQIqdy25bzQRM9zYDCROH28",
+  "cats": [
+   "日式燒肉餐廳"
+  ],
+  "addr": "臺東縣臺東市民族里新生路191-2號"
+ },
+ {
+  "name": "打鐵火鍋輕燒肉",
+  "rating": 4.6,
+  "reviews": 1329,
+  "lat": 22.7566827,
+  "lng": 121.15174619999999,
+  "hex": "0x346fb93f63e1d46d:0x4d775cfc48f35b8e",
+  "pid": "ChIJbdThYz-5bzQRjlvzSPxcd00",
+  "cats": [
+   "酒吧扒房",
+   "火鍋餐廳",
+   "有機餐廳"
+  ],
+  "addr": "臺東縣臺東市文化里中山路232號"
+ },
+ {
+  "name": "金太子燒烤屋",
+  "rating": 4.7,
+  "reviews": 67,
+  "lat": 22.7605,
+  "lng": 121.13877009999999,
+  "hex": "0x346fb9570ed3ffe3:0xc16babeed89ff8d6",
+  "pid": "ChIJ4__TDle5bzQR1vif2O6ra8E",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "臺東縣臺東市中心里新生路495號"
+ },
+ {
+  "name": "會爬的牛 到府烤肉",
+  "rating": 4.5,
+  "reviews": 57,
+  "lat": 22.7559203,
+  "lng": 121.15340049999999,
+  "hex": "0x346fb95536c6cf3f:0xda33f729e3a4d252",
+  "pid": "ChIJP8_GNlW5bzQRUtKk4yn3M9o",
+  "cats": [
+   "日式串燒餐廳"
+  ],
+  "addr": "臺東縣臺東市中正里中正路262號"
+ },
+ {
+  "name": "知本炭烤店",
+  "rating": 4.5,
+  "reviews": 64,
+  "lat": 22.707201899999998,
+  "lng": 121.04996519999999,
+  "hex": "0x346fc8247cd24791:0xf12e6a3457f88337",
+  "pid": "ChIJkUfSfCTIbzQRN4P4VzRqLvE",
+  "cats": [
+   "燒烤"
+  ],
+  "addr": "臺東縣臺東市知本里知本路三段282號"
+ },
+ {
+  "name": "木木燒烤",
+  "rating": 4.3,
+  "reviews": 61,
+  "lat": 22.7602431,
+  "lng": 121.1459118,
+  "hex": "0x346fb9e2d108e529:0xe6e29df37e2662d5",
+  "pid": "ChIJKeUI0eK5bzQR1WImfvOd4uY",
+  "cats": [
+   "燒烤"
+  ],
+  "addr": "臺東縣臺東市民生里更生路278號"
+ },
+ {
+  "name": "囂ya 串燒、炸物(無固定公休，粉專公告）",
+  "rating": 4.7,
+  "reviews": 129,
+  "lat": 22.7527814,
+  "lng": 121.1512618,
+  "hex": "0x346fb9f8ada236f7:0x9c247bb8ccc17e50",
+  "pid": "ChIJ9zairfi5bzQRUH7BzLh7JJw",
+  "cats": [
+   "燒烤"
+  ],
+  "addr": "臺東縣臺東市中山里正氣路191號"
+ },
+ {
+  "name": "部落炭烤",
+  "rating": 4.3,
+  "reviews": 917,
+  "lat": 22.749312999999997,
+  "lng": 121.1519651,
+  "hex": "0x346fb93c4cb1d919:0x78b891ba46f4cff4",
+  "pid": "ChIJGdmxTDy5bzQR9M_0RrqRuHg",
+  "cats": [
+   "燒烤餐廳",
+   "餐廳"
+  ],
+  "addr": "臺東縣臺東市成功里新生路3號"
+ },
+ {
+  "name": "台東酒窩串燒",
+  "rating": 4.1,
+  "reviews": 126,
+  "lat": 22.7540013,
+  "lng": 121.1338864,
+  "hex": "0x346fb9c184137b3b:0x461661acbd5dbffa",
+  "pid": "ChIJO3sThMG5bzQR-r9dvaxhFkY",
+  "cats": [
+   "日式烤雞串餐廳"
+  ],
+  "addr": "臺東縣臺東市豐樂里正氣北路386號"
+ },
+ {
+  "name": "牛匠太郎x直火炙燒丼飯-台東店",
+  "rating": 4.7,
+  "reviews": 1551,
+  "lat": 22.7590543,
+  "lng": 121.1489306,
+  "hex": "0x346fb957bb8369f9:0x7dff8f06b5170b08",
+  "pid": "ChIJ-WmDu1e5bzQRCAsXtQaP_30",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "臺東縣臺東市民生里更生路148巷33號"
+ },
+ {
+  "name": "政恩食堂燒烤炸物",
+  "rating": 4.9,
+  "reviews": 83,
+  "lat": 22.758965399999997,
+  "lng": 121.1577416,
+  "hex": "0x346fb97c66ec28e3:0xf5ba224105985aee",
+  "pid": "ChIJ4yjsZny5bzQR7lqYBUEiuvU",
+  "cats": [
+   "燒烤"
+  ],
+  "addr": "臺東縣臺東市中華里中華路一段93號"
+ },
+ {
+  "name": "八又烤肉",
+  "rating": 4.3,
+  "reviews": 246,
+  "lat": 22.7548748,
+  "lng": 121.1525971,
+  "hex": "0x346fb949af881aa1:0xff9f05f25c14dbe8",
+  "pid": "ChIJoRqIr0m5bzQR6NsUXPIFn_8",
+  "cats": [
+   "中東烤肉店"
+  ],
+  "addr": "臺東縣臺東市中正里中華路一段376巷27號"
+ },
+ {
+  "name": "牛比蔥壽喜燒專門店-台東博愛加盟店",
+  "rating": 4.5,
+  "reviews": 1349,
+  "lat": 22.756568299999998,
+  "lng": 121.147882,
+  "hex": "0x346fb96d79c91499:0xd127fd8a06e11b2f",
+  "pid": "ChIJmRTJeW25bzQRLxvhBor9J9E",
+  "cats": [
+   "壽喜燒和日式火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市民族里博愛路400號"
+ },
+ {
+  "name": "院子大BBQ燒烤 Big Courtyard Barbecue",
+  "rating": 4.8,
+  "reviews": 1267,
+  "lat": 22.8713217,
+  "lng": 121.225962,
+  "hex": "0x346fa3a86a32b7a9:0xab01a6a6bee6e2e5",
+  "pid": "ChIJqbcyaqijbzQR5eLmvqamAas",
+  "cats": [
+   "燒烤餐廳",
+   "餐廳"
+  ],
+  "addr": "臺東縣東河鄉台11線上145.3K新東糖廠文化園區 都蘭糖廠斜對面，加油站隔壁"
+ }
+]

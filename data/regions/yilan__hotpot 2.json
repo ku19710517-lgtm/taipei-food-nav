@@ -1,0 +1,273 @@
+[
+ {
+  "name": "滿鍋 MANGUO 宜蘭火鍋餐廳",
+  "rating": 4.5,
+  "reviews": 323,
+  "lat": 24.7386712,
+  "lng": 121.75719439999999,
+  "hex": "0x3467e587474b2ca3:0x3f6258cb4f0ffb36",
+  "pid": "ChIJoyxLR4flZzQRNvsPT8tYYj8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市建業里公園路41號"
+ },
+ {
+  "name": "米樂鍋宴",
+  "rating": 4.9,
+  "reviews": 826,
+  "lat": 24.756829399999997,
+  "lng": 121.75210039999999,
+  "hex": "0x3467e5d8d4f99629:0x2f06beaf59349cf7",
+  "pid": "ChIJKZb51NjlZzQR95w0Wa--Bi8",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市南門里武營街10-1號"
+ },
+ {
+  "name": "鍋來人",
+  "rating": 4.8,
+  "reviews": 796,
+  "lat": 24.751421,
+  "lng": 121.7547446,
+  "hex": "0x3467e5409c39b915:0x96d76456577e797d",
+  "pid": "ChIJFbk5nEDlZzQRfXl-V1Zk15Y",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市和睦路團管區巷7號"
+ },
+ {
+  "name": "糧倉1號麻辣鴛鴦鍋宜蘭旗艦店",
+  "rating": 4.7,
+  "reviews": 4197,
+  "lat": 24.7561273,
+  "lng": 121.7682316,
+  "hex": "0x3467e50f1e2222fd:0x42b7f8627cd0c388",
+  "pid": "ChIJ_SIiHg_lZzQRiMPQfGL4t0I",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市延平路39-22號"
+ },
+ {
+  "name": "狂一鍋-宜蘭金東店",
+  "rating": 4.7,
+  "reviews": 725,
+  "lat": 24.752582,
+  "lng": 121.7563871,
+  "hex": "0x3467e50055440acb:0x4f1f2ccfeccfc1c5",
+  "pid": "ChIJywpEVQDlZzQRxcHP7M8sH08",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市大新里宜興路一段159號"
+ },
+ {
+  "name": "森飽火鍋自助式吃到飽",
+  "rating": 4.6,
+  "reviews": 582,
+  "lat": 24.7445932,
+  "lng": 121.74941659999999,
+  "hex": "0x3467e59348e5728d:0x17411026a8032286",
+  "pid": "ChIJjXLlSJPlZzQRhiIDqCYQQRc",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市進士里女中路二段495號"
+ },
+ {
+  "name": "富美海鮮火鍋 宜蘭店",
+  "rating": 4.4,
+  "reviews": 7926,
+  "lat": 24.7491664,
+  "lng": 121.75564109999999,
+  "hex": "0x3467e4db842fdc15:0x645ca672bb46bc7",
+  "pid": "ChIJFdwvhNvkZzQRx2u0K2fKRQY",
+  "cats": [
+   "火鍋餐廳",
+   "台灣餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市神農里宜興路一段48號"
+ },
+ {
+  "name": "SHADOW影子市集火鍋",
+  "rating": 4.2,
+  "reviews": 4426,
+  "lat": 24.710865,
+  "lng": 121.79388639999999,
+  "hex": "0x3467e59bdab02653:0x47c5311ce6df97db",
+  "pid": "ChIJUyaw2pvlZzQR25ff5hwxxUc",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣五結鄉大吉村三吉中路12號"
+ },
+ {
+  "name": "八方悦 宜蘭文化店",
+  "rating": 4.9,
+  "reviews": 1355,
+  "lat": 24.748752699999997,
+  "lng": 121.7410302,
+  "hex": "0x3467e58c0858d7e7:0xd85ebd1d12e50588",
+  "pid": "ChIJ59dYCIzlZzQRiAXlEh29Xtg",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市七結里民族路468號2樓"
+ },
+ {
+  "name": "麻辣囍室",
+  "rating": 4.8,
+  "reviews": 2208,
+  "lat": 24.7475933,
+  "lng": 121.761782,
+  "hex": "0x3467e5869909bacf:0xab26c8c430b9d32e",
+  "pid": "ChIJz7oJmYblZzQRLtO5MMTIJqs",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市東村里女中路一段315號"
+ },
+ {
+  "name": "鮮享受私藏火鍋（準確休息日詳見fb）",
+  "rating": 4.9,
+  "reviews": 818,
+  "lat": 24.743081099999998,
+  "lng": 121.7478797,
+  "hex": "0x3467e585c02f0f2f:0x98a8d1b4b2a3be32",
+  "pid": "ChIJLw8vwIXlZzQRMr6jsrTRqJg",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市擺厘里自強路178號"
+ },
+ {
+  "name": "六號糧倉精緻鍋物",
+  "rating": 4.5,
+  "reviews": 1971,
+  "lat": 24.758835599999998,
+  "lng": 121.7570131,
+  "hex": "0x3467e4d0842cbfef:0xb580a30c3ded8656",
+  "pid": "ChIJ778shNDkZzQRVobtPQyjgLU",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市小東里小東路4號"
+ },
+ {
+  "name": "老婆吃鍋",
+  "rating": 4.4,
+  "reviews": 2671,
+  "lat": 24.7540931,
+  "lng": 121.7719802,
+  "hex": "0x3467e525f0cc2e19:0xdec255681fb223ac",
+  "pid": "ChIJGS7M8CXlZzQRrCOyH2hVwt4",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市延平里環市東路二段680號"
+ },
+ {
+  "name": "熊飽鍋物涮涮鍋",
+  "rating": 4.7,
+  "reviews": 3557,
+  "lat": 24.740147099999998,
+  "lng": 121.75331,
+  "hex": "0x3467e4e5bdb4cb8b:0xd742a67af0e18613",
+  "pid": "ChIJi8u0veXkZzQRE4bh8HqmQtc",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市建業里公園路435號"
+ },
+ {
+  "name": "石大天石頭火鍋城",
+  "rating": 4.8,
+  "reviews": 210,
+  "lat": 24.7483903,
+  "lng": 121.7495639,
+  "hex": "0x3467e5006e6c67ab:0x1793538f1a7e9a07",
+  "pid": "ChIJq2dsbgDlZzQRB5p-Go9Tkxc",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市文化里復興路二段9號"
+ },
+ {
+  "name": "老先覺麻辣鍋(蔬食吃到飽)-宜蘭宜中店",
+  "rating": 4.2,
+  "reviews": 296,
+  "lat": 24.746885,
+  "lng": 121.74282629999999,
+  "hex": "0x3467e553ea867b31:0x7afbffd096a80b56",
+  "pid": "ChIJMXuG6lPlZzQRVguoltD_-3o",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館"
+  ],
+  "addr": "宜蘭縣宜蘭市思源里宜中路98號"
+ },
+ {
+  "name": "金鐤精緻鍋物",
+  "rating": 4.7,
+  "reviews": 701,
+  "lat": 24.77583,
+  "lng": 121.77905399999999,
+  "hex": "0x3467fbced0a4208d:0xa4999b6d509b4498",
+  "pid": "ChIJjSCk0M77ZzQRmESbUG2bmaQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "宜蘭縣壯圍鄉美城村大福路三段232巷18號"
+ },
+ {
+  "name": "奈良ㄧ本鍋物宜蘭店",
+  "rating": 4.7,
+  "reviews": 1016,
+  "lat": 24.761371999999998,
+  "lng": 121.7520321,
+  "hex": "0x3467e589604b3b2b:0xa1236249d6ce280",
+  "pid": "ChIJKztLYInlZzQRgOJsnSQ2Ego",
+  "cats": [
+   "火鍋餐廳",
+   "壽喜燒和日式火鍋餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市西門里同慶街37號"
+ },
+ {
+  "name": "鬼椒一番鍋｜宜蘭",
+  "rating": 4.7,
+  "reviews": 2778,
+  "lat": 24.756325999999998,
+  "lng": 121.7581249,
+  "hex": "0x3467e4da38a47a39:0x15a629aa4f739fdc",
+  "pid": "ChIJOXqkONrkZzQR3J9zT6opphU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市新民路2號"
+ },
+ {
+  "name": "十三饗鍋物(原 雙饗鍋物)",
+  "rating": 4.5,
+  "reviews": 159,
+  "lat": 24.7493318,
+  "lng": 121.7425751,
+  "hex": "0x3467e58232b3686b:0x3a62450da4eb6d0b",
+  "pid": "ChIJa2izMoLlZzQRC23rpA1FYjo",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "宜蘭縣宜蘭市泰山里民族路449號"
+ }
+]

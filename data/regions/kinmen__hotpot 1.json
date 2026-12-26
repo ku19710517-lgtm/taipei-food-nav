@@ -1,0 +1,247 @@
+[
+ {
+  "name": "鍋坊金門鍋物放題-火鍋吃到飽｜金門美食｜和牛｜酸白菜｜火鍋｜HOTPOT | KINMEN | ALLUCANEAT",
+  "rating": 4.6,
+  "reviews": 436,
+  "lat": 24.441491199999998,
+  "lng": 118.3215043,
+  "hex": "0x3414a39746bd9dd9:0x9db58de6656e3a35",
+  "pid": "ChIJ2Z29RpejFDQRNTpuZeaNtZ0",
+  "cats": [
+   "火鍋餐廳",
+   "自助餐廳"
+  ],
+  "addr": "金門縣金城鎮環島北路一段2巷29之1號"
+ },
+ {
+  "name": "養鍋YangGuo石頭涮涮鍋 金門金城店",
+  "rating": 4.7,
+  "reviews": 412,
+  "lat": 24.4419629,
+  "lng": 118.32305439999999,
+  "hex": "0x3414a3086659f48d:0x3997f60123eba831",
+  "pid": "ChIJjfRZZgijFDQRMajrIwH2lzk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "金門縣金城鎮西門里環島北路一段57號"
+ },
+ {
+  "name": "珍好味職人鍋物",
+  "rating": 4.8,
+  "reviews": 375,
+  "lat": 24.422010999999998,
+  "lng": 118.31807479999999,
+  "hex": "0x3414a379cf632825:0x9b6451d944dbb111",
+  "pid": "ChIJJShjz3mjFDQREbHbRNlRZJs",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳",
+   "冰品飲料店"
+  ],
+  "addr": "金門縣金城鎮賢庵里環島西路一段241巷1弄1-1號"
+ },
+ {
+  "name": "時令鍋物",
+  "rating": 4.7,
+  "reviews": 523,
+  "lat": 24.4329394,
+  "lng": 118.3148361,
+  "hex": "0x3414a3b7e60a1f1d:0xa43135386779fc8c",
+  "pid": "ChIJHR8K5rejFDQRjPx5Zzg1MaQ",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳",
+   "海鮮餐廳",
+   "壽喜燒和日式火鍋餐廳"
+  ],
+  "addr": "金門縣金城鎮西門里光前路71、73號"
+ },
+ {
+  "name": "麻豆子健康湯鍋-金門金城店",
+  "rating": 4.9,
+  "reviews": 660,
+  "lat": 24.439485299999998,
+  "lng": 118.32037869999999,
+  "hex": "0x3414a3b486e158fd:0x93ce8df479f14560",
+  "pid": "ChIJ_VjhhrSjFDQRYEXxefSNzpM",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "金門縣金城鎮西門里民權路228-1號"
+ },
+ {
+  "name": "喫鍋頂級平價小火鍋 金門金城店",
+  "rating": 4.4,
+  "reviews": 264,
+  "lat": 24.4390547,
+  "lng": 118.3173331,
+  "hex": "0x3414a347950b43c5:0x3dc6230f817dc669",
+  "pid": "ChIJxUMLlUejFDQRacZ9gQ8jxj0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "金門縣金城鎮湖埔村民生路145-1號"
+ },
+ {
+  "name": "金門火鍋世家金城店",
+  "rating": 4.3,
+  "reviews": 64,
+  "lat": 24.4405045,
+  "lng": 118.32234989999999,
+  "hex": "0x3414a30078f3c5e5:0xcd21c48e8e554aac",
+  "pid": "ChIJ5cXzeACjFDQRrEpVjo7EIc0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "金門縣金城鎮西門里環島北路一段40號"
+ },
+ {
+  "name": "小東石鍋",
+  "rating": 4.4,
+  "reviews": 194,
+  "lat": 24.440230399999997,
+  "lng": 118.3379183,
+  "hex": "0x3414a3002e5b5769:0xb53707135e62fa7d",
+  "pid": "ChIJaVdbLgCjFDQRffpiXhMHN7U",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "金門縣金寧鄉盤山村伯玉路二段223之4號"
+ },
+ {
+  "name": "鍋賣局百元小火鍋－金門金城店",
+  "rating": 4.1,
+  "reviews": 339,
+  "lat": 24.435378099999998,
+  "lng": 118.3184175,
+  "hex": "0x3414a362ff26e3cf:0x84e16f94a66aae00",
+  "pid": "ChIJz-Mm_2KjFDQRAK5qppRv4YQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "金門縣金城鎮西門里民生路45巷18號"
+ },
+ {
+  "name": "辣匠精緻小火鍋金城店",
+  "rating": 4.3,
+  "reviews": 32,
+  "lat": 24.441233099999998,
+  "lng": 118.32245719999999,
+  "hex": "0x3414a3565ace548f:0x11103a28b1825bc0",
+  "pid": "ChIJj1TOWlajFDQRwFuCsSg6EBE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "金門縣金城鎮西門里環島北路一段27號1 樓"
+ },
+ {
+  "name": "六扇門時尚湯鍋-金門金寧店",
+  "rating": 4.2,
+  "reviews": 454,
+  "lat": 24.441891299999998,
+  "lng": 118.31193599999999,
+  "hex": "0x3414a34ccd411d83:0xc03159397bc51861",
+  "pid": "ChIJgx1BzUyjFDQRYRjFezlZMcA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "金門縣金寧鄉湖埔村慈湖路一段73號"
+ },
+ {
+  "name": "柚ㄧ鍋金門店",
+  "rating": 4.2,
+  "reviews": 148,
+  "lat": 24.4379943,
+  "lng": 118.41152659999999,
+  "hex": "0x3414a5521f99272d:0xa8e4b293193590e",
+  "pid": "ChIJLSeZH1KlFDQRDlmTMSlLjgo",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "金門縣金湖鎮新湖里市港路158號"
+ },
+ {
+  "name": "恆旨味屋日式鍋物",
+  "rating": 4.6,
+  "reviews": 377,
+  "lat": 24.4351685,
+  "lng": 118.3183292,
+  "hex": "0x3414a314d5eff76f:0xd262f15c8792034d",
+  "pid": "ChIJb_fv1RSjFDQRTQOSh1zxYtI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "金門縣金城鎮西門里民生路45巷22號"
+ },
+ {
+  "name": "老先覺功夫窯燒鍋（蔬食吃到飽）- 金門金城店",
+  "rating": 4.2,
+  "reviews": 536,
+  "lat": 24.4298312,
+  "lng": 118.316344,
+  "hex": "0x3414a268d91fcc6f:0xff24498fc90cc6",
+  "pid": "ChIJb8wf2WiiFDQRxgzJj0kk_wA",
+  "cats": [
+   "火鍋餐廳",
+   "亞洲菜餐廳",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "金門縣金城鎮南門里民族路227之1號"
+ },
+ {
+  "name": "圓頭肉乾金門農牧美食概念館-名產伴手禮",
+  "rating": 4.7,
+  "reviews": 7814,
+  "lat": 24.4394173,
+  "lng": 118.3346169,
+  "hex": "0x3414a3f3614da7a5:0x9cf3368e64f069a5",
+  "pid": "ChIJpadNYfOjFDQRpWnwZI4285w",
+  "cats": [
+   "餐廳",
+   "商場"
+  ],
+  "addr": "金門縣金寧鄉伯玉路二段169號"
+ },
+ {
+  "name": "金門重慶江湖菜",
+  "rating": 4.4,
+  "reviews": 206,
+  "lat": 24.4224446,
+  "lng": 118.32894739999999,
+  "hex": "0x3414a3dda1d29601:0x891964ae1e209b36",
+  "pid": "ChIJAZbSod2jFDQRNpsgHq5kGYk",
+  "cats": [
+   "四川酒家"
+  ],
+  "addr": "金門縣金寧鄉27之1號號"
+ },
+ {
+  "name": "良金牧場工廠總店",
+  "rating": 4.5,
+  "reviews": 7335,
+  "lat": 24.4373446,
+  "lng": 118.4065035,
+  "hex": "0x3414a484fa6d27cf:0xefe51d443b52debf",
+  "pid": "ChIJzydt-oSkFDQRv95SO0Qd5e8",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "金門縣金湖鎮瓊林里漁村160號"
+ },
+ {
+  "name": "韓國門",
+  "rating": 4.6,
+  "reviews": 223,
+  "lat": 24.416265799999998,
+  "lng": 118.3278472,
+  "hex": "0x3414a31c3934a64d:0x6488ed2959316b49",
+  "pid": "ChIJTaY0ORyjFDQRSWsxWSntiGQ",
+  "cats": [
+   "韓國餐廳"
+  ],
+  "addr": "金門縣金城鎮金山路665-1號"
+ }
+]

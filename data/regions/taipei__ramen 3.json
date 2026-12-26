@@ -1,0 +1,263 @@
+[
+ {
+  "name": "瀧山拉麵TAKIYAMA（ラーメン専門店）",
+  "rating": 4.6,
+  "reviews": 1053,
+  "lat": 25.0904165,
+  "lng": 121.52431259999999,
+  "hex": "0x3442af11e1185e27:0xa4ed603fe7a4194",
+  "pid": "ChIJJ14Y4RGvQjQRlEF6_gPWTgo",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺北市士林區仁勇里大西路31號"
+ },
+ {
+  "name": "道樂屋台",
+  "rating": 4.5,
+  "reviews": 6277,
+  "lat": 25.088095499999998,
+  "lng": 121.5235419,
+  "hex": "0x3442aeb06f798787:0x84d2e3b67fa141bc",
+  "pid": "ChIJh4d5b7CuQjQRvEGhf7bj0oQ",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺北市士林區義信里基河路112號"
+ },
+ {
+  "name": "長生塩人 劍潭",
+  "rating": 4.8,
+  "reviews": 3568,
+  "lat": 25.083928099999998,
+  "lng": 121.52433049999999,
+  "hex": "0x3442af22a360491d:0x89ea9a77fb76e1e0",
+  "pid": "ChIJHUlgoyKvQjQR4OF2-3ea6ok",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺北市士林區承德里劍潭路6號"
+ },
+ {
+  "name": "荷麵亭 士林創始店",
+  "rating": 4.6,
+  "reviews": 6236,
+  "lat": 25.093116799999997,
+  "lng": 121.5266429,
+  "hex": "0x3442aea4a47f2585:0x1fe18f27b1b59fb4",
+  "pid": "ChIJhSV_pKSuQjQRtJ-1sSeP4R8",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺北市士林區福林里中山北路五段505巷42弄2號"
+ },
+ {
+  "name": "長生塩人 天母",
+  "rating": 4.7,
+  "reviews": 3460,
+  "lat": 25.1186015,
+  "lng": 121.5257063,
+  "hex": "0x3442afa299b33177:0xb9ffe41a4001a9e7",
+  "pid": "ChIJdzGzmaKvQjQR56kBQBrk_7k",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "臺北市士林區天玉里天母西路65號"
+ },
+ {
+  "name": "麵屋技庵",
+  "rating": 4.8,
+  "reviews": 1095,
+  "lat": 25.081288999999998,
+  "lng": 121.546284,
+  "hex": "0x3442ad65d9ea96c9:0xa43782bea0c3fbc9",
+  "pid": "ChIJyZbq2WWtQjQRyfvDoL6CN6Q",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺北市中山區大直里大直街18號"
+ },
+ {
+  "name": "拉麵研究所-24H無人拉麵店",
+  "rating": 4.8,
+  "reviews": 164,
+  "lat": 25.090042999999998,
+  "lng": 121.52528699999999,
+  "hex": "0x3442afc093c4e511:0x8fa2ebff27743434",
+  "pid": "ChIJEeXEk8CvQjQRNDR0J__roo8",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "臺北市士林區義信里大北路61號"
+ },
+ {
+  "name": "博多幸龍總本店",
+  "rating": 4.7,
+  "reviews": 7266,
+  "lat": 25.0474304,
+  "lng": 121.5458948,
+  "hex": "0x3442ab468f5e63cf:0xd0ecfe9698a226cf",
+  "pid": "ChIJz2Nej0arQjQRzyaimJb-7NA",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺北市松山區中崙里八德路二段366巷16號"
+ },
+ {
+  "name": "隱家拉麵 士林店",
+  "rating": 4.4,
+  "reviews": 8709,
+  "lat": 25.0932112,
+  "lng": 121.5271313,
+  "hex": "0x3442af69d400ed81:0xd3780288c1b99726",
+  "pid": "ChIJge0A1GmvQjQRJpe5wYgCeNM",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺北市士林區福林里中山北路五段505巷22號"
+ },
+ {
+  "name": "CHILL RAMEN",
+  "rating": 4.6,
+  "reviews": 2281,
+  "lat": 25.1046671,
+  "lng": 121.52278919999999,
+  "hex": "0x3442afb52f35e9c3:0x1c9d708ec7e7793f",
+  "pid": "ChIJw-k1L7WvQjQRP3nnx45wnRw",
+  "cats": [
+   "拉麵店",
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市士林區德行里福華路166巷7號"
+ },
+ {
+  "name": "山形心心拉麵",
+  "rating": 4.5,
+  "reviews": 2972,
+  "lat": 25.089259,
+  "lng": 121.5261901,
+  "hex": "0x3442aea54fa680fb:0x1d2e88d3b4b61705",
+  "pid": "ChIJ-4CmT6WuQjQRBRe2tNOILh0",
+  "cats": [
+   "拉麵店",
+   "餐廳"
+  ],
+  "addr": "臺北市士林區仁勇里小東街25號"
+ },
+ {
+  "name": "九湯屋日式拉麵 台北士林中正店",
+  "rating": 4.6,
+  "reviews": 226,
+  "lat": 25.0943661,
+  "lng": 121.5212385,
+  "hex": "0x3442af683f1d7857:0xc372731d0bdf8718",
+  "pid": "ChIJV3gdP2ivQjQRGIffCx1zcsM",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺北市士林區福佳里中正路362號1樓"
+ },
+ {
+  "name": "麵屋武藏-神山",
+  "rating": 4.3,
+  "reviews": 9914,
+  "lat": 25.051031899999998,
+  "lng": 121.5235744,
+  "hex": "0x3442a96f3b01e383:0xbde10d0f5a4a5214",
+  "pid": "ChIJg-MBO2-pQjQRFFJKWg8N4b0",
+  "cats": [
+   "拉麵店",
+   "日本餐廳"
+  ],
+  "addr": "臺北市中山區正得里中山北路一段121巷18號"
+ },
+ {
+  "name": "橫濱家系拉麵 特濃屋",
+  "rating": 4.4,
+  "reviews": 9255,
+  "lat": 25.0573244,
+  "lng": 121.52503089999999,
+  "hex": "0x3442a942af7fb877:0xae0ae19b93b3b8cb",
+  "pid": "ChIJd7h_r0KpQjQRy7izk5vhCq4",
+  "cats": [
+   "拉麵店",
+   "麵店",
+   "餐廳"
+  ],
+  "addr": "臺北市中山區中山里中山北路二段77巷22號"
+ },
+ {
+  "name": "凪Nagi 拉麵",
+  "rating": 4.5,
+  "reviews": 9795,
+  "lat": 25.0438685,
+  "lng": 121.5072124,
+  "hex": "0x3442a9096b23eefd:0x10d848775316cc7b",
+  "pid": "ChIJ_e4jawmpQjQRe8wWU3dI2BA",
+  "cats": [
+   "拉麵店",
+   "亞洲菜餐廳",
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市萬華區萬壽里漢中街52號6樓"
+ },
+ {
+  "name": "豚小屋拉麵",
+  "rating": 4.7,
+  "reviews": 342,
+  "lat": 25.0825776,
+  "lng": 121.56670179999999,
+  "hex": "0x3442a70009ca2353:0x8f1a9dc051283158",
+  "pid": "ChIJUyPKCQCnQjQRWDEoUcCdGo8",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺北市內湖區內湖路一段285號攤位2樓99"
+ },
+ {
+  "name": "豚骨拉麵 凪 大直店",
+  "rating": 4.4,
+  "reviews": 4710,
+  "lat": 25.082973499999998,
+  "lng": 121.5594929,
+  "hex": "0x3442ac12d5b2c3a1:0xdf136b00ad0a9cb0",
+  "pid": "ChIJocOy1RKsQjQRsJwKrQBrE98",
+  "cats": [
+   "拉麵店",
+   "日本餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市中山區金泰里樂群三路301號2F"
+ },
+ {
+  "name": "長生塩人 北投車站",
+  "rating": 4.8,
+  "reviews": 3279,
+  "lat": 25.132713799999998,
+  "lng": 121.4987251,
+  "hex": "0x3442af69e7c80543:0x5cc421c5a667c108",
+  "pid": "ChIJQwXI52mvQjQRCMFnpsUhxFw",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺北市北投區大同里育仁路8巷3號"
+ },
+ {
+  "name": "麵屋 千雲 林森店",
+  "rating": 4.5,
+  "reviews": 14659,
+  "lat": 25.050188,
+  "lng": 121.52519369999999,
+  "hex": "0x3442a9d86eaf89a9:0x532d9321d5a305f0",
+  "pid": "ChIJqYmvbtipQjQR8AWj1SGTLVM",
+  "cats": [
+   "拉麵店",
+   "日本餐廳"
+  ],
+  "addr": "臺北市中山區正義里林森北路105-1號"
+ }
+]

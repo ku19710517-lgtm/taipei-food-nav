@@ -1,0 +1,179 @@
+[
+ {
+  "name": "小柒咖啡｜無事 SEESEA夕陽海景咖啡",
+  "rating": 4.8,
+  "reviews": 204,
+  "lat": 26.160656099999997,
+  "lng": 119.91459409999999,
+  "hex": "0x344171d9977b6403:0xdee4a841e69e4d3",
+  "pid": "ChIJA2R7l9lxQTQR0-RpHoRK7g0",
+  "cats": [
+   "咖啡店",
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉馬祖村102之9號"
+ },
+ {
+  "name": "合方Have fun vege tables",
+  "rating": 4.9,
+  "reviews": 321,
+  "lat": 26.143570399999998,
+  "lng": 119.9272427,
+  "hex": "0x3441713d15028e89:0x3c806893ed3e5095",
+  "pid": "ChIJiY4CFT1xQTQRlVA-7ZNogDw",
+  "cats": [
+   "小餐館",
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉仁愛村1-1號"
+ },
+ {
+  "name": "刺鳥咖啡獨立書店（原12據點）（全預約制）",
+  "rating": 4.5,
+  "reviews": 8034,
+  "lat": 26.1679237,
+  "lng": 119.95168129999999,
+  "hex": "0x344170600e2d98b9:0x2af1ed4f0ace7e2e",
+  "pid": "ChIJuZgtDmBwQTQRLn7OCk_t8So",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "連江縣南竿鄉復興村222號"
+ },
+ {
+  "name": "馬祖倉庫咖啡Ｗarehouse café ( 每日主廚特餐 / 北海道吐司 / 餐點請提前預約 )",
+  "rating": 4.4,
+  "reviews": 130,
+  "lat": 26.1419918,
+  "lng": 119.92399379999999,
+  "hex": "0x3441719f9823a7ef:0xb7904392758765e9",
+  "pid": "ChIJ76cjmJ9xQTQR6WWHdZJDkLc",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "連江縣南竿鄉仁愛村66-1號"
+ },
+ {
+  "name": "小柒咖啡 | 市場店",
+  "rating": 4.8,
+  "reviews": 366,
+  "lat": 26.155456899999997,
+  "lng": 119.9512331,
+  "hex": "0x3441711ab6fa6721:0xfb77df127f4893cf",
+  "pid": "ChIJIWf6thpxQTQRz5NIfxLfd_s",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "連江縣南竿鄉No181號Jieshou Vil. 2F"
+ },
+ {
+  "name": "夫人咖啡館",
+  "rating": 4.3,
+  "reviews": 4620,
+  "lat": 26.1705893,
+  "lng": 119.9258282,
+  "hex": "0x346c444fe01cefe1:0x24630dea6964dc60",
+  "pid": "ChIJ4e8c4E9EbDQRYNxkaeoNYyQ",
+  "cats": [
+   "咖啡店",
+   "民宿"
+  ],
+  "addr": ""
+ },
+ {
+  "name": "Starbucks星巴克 馬祖門市",
+  "rating": 4.5,
+  "reviews": 2850,
+  "lat": 26.157981499999998,
+  "lng": 119.9432425,
+  "hex": "0x344170ee24d341c1:0x168ee0cc48922df0",
+  "pid": "ChIJwUHTJO5wQTQR8C2SSMzgjhY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "連江縣南竿鄉福沃村143之1號"
+ },
+ {
+  "name": "家適咖啡民宿",
+  "rating": 4.6,
+  "reviews": 3806,
+  "lat": 26.2242373,
+  "lng": 119.9819272,
+  "hex": "0x3441655d8e145ac3:0xf70fb03c2c1f9926",
+  "pid": "ChIJw1oUjl1lQTQRJpkfLDywD_c",
+  "cats": [
+   "民宿"
+  ],
+  "addr": "連江縣北竿鄉芹壁村51號"
+ },
+ {
+  "name": "津沙香草．點心．冰品",
+  "rating": 4.8,
+  "reviews": 308,
+  "lat": 26.1457721,
+  "lng": 119.9131907,
+  "hex": "0x34417177437883b3:0x285bed4b0d7f2940",
+  "pid": "ChIJs4N4Q3dxQTQRQCl_DUvtWyg",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉津沙村56號"
+ },
+ {
+  "name": "西尾半島物產店",
+  "rating": 4.5,
+  "reviews": 2618,
+  "lat": 26.1673834,
+  "lng": 119.9194505,
+  "hex": "0x344171dd4525195d:0x3527d8967b12a64e",
+  "pid": "ChIJXRklRd1xQTQRTqYSe5bYJzU",
+  "cats": [
+   "咖啡店",
+   "精品店",
+   "甜品店"
+  ],
+  "addr": "連江縣南竿鄉四維村21號"
+ },
+ {
+  "name": "芹沃咖啡烘焙館Qinwo Bakery",
+  "rating": 4.4,
+  "reviews": 6351,
+  "lat": 26.224181899999998,
+  "lng": 119.9824012,
+  "hex": "0x3441655d83fb47e9:0xb7895a7544f8ed12",
+  "pid": "ChIJ6Uf7g11lQTQREu34RHVaibc",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣北竿鄉芹壁村53-1號"
+ },
+ {
+  "name": "阿容的店 Natalie's Bar",
+  "rating": 4.7,
+  "reviews": 110,
+  "lat": 26.1554044,
+  "lng": 119.95157429999999,
+  "hex": "0x34417136a8fd6e6b:0x45840feed35066dd",
+  "pid": "ChIJa279qDZxQTQR3WZQ0-4PhEU",
+  "cats": [
+   "餐廳",
+   "酒樓",
+   "居酒屋",
+   "酒吧"
+  ],
+  "addr": "連江縣南竿鄉介壽村352號"
+ },
+ {
+  "name": "腰山遊憩園區",
+  "rating": 4.1,
+  "reviews": 21,
+  "lat": 26.1477771,
+  "lng": 119.9379151,
+  "hex": "0x344171ede5e89e05:0xe2c61150f0dc3f11",
+  "pid": "ChIJBZ7o5e1xQTQRET_c8FARxuI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "連江縣南竿鄉復興村22號一馬祖南竿清水村30歌 馬祖南竿"
+ }
+]

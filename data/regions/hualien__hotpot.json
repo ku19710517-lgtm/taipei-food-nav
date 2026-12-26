@@ -1,0 +1,252 @@
+[
+ {
+  "name": "極禾鍋物職人 花蓮建國旗艦店",
+  "rating": 4.8,
+  "reviews": 1369,
+  "lat": 23.98557,
+  "lng": 121.59211239999999,
+  "hex": "0x34689f00145ce8c3:0xd6919bad887d3c32",
+  "pid": "ChIJw-hcFACfaDQRMjx9iK2bkdY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣吉安鄉北昌村建國路一段125之2號"
+ },
+ {
+  "name": "寒聚蘊湯鍋物（花蓮旗艦店）",
+  "rating": 4.8,
+  "reviews": 1227,
+  "lat": 23.9777484,
+  "lng": 121.6006915,
+  "hex": "0x34689f98712e7685:0x9dd13c0e54fffdae",
+  "pid": "ChIJhXYucZifaDQRrv3_VA480Z0",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國風里和平路536號"
+ },
+ {
+  "name": "鼎味馨鍋物",
+  "rating": 4.9,
+  "reviews": 1729,
+  "lat": 23.9727908,
+  "lng": 121.60419379999999,
+  "hex": "0x34689f1dff100d2b:0x8600d198441b38c",
+  "pid": "ChIJKw0Q_x2faDQRjLNBhBkNYAg",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主睦里和平路307號"
+ },
+ {
+  "name": "霧川鍋物",
+  "rating": 4.9,
+  "reviews": 875,
+  "lat": 23.9801424,
+  "lng": 121.6017253,
+  "hex": "0x34689f7975e9ae35:0xa0f65f0e0bbd4528",
+  "pid": "ChIJNa7pdXmfaDQRKEW9Cw5f9qA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國風里林森路293巷15之8號"
+ },
+ {
+  "name": "五吉鍋物",
+  "rating": 4.9,
+  "reviews": 483,
+  "lat": 23.974010999999997,
+  "lng": 121.6065903,
+  "hex": "0x34689f4af35887fd:0x74608c669e6af749",
+  "pid": "ChIJ_YdY80qfaDQRSfdqnmaMYHQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主義里忠孝街50號"
+ },
+ {
+  "name": "養鍋 Yang Guo 石頭涮涮鍋 (花蓮中山店)",
+  "rating": 4.8,
+  "reviews": 1916,
+  "lat": 23.9868824,
+  "lng": 121.6010326,
+  "hex": "0x34689f4d0b3c3dc5:0x5edf4398fdbf8e2d",
+  "pid": "ChIJxT08C02faDQRLY6__ZhD314",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國魂里中山路549-1號"
+ },
+ {
+  "name": "將門火鍋堂",
+  "rating": 4.7,
+  "reviews": 611,
+  "lat": 23.9762009,
+  "lng": 121.6077589,
+  "hex": "0x34689fc07726e179:0x1b7c221cb572d9cd",
+  "pid": "ChIJeeEmd8CfaDQRzdlytRwifBs",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主商里中華路54號"
+ },
+ {
+  "name": "春滿石頭火鍋",
+  "rating": 4.6,
+  "reviews": 707,
+  "lat": 23.9740392,
+  "lng": 121.60321449999999,
+  "hex": "0x34689fec584fc49b:0x88d3ceb52154a6be",
+  "pid": "ChIJm8RPWOyfaDQRvqZUIbXO04g",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市和平路377號"
+ },
+ {
+  "name": "肉出微笑涮涮鍋-花蓮店",
+  "rating": 4.8,
+  "reviews": 765,
+  "lat": 23.9785784,
+  "lng": 121.60175609999999,
+  "hex": "0x34689f283caa4437:0xe3152e825010344d",
+  "pid": "ChIJN0SqPCifaDQRTTQQUIIuFeM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國風里仁愛街131號"
+ },
+ {
+  "name": "喫鍋小火鍋",
+  "rating": 4.6,
+  "reviews": 621,
+  "lat": 23.9906996,
+  "lng": 121.5954221,
+  "hex": "0x34689fa9ec252c49:0x2f8279ee1d96c967",
+  "pid": "ChIJSSwl7KmfaDQRZ8mWHe55gi8",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國富里富國路64號"
+ },
+ {
+  "name": "吉米家食堂石頭小火鍋",
+  "rating": 4.8,
+  "reviews": 379,
+  "lat": 23.9721048,
+  "lng": 121.5940182,
+  "hex": "0x34689fa3983e9ffd:0x82c6b438a7c7645b",
+  "pid": "ChIJ_Z8-mKOfaDQRW2THpzi0xoI",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主權里德安一街217號"
+ },
+ {
+  "name": "涮乃葉 花蓮遠百店",
+  "rating": 4.1,
+  "reviews": 1319,
+  "lat": 23.9781721,
+  "lng": 121.5996227,
+  "hex": "0x34689fbdfc3fd839:0x669ad45261a230a5",
+  "pid": "ChIJOdg__L2faDQRpTCiYVLUmmY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國風里和平路581號B1"
+ },
+ {
+  "name": "火鍋世家 吉安店",
+  "rating": 4.9,
+  "reviews": 929,
+  "lat": 23.969008799999997,
+  "lng": 121.5821587,
+  "hex": "0x34689f0069576d7b:0x6441aa90523b7539",
+  "pid": "ChIJe21XaQCfaDQROXU7UpCqQWQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣吉安鄉南昌村南昌北路78號"
+ },
+ {
+  "name": "億品鍋 Mini Shabu Shabu 花蓮國聯店",
+  "rating": 4.4,
+  "reviews": 842,
+  "lat": 23.9905144,
+  "lng": 121.6054606,
+  "hex": "0x34689f026b36b7a5:0xbc4376cf2921ad5b",
+  "pid": "ChIJpbc2awKfaDQRW60hKc92Q7w",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國聯里國聯五路57號"
+ },
+ {
+  "name": "鍋隱個人碳鍋GOIN HOTPOT",
+  "rating": 4.8,
+  "reviews": 1442,
+  "lat": 23.9792813,
+  "lng": 121.6066443,
+  "hex": "0x34689f2a7c7caedf:0x77d65dc648984f0c",
+  "pid": "ChIJ3658fCqfaDQRDE-YSMZd1nc",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國威里新港街56-2號"
+ },
+ {
+  "name": "巴大爺鍋物（麻辣火鍋）",
+  "rating": 4.9,
+  "reviews": 1049,
+  "lat": 23.9810338,
+  "lng": 121.60610059999999,
+  "hex": "0x34689f0442e8fd01:0xf62403174d2652ec",
+  "pid": "ChIJAf3oQgSfaDQR7FImTRcDJPY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國威里中山路347號"
+ },
+ {
+  "name": "食驛",
+  "rating": 4.7,
+  "reviews": 859,
+  "lat": 23.977401399999998,
+  "lng": 121.60263669999999,
+  "hex": "0x34689fbfd08fbd5b:0x16790e250a98a9a9",
+  "pid": "ChIJW72P0L-faDQRqamYCiUOeRY",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "花蓮縣花蓮市主工里仁愛街81號"
+ },
+ {
+  "name": "御三家 鍋の物",
+  "rating": 4.9,
+  "reviews": 489,
+  "lat": 23.9843761,
+  "lng": 121.6198915,
+  "hex": "0x34689f19c504a355:0xf0d84defcba89113",
+  "pid": "ChIJVaMExRmfaDQRE5Goy-9N2PA",
+  "cats": [
+   "壽喜燒和日式火鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市民勤里中美路7-2號"
+ },
+ {
+  "name": "翻火鍋",
+  "rating": 4.8,
+  "reviews": 1198,
+  "lat": 23.9827594,
+  "lng": 121.6076811,
+  "hex": "0x34689fc71a204dbb:0x43047aeef88cde54",
+  "pid": "ChIJu00gGsefaDQRVN6M-O56BEM",
+  "cats": [
+   "火鍋餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "花蓮縣花蓮市國光里林森路264號"
+ }
+]

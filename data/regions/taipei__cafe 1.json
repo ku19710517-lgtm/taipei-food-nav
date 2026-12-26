@@ -1,0 +1,268 @@
+[
+ {
+  "name": "鵲 Kasasagi Coffee Roasters（自家烘焙咖啡專門店）",
+  "rating": 4.9,
+  "reviews": 2837,
+  "lat": 25.040526,
+  "lng": 121.573115,
+  "hex": "0x3442ab894e1b48eb:0x141ec824cc85c96a",
+  "pid": "ChIJ60gbTomrQjQRasmFzCTIHhQ",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "臺北市信義區廣居里忠孝東路五段236巷3弄19號"
+ },
+ {
+  "name": "KITE COFFEE",
+  "rating": 4.8,
+  "reviews": 1139,
+  "lat": 25.0306848,
+  "lng": 121.5568515,
+  "hex": "0x3442abe87336687d:0x227b18b1035278fb",
+  "pid": "ChIJfWg2c-irQjQR-3hSA7EYeyI",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市大安區光復南路676巷6號"
+ },
+ {
+  "name": "瑰夏咖啡 GESHA COFFEE ROASTERS｜藝伎咖啡專賣店｜手沖咖啡｜咖啡課程｜",
+  "rating": 4.9,
+  "reviews": 1967,
+  "lat": 25.0397677,
+  "lng": 121.57414569999999,
+  "hex": "0x3442abe19d00218b:0xa5bd5c905b0ad21e",
+  "pid": "ChIJiyEAneGrQjQRHtIKW5BcvaU",
+  "cats": [
+   "咖啡烘焙廠"
+  ],
+  "addr": "臺北市信義區廣居里忠孝東路五段372巷27弄1號1樓"
+ },
+ {
+  "name": "yet coffee x deep work（不能說話的咖啡廳）",
+  "rating": 4.8,
+  "reviews": 344,
+  "lat": 25.027897799999998,
+  "lng": 121.5688622,
+  "hex": "0x3442ab557fd9d905:0x630b13ce828557e4",
+  "pid": "ChIJBdnZf1WrQjQR5FeFgs4TC2M",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市信義區三犁里信義路五段150巷11弄1號1樓"
+ },
+ {
+  "name": "興波咖啡 華山旗艦店",
+  "rating": 4.4,
+  "reviews": 26113,
+  "lat": 25.043903099999998,
+  "lng": 121.5276904,
+  "hex": "0x3442a99acedd2139:0x399d47f8bf77d87a",
+  "pid": "ChIJOSHdzpqpQjQReth3v_hHnTk",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中正區梅花里忠孝東路二段27號"
+ },
+ {
+  "name": "CURISTA COFFEE奎士咖啡 市府旗艦店",
+  "rating": 4.5,
+  "reviews": 5884,
+  "lat": 25.041588899999997,
+  "lng": 121.56405,
+  "hex": "0x3442abef9d1148d5:0x442b4fd839f0637e",
+  "pid": "ChIJ1UgRne-rQjQRfmPwOdhPK0Q",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市信義區新仁里忠孝東路四段563號1樓"
+ },
+ {
+  "name": "RUFOUS COFFEE ROASTERS",
+  "rating": 4.6,
+  "reviews": 3986,
+  "lat": 25.0235003,
+  "lng": 121.5436548,
+  "hex": "0x3442aa2edbd94d5b:0x65fa77a1ba9e8790",
+  "pid": "ChIJW03Z2y6qQjQRkIeeuqF3-mU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市大安區臥龍里復興南路二段339號"
+ },
+ {
+  "name": "Congrats Café",
+  "rating": 4.4,
+  "reviews": 4819,
+  "lat": 25.0329519,
+  "lng": 121.55058059999999,
+  "hex": "0x3442abcda5572b7b:0x34c1cf42f30f9caf",
+  "pid": "ChIJeytXpc2rQjQRr5wP80LPwTQ",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市大安區義安里文昌街49號"
+ },
+ {
+  "name": "RUFOUS COFFEE ROASTERS 2",
+  "rating": 4.7,
+  "reviews": 2649,
+  "lat": 25.0614924,
+  "lng": 121.5422936,
+  "hex": "0x3442ab04d10ceabf:0x717415a87fa16402",
+  "pid": "ChIJv-oM0QSrQjQRAmShf6gVdHE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中山區民權東路三段60巷12號"
+ },
+ {
+  "name": "天空興波",
+  "rating": 4.2,
+  "reviews": 12699,
+  "lat": 25.033976,
+  "lng": 121.56453889999999,
+  "hex": "0x3442ab99ee85903f:0xbc46c60f2e325363",
+  "pid": "ChIJP5CF7pmrQjQRY1MyLg_GRrw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市信義區西村里信義路五段7號88樓"
+ },
+ {
+  "name": "Coffee by U Co.",
+  "rating": 4.8,
+  "reviews": 331,
+  "lat": 25.044065,
+  "lng": 121.562883,
+  "hex": "0x3442ab4b4cb5349f:0xc5036944572c078a",
+  "pid": "ChIJnzS1TEurQjQRigcsV0RpA8U",
+  "cats": [
+   "咖啡店",
+   "外帶咖啡專賣店",
+   "咖啡批發商",
+   "餐廳"
+  ],
+  "addr": "臺北市信義區新仁里忠孝東路四段553巷42-1號1樓"
+ },
+ {
+  "name": "小川珈琲所（營業時間以IG公告為主）",
+  "rating": 4.8,
+  "reviews": 966,
+  "lat": 25.0313029,
+  "lng": 121.5600607,
+  "hex": "0x3442abeaf0ad9f3b:0x1c0343a8768398d7",
+  "pid": "ChIJO5-t8OqrQjQR15iDdqhDAxw",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市信義區景聯里吳興街39號"
+ },
+ {
+  "name": "Utroo café",
+  "rating": 4.6,
+  "reviews": 3665,
+  "lat": 25.040366,
+  "lng": 121.5711279,
+  "hex": "0x3442ab8d322fe6c1:0xe58a165f581cbb2f",
+  "pid": "ChIJweYvMo2rQjQRL7scWF8WiuU",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市信義區廣居里忠孝東路五段236巷2弄15號"
+ },
+ {
+  "name": "秘氏珈琲（台北店）",
+  "rating": 4.6,
+  "reviews": 2579,
+  "lat": 25.0245288,
+  "lng": 121.52544789999999,
+  "hex": "0x3442a990022d7e65:0x6c54786da01217a2",
+  "pid": "ChIJZX4tApCpQjQRohcSoG14VGw",
+  "cats": [
+   "咖啡店",
+   "雞尾酒酒吧"
+  ],
+  "addr": "臺北市大安區古莊里浦城街4巷30號"
+ },
+ {
+  "name": "二會咖啡廳",
+  "rating": 4.5,
+  "reviews": 4228,
+  "lat": 25.0492816,
+  "lng": 121.5199959,
+  "hex": "0x3442a988845097ef:0x6583b233cbca644d",
+  "pid": "ChIJ75dQhIipQjQRTWTKyzOyg2U",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中山區民安里華陰街21號2樓"
+ },
+ {
+  "name": "Dimple Café 酒窩咖啡館 台北忠孝",
+  "rating": 4.8,
+  "reviews": 848,
+  "lat": 25.043902,
+  "lng": 121.5261477,
+  "hex": "0x3442a9b3bd562a47:0xd6d0e4abdc1cb0f9",
+  "pid": "ChIJRypWvbOpQjQR-bAc3Kvk0NY",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中正區忠孝東路一段166號2樓"
+ },
+ {
+  "name": "台北大安有kaffe冇 咖啡廳",
+  "rating": 4.6,
+  "reviews": 2002,
+  "lat": 25.0371253,
+  "lng": 121.54104099999999,
+  "hex": "0x3442abd4209bf46f:0xf1d86fe0852f86e4",
+  "pid": "ChIJb_SbINSrQjQR5IYvheBv2PE",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市大安區和安里信義路三段147巷36弄24號"
+ },
+ {
+  "name": "本然生活Nisarga Cafe/無訂位/輕聲交談",
+  "rating": 4.7,
+  "reviews": 1764,
+  "lat": 25.038284299999997,
+  "lng": 121.5740333,
+  "hex": "0x3442abaf7e8b7e15:0xebd333a8aa28ba7b",
+  "pid": "ChIJFX6Lfq-rQjQRe7ooqqgz0-s",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市信義區安康里虎林街164巷60弄17號"
+ },
+ {
+  "name": "啡卡咖啡",
+  "rating": 4.4,
+  "reviews": 9490,
+  "lat": 25.0504557,
+  "lng": 121.53527869999999,
+  "hex": "0x3442a961961efb11:0x9e0483daf98a26ef",
+  "pid": "ChIJEfselmGpQjQR7yaK-dqDBJ4",
+  "cats": [
+   "咖啡店"
+  ],
+  "addr": "臺北市中山區朱園里伊通街33號"
+ },
+ {
+  "name": "咖啡實驗室",
+  "rating": 4.5,
+  "reviews": 1884,
+  "lat": 25.0429973,
+  "lng": 121.52861229999999,
+  "hex": "0x3442a97b019f75d7:0xcfcf7466f793213d",
+  "pid": "ChIJ13WfAXupQjQRPSGT92Z0z88",
+  "cats": [
+   "咖啡店",
+   "咖啡烘焙廠"
+  ],
+  "addr": "臺北市中正區幸福里忠孝東路二段64巷6號"
+ }
+]

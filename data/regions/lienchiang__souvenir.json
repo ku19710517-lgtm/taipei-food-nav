@@ -1,0 +1,258 @@
+[
+ {
+  "name": "頂好特產 （南竿鄉福澳村）",
+  "rating": 4.4,
+  "reviews": 404,
+  "lat": 26.158009399999997,
+  "lng": 119.9442622,
+  "hex": "0x344170e179d287cd:0x3acd80a981d351e0",
+  "pid": "ChIJzYfSeeFwQTQR4FHTgamAzTo",
+  "cats": [
+   "精品店",
+   "食品製造供應"
+  ],
+  "addr": "連江縣南竿鄉福沃村57"
+ },
+ {
+  "name": "合歡特產店",
+  "rating": 4.8,
+  "reviews": 27,
+  "lat": 26.160297399999997,
+  "lng": 119.9190623,
+  "hex": "0x3441711a4aeb1cbf:0x59dc6fbf08375494",
+  "pid": "ChIJvxzrShpxQTQRlFQ3CL9v3Fk",
+  "cats": [
+   "精品店"
+  ],
+  "addr": "連江縣南竿鄉馬祖村87號"
+ },
+ {
+  "name": "兵兵友禮創意工坊",
+  "rating": 4.6,
+  "reviews": 209,
+  "lat": 26.1574377,
+  "lng": 119.9525201,
+  "hex": "0x3441708d6b12d97d:0x6b2026414436e74b",
+  "pid": "ChIJfdkSa41wQTQRS-c2REEmIGs",
+  "cats": [
+   "精品店"
+  ],
+  "addr": "連江縣南竿鄉介壽村87之1號"
+ },
+ {
+  "name": "依金那糕餅博物館",
+  "rating": 4.9,
+  "reviews": 51,
+  "lat": 26.1626044,
+  "lng": 119.9445858,
+  "hex": "0x344171591d28a4f1:0x7814c5e60c36ba4d",
+  "pid": "ChIJ8aQoHVlxQTQRTbo2DObFFHg",
+  "cats": [
+   "酒類零售專賣"
+  ],
+  "addr": "連江縣南竿鄉福沃村135號"
+ },
+ {
+  "name": "連江特產精品中心",
+  "rating": 4.7,
+  "reviews": 43,
+  "lat": 26.2236543,
+  "lng": 119.9983377,
+  "hex": "0x34416514ddc57357:0x3de468cbd1406e2f",
+  "pid": "ChIJV3PF3RRlQTQRL25A0cto5D0",
+  "cats": [
+   "酒舖",
+   "時裝店",
+   "精品店",
+   "酒品專賣店"
+  ],
+  "addr": "連江縣北竿鄉塘岐村中山路209號"
+ },
+ {
+  "name": "馬祖手信坊",
+  "rating": 4.5,
+  "reviews": 11,
+  "lat": 26.1557285,
+  "lng": 119.95197359999999,
+  "hex": "0x344171f3b6a33cdb:0xa41096d8903869b1",
+  "pid": "ChIJ2zyjtvNxQTQRsWk4kNiWEKQ",
+  "cats": [
+   "商店"
+  ],
+  "addr": "連江縣南竿鄉介壽村216號"
+ },
+ {
+  "name": "超群繼光餅",
+  "rating": 4.4,
+  "reviews": 1864,
+  "lat": 26.1604004,
+  "lng": 119.91906259999999,
+  "hex": "0x3441711bb332933d:0xe4a19839b5a4372d",
+  "pid": "ChIJPZMysxtxQTQRLTektTmYoeQ",
+  "cats": [
+   "中式糕餅店",
+   "餅店"
+  ],
+  "addr": "連江縣南竿鄉馬祖村93號"
+ },
+ {
+  "name": "台灣行馬祖特產",
+  "rating": 4.4,
+  "reviews": 135,
+  "lat": 26.2241936,
+  "lng": 119.9982364,
+  "hex": "0x344165271f8f2ab5:0x370a2e36037d75c2",
+  "pid": "ChIJtSqPHydlQTQRwnV9AzYuCjc",
+  "cats": [
+   "批發商",
+   "精品店",
+   "酒品專賣店"
+  ],
+  "addr": "連江縣北竿鄉塘岐村中正路233號"
+ },
+ {
+  "name": "天美軒餅店",
+  "rating": 4.5,
+  "reviews": 169,
+  "lat": 26.1584911,
+  "lng": 119.9523948,
+  "hex": "0x3441708cc3e9f357:0x36fa7f01bf1f1067",
+  "pid": "ChIJV_Ppw4xwQTQRZxAfvwF_-jY",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉介壽村55號"
+ },
+ {
+  "name": "兩岸特產中心",
+  "rating": 4.6,
+  "reviews": 54,
+  "lat": 26.1563655,
+  "lng": 119.95196089999999,
+  "hex": "0x34417092a04fc4b7:0xd3ed90a744ba7740",
+  "pid": "ChIJt8RPoJJwQTQRQHe6RKeQ7dM",
+  "cats": [
+   "商品託售中心"
+  ],
+  "addr": "連江縣南竿鄉介壽村209號"
+ },
+ {
+  "name": "美味軒餅店",
+  "rating": 4.8,
+  "reviews": 58,
+  "lat": 26.1572787,
+  "lng": 119.9435,
+  "hex": "0x344170f1dbb70c1b:0x9e054f9e07f907eb",
+  "pid": "ChIJGwy32_FwQTQR6wf5B55PBZ4",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "連江縣南竿鄉福沃村90號"
+ },
+ {
+  "name": "寶利軒",
+  "rating": 4.3,
+  "reviews": 127,
+  "lat": 26.156841,
+  "lng": 119.952884,
+  "hex": "0x344170ea1046c36d:0xb9ca8b41298956c4",
+  "pid": "ChIJbcNGEOpwQTQRxFaJKUGLyrk",
+  "cats": [
+   "中式糕餅店"
+  ],
+  "addr": "連江縣南竿鄉介壽村96號"
+ },
+ {
+  "name": "西尾半島物產店",
+  "rating": 4.5,
+  "reviews": 2618,
+  "lat": 26.1673834,
+  "lng": 119.9194505,
+  "hex": "0x344171dd4525195d:0x3527d8967b12a64e",
+  "pid": "ChIJXRklRd1xQTQRTqYSe5bYJzU",
+  "cats": [
+   "精品店",
+   "咖啡店",
+   "甜品店"
+  ],
+  "addr": "連江縣南竿鄉四維村21號"
+ },
+ {
+  "name": "協和食品行",
+  "rating": 4.3,
+  "reviews": 776,
+  "lat": 26.2240401,
+  "lng": 119.9983872,
+  "hex": "0x3441655b01f356a7:0x540d52287af0e67",
+  "pid": "ChIJp1bzAVtlQTQRZw6vhyLVQAU",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "連江縣北竿鄉中正路229號"
+ },
+ {
+  "name": "介壽獅子市場",
+  "rating": 4.1,
+  "reviews": 6204,
+  "lat": 26.1554823,
+  "lng": 119.9513411,
+  "hex": "0x344170ed364ca633:0xcc4f26d03df65fd8",
+  "pid": "ChIJM6ZMNu1wQTQR2F_2PdAmT8w",
+  "cats": [
+   "傳統市場"
+  ],
+  "addr": "連江縣南竿鄉介壽村"
+ },
+ {
+  "name": "依嬤的店",
+  "rating": 4.3,
+  "reviews": 5154,
+  "lat": 26.1634718,
+  "lng": 119.95286329999999,
+  "hex": "0x344170d93b05cd91:0xb6c60d27fa1d970a",
+  "pid": "ChIJkc0FO9lwQTQRCpcd-icNxrY",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "連江縣南竿鄉復興村72-1號"
+ },
+ {
+  "name": "鮮美廉餅店",
+  "rating": 4.2,
+  "reviews": 56,
+  "lat": 26.2233147,
+  "lng": 119.9980957,
+  "hex": "0x344165596f2bb359:0x4d4b94beaa01e04d",
+  "pid": "ChIJWbMrb1llQTQRTeABqr6US00",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "連江縣北竿鄉塘岐村192號"
+ },
+ {
+  "name": "馬祖區農漁特產中心-兵兵友禮碼頭店|馬祖特產名產|必買伴手禮|馬祖機車出租|紀念品|買酒推薦|黃魚淡菜",
+  "rating": 4.7,
+  "reviews": 71,
+  "lat": 26.1603414,
+  "lng": 119.9437377,
+  "hex": "0x344171cbe3858edb:0xed2d6cfe1d8a7342",
+  "pid": "ChIJ246F48txQTQRQnOKHf5sLe0",
+  "cats": [
+   "電單車租借代理"
+  ],
+  "addr": "連江縣南竿鄉福沃村129號"
+ },
+ {
+  "name": "鴻門特產店",
+  "rating": 3.2,
+  "reviews": 3,
+  "lat": 26.159685399999997,
+  "lng": 119.91868439999999,
+  "hex": "0x3441711a36e98b15:0xaf0d8b1bf8c71d30",
+  "pid": "ChIJFYvpNhpxQTQRMB3H-BuLDa8",
+  "cats": [
+   "商店"
+  ],
+  "addr": "連江縣南竿鄉馬祖村59號"
+ }
+]

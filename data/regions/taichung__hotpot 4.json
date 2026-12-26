@@ -1,0 +1,276 @@
+[
+ {
+  "name": "食藝石頭火鍋",
+  "rating": 4.8,
+  "reviews": 3888,
+  "lat": 24.1474881,
+  "lng": 120.66958179999999,
+  "hex": "0x34693d70d8361455:0xb19a16fbfe43111a",
+  "pid": "ChIJVRQ22HA9aTQRGhFD_vsWmrE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺中市西區後龍里民權路215號2樓"
+ },
+ {
+  "name": "森饗鍋物 Senn shabu 台中漢口館",
+  "rating": 4.8,
+  "reviews": 2051,
+  "lat": 24.165797299999998,
+  "lng": 120.66328499999999,
+  "hex": "0x34693d14965b1cbb:0xc947446a176c9d90",
+  "pid": "ChIJuxxblhQ9aTQRkJ1sF2pER8k",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館",
+   "餐廳",
+   "海鮮餐廳"
+  ],
+  "addr": "臺中市西屯區何福里漢口路二段148-2號"
+ },
+ {
+  "name": "拾鑶鍋物太平店",
+  "rating": 4.6,
+  "reviews": 1683,
+  "lat": 24.1480003,
+  "lng": 120.7022224,
+  "hex": "0x34693d50211688df:0x7d49b53a315535ba",
+  "pid": "ChIJ34gWIVA9aTQRujVVMTq1SX0",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺中市太平區新福里中山路四段177號"
+ },
+ {
+  "name": "鍋好日",
+  "rating": 4.5,
+  "reviews": 3182,
+  "lat": 24.1357726,
+  "lng": 120.68774769999999,
+  "hex": "0x34693d367603c5cf:0xab914b9a31d118c0",
+  "pid": "ChIJz8UDdjY9aTQRwBjRMZpLkas",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺中市東區新庄里復興路四段186號11樓"
+ },
+ {
+  "name": "小伍手路鍋",
+  "rating": 4.6,
+  "reviews": 1098,
+  "lat": 24.134394999999998,
+  "lng": 120.68856299999999,
+  "hex": "0x34693d5ce93a3171:0x10e7b3e4f65469b",
+  "pid": "ChIJcTE66Vw9aTQRm0ZlTz57DgE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺中市東區振興里大智路80-1號"
+ },
+ {
+  "name": "饗麻饗辣PLUS - LaLaport台中店｜台中火鍋吃到飽",
+  "rating": 4.5,
+  "reviews": 7964,
+  "lat": 24.135762,
+  "lng": 120.692551,
+  "hex": "0x34693d9d19ea2e6f:0x7eb12de4a2e6f928",
+  "pid": "ChIJby7qGZ09aTQRKPnmouQtsX4",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺中市東區泉源里進德路600號 - 北館號5樓"
+ },
+ {
+  "name": "火鍋世家-台中旱溪店",
+  "rating": 4.7,
+  "reviews": 475,
+  "lat": 24.1408493,
+  "lng": 120.7090059,
+  "hex": "0x34693da63649c90d:0x8b47b12f295d3a6d",
+  "pid": "ChIJDclJNqY9aTQRbTpdKS-xR4s",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "臺中市東區東英里旱溪街497號"
+ },
+ {
+  "name": "花漾轉轉鍋",
+  "rating": 4.6,
+  "reviews": 4851,
+  "lat": 24.1502467,
+  "lng": 120.6846157,
+  "hex": "0x34693dfc7e11cfa3:0xa98d9995a674453f",
+  "pid": "ChIJo88Rfvw9aTQRP0V0ppWZjak",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺中市北區三民路三段126巷1號"
+ },
+ {
+  "name": "岩漿漢方麻辣火鍋-台中敦富店",
+  "rating": 4.8,
+  "reviews": 1400,
+  "lat": 24.188975799999998,
+  "lng": 120.7073095,
+  "hex": "0x34691712a56d9f01:0xbd73cf3fb6c38aca",
+  "pid": "ChIJAZ9tpRIXaTQRyorDtj_Pc70",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺中市北屯區舊社里敦富路468號2樓"
+ },
+ {
+  "name": "月團圓雞湯火鍋（美術園道店）",
+  "rating": 4.5,
+  "reviews": 1299,
+  "lat": 24.1361842,
+  "lng": 120.6624616,
+  "hex": "0x34693d005877c417:0xef7c8f2a04d50037",
+  "pid": "ChIJF8R3WAA9aTQRNwDVBCqPfO8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺中市西區五權西四街no. 106號"
+ },
+ {
+  "name": "和牛涮 台中文心崇德店",
+  "rating": 4.9,
+  "reviews": 18295,
+  "lat": 24.172447899999998,
+  "lng": 120.684973,
+  "hex": "0x346917d664c76e45:0x94c27633f825f0a9",
+  "pid": "ChIJRW7HZNYXaTQRqfAl-DN2wpQ",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺中市北屯區平和里文心路四段601號"
+ },
+ {
+  "name": "杏府鍋物-台中一中店",
+  "rating": 4.9,
+  "reviews": 1209,
+  "lat": 24.153599,
+  "lng": 120.6877894,
+  "hex": "0x34693dde1d71f869:0xf4e6202ca702ca74",
+  "pid": "ChIJafhxHd49aTQRdMoCpywg5vQ",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺中市北區新北里錦新街36-2號, 商圈內,  益民"
+ },
+ {
+  "name": "森鄰鍋物 台中溫體牛火鍋",
+  "rating": 4.5,
+  "reviews": 3672,
+  "lat": 24.1570935,
+  "lng": 120.67667399999999,
+  "hex": "0x34693d032011ad33:0x6ba8d3fcbe3aa12d",
+  "pid": "ChIJM60RIAM9aTQRLaE6vvzTqGs",
+  "cats": [
+   "火鍋餐廳",
+   "食堂與定食餐廳",
+   "餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺中市北區中清路一段238號"
+ },
+ {
+  "name": "蜀城老火鍋",
+  "rating": 4.7,
+  "reviews": 713,
+  "lat": 24.177707299999998,
+  "lng": 120.6645114,
+  "hex": "0x346917be655dfc37:0x120d4c3638de0d04",
+  "pid": "ChIJN_xdZb4XaTQRBA3eODZMDRI",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "臺中市西屯區中平路271號"
+ },
+ {
+  "name": "論石間鍋物-台中國美店",
+  "rating": 4.7,
+  "reviews": 1554,
+  "lat": 24.1353117,
+  "lng": 120.66318849999999,
+  "hex": "0x34693d7531420b7b:0xb8b7265c9a0de5d1",
+  "pid": "ChIJewtCMXU9aTQR0eUNmlwmt7g",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺中市西區吉龍里五權七街56號"
+ },
+ {
+  "name": "養鍋 Yang Guo 石頭涮涮鍋 (台中忠孝夜市店)",
+  "rating": 4.7,
+  "reviews": 1355,
+  "lat": 24.1303044,
+  "lng": 120.68396249999999,
+  "hex": "0x34693d9e1f3bd459:0x4c2892c1dda2ff0b",
+  "pid": "ChIJWdQ7H549aTQRC_-i3cGSKEw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺中市南區忠孝路208號"
+ },
+ {
+  "name": "洞豆府 功夫菜火鍋",
+  "rating": 4.7,
+  "reviews": 2406,
+  "lat": 24.165668099999998,
+  "lng": 120.68525059999999,
+  "hex": "0x346917e21fa1618b:0xa5da247fb709b6d6",
+  "pid": "ChIJi2GhH-IXaTQR1rYJt38k2qU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺中市北區崇德里崇德路一段510-3號"
+ },
+ {
+  "name": "傅遇鍋物 | 蔬菜自助吧放題",
+  "rating": 4.8,
+  "reviews": 1543,
+  "lat": 24.115298,
+  "lng": 120.68372199999999,
+  "hex": "0x34693d4f85deaad9:0xa665ce8425de7098",
+  "pid": "ChIJ2arehU89aTQRmHDeJYTOZaY",
+  "cats": [
+   "火鍋餐廳",
+   "自助餐廳",
+   "食堂與定食餐廳",
+   "餐廳"
+  ],
+  "addr": "臺中市大里區大明里大明路242號"
+ },
+ {
+  "name": "論石間鍋物-台中大里店",
+  "rating": 4.8,
+  "reviews": 925,
+  "lat": 24.1025952,
+  "lng": 120.6883139,
+  "hex": "0x34693d087757033b:0x2b52c9d97548e68a",
+  "pid": "ChIJOwNXdwg9aTQRiuZIddnJUis",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺中市大里區長榮里中興路二段93-3號"
+ },
+ {
+  "name": "|肉跟湯-平價高級肉火鍋|每週三/四男子漢之夜-大份量肉盤|每週六/日肉食武士-巨量雙人套餐|魚跟湯分舖-外帶鱸魚蔬菜湯|供餐至休息前90min",
+  "rating": 4.7,
+  "reviews": 813,
+  "lat": 24.1541034,
+  "lng": 120.6810464,
+  "hex": "0x34693d0e5e16f939:0x156eba7d3c9b892",
+  "pid": "ChIJOfkWXg49aTQRkrjJ06frVgE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺中市北區五常里五義街153號"
+ }
+]

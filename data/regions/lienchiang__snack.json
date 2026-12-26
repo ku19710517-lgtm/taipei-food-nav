@@ -1,0 +1,227 @@
+[
+ {
+  "name": "阿妹的店鼎邊糊",
+  "rating": 4.4,
+  "reviews": 1397,
+  "lat": 26.155553599999998,
+  "lng": 119.9514061,
+  "hex": "0x3441711dc9a458d5:0xb9ef0d2b2ccabd50",
+  "pid": "ChIJ1VikyR1xQTQRUL3KLCsN77k",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "連江縣南竿鄉介壽獅子市場2樓"
+ },
+ {
+  "name": "蝦寮食堂",
+  "rating": 4.5,
+  "reviews": 6043,
+  "lat": 26.1629208,
+  "lng": 119.9523729,
+  "hex": "0x3441708b1127a499:0x3134df8e783d3464",
+  "pid": "ChIJmaQnEYtwQTQRZDQ9eI7fNDE",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "連江縣南竿鄉復興村136-1號"
+ },
+ {
+  "name": "依嬤的店",
+  "rating": 4.3,
+  "reviews": 5154,
+  "lat": 26.1634718,
+  "lng": 119.95286329999999,
+  "hex": "0x344170d93b05cd91:0xb6c60d27fa1d970a",
+  "pid": "ChIJkc0FO9lwQTQRCpcd-icNxrY",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "連江縣南竿鄉復興村72-1號"
+ },
+ {
+  "name": "越南小吃",
+  "rating": 4.7,
+  "reviews": 435,
+  "lat": 26.1565108,
+  "lng": 119.9522872,
+  "hex": "0x344171b6e706c0ed:0xe94863218e78656d",
+  "pid": "ChIJ7cAG57ZxQTQRbWV4jiFjSOk",
+  "cats": [
+   "越南餐廳"
+  ],
+  "addr": "連江縣南竿鄉介壽村196號"
+ },
+ {
+  "name": "饌食馬祖小吃",
+  "rating": 4.8,
+  "reviews": 264,
+  "lat": 26.2236893,
+  "lng": 119.9976734,
+  "hex": "0x34416581f515c655:0x27f87ceb453f706e",
+  "pid": "ChIJVcYV9YFlQTQRbnA_Ret8-Cc",
+  "cats": [
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "連江縣北竿鄉塘岐村 90號"
+ },
+ {
+  "name": "阿池現吃淡菜",
+  "rating": 4.8,
+  "reviews": 430,
+  "lat": 26.1675412,
+  "lng": 119.9192796,
+  "hex": "0x344171d5026c6791:0x9b1f9cfe99b4c273",
+  "pid": "ChIJkWdsAtVxQTQRc8K0mf6cH5s",
+  "cats": [
+   "海鮮餐廳"
+  ],
+  "addr": "連江縣南竿鄉四維村23之1號號"
+ },
+ {
+  "name": "津沙小館",
+  "rating": 4.2,
+  "reviews": 1689,
+  "lat": 26.145599299999997,
+  "lng": 119.91285099999999,
+  "hex": "0x3441712fb22cd12d:0x40c40344ed77fbf5",
+  "pid": "ChIJLdEssi9xQTQR9ft37UQDxEA",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "連江縣南竿鄉津沙村61號"
+ },
+ {
+  "name": "萬家香二店",
+  "rating": 4.1,
+  "reviews": 1582,
+  "lat": 26.155679499999998,
+  "lng": 119.9522756,
+  "hex": "0x3441709215555523:0x5e24f4d388025783",
+  "pid": "ChIJI1VVFZJwQTQRg1cCiNP0JF4",
+  "cats": [
+   "中式麵食店",
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉介壽村162號"
+ },
+ {
+  "name": "馬港香林小館",
+  "rating": 4.7,
+  "reviews": 702,
+  "lat": 26.1599599,
+  "lng": 119.918959,
+  "hex": "0x3441711a35c449d7:0xe6518180e24684e",
+  "pid": "ChIJ10nENRpxQTQRTmgkDhgYZQ4",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉馬祖村70號"
+ },
+ {
+  "name": "介壽獅子市場",
+  "rating": 4.1,
+  "reviews": 6204,
+  "lat": 26.1554823,
+  "lng": 119.9513411,
+  "hex": "0x344170ed364ca633:0xcc4f26d03df65fd8",
+  "pid": "ChIJM6ZMNu1wQTQR2F_2PdAmT8w",
+  "cats": [
+   "傳統市場"
+  ],
+  "addr": "連江縣南竿鄉介壽村"
+ },
+ {
+  "name": "津沙村榕樹下快炒店",
+  "rating": 4.2,
+  "reviews": 854,
+  "lat": 26.1462714,
+  "lng": 119.91313219999999,
+  "hex": "0x344171e7a2a4eeeb:0x6a3d28bfa9526735",
+  "pid": "ChIJ6-6koudxQTQRNWdSqb8oPWo",
+  "cats": [
+   "餐廳",
+   "小吃店"
+  ],
+  "addr": "連江縣南竿鄉津沙村34號"
+ },
+ {
+  "name": "鏡沃小吃",
+  "rating": 4.1,
+  "reviews": 2417,
+  "lat": 26.2241899,
+  "lng": 119.98194509999999,
+  "hex": "0x3441655d9ed379ab:0xc1522fa3c646bfed",
+  "pid": "ChIJq3nTnl1lQTQR7b9GxqMvUsE",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "連江縣北竿鄉芹壁村 75"
+ },
+ {
+  "name": "超群繼光餅",
+  "rating": 4.4,
+  "reviews": 1864,
+  "lat": 26.1604004,
+  "lng": 119.91906259999999,
+  "hex": "0x3441711bb332933d:0xe4a19839b5a4372d",
+  "pid": "ChIJPZMysxtxQTQRLTektTmYoeQ",
+  "cats": [
+   "中式糕餅店",
+   "餅店"
+  ],
+  "addr": "連江縣南竿鄉馬祖村93號"
+ },
+ {
+  "name": "尚興小吃店",
+  "rating": 4.7,
+  "reviews": 42,
+  "lat": 26.1582899,
+  "lng": 119.95213799999999,
+  "hex": "0x3441711f53a9febd:0x4544a3ba79224fc4",
+  "pid": "ChIJvf6pUx9xQTQRxE8iebqjREU",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "連江縣南竿鄉介壽村介壽路58號"
+ },
+ {
+  "name": "好食人家.house",
+  "rating": 4.5,
+  "reviews": 1036,
+  "lat": 26.1526855,
+  "lng": 119.9378826,
+  "hex": "0x344170e647140a51:0x98fddcba657bc17c",
+  "pid": "ChIJUQoUR-ZwQTQRfMF7Zbrc_Zg",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "連江縣南竿鄉清水村104號"
+ },
+ {
+  "name": "頭號炸物",
+  "rating": 4.8,
+  "reviews": 38,
+  "lat": 26.142733,
+  "lng": 119.92534979999999,
+  "hex": "0x344171ce40cf87b1:0x44ef0e697db4767",
+  "pid": "ChIJsYfPQM5xQTQRZ0fbl-bwTgQ",
+  "cats": [
+   "炸物串與串炸餐廳"
+  ],
+  "addr": "連江縣仁愛村 8號 南竿鄉馬祖"
+ },
+ {
+  "name": "坂里古厝黃金地瓜餃",
+  "rating": 4.4,
+  "reviews": 884,
+  "lat": 26.2170891,
+  "lng": 119.974302,
+  "hex": "0x344165d26921ab0d:0x52d87aa302d8f590",
+  "pid": "ChIJDashadJlQTQRkPXYAqN62FI",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "連江縣北竿鄉坂里村22號"
+ }
+]

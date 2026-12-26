@@ -1,0 +1,272 @@
+[
+ {
+  "name": "台東客來吃樂（店休不固定，請查詢粉絲專頁））",
+  "rating": 4.5,
+  "reviews": 4258,
+  "lat": 22.7545696,
+  "lng": 121.14593219999999,
+  "hex": "0x346fb915b7392b4d:0x5bf50057bbff9519",
+  "pid": "ChIJTSs5txW5bzQRGZX_u1cA9Vs",
+  "cats": [
+   "中式麵食店",
+   "台灣餐廳"
+  ],
+  "addr": "臺東縣臺東市民族里新生路218號"
+ },
+ {
+  "name": "榕樹下米苔目*小滿雨生",
+  "rating": 4.2,
+  "reviews": 24482,
+  "lat": 22.7627763,
+  "lng": 121.14914309999999,
+  "hex": "0x346fb93ef2535d8d:0x3b9802e4a5f6051b",
+  "pid": "ChIJjV1T8j65bzQRGwX2peQCmDs",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "臺東縣臺東市民生里浙江路323號"
+ },
+ {
+  "name": "古早味阿桑剉冰",
+  "rating": 4.6,
+  "reviews": 2260,
+  "lat": 22.7540144,
+  "lng": 121.1504623,
+  "hex": "0x346fb93e56db812d:0xe8c9bf660574378b",
+  "pid": "ChIJLYHbVj65bzQRizd0BWa_yeg",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "臺東縣臺東市中山里光明路204號"
+ },
+ {
+  "name": "阿咪米苔目（店休公告於臉書專頁）",
+  "rating": 4.4,
+  "reviews": 4416,
+  "lat": 22.755395699999998,
+  "lng": 121.1552816,
+  "hex": "0x346fb938960268a5:0xb989f0e774d1e3b",
+  "pid": "ChIJpWgClji5bzQROx5Ndw6fmAs",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "臺東縣臺東市中正里福建路78號"
+ },
+ {
+  "name": "東粄香傳統米食坊（台東新生店）",
+  "rating": 4.7,
+  "reviews": 173,
+  "lat": 22.7606312,
+  "lng": 121.1385691,
+  "hex": "0x346fb9471f4a49f3:0xa878979694169ab3",
+  "pid": "ChIJ80lKH0e5bzQRs5oWlJaXeKg",
+  "cats": [
+   "客家菜館",
+   "熟食店"
+  ],
+  "addr": "臺東縣臺東市中心里新生路501號"
+ },
+ {
+  "name": "台東知本東益古早味小吃",
+  "rating": 4.8,
+  "reviews": 1038,
+  "lat": 22.7061085,
+  "lng": 121.0401629,
+  "hex": "0x346fc831f149d62f:0x177ccadd19ad57b3",
+  "pid": "ChIJL9ZJ8THIbzQRs1etGd3KfBc",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "臺東縣臺東市建興里青海路四段468號"
+ },
+ {
+  "name": "阿粨的故鄉",
+  "rating": 4.9,
+  "reviews": 260,
+  "lat": 22.764535,
+  "lng": 121.041721,
+  "hex": "0x346fb7f3486da47d:0xcfebef2aace0e205",
+  "pid": "ChIJfaRtSPO3bzQRBeLgrCrv688",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "臺東縣卑南鄉東興村東園一街88號"
+ },
+ {
+  "name": "卑南豬血湯台東店",
+  "rating": 3.9,
+  "reviews": 5383,
+  "lat": 22.758947799999998,
+  "lng": 121.1437804,
+  "hex": "0x346fb96b35917b39:0x286b4f4bf5dd6f08",
+  "pid": "ChIJOXuRNWu5bzQRCG_d9UtPayg",
+  "cats": [
+   "台灣餐廳",
+   "熟食店"
+  ],
+  "addr": "臺東縣臺東市民族里傳廣路117號"
+ },
+ {
+  "name": "回家食間-台東拿手菜（Taiwanese home‘s kitchen)",
+  "rating": 4.5,
+  "reviews": 1891,
+  "lat": 22.7539843,
+  "lng": 121.1603088,
+  "hex": "0x346fb94015838c99:0x2bdc90ee7dfcd4eb",
+  "pid": "ChIJmYyDFUC5bzQR69T8fe6Q3Cs",
+  "cats": [
+   "台灣餐廳",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "臺東縣臺東市建國里臨海路一段61號"
+ },
+ {
+  "name": "知本青葉食堂",
+  "rating": 4.7,
+  "reviews": 355,
+  "lat": 22.7069588,
+  "lng": 121.04296749999999,
+  "hex": "0x346fc82fc7ae748b:0xf6cba6fdc218b97b",
+  "pid": "ChIJi3Suxy_IbzQRe7kYwv2my_Y",
+  "cats": [
+   "台灣餐廳",
+   "食堂與定食餐廳"
+  ],
+  "addr": "臺東縣臺東市建興里知本路三段584號"
+ },
+ {
+  "name": "老東台米苔目屋",
+  "rating": 3.9,
+  "reviews": 9528,
+  "lat": 22.7529298,
+  "lng": 121.1534532,
+  "hex": "0x346fb93ecbb2815f:0xc7da7084b1172e6c",
+  "pid": "ChIJX4Gyyz65bzQRbC4XsYRw2sc",
+  "cats": [
+   "中式麵食店",
+   "亞洲菜餐廳",
+   "冰品飲料店",
+   "中菜館",
+   "台灣餐廳"
+  ],
+  "addr": "臺東縣臺東市成功里大同路151號"
+ },
+ {
+  "name": "秀玲鵝肉店（鵝肉飯、麵、冬粉）、滷味（含越南美食）金邊河粉、牛肉河粉、麵線、排骨飯）",
+  "rating": 4.8,
+  "reviews": 243,
+  "lat": 22.7495142,
+  "lng": 121.13447719999999,
+  "hex": "0x346fb95170f253bb:0x3256488ea564d7ea",
+  "pid": "ChIJu1PycFG5bzQR6tdkpY5IVjI",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "臺東縣臺東市豐榮里仁昌街117號"
+ },
+ {
+  "name": "土虱小吃店",
+  "rating": 4.6,
+  "reviews": 41,
+  "lat": 22.742346599999998,
+  "lng": 121.133737,
+  "hex": "0x346fb9fdac2c02a5:0x221ccafed46e689c",
+  "pid": "ChIJpQIsrP25bzQRnGhu1P7KHCI",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "臺東縣臺東市豐谷里中華路二段410號"
+ },
+ {
+  "name": "黃記蔥油餅《海邊店》",
+  "rating": 4.3,
+  "reviews": 5206,
+  "lat": 22.7491198,
+  "lng": 121.1568916,
+  "hex": "0x346fb93badb13c5b:0x31dde93e7959172c",
+  "pid": "ChIJWzyxrTu5bzQRLBdZeT7p3TE",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "臺東縣臺東市成功里南海路36號"
+ },
+ {
+  "name": "劉媽媽古早味",
+  "rating": 4.4,
+  "reviews": 513,
+  "lat": 22.751395499999997,
+  "lng": 121.1364851,
+  "hex": "0x346fb90fce6f86cb:0x2b5c5bff3490683b",
+  "pid": "ChIJy4Zvzg-5bzQRO2iQNP9bXCs",
+  "cats": [
+   "中式麵食店"
+  ],
+  "addr": "臺東縣臺東市豐安里正氣北路339巷115號"
+ },
+ {
+  "name": "來來牛排台東店",
+  "rating": 4.6,
+  "reviews": 4547,
+  "lat": 22.755708,
+  "lng": 121.1447479,
+  "hex": "0x346fb91456c37a5f:0xd751aab1fa60b425",
+  "pid": "ChIJX3rDVhS5bzQRJbRg-rGqUdc",
+  "cats": [
+   "美式扒房"
+  ],
+  "addr": "臺東縣臺東市民族里新生路268-3號"
+ },
+ {
+  "name": "大松米苔目,飯麵美食",
+  "rating": 4.7,
+  "reviews": 144,
+  "lat": 22.7536246,
+  "lng": 121.13535809999999,
+  "hex": "0x346fb90e3f273dd9:0x26cc8785352d2a22",
+  "pid": "ChIJ2T0nPw65bzQRIiotNYWHzCY",
+  "cats": [
+   "擔擔麵專門店"
+  ],
+  "addr": "臺東縣臺東市豐安里正氣北路317號"
+ },
+ {
+  "name": "哈拉麵",
+  "rating": 4.7,
+  "reviews": 1963,
+  "lat": 22.750577999999997,
+  "lng": 121.1506766,
+  "hex": "0x346fb93db5e682bf:0x1d3a9fbf5170f678",
+  "pid": "ChIJv4LmtT25bzQRePZwUb-fOh0",
+  "cats": [
+   "拉麵店"
+  ],
+  "addr": "臺東縣臺東市中山里福建路285號"
+ },
+ {
+  "name": "南北餃子館",
+  "rating": 4.3,
+  "reviews": 3652,
+  "lat": 22.7525294,
+  "lng": 121.15279629999999,
+  "hex": "0x346fb93ebed6baaf:0x785261fd519187f2",
+  "pid": "ChIJr7rWvj65bzQR8oeRUf1hUng",
+  "cats": [
+   "餃子店"
+  ],
+  "addr": "臺東縣臺東市台東市和平街117號"
+ },
+ {
+  "name": "台東知本阿源小吃部",
+  "rating": 4.3,
+  "reviews": 1674,
+  "lat": 22.7062025,
+  "lng": 121.04097589999999,
+  "hex": "0x346fc831d8bae211:0xfca0eb4d9d64d8b2",
+  "pid": "ChIJEeK62DHIbzQRsthknU3roPw",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "臺東縣臺東市建興里知本路三段668之1號"
+ }
+]

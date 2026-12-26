@@ -1,0 +1,276 @@
+[
+ {
+  "name": "隱鍋 台北林森北路店",
+  "rating": 4.4,
+  "reviews": 3725,
+  "lat": 25.0569734,
+  "lng": 121.5262606,
+  "hex": "0x3442a9837277519b:0x41c5511d39dfc550",
+  "pid": "ChIJm1F3coOpQjQRUMXfOR1RxUE",
+  "cats": [
+   "火鍋餐廳",
+   "美食廣場",
+   "高級食材店",
+   "餐廳"
+  ],
+  "addr": "臺北市中山區中山里林森北路353巷20號1樓"
+ },
+ {
+  "name": "樂崎火鍋-信義店",
+  "rating": 4.8,
+  "reviews": 1186,
+  "lat": 25.028395,
+  "lng": 121.569097,
+  "hex": "0x3442ab000de1d785:0x49dda8fe4a460cc1",
+  "pid": "ChIJhdfhDQCrQjQRwQxGSv6o3Uk",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市信義區三犁里信義路五段150巷14弄2之1號1樓"
+ },
+ {
+  "name": "忻殿堂火鍋 Xin HOT POT",
+  "rating": 4.7,
+  "reviews": 4064,
+  "lat": 25.043448599999998,
+  "lng": 121.5479034,
+  "hex": "0x3442abdad6309537:0xa554faa3229a4b1e",
+  "pid": "ChIJN5Uw1tqrQjQRHkuaIqP6VKU",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺北市大安區光武里敦化南路一段160巷12號"
+ },
+ {
+  "name": "手工殿麻辣鍋物 信義店",
+  "rating": 4.9,
+  "reviews": 1156,
+  "lat": 25.0361184,
+  "lng": 121.5693179,
+  "hex": "0x3442ab5492b5d0cd:0x5f5f59e44461cf08",
+  "pid": "ChIJzdC1klSrQjQRCM9hRORZX18",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市信義區安康里松仁路99號Att ValleyB1"
+ },
+ {
+  "name": "青花驕麻辣鍋 台北中山北店",
+  "rating": 4.8,
+  "reviews": 25882,
+  "lat": 25.051733,
+  "lng": 121.522787,
+  "hex": "0x3442a9dca56e2dbd:0x369414802e4b830c",
+  "pid": "ChIJvS1updypQjQRDINLLoAUlDY",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市中山區正得里中山北路一段137號"
+ },
+ {
+  "name": "深紅海鮮鍋物 台北民權店 活體現撈專門",
+  "rating": 4.8,
+  "reviews": 3671,
+  "lat": 25.0596389,
+  "lng": 121.544748,
+  "hex": "0x3442ab5284cb37bd:0xa14349c0ac8e3271",
+  "pid": "ChIJvTfLhFKrQjQRcTKOrMBJQ6E",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市松山區民有里民權東路三段106巷32號 32號"
+ },
+ {
+  "name": "合.shabu",
+  "rating": 4.5,
+  "reviews": 6927,
+  "lat": 25.0396219,
+  "lng": 121.567641,
+  "hex": "0x3442abbba86a7507:0x95ef4330b5c63da",
+  "pid": "ChIJB3VqqLurQjQR2mNcCzP0Xgk",
+  "cats": [
+   "火鍋餐廳",
+   "涮涮鍋餐廳",
+   "日本餐廳"
+  ],
+  "addr": "臺北市信義區興雅里松仁路28號 4F"
+ },
+ {
+  "name": "無老鍋(台北信義店)",
+  "rating": 4.9,
+  "reviews": 1872,
+  "lat": 25.035365,
+  "lng": 121.56791369999999,
+  "hex": "0x3442ab8ab0d6a0a9:0xe036e71d260ec3d3",
+  "pid": "ChIJqaDWsIqrQjQR08MOJh3nNuA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市信義區松壽路22號2 樓"
+ },
+ {
+  "name": "食令shabu",
+  "rating": 4.7,
+  "reviews": 4265,
+  "lat": 25.0334929,
+  "lng": 121.564101,
+  "hex": "0x3442ababb720b911:0x661bd181279c1178",
+  "pid": "ChIJEbkgt6urQjQReBGcJ4HRG2Y",
+  "cats": [
+   "火鍋餐廳",
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺北市信義區西村里市府路45號四樓"
+ },
+ {
+  "name": "這一小鍋 台北東森站前店（無接受訂位）【呷Bar店】",
+  "rating": 4.5,
+  "reviews": 2198,
+  "lat": 25.04646,
+  "lng": 121.5174454,
+  "hex": "0x3442a9a3d0cf5eff:0x787b7968fef1d578",
+  "pid": "ChIJ_17P0KOpQjQReNXx_mh5e3g",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市中正區忠孝西路一段47號B1F(台北車站K區"
+ },
+ {
+  "name": "德朗火鍋 (信義店)",
+  "rating": 4.5,
+  "reviews": 1630,
+  "lat": 25.032521199999998,
+  "lng": 121.5635174,
+  "hex": "0x3442abde7c175b8f:0xdf8cc63767c00c41",
+  "pid": "ChIJj1sXfN6rQjQRQQzAZzfGjN8",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市信義區景新里信義路五段18-1號"
+ },
+ {
+  "name": "養鍋 石頭涮涮鍋 台北松菸店（寵物友善餐廳）",
+  "rating": 4.8,
+  "reviews": 3108,
+  "lat": 25.0428137,
+  "lng": 121.56383729999999,
+  "hex": "0x3442abb27fa4d8c3:0xa84755abeb7573c7",
+  "pid": "ChIJw9ikf7KrQjQRx3N166tVR6g",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市信義區新仁里忠孝東路四段559巷28號"
+ },
+ {
+  "name": "三分半海鮮鍋物",
+  "rating": 4.8,
+  "reviews": 1151,
+  "lat": 25.042799499999997,
+  "lng": 121.56615029999999,
+  "hex": "0x3442ab106d29f141:0x89903d847c666b96",
+  "pid": "ChIJQfEpbRCrQjQRlmtmfIQ9kIk",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳"
+  ],
+  "addr": "臺北市信義區興雅里基隆路一段147巷5弄9號"
+ },
+ {
+  "name": "肉老大頂級肉品涮涮鍋 台北大安火鍋店| 敦南",
+  "rating": 4.8,
+  "reviews": 4761,
+  "lat": 25.0226641,
+  "lng": 121.5498691,
+  "hex": "0x3442aa31c668a7c7:0xfa1e694daa211e42",
+  "pid": "ChIJx6doxjGqQjQRQh4hqk1pHvo",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館",
+   "壽喜燒和日式火鍋餐廳",
+   "涮涮鍋餐廳",
+   "台灣餐廳"
+  ],
+  "addr": "臺北市大安區虎嘯里敦化南路二段331巷16號"
+ },
+ {
+  "name": "鼎楓寶島火鍋 信義Att店",
+  "rating": 4.9,
+  "reviews": 1359,
+  "lat": 25.035259,
+  "lng": 121.5660561,
+  "hex": "0x3442ab82eb201cf7:0x108dcbae9351eb5b",
+  "pid": "ChIJ9xwg64KrQjQRW-tRk67LjRA",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市信義區西村里松壽路12號5 樓"
+ },
+ {
+  "name": "東華川府重慶老火鍋 - 台北忠孝店",
+  "rating": 4.8,
+  "reviews": 1658,
+  "lat": 25.0390987,
+  "lng": 121.552106,
+  "hex": "0x3442ab7c3242700b:0x5f39d573ef853260",
+  "pid": "ChIJC3BCMnyrQjQRYDKF73PVOV8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市大安區建倫里仁愛路四段345巷4弄31號"
+ },
+ {
+  "name": "聚火鍋",
+  "rating": 4.9,
+  "reviews": 85,
+  "lat": 25.023912199999998,
+  "lng": 121.5244446,
+  "hex": "0x3442a9a27f99be39:0x554e016970075e84",
+  "pid": "ChIJOb6Zf6KpQjQRhF4HcGkBTlU",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺北市中正區頂東里南昌路二段216號2 樓"
+ },
+ {
+  "name": "二本松涮涮屋 本館",
+  "rating": 4.9,
+  "reviews": 16690,
+  "lat": 25.0296552,
+  "lng": 121.54253639999999,
+  "hex": "0x3442aba271147663:0x4a6c25c475935367",
+  "pid": "ChIJY3YUcaKrQjQRZ1OTdcQlbEo",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市大安區龍圖里瑞安街118號"
+ },
+ {
+  "name": "COCA泰式海鮮火鍋",
+  "rating": 4.7,
+  "reviews": 3158,
+  "lat": 25.040725899999998,
+  "lng": 121.552645,
+  "hex": "0x3442ab2f5206ecdd:0x2f9c02d78e46b096",
+  "pid": "ChIJ3ewGUi-rQjQRlrBGjtcCnC8",
+  "cats": [
+   "火鍋餐廳",
+   "餐廳",
+   "泰國餐廳"
+  ],
+  "addr": "臺北市大安區建倫里忠孝東路四段216巷8弄2號1樓"
+ },
+ {
+  "name": "這一鍋 台北信義殿",
+  "rating": 4.6,
+  "reviews": 9332,
+  "lat": 25.0329859,
+  "lng": 121.5474232,
+  "hex": "0x3442abd262e7315f:0xbc44710e4a0020d8",
+  "pid": "ChIJXzHnYtKrQjQR2CAASg5xRLw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺北市大安區住安里信義路四段88號2樓"
+ }
+]

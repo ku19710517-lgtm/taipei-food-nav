@@ -1,0 +1,272 @@
+[
+ {
+  "name": "真好味 鴨滷飯",
+  "rating": 4.4,
+  "reviews": 2895,
+  "lat": 23.4666838,
+  "lng": 120.245043,
+  "hex": "0x346e9c0c9eb7f47b:0x2b937c528040e23c",
+  "pid": "ChIJe_S3ngycbjQRPOJAgFJ8kys",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "嘉義縣朴子市中正里中正路166號"
+ },
+ {
+  "name": "麻糬棟",
+  "rating": 4.2,
+  "reviews": 3244,
+  "lat": 23.4665307,
+  "lng": 120.24429479999999,
+  "hex": "0x346e9c0cbdc7f8d3:0xcdb3cbfeb9cbf38",
+  "pid": "ChIJ0_jHvQycbjQROL-c67882ww",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "嘉義縣朴子市開元路188號對面第一市場 內"
+ },
+ {
+  "name": "築日食堂",
+  "rating": 4.8,
+  "reviews": 3735,
+  "lat": 23.4688107,
+  "lng": 120.2934808,
+  "hex": "0x346e9bb23cc2247b:0x2575b95bca4c82e4",
+  "pid": "ChIJeyTCPLKbbjQR5IJMylu5dSU",
+  "cats": [
+   "日本餐廳"
+  ],
+  "addr": "嘉義縣太保市東勢里故宮大道785號"
+ },
+ {
+  "name": "天府小吃",
+  "rating": 4.3,
+  "reviews": 220,
+  "lat": 23.4924066,
+  "lng": 120.291613,
+  "hex": "0x346e9974c0000001:0xef345bbe950ee9a4",
+  "pid": "ChIJAQAAwHSZbjQRpOkOlb5bNO8",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "嘉義縣六腳鄉蒜頭村77-1號"
+ },
+ {
+  "name": "大樹腳阿欽伯粉圓",
+  "rating": 4.1,
+  "reviews": 3146,
+  "lat": 23.556959499999998,
+  "lng": 120.34309429999999,
+  "hex": "0x346ea2aca92fc421:0x69a77aba188259b8",
+  "pid": "ChIJIcQvqayibjQRuFmCGLp6p2k",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "嘉義縣新港鄉福德村福德路110號"
+ },
+ {
+  "name": "食光·雞 正宗嘉義火雞肉飯",
+  "rating": 3.9,
+  "reviews": 1379,
+  "lat": 23.4545618,
+  "lng": 120.29063629999999,
+  "hex": "0x346e9b71afeb592d:0xfb56ec3e11d01a5e",
+  "pid": "ChIJLVnrr3GbbjQRXhrQET7sVvs",
+  "cats": [
+   "台灣餐廳",
+   "小吃店",
+   "餐廳"
+  ],
+  "addr": "嘉義縣太保市安仁里祥和三路東段2之1號"
+ },
+ {
+  "name": "一口酥脆皮臭豆腐",
+  "rating": 4.5,
+  "reviews": 698,
+  "lat": 23.454698399999998,
+  "lng": 120.2939689,
+  "hex": "0x346e9bb588871327:0x8159332d90aad8f4",
+  "pid": "ChIJJxOHiLWbbjQR9NiqkC0zWYE",
+  "cats": [
+   "小食/零食吧",
+   "熟食店"
+  ],
+  "addr": "嘉義縣太保市安仁里祥和三路東段47號"
+ },
+ {
+  "name": "30年老店 大腸加香腸",
+  "rating": 4.6,
+  "reviews": 579,
+  "lat": 23.4950129,
+  "lng": 120.2925695,
+  "hex": "0x346e99740633ee13:0x381c58485c4024dc",
+  "pid": "ChIJE-4zBnSZbjQR3CRAXEhYHDg",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "嘉義縣六腳鄉蒜頭村188之7號"
+ },
+ {
+  "name": "六腳東營大將軍脆皮臭豆腐",
+  "rating": 4.8,
+  "reviews": 153,
+  "lat": 23.504690099999998,
+  "lng": 120.2535307,
+  "hex": "0x346e99643c90ae89:0x2122ebc8f6f41d74",
+  "pid": "ChIJia6QPGSZbjQRdB309sjrIiE",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "嘉義縣六腳鄉六南村166縣道13號"
+ },
+ {
+  "name": "新港鴨肉羹",
+  "rating": 4.4,
+  "reviews": 9232,
+  "lat": 23.554997099999998,
+  "lng": 120.3474542,
+  "hex": "0x346ebd53f4cb999d:0x932d96c8d6928a71",
+  "pid": "ChIJnZnL9FO9bjQRcYqS1siWLZM",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "嘉義縣新港鄉中山路奉天大廈17號"
+ },
+ {
+  "name": "丁家魯肉飯",
+  "rating": 4.2,
+  "reviews": 295,
+  "lat": 23.4582212,
+  "lng": 120.29807269999999,
+  "hex": "0x346e9bb4fd219ebf:0x9f7c4ec0f840c0ae",
+  "pid": "ChIJv54h_bSbbjQRrsBA-MBOfJ8",
+  "cats": [
+   "小餐館"
+  ],
+  "addr": "嘉義縣太保市安仁里祥和一路東段82號"
+ },
+ {
+  "name": "高家麵館",
+  "rating": 4.6,
+  "reviews": 76,
+  "lat": 23.5560756,
+  "lng": 120.2995574,
+  "hex": "0x346e987e71202c05:0xe84a984b53b9d4aa",
+  "pid": "ChIJBSwgcX6YbjQRqtS5U0uYSug",
+  "cats": [
+   "什錦麵館"
+  ],
+  "addr": "嘉義縣六腳鄉蘇厝村167號"
+ },
+ {
+  "name": "陳氏姊妹蒸餃",
+  "rating": 4.2,
+  "reviews": 2708,
+  "lat": 23.5541309,
+  "lng": 120.3456011,
+  "hex": "0x346ebd55039ec9e3:0x4932621a4576480a",
+  "pid": "ChIJ48meA1W9bjQRCkh2RRpiMkk",
+  "cats": [
+   "餃子店"
+  ],
+  "addr": "嘉義縣新港鄉宮前村中山路72巷10-2號"
+ },
+ {
+  "name": "嚕嚕咪湯包麵館",
+  "rating": 4.1,
+  "reviews": 953,
+  "lat": 23.4594296,
+  "lng": 120.29603689999999,
+  "hex": "0x346e9a3324c73411:0xdd4ae51d7972cd7f",
+  "pid": "ChIJETTHJDOabjQRf81yeR3lSt0",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "嘉義縣太保市安仁里太保二路9號1樓"
+ },
+ {
+  "name": "新港巷仔內鴨肉羹",
+  "rating": 4.8,
+  "reviews": 222,
+  "lat": 23.5555648,
+  "lng": 120.3480242,
+  "hex": "0x346ebd540afdb043:0xf4859a60befacb40",
+  "pid": "ChIJQ7D9ClS9bjQRQMv6vmCahfQ",
+  "cats": [
+   "湯品餐廳"
+  ],
+  "addr": "嘉義縣新港鄉宮前村登雲路61號"
+ },
+ {
+  "name": "顧家麻花工作坊",
+  "rating": 4.3,
+  "reviews": 1030,
+  "lat": 23.4568606,
+  "lng": 120.2422814,
+  "hex": "0x346e9c735b6bb0c1:0xeac9c2d2155a9bdb",
+  "pid": "ChIJwbBrW3OcbjQR25taFdLCyeo",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "嘉義縣朴子市竹圍里文化南路305號"
+ },
+ {
+  "name": "汪家小吃（嘉義太保、麻魚寮）",
+  "rating": 4.8,
+  "reviews": 20,
+  "lat": 23.499494799999997,
+  "lng": 120.3703264,
+  "hex": "0x346e976511c74047:0x109a216f72f38728",
+  "pid": "ChIJR0DHEWWXbjQRKIfzcm8hmhA",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "嘉義縣太保市麻寮里中山路二段171號"
+ },
+ {
+  "name": "下鄉古早味烤香腸烤玉米",
+  "rating": 4.6,
+  "reviews": 172,
+  "lat": 23.4918521,
+  "lng": 120.29137659999999,
+  "hex": "0x346e99714c5317fd:0xa3871e7b79d41ce0",
+  "pid": "ChIJ_RdTTHGZbjQR4BzUeXseh6M",
+  "cats": [
+   "燒烤餐廳"
+  ],
+  "addr": "嘉義縣六腳鄉蒜頭村94號"
+ },
+ {
+  "name": "初沐鰻魚專賣社",
+  "rating": 4.8,
+  "reviews": 2920,
+  "lat": 23.461053399999997,
+  "lng": 120.286913,
+  "hex": "0x346e9bc8b40e6867:0x2057c3d929690851",
+  "pid": "ChIJZ2gOtMibbjQRUQhpKdnDVyA",
+  "cats": [
+   "鰻魚料理餐廳",
+   "酒吧扒房",
+   "牛丼餐廳",
+   "食堂與定食餐廳",
+   "魚料理餐廳",
+   "日本餐廳",
+   "日式烤雞串餐廳"
+  ],
+  "addr": "嘉義縣朴子市大葛里嘉朴路西段79號"
+ },
+ {
+  "name": "阿芳：手工水餃",
+  "rating": 4.5,
+  "reviews": 56,
+  "lat": 23.556658,
+  "lng": 120.2995842,
+  "hex": "0x346e992fead767fb:0x3f78242e791729d0",
+  "pid": "ChIJ-2fX6i-ZbjQR0CkXeS4keD8",
+  "cats": [
+   "餃子店"
+  ],
+  "addr": "嘉義縣六腳鄉蘇厝村蘇厝寮126號"
+ }
+]

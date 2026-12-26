@@ -1,0 +1,234 @@
+[
+ {
+  "name": "東京巴黎甜點iFG遠雄廣場",
+  "rating": 4.6,
+  "reviews": 55,
+  "lat": 25.0620969,
+  "lng": 121.64873329999999,
+  "hex": "0x345d53792713d4b7:0x4b52dc1284ef25ca",
+  "pid": "ChIJt9QTJ3lTXTQRyiXvhBLcUks",
+  "cats": [
+   "餅店"
+  ],
+  "addr": "新北市汐止區文化里新台五路一段93號B1"
+ },
+ {
+  "name": "Sylvie森林甜點新北新莊創始店",
+  "rating": 4.8,
+  "reviews": 871,
+  "lat": 25.0244468,
+  "lng": 121.4271146,
+  "hex": "0x3442a7c25cd32e85:0xa65e8448f0f4fb4c",
+  "pid": "ChIJhS7TXMKnQjQRTPv08EiEXqY",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "咖啡店"
+  ],
+  "addr": "新北市新莊區建安里建安街91號1樓"
+ },
+ {
+  "name": "Wannaeat 好想吃甜點工作室",
+  "rating": 4.5,
+  "reviews": 1139,
+  "lat": 25.042458399999997,
+  "lng": 121.5677588,
+  "hex": "0x3442abbc66707c07:0x27bf59b37761a023",
+  "pid": "ChIJB3xwZryrQjQRI6Bhd7NZvyc",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "臺北市信義區興雅里永吉路30巷158弄23號"
+ },
+ {
+  "name": "大人的甜點",
+  "rating": 4.3,
+  "reviews": 2411,
+  "lat": 24.998168,
+  "lng": 121.51505379999999,
+  "hex": "0x3442a9e063301e37:0x25ab1554d87c2160",
+  "pid": "ChIJNx4wY-CpQjQRYCF82FQVqyU",
+  "cats": [
+   "甜品餐廳"
+  ],
+  "addr": "新北市永和區潭安里安樂路62號"
+ },
+ {
+  "name": "Ten Ten Den Den 點點甜甜",
+  "rating": 4.3,
+  "reviews": 5398,
+  "lat": 25.017354899999997,
+  "lng": 121.46171199999999,
+  "hex": "0x3442a81a160431bf:0x1253b4b5e8b68236",
+  "pid": "ChIJvzEEFhqoQjQRNoK26LW0UxI",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "餅店",
+   "甜品餐廳",
+   "糕餅店",
+   "法式糕餅店"
+  ],
+  "addr": "新北市板橋區漢生里光正街45巷2弄2號"
+ },
+ {
+  "name": "何好甜點事務所 Réconcilier Pâtisserie",
+  "rating": 4.8,
+  "reviews": 1485,
+  "lat": 25.0335331,
+  "lng": 121.4431371,
+  "hex": "0x3442a708fd4cd7a9:0xb4784b1e0130d6ac",
+  "pid": "ChIJqddM_QinQjQRrNYwAR5LeLQ",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "餐廳"
+  ],
+  "addr": "新北市新莊區海山里瓊泰路188號"
+ },
+ {
+  "name": "森茗甜點Dessert&Coffee",
+  "rating": 4.9,
+  "reviews": 160,
+  "lat": 25.0257914,
+  "lng": 121.4253385,
+  "hex": "0x34681bf9008e1929:0x40a3d8aa617a1c89",
+  "pid": "ChIJKRmOAPkbaDQRiRx6YarYo0A",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "餅店"
+  ],
+  "addr": "新北市新莊區後港里後港一路28巷2弄1號之1"
+ },
+ {
+  "name": "嘉佳波蘭甜甜圈/汐止會議餐盒/汐止美食/汐止甜點/汐止必吃/汐止甜甜圈/汐止小吃",
+  "rating": 4.7,
+  "reviews": 219,
+  "lat": 25.0658532,
+  "lng": 121.6581569,
+  "hex": "0x345d533e9a939aa5:0xdf7db8b6b70f70b",
+  "pid": "ChIJpZqTmj5TXTQRC_dwa4vb9w0",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市汐止區大同路二段312巷觀光夜市32號攤位汐止秀豐"
+ },
+ {
+  "name": "連莊甜坊",
+  "rating": 4.8,
+  "reviews": 166,
+  "lat": 25.0617159,
+  "lng": 121.6546161,
+  "hex": "0x345d5362d2ae1a3d:0x1cc231c2540fc11e",
+  "pid": "ChIJPRqu0mJTXTQRHsEPVMIxwhw",
+  "cats": [
+   "甜品店",
+   "冰品飲料店"
+  ],
+  "addr": "新北市汐止區自強里水源路一段192號1樓"
+ },
+ {
+  "name": "Sylvie森林甜點新北蘆洲店",
+  "rating": 4.9,
+  "reviews": 299,
+  "lat": 25.0852598,
+  "lng": 121.4619932,
+  "hex": "0x3442a9c8308e5b79:0x1f27e347d4b7b024",
+  "pid": "ChIJeVuOMMipQjQRJLC31EfjJx8",
+  "cats": [
+   "甜品店",
+   "餅店",
+   "法式糕餅店"
+  ],
+  "addr": "新北市蘆洲區正義里長興路146之1號"
+ },
+ {
+  "name": "嚐城 The Taste Wall 汐止手作烘焙甜點工作室",
+  "rating": 4.9,
+  "reviews": 105,
+  "lat": 25.0654,
+  "lng": 121.642271,
+  "hex": "0x345d533c657f2fe7:0xf9d8f49de60967e5",
+  "pid": "ChIJ5y9_ZTxTXTQR5WcJ5p302Pk",
+  "cats": [
+   "甜品店",
+   "餅店"
+  ],
+  "addr": "新北市汐止區忠孝里樟樹一路158號"
+ },
+ {
+  "name": "漂夢島甜點",
+  "rating": 4.9,
+  "reviews": 448,
+  "lat": 25.0650172,
+  "lng": 121.45748739999999,
+  "hex": "0x3442a9004540c485:0xf69bd4ba63e8de6b",
+  "pid": "ChIJhcRARQCpQjQRa97oY7rUm_Y",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市新莊區福興里五權一路12巷9弄5號"
+ },
+ {
+  "name": "菓甜Guotian",
+  "rating": 4.7,
+  "reviews": 29,
+  "lat": 25.065082999999998,
+  "lng": 121.63583399999999,
+  "hex": "0x345d53a8ca2fba31:0xc82408eca2d0a442",
+  "pid": "ChIJMbovyqhTXTQRQqTQouwIJMg",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市汐止區福德里福德一路201巷26號"
+ },
+ {
+  "name": "Ponpie澎派 板橋店 水果塔專門店 甜點 生日蛋糕",
+  "rating": 4.3,
+  "reviews": 5215,
+  "lat": 25.0141664,
+  "lng": 121.45954049999999,
+  "hex": "0x3442a81b7eb32637:0xdc48d7b4b61e5e85",
+  "pid": "ChIJNyazfhuoQjQRhV4etrTXSNw",
+  "cats": [
+   "甜品店"
+  ],
+  "addr": "新北市板橋區民安里民權路202巷4弄1號"
+ },
+ {
+  "name": "The Mean Coffee 樂命咖啡",
+  "rating": 4.8,
+  "reviews": 464,
+  "lat": 25.0681022,
+  "lng": 121.6620093,
+  "hex": "0x345d53dba8e3afdb:0xdda6e289687e623d",
+  "pid": "ChIJ26_jqNtTXTQRPWJ-aInipt0",
+  "cats": [
+   "甜品店",
+   "外帶咖啡專賣店",
+   "咖啡店",
+   "熱狗餐廳",
+   "餐廳",
+   "輕食餐廳"
+  ],
+  "addr": "新北市汐止區新昌里汐科路23號"
+ },
+ {
+  "name": "MIRA Pâtisserie 米哈甜點",
+  "rating": 4.5,
+  "reviews": 516,
+  "lat": 25.0364936,
+  "lng": 121.45003919999999,
+  "hex": "0x3442a9b29b8b687f:0xeca073b2cd5fc49d",
+  "pid": "ChIJf2iLm7KpQjQRncRfzbJzoOw",
+  "cats": [
+   "甜品店",
+   "咖啡店",
+   "曲奇餅店",
+   "餅店",
+   "禮盒專賣店"
+  ],
+  "addr": "新北市新莊區文聖里建興街27號"
+ }
+]

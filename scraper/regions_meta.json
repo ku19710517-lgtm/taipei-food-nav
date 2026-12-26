@@ -1,0 +1,90 @@
+[
+ {
+  "key": "taipei",
+  "name": "台北市"
+ },
+ {
+  "key": "newtaipei",
+  "name": "新北市"
+ },
+ {
+  "key": "taoyuan",
+  "name": "桃園市"
+ },
+ {
+  "key": "taichung",
+  "name": "台中市"
+ },
+ {
+  "key": "tainan",
+  "name": "台南市"
+ },
+ {
+  "key": "kaohsiung",
+  "name": "高雄市"
+ },
+ {
+  "key": "keelung",
+  "name": "基隆市"
+ },
+ {
+  "key": "hsinchu_c",
+  "name": "新竹市"
+ },
+ {
+  "key": "hsinchu_co",
+  "name": "新竹縣"
+ },
+ {
+  "key": "miaoli",
+  "name": "苗栗縣"
+ },
+ {
+  "key": "changhua",
+  "name": "彰化縣"
+ },
+ {
+  "key": "nantou",
+  "name": "南投縣"
+ },
+ {
+  "key": "yunlin",
+  "name": "雲林縣"
+ },
+ {
+  "key": "chiayi_c",
+  "name": "嘉義市"
+ },
+ {
+  "key": "chiayi_co",
+  "name": "嘉義縣"
+ },
+ {
+  "key": "pingtung",
+  "name": "屏東縣"
+ },
+ {
+  "key": "yilan",
+  "name": "宜蘭縣"
+ },
+ {
+  "key": "hualien",
+  "name": "花蓮縣"
+ },
+ {
+  "key": "taitung",
+  "name": "台東縣"
+ },
+ {
+  "key": "penghu",
+  "name": "澎湖縣"
+ },
+ {
+  "key": "kinmen",
+  "name": "金門縣"
+ },
+ {
+  "key": "lienchiang",
+  "name": "連江縣"
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "name": "拾鑶台灣味火鍋（台東店）",
+  "rating": 4.7,
+  "reviews": 1576,
+  "lat": 22.765514,
+  "lng": 121.14500199999999,
+  "hex": "0x346fb9108b7c8605:0x23359702b5f5ba1d",
+  "pid": "ChIJBYZ8ixC5bzQRHbr1tQKXNSM",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市新生里四維路三段1號"
+ },
+ {
+  "name": "養鍋Yang Guo石頭涮涮鍋（台東光明店）",
+  "rating": 4.7,
+  "reviews": 551,
+  "lat": 22.7553681,
+  "lng": 121.15215289999999,
+  "hex": "0x346fb90066962fb3:0x459653022bf9737",
+  "pid": "ChIJsy-WZgC5bzQRN5e_IjBlWQQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市中正里光明路125號"
+ },
+ {
+  "name": "火鍋世家-台東新生店",
+  "rating": 4.6,
+  "reviews": 1177,
+  "lat": 22.7550182,
+  "lng": 121.1447219,
+  "hex": "0x346fb92cec2c0a77:0x1c5e88bc17f8e0d4",
+  "pid": "ChIJdwos7Cy5bzQR1OD4F7yIXhw",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市民族里新生路191-2號"
+ },
+ {
+  "name": "湯蒸火鍋-台東新生店",
+  "rating": 4.6,
+  "reviews": 2256,
+  "lat": 22.7508068,
+  "lng": 121.1504319,
+  "hex": "0x346fb9149bcea6f9:0xca20365bb439f046",
+  "pid": "ChIJ-abOmxS5bzQRRvA5tFs2IMo",
+  "cats": [
+   "火鍋餐廳",
+   "中菜館"
+  ],
+  "addr": "臺東縣臺東市新生路46-1號"
+ },
+ {
+  "name": "八方悅鍋物 台東店",
+  "rating": 4.8,
+  "reviews": 658,
+  "lat": 22.7653377,
+  "lng": 121.1440865,
+  "hex": "0x346fb9c1765d68e9:0xc73865e38c0539a5",
+  "pid": "ChIJ6WhddsG5bzQRpTkFjONlOMc",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市新生里傳廣路410號"
+ },
+ {
+  "name": "新北斗石頭火鍋",
+  "rating": 4.5,
+  "reviews": 1187,
+  "lat": 22.766012399999997,
+  "lng": 121.14338959999999,
+  "hex": "0x346fb96e91a37eff:0x8b78d77d6b7c954e",
+  "pid": "ChIJ_36jkW65bzQRTpV8a33XeIs",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市新生里四維路三段60號"
+ },
+ {
+  "name": "千葉火鍋-台東尊爵館",
+  "rating": 4.7,
+  "reviews": 2363,
+  "lat": 22.755517299999998,
+  "lng": 121.1468318,
+  "hex": "0x346fb915757aabe9:0x328b465233919fad",
+  "pid": "ChIJ6at6dRW5bzQRrZ-RM1JGizI",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "臺東縣臺東市民族里博愛路432號"
+ },
+ {
+  "name": "聚日式鍋物 台東秀泰店",
+  "rating": 4.9,
+  "reviews": 3196,
+  "lat": 22.7518836,
+  "lng": 121.14827229999999,
+  "hex": "0x346fb93dfc9a0101:0xa23b588dcc9b8afe",
+  "pid": "ChIJAQGa_D25bzQR_oqbzI1YO6I",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市中山里新生路93號秀泰2F"
+ },
+ {
+  "name": "上上籤老成都串串香麻辣火鍋",
+  "rating": 4.9,
+  "reviews": 140,
+  "lat": 22.7655469,
+  "lng": 121.1433763,
+  "hex": "0x346fb99db009aa5d:0x74a025a78f9b4a80",
+  "pid": "ChIJXaoJsJ25bzQRgEqbj6cloHQ",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市新生里四維路三段57-1號"
+ },
+ {
+  "name": "胡麻筒子 台東總店（麻辣燙、火鍋煲、鍋燒）",
+  "rating": 4.9,
+  "reviews": 434,
+  "lat": 22.7600966,
+  "lng": 121.1457454,
+  "hex": "0x346fb937a08e00e9:0x60d99dc9e516ed57",
+  "pid": "ChIJ6QCOoDe5bzQRV-0W5cmd2WA",
+  "cats": [
+   "小食/零食吧"
+  ],
+  "addr": "臺東縣臺東市民生里更生路223號"
+ },
+ {
+  "name": "鍋賣局百元小火鍋－台東精誠店",
+  "rating": 4.4,
+  "reviews": 393,
+  "lat": 22.7517987,
+  "lng": 121.1547459,
+  "hex": "0x346fb9c4c5bbb4a5:0x7b17b95285afed21",
+  "pid": "ChIJpbS7xcS5bzQRIe2vhVK5F3s",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市成功里精誠路277號"
+ },
+ {
+  "name": "東聚-24H鍋物",
+  "rating": 3.8,
+  "reviews": 412,
+  "lat": 22.7552549,
+  "lng": 121.153809,
+  "hex": "0x346fb90345672799:0x45e29b27b7cfeada",
+  "pid": "ChIJmSdnRQO5bzQR2urPtyeb4kU",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市中正里中華路一段324號"
+ },
+ {
+  "name": "錢都日式涮涮鍋–台東博愛店CHIEN TU HOT POT",
+  "rating": 4.5,
+  "reviews": 792,
+  "lat": 22.7564729,
+  "lng": 121.148106,
+  "hex": "0x346fb9f745020865:0xec75a7e66f80f08d",
+  "pid": "ChIJZQgCRfe5bzQRjfCAb-andew",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市民族里博愛路321號"
+ },
+ {
+  "name": "億品鍋 台東店",
+  "rating": 4.4,
+  "reviews": 720,
+  "lat": 22.7744708,
+  "lng": 121.12939229999999,
+  "hex": "0x346fb934cd43f55f:0x306825c61f71082f",
+  "pid": "ChIJX_VDzTS5bzQRLwhxH8YlaDA",
+  "cats": [
+   "涮涮鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市南榮里更生路1141號"
+ },
+ {
+  "name": "鐵道麻辣火鍋(寧記)",
+  "rating": 4.4,
+  "reviews": 636,
+  "lat": 22.7558071,
+  "lng": 121.14397779999999,
+  "hex": "0x14075c59cba904a9:0x7f35f8dc6e1a20b8",
+  "pid": "ChIJqQSpy1lcBxQRuCAabtz4NX8",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市民族里新生路231-1號"
+ },
+ {
+  "name": "六扇門時尚湯鍋-台東博愛店",
+  "rating": 4.2,
+  "reviews": 2057,
+  "lat": 22.7537883,
+  "lng": 121.1451548,
+  "hex": "0x346fb9142d3e9a45:0xa21b61dc7672d8a6",
+  "pid": "ChIJRZo-LRS5bzQRpthydtxhG6I",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市民族里博愛路486號"
+ },
+ {
+  "name": "御饌鼎皇火鍋",
+  "rating": 4.5,
+  "reviews": 450,
+  "lat": 22.7454796,
+  "lng": 121.14065799999999,
+  "hex": "0x346fb91bc83aac71:0x1162e9ae076db500",
+  "pid": "ChIJcaw6yBu5bzQRALVtB67pYhE",
+  "cats": [
+   "火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市豐盛里中華路二段61號"
+ },
+ {
+  "name": "牛比蔥壽喜燒專門店-台東博愛加盟店",
+  "rating": 4.5,
+  "reviews": 1349,
+  "lat": 22.756568299999998,
+  "lng": 121.147882,
+  "hex": "0x346fb96d79c91499:0xd127fd8a06e11b2f",
+  "pid": "ChIJmRTJeW25bzQRLxvhBor9J9E",
+  "cats": [
+   "壽喜燒和日式火鍋餐廳"
+  ],
+  "addr": "臺東縣臺東市民族里博愛路400號"
+ }
+]

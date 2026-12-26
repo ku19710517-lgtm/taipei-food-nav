@@ -1,0 +1,240 @@
+[
+ {
+  "name": "陸軍小館",
+  "rating": 4.1,
+  "reviews": 7816,
+  "lat": 24.997104,
+  "lng": 121.31805639999999,
+  "hex": "0x34681ef84691c4e3:0x21fde18d3163bb5e",
+  "pid": "ChIJ48SRRvgeaDQRXrtjMY3h_SE",
+  "cats": [
+   "中式麵食店",
+   "中菜館",
+   "餐廳"
+  ],
+  "addr": "桃園市桃園區成功里中山東路147號"
+ },
+ {
+  "name": "詠順小吃 泰國料理",
+  "rating": 4.3,
+  "reviews": 5426,
+  "lat": 24.9871582,
+  "lng": 121.3142831,
+  "hex": "0x34681ee483aee2c7:0x63d53c2cae21aaad",
+  "pid": "ChIJx-Kug-QeaDQRraohriw81WM",
+  "cats": [
+   "泰國餐廳"
+  ],
+  "addr": "桃園市桃園區建國里延平路11號"
+ },
+ {
+  "name": "阿信小吃店",
+  "rating": 4.6,
+  "reviews": 230,
+  "lat": 25.0101767,
+  "lng": 121.3208251,
+  "hex": "0x34681f79007c6b37:0xd43b352fc49262f8",
+  "pid": "ChIJN2t8AHkfaDQR-GKSxC81O9Q",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "桃園市桃園區大有里民有十五街56號"
+ },
+ {
+  "name": "桃園陳記涼麵蒜味肉羹",
+  "rating": 4.7,
+  "reviews": 467,
+  "lat": 24.9756718,
+  "lng": 121.30946469999999,
+  "hex": "0x34681f7e3eafbc71:0x1274b781dc35b122",
+  "pid": "ChIJcbyvPn4faDQRIrE13IG3dBI",
+  "cats": [
+   "小吃店"
+  ],
+  "addr": "桃園市桃園區福林里建新街277-1號"
+ },
+ {
+  "name": "大個子刀削麵丨桃園車站美食丨桃園刀削牛肉麵丨平價小吃",
+  "rating": 4.2,
+  "reviews": 717,
+  "lat": 24.9903876,
+  "lng": 121.31523589999999,
+  "hex": "0x34681efb4233ae69:0xf19e182b0456165",
+  "pid": "ChIJaa4zQvseaDQRZWFFsILhGQ8",
+  "cats": [
+   "麵店"
+  ],
+  "addr": "桃園市桃園區武陵里大同路7號"
+ },
+ {
+  "name": "鴨肉榮",
+  "rating": 4.2,
+  "reviews": 2850,
+  "lat": 24.9944453,
+  "lng": 121.311003,
+  "hex": "0x34681efcf16f3731:0x8ad1758aa215a82d",
+  "pid": "ChIJMTdv8fweaDQRLagVoop10Yo",
+  "cats": [
+   "台灣餐廳"
+  ],
+  "addr": "桃園市桃園區文昌里中山路81號"
+ },
+ {
+  "name": "陳家魯肉飯 切仔麵",
+  "rating": 4.6,
+  "reviews": 644,
+  "lat": 24.9892033,
+  "lng": 121.31164559999999,
+  "hex": "0x34681ee325d98e4f:0xe7a6d983790506dc",
+  "pid": "ChIJT47ZJeMeaDQR3AYFeYPZpuc",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "桃園市桃園區武陵里大同路63號"
+ },
+ {
+  "name": "大眾小吃店",
+  "rating": 4.2,
+  "reviews": 320,
+  "lat": 24.9977737,
+  "lng": 121.3141146,
+  "hex": "0x34681eff2d2698c7:0x438627593675373d",
+  "pid": "ChIJx5gmLf8eaDQRPTd1NlknhkM",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "桃園市桃園區朝陽里鎮撫街36號"
+ },
+ {
+  "name": "桃園大廟口 美濃粄條蚵仔麵線",
+  "rating": 4.1,
+  "reviews": 1579,
+  "lat": 24.9952337,
+  "lng": 121.3110135,
+  "hex": "0x34681efdd67e11fb:0x1c283970214fecf2",
+  "pid": "ChIJ-xF-1v0eaDQR8uxPIXA5KBw",
+  "cats": [
+   "熟食店"
+  ],
+  "addr": "桃園市桃園區中和里中正路206號"
+ },
+ {
+  "name": "頭頓煎蝦餅",
+  "rating": 4.4,
+  "reviews": 2085,
+  "lat": 25.0037564,
+  "lng": 121.30781449999999,
+  "hex": "0x34681f3f0d804331:0x6c0d04c98157a604",
+  "pid": "ChIJMUOADT8faDQRBKZXgckEDWw",
+  "cats": [
+   "越南餐廳"
+  ],
+  "addr": "桃園市桃園區東埔里北埔路30號"
+ },
+ {
+  "name": "姊妹小吃店",
+  "rating": 4.3,
+  "reviews": 467,
+  "lat": 24.9652896,
+  "lng": 121.2943301,
+  "hex": "0x34681f32518fb147:0x90194d326324f258",
+  "pid": "ChIJR7GPUTIfaDQRWPIkYzJNGZA",
+  "cats": [
+   "越式河粉餐廳"
+  ],
+  "addr": "桃園市桃園區中德里桃德路27號"
+ },
+ {
+  "name": "嫦娥越南小吃",
+  "rating": 4.7,
+  "reviews": 244,
+  "lat": 24.9918493,
+  "lng": 121.3133197,
+  "hex": "0x34681fd19dd335c1:0x6f41b276bec44644",
+  "pid": "ChIJwTXTndEfaDQRREbEvnayQW8",
+  "cats": [
+   "越式河粉餐廳"
+  ],
+  "addr": "桃園市桃園區武陵里中正路48巷60之1號"
+ },
+ {
+  "name": "富欣小吃店",
+  "rating": 4.3,
+  "reviews": 212,
+  "lat": 24.9849599,
+  "lng": 121.29179959999999,
+  "hex": "0x34681f01c3e59b2f:0xff07ac4d3239fe76",
+  "pid": "ChIJL5vlwwEfaDQRdv45Mk2sB_8",
+  "cats": [
+   "台灣餐廳",
+   "餐廳"
+  ],
+  "addr": "桃園市桃園區中山里宏昌十二街497號"
+ },
+ {
+  "name": "第一小吃店",
+  "rating": 4.2,
+  "reviews": 30,
+  "lat": 24.9909726,
+  "lng": 121.31210899999999,
+  "hex": "0x34681f8a0783a6ed:0x23da25f3939b34d7",
+  "pid": "ChIJ7aaDB4ofaDQR1zSbk_Ml2iM",
+  "cats": [
+   "中菜館"
+  ],
+  "addr": "桃園市桃園區文化里中華路1-43號"
+ },
+ {
+  "name": "星光小吃店",
+  "rating": 4.3,
+  "reviews": 112,
+  "lat": 25.011003199999998,
+  "lng": 121.2964963,
+  "hex": "0x34681fa58c5acc8f:0xf8120facf293e3c7",
+  "pid": "ChIJj8xajKUfaDQRx-OT8qwPEvg",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "桃園市桃園區寶慶里中埔二街54號"
+ },
+ {
+  "name": "南門觀光市場",
+  "rating": 4.1,
+  "reviews": 3546,
+  "lat": 24.991947399999997,
+  "lng": 121.30725129999999,
+  "hex": "0x34681f02c0f655db:0x5d7faea8ad57913c",
+  "pid": "ChIJ21X2wAIfaDQRPJFXraiuf10",
+  "cats": [
+   "傳統市場"
+  ],
+  "addr": "桃園市桃園區南華里南昌東路330號南昌西街"
+ },
+ {
+  "name": "黑人鐤邊趖",
+  "rating": 4.4,
+  "reviews": 813,
+  "lat": 25.003501399999998,
+  "lng": 121.3078247,
+  "hex": "0x34681faad6a4388d:0xdf9406d7f3db26ec",
+  "pid": "ChIJjTik1qofaDQR7Cbb89cGlN8",
+  "cats": [
+   "熟食店",
+   "夜市"
+  ],
+  "addr": "桃園市桃園區東埔里正康二街122號"
+ },
+ {
+  "name": "進益傳統小吃",
+  "rating": 4.6,
+  "reviews": 77,
+  "lat": 24.9900725,
+  "lng": 121.3041032,
+  "hex": "0x34681f91d4fdf2fd:0x961eb84364734d51",
+  "pid": "ChIJ_fL91JEfaDQRUU1zZEO4HpY",
+  "cats": [
+   "餐廳"
+  ],
+  "addr": "桃園市桃園區南門里復興路364號"
+ }
+]
