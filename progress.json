@@ -2,18 +2,26 @@
   "task": "全台灣美食導航擴充（含外島）",
   "pipeline": [
     {"step": "scraper_build", "status": "done", "note": "tbm=map 端點 + requests 重放，欄位索引已驗證"},
-    {"step": "scrape_all_regions", "status": "running", "note": "343 jobs = 22 縣市 x 7 類別 x 搜尋中心"},
-    {"step": "build_site", "status": "done", "note": "build.py 已支援 縣市 x 類別 雙維度 + 區域篩選"},
-    {"step": "verify_qa", "status": "pending"},
-    {"step": "deploy_github_pages", "status": "pending"},
-    {"step": "report_to_user", "status": "pending"}
+    {"step": "scrape_all_regions", "status": "done", "note": "343 jobs 完成，6386 筆原始紀錄"},
+    {"step": "build_site", "status": "done", "note": "縣市 x 類別 雙維度 + 區域篩選"},
+    {"step": "clean_addr", "status": "done", "note": "6384 筆地址清洗（去郵碼/去重複店名）"},
+    {"step": "verify_qa", "status": "done", "note": "qa.py ALL PASS"},
+    {"step": "deploy_github_pages", "status": "done", "note": "commit 2bd9fa6 已部署"},
+    {"step": "report_to_user", "status": "done"}
   ],
-  "currentStep": "scrape_all_regions",
+  "currentStep": "done",
+  "result": {
+    "online": "https://ku19710517-lgtm.github.io/taipei-food-nav/",
+    "places": 4260,
+    "regions": 22,
+    "categories": 7,
+    "islands": ["金門縣 138", "澎湖縣 154", "連江縣 110"]
+  },
   "notes": [
     "抓取指令: cd taipei_food_nav/scraper && C:\\Python312\\python.exe scrape.py",
-    "進度: 看 data/regions/*.json 檔案數 (目標 343)",
     "重建: cd taipei_food_nav && C:\\Python312\\python.exe build.py",
+    "驗收: python qa.py",
     "部署: git add -A && git commit && git push origin main"
   ],
-  "lastUpdated": "2026-12-26T13:55:00+08:00"
+  "lastUpdated": "2026-12-26T14:03:00+08:00"
 }

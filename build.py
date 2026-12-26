@@ -204,9 +204,12 @@ def card_html(rec):
     price = rec.get("price") or ""
     extra = html.escape(" ｜ ".join([z for z in (spec, note, price) if z]))
     search_txt = " ".join([rec["n"], rec.get("region", ""), addr] + tags)
+    lat = rec.get("lat")
+    lng = rec.get("lng")
+    latlng = ' data-lat="%s" data-lng="%s"' % (lat, lng) if (lat is not None and lng is not None) else ''
     return (
         '<article class="card" data-cat="%s" data-r="%.1f" data-region="%s" '
-        'data-t="%s">'
+        'data-t="%s"%s>'
         '<div class="rwrap">'
         '<a class="rtitle" href="%s" target="_blank" rel="noopener">%s</a>'
         '<span class="stars">%.1f</span>'
@@ -221,7 +224,7 @@ def card_html(rec):
         '</div>'
         '</article>'
     ) % (rec["cat"], rec["r"], html.escape(rec.get("region", "")),
-         html.escape(search_txt),
+         html.escape(search_txt), latlng,
          html.escape(maps_search(rec)), html.escape(rec["n"]), rec["r"],
          rev, meta, tag_html,
          ('<div class="desc">%s</div>' % extra) if extra else "",
@@ -368,6 +371,7 @@ h1 span{color:var(--acc)}
 .btn.rev{background:var(--panel2);color:var(--tx);border:1px solid var(--line)}
 .btn.rev:hover{border-color:var(--acc);color:var(--acc)}
 .hidden{display:none!important}
+.distBadge{font-size:11px;color:var(--acc2);font-weight:700;margin-left:6px}
 .empty{text-align:center;color:var(--tx2);padding:50px 0;font-size:15px}
 footer{color:var(--tx2);font-size:12.5px;border-top:1px solid var(--line);margin-top:40px;padding-top:20px}
 @media(max-width:600px){h1{font-size:21px}.grid{grid-template-columns:1fr}.jumpgrid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}}
@@ -386,7 +390,11 @@ footer{color:var(--tx2);font-size:12.5px;border-top:1px solid var(--line);margin
 </div></header>
 
 <div class="searchbox"><div class="wrap">
-<input id="q" type="search" placeholder="🔍 搜尋店名、縣市、菜色（如：雞白湯、澎湖、伴手禮）…">
+<div style="display:flex;gap:8px;align-items:center">
+<input id="q" type="search" placeholder="🔍 搜尋店名、縣市、菜色（如：雞白湯、澎湖、伴手禮）…" style="flex:1">
+<button id="geoBtn" class="tab" style="white-space:nowrap">📍 Nearby Food</button>
+<span id="geoStatus" style="font-size:12px;color:var(--tx2)"></span>
+</div>
 <div class="tabs">
 {{TABS}}
 </div>
@@ -444,6 +452,56 @@ rtabs.forEach(b=>b.addEventListener('click',()=>{
   window.scrollTo({top:document.querySelector('.jumpgrid').offsetTop-140,behavior:'smooth'});
 }));
 Q.addEventListener('input',apply);
+
+// ---- Geolocation: sort by distance ----
+let userLat=null, userLng=null, geoOn=false;
+const geoBtn=document.getElementById('geoBtn');
+const geoStatus=document.getElementById('geoStatus');
+function haversine(lat1,lon1,lat2,lon2){
+  const R=6371,d2r=Math.PI/180;
+  const dLat=(lat2-lat1)*d2r,dLon=(lon2-lon1)*d2r;
+  const a=Math.sin(dLat/2)**2+Math.cos(lat1*d2r)*Math.cos(lat2*d2r)*Math.sin(dLon/2)**2;
+  return R*2*Math.atan2(Math.sqrt(a),Math.sqrt(1-a));
+}
+function applyGeo(){
+  if(!geoOn||userLat===null)return;
+  cards.forEach(c=>{
+    const clat=parseFloat(c.dataset.lat), clng=parseFloat(c.dataset.lng);
+    if(!isNaN(clat)&&!isNaN(clng)){
+      c.dataset.dist=haversine(userLat,userLng,clat,clng).toFixed(1);
+    } else { c.dataset.dist='9999'; }
+  });
+  secs.forEach(s=>{
+    const grid=s.querySelector('.grid');
+    if(!grid)return;
+    const cs=[...grid.querySelectorAll('.card')];
+    cs.sort((a,b)=>parseFloat(a.dataset.dist||9999)-parseFloat(b.dataset.dist||9999));
+    cs.forEach(c=>grid.appendChild(c));
+  });
+  cards.forEach(c=>{
+    const d=c.dataset.dist;
+    let badge=c.querySelector('.distBadge');
+    if(d&&d!=='9999'){
+      if(!badge){badge=document.createElement('span');badge.className='distBadge';c.querySelector('.rwrap').appendChild(badge);}
+      badge.textContent=d+' km';
+    } else if(badge){badge.remove();}
+  });
+  apply();
+}
+if(geoBtn){
+  geoBtn.addEventListener('click',()=>{
+    if(!navigator.geolocation){geoStatus.textContent='Browser not supported';return;}
+    geoStatus.textContent='Locating...';
+    navigator.geolocation.getCurrentPosition(pos=>{
+      userLat=pos.coords.latitude;userLng=pos.coords.longitude;geoOn=true;
+      geoStatus.textContent='📍 '+userLat.toFixed(4)+', '+userLng.toFixed(4);
+      geoBtn.textContent='🔄 Re-locate';
+      applyGeo();
+    },err=>{
+      geoStatus.textContent='Locate failed: '+err.message;
+    },{enableHighAccuracy:true,timeout:10000});
+  });
+}
 </script>
 </body>
 </html>

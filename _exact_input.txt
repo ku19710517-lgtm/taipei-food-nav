@@ -1,0 +1,1 @@
+<input id="q" type="search" placeholder="🔍 搜尋店名、縣市、菜色（如：雞白湯、澎湖、伴手禮）…">
