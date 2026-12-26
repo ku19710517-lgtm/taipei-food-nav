@@ -15,8 +15,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
 .header h1{font-size:20px;font-weight:700;color:var(--acc)}
 .header .status{font-size:12px;color:var(--tx2)}
 .main{padding:16px;max-width:600px;margin:0 auto}
-.map-container{width:100%;height:300px;border-radius:16px;margin-bottom:16px;overflow:hidden;border:1px solid #2a3a4a;position:relative}
+.map-container{width:100%;height:52vh;min-height:300px;max-height:560px;border-radius:16px;margin-bottom:16px;overflow:hidden;border:1px solid #2a3a4a;position:relative}
 #map{width:100%;height:100%;background:var(--card2)}
+.leaflet-tile-pane{filter:brightness(1.45) saturate(.85) contrast(1.06)}
+.leaflet-control-attribution{background:rgba(15,25,35,.75)!important;color:#7f95a5!important;font-size:10px!important}
+.leaflet-control-attribution a{color:#4fd1ff!important}
 .status-card{background:var(--card);border-radius:16px;padding:20px;margin-bottom:16px;border:1px solid #2a3a4a}
 .status-card h2{font-size:16px;color:var(--acc);margin-bottom:12px;display:flex;align-items:center;gap:8px}
 .status-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #1a2736}
@@ -150,36 +153,58 @@ const toast = document.getElementById('toast');
 function initMap() {
   try {
     console.log('Initializing map...');
-    
-    // Check if map div exists
+
     const mapDiv = document.getElementById('map');
     if (!mapDiv) {
       console.error('Map div not found!');
       return;
     }
     console.log('Map div found:', mapDiv);
-    
-    // Check if Leaflet is loaded
+
     if (typeof L === 'undefined') {
       console.error('Leaflet not loaded!');
       return;
     }
     console.log('Leaflet loaded:', typeof L);
-    
-    // Initialize map
-    console.log('Creating map...');
-    map = L.map('map').setView([25.0330, 121.5654], 15);
-    console.log('Map created:', map);
-    
-    // Add tile layer
-    console.log('Adding tile layer...');
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-      subdomains: 'abcd',
-      maxZoom: 20
-    }).addTo(map);
+
+    // Dark theme for night driving (no API key needed).
+    // NOTE: do NOT use {s}.tile.openstreetmap.org with subdomains 'abcd' --
+    // subdomain 'd' has no DNS record, which leaves a black block on the map.
+    const esriBase = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}';
+    const esriRef  = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}';
+    const osmFallback = 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png';
+
+    map = L.map('map', { zoomControl: true, attributionControl: true })
+           .setView([25.0330, 121.5654], 15);
+
+    const darkBase = L.tileLayer(esriBase, { maxZoom: 19, subdomains: 'abc' });
+    const darkRef  = L.tileLayer(esriRef,  { maxZoom: 19, subdomains: 'abc' });
+    const fallback = L.tileLayer(osmFallback, {
+      maxZoom: 19, subdomains: 'abc',
+      errorTileUrl: 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'
+    });
+
+    let failed = 0;
+    darkBase.on('tileerror', () => { failed++; });
+    darkBase.on('tileerror', () => {
+      if (failed >= 4 && !map.hasLayer(fallback)) {
+        console.warn('Dark tiles failing -> switching to OSM fallback');
+        fallback.addTo(map);
+      }
+    });
+
+    darkBase.addTo(map);
+    darkRef.addTo(map);
+
+    map.attributionControl.addAttribution('Tiles &copy; Esri &middot; OpenStreetMap');
     console.log('Tile layer added');
-    
+
+    // Container size is known only after layout -> make Leaflet re-measure.
+    setTimeout(() => { map.invalidateSize(); }, 250);
+    map.whenReady(() => setTimeout(() => { map.invalidateSize(); }, 600));
+    window.addEventListener('resize', () => map.invalidateSize());
+    window.addEventListener('orientationchange', () => setTimeout(() => map.invalidateSize(), 300));
+
     console.log('Map initialization complete');
   } catch (error) {
     console.error('Error initializing map:', error);
