@@ -7,6 +7,7 @@
 <title>🚗 車用導航</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/leaflet-rotate@0.6.2/dist/leaflet-rotate.js"></script>
 <style>
 :root{--bg:#0f1923;--card:#1a2736;--card2:#243447;--tx:#e8edf2;--tx2:#8899aa;--acc:#00d4ff;--acc2:#00ff88;--warn:#ff6b6b;--safe:#4ecdc4}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -17,7 +18,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
 .main{padding:16px;max-width:600px;margin:0 auto}
 .map-container{width:100%;height:52vh;min-height:300px;max-height:560px;border-radius:16px;margin-bottom:16px;overflow:hidden;border:1px solid #2a3a4a;position:relative}
 #map{width:100%;height:100%;background:var(--card2)}
-.leaflet-tile-pane{filter:brightness(1.45) saturate(.85) contrast(1.06)}
+.leaflet-tile.esri-base{filter:brightness(1.55) saturate(.8) contrast(1.05)}
+.leaflet-tile.esri-ref{filter:brightness(2.9) saturate(.7) contrast(1.25)}
+.leaflet-tile.osm-fb{filter:none}
 .leaflet-control-attribution{background:rgba(15,25,35,.75)!important;color:#7f95a5!important;font-size:10px!important}
 .leaflet-control-attribution a{color:#4fd1ff!important}
 .status-card{background:var(--card);border-radius:16px;padding:20px;margin-bottom:16px;border:1px solid #2a3a4a}
@@ -49,6 +52,21 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
 .poi-item .name{font-weight:600;font-size:14px;margin-bottom:4px}
 .poi-item .meta{font-size:12px;color:var(--tx2)}
 .poi-item .dist{font-size:13px;color:var(--acc2);font-weight:600;white-space:nowrap;margin-left:12px}
+.map-tools{position:absolute;right:10px;top:10px;z-index:500;display:flex;gap:8px}
+.map-tool{background:rgba(15,25,35,.85);border:1px solid #2a3a4a;color:var(--tx);border-radius:10px;padding:8px 12px;font-size:12px;font-weight:600;cursor:pointer;backdrop-filter:blur(6px);display:flex;align-items:center;gap:6px}
+.map-tool.active{background:var(--acc);color:#0f1923;border-color:var(--acc)}
+.map-tool:active{opacity:.8}
+.car-arrow{width:26px;height:26px;position:relative}
+.car-arrow svg{width:100%;height:100%;filter:drop-shadow(0 0 6px rgba(0,212,255,.9))}
+.address-bar{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid #2a3a4a;border-radius:14px;padding:12px 14px;margin-bottom:16px}
+.address-bar .ico{font-size:22px;flex:none}
+.address-bar .txt{flex:1;min-width:0}
+.address-bar .addr-main{font-size:15px;font-weight:700;color:var(--tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.address-bar .addr-sub{font-size:12px;color:var(--tx2);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.address-bar .addr-main.loading{color:var(--tx2)}
+.heading-chip{flex:none;text-align:center;background:var(--card2);border:1px solid #2a3a4a;border-radius:10px;padding:6px 10px;min-width:58px}
+.heading-chip .hd-val{font-size:16px;font-weight:800;color:var(--acc);line-height:1.1}
+.heading-chip .hd-lbl{font-size:10px;color:var(--tx2);margin-top:1px}
 .nav-btn{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--acc);color:#0f1923;border:none;border-radius:50px;padding:16px 32px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 4px 20px rgba(0,212,255,.3);z-index:200;display:none}
 .nav-btn:active{background:#00b8d4}
 .hidden{display:none!important}
@@ -66,6 +84,23 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
   <!-- Map -->
   <div class="map-container">
     <div id="map"></div>
+    <div class="map-tools">
+      <button class="map-tool active" id="followBtn" type="button">🚗 車頭朝上</button>
+      <button class="map-tool" id="northBtn" type="button">🧭 正北</button>
+    </div>
+  </div>
+
+  <!-- Current Address -->
+  <div class="address-bar">
+    <div class="ico">📍</div>
+    <div class="txt">
+      <div class="addr-main loading" id="addrMain">正在取得目前位置...</div>
+      <div class="addr-sub" id="addrSub">等待 GPS 定位</div>
+    </div>
+    <div class="heading-chip">
+      <div class="hd-val" id="hdVal">--</div>
+      <div class="hd-lbl">方向</div>
+    </div>
   </div>
 
   <!-- Speed Display -->
@@ -132,6 +167,11 @@ let userMarker = null;
 let accuracyCircle = null;
 let destMarker = null;
 let poiMarkers = [];
+let followMode = true;          // true = 車頭朝上, false = 正北
+let lastHeading = null;
+let lastAddrKey = '';
+let addrTimer = null;
+let addrFetching = false;
 
 // ---- DOM ----
 const gpsStatus = document.getElementById('gpsStatus');
@@ -148,6 +188,11 @@ const floatingNav = document.getElementById('floatingNav');
 const poiList = document.getElementById('poiList');
 const poiItems = document.getElementById('poiItems');
 const toast = document.getElementById('toast');
+const addrMain = document.getElementById('addrMain');
+const addrSub = document.getElementById('addrSub');
+const hdVal = document.getElementById('hdVal');
+const followBtn = document.getElementById('followBtn');
+const northBtn = document.getElementById('northBtn');
 
 // ---- Map Init ----
 function initMap() {
@@ -174,13 +219,24 @@ function initMap() {
     const esriRef  = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}';
     const osmFallback = 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png';
 
-    map = L.map('map', { zoomControl: true, attributionControl: true })
-           .setView([25.0330, 121.5654], 15);
+    // rotate:true is REQUIRED by leaflet-rotate -- without it setBearing() is a no-op.
+    map = L.map('map', {
+      zoomControl: true,
+      attributionControl: true,
+      rotate: true,
+      touchZoom: true,
+      scrollWheelZoom: false,
+      fadeAnimation: false
+    }).setView([25.0330, 121.5654], 15);
 
-    const darkBase = L.tileLayer(esriBase, { maxZoom: 19, subdomains: 'abc' });
-    const darkRef  = L.tileLayer(esriRef,  { maxZoom: 19, subdomains: 'abc' });
+    const darkBase = L.tileLayer(esriBase, {
+      maxZoom: 19, subdomains: 'abc', className: 'esri-base', keepBuffer: 4
+    });
+    const darkRef  = L.tileLayer(esriRef, {
+      maxZoom: 19, subdomains: 'abc', className: 'esri-ref', keepBuffer: 4
+    });
     const fallback = L.tileLayer(osmFallback, {
-      maxZoom: 19, subdomains: 'abc',
+      maxZoom: 19, subdomains: 'abc', className: 'osm-fb',
       errorTileUrl: 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'
     });
 
@@ -270,19 +326,53 @@ function onPosition(pos) {
       accuracyCircle.setRadius(acc);
     }
     
-    // Center map on user
-    map.setView([userLat, userLng], 16);
-    
-    // Rotate marker if heading available
-    if (heading !== null && userMarker) {
+    // Derive heading from movement when the device does not provide one.
+    let hdg = (heading !== null && heading !== undefined) ? heading : null;
+    if (hdg === null && lastPos && lastPos.time) {
+      const dt = (Date.now() - lastPos.time) / 1000;
+      if (dt > 0 && dt < 10) {
+        const dLat = userLat - lastPos.lat;
+        const dLng = (userLng - lastPos.lng) * Math.cos(userLat * Math.PI / 180);
+        if (Math.abs(dLat) > 1e-6 || Math.abs(dLng) > 1e-6) {
+          hdg = (Math.atan2(dLng, dLat) * 180 / Math.PI + 360) % 360;
+        }
+      }
+    }
+    if (hdg !== null) {
+      lastHeading = hdg;
+      hdVal.textContent = Math.round(hdg) + '\u00b0';
+    }
+
+    // Keep the car in the centre of the screen (panTo keeps zoom + bearing).
+    if (followMode) {
+      // Street names only become readable from z16 -> force at least 16 once.
+      if (map.getZoom() < 16) {
+        map.setView([userLat, userLng], 16, { animate: false });
+      } else {
+        map.panTo([userLat, userLng], { animate: false });
+      }
+      if (lastHeading !== null && typeof map.setBearing === 'function') {
+        map.setBearing(lastHeading);
+      }
+    }
+
+    // Car arrow always points up on screen (map rotates underneath it).
+    if (userMarker) {
+      userMarker.setLatLng([userLat, userLng]);
       userMarker.setIcon(L.divIcon({
         className: 'user-marker',
-        html: '<div style="width:20px;height:20px;background:#00d4ff;border-radius:50%;border:3px solid #fff;box-shadow:0 0 10px rgba(0,212,255,.8);transform:rotate(' + heading + 'deg)"><div style="position:absolute;top:-8px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid #00d4ff"></div></div>',
-        iconSize: [20, 20],
-        iconAnchor: [10, 10]
+        html: '<div class="car-arrow"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">'
+            + '<circle cx="12" cy="12" r="11" fill="#00d4ff" fill-opacity="0.25" stroke="#00d4ff" stroke-width="1.5"/>'
+            + '<path d="M12 3 L18.5 20 L12 16.2 L5.5 20 Z" fill="#00d4ff" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/>'
+            + '</svg></div>',
+        iconSize: [26, 26],
+        iconAnchor: [13, 13]
       }));
     }
   }
+
+  // Reverse-geocode the current position to a human-readable address.
+  scheduleAddressUpdate();
 
   // Speed calculation
   if (speed !== null && speed >= 0) {
@@ -320,6 +410,75 @@ function onError(err) {
   gpsStatus.style.color = 'var(--warn)';
   showToast('定位失敗: ' + err.message);
 }
+
+// ---- Address (reverse geocode) ----
+function scheduleAddressUpdate() {
+  if (userLat === null || userLng === null) return;
+  // Only refetch when we actually moved (>= 25 m) or nothing was fetched yet.
+  const key = userLat.toFixed(4) + ',' + userLng.toFixed(4);
+  if (key === lastAddrKey && addrMain.textContent !== '正在取得目前位置...') return;
+  lastAddrKey = key;
+  if (addrTimer) clearTimeout(addrTimer);
+  addrTimer = setTimeout(fetchAddress, 800);
+}
+
+function fetchAddress() {
+  if (addrFetching || userLat === null) return;
+  addrFetching = true;
+  const url = 'https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/reverseGeocode'
+    + '?location=' + userLng + ',' + userLat + '&f=json&outSR=4326';
+  fetch(url)
+    .then(r => r.json())
+    .then(d => {
+      const a = d.address || {};
+      let street = (a.Address || '').trim();
+      const hood = (a.Neighborhood || '').trim();
+      // City may hold a district (e.g. '中正區'); Region always holds the city.
+      const region = (a.Region || '').trim();
+      const cityField = (a.City || '').trim();
+      const district = (cityField && cityField !== region) ? cityField : '';
+      const city = region || cityField;
+
+      // AddNum is often already embedded in Address (e.g. '徐州路17號' + AddNum '17')
+      // -> only append when it is not already there.
+      const num = (a.AddNum || '').trim();
+      if (num && street && street.indexOf(num) === -1) {
+        street = street + num;
+      }
+      // Some POI results give no street at all -> fall back to the place name.
+      const fallback = (a.PlaceName || a.LongLabel || '').trim();
+      let main = street || fallback || city || '未知位置';
+      if (main.length > 40) main = main.slice(0, 40) + '…';
+
+      addrMain.textContent = main;
+      addrMain.classList.remove('loading');
+      const bits = [city, district || hood].filter(Boolean);
+      addrSub.textContent = bits.length ? bits.join(' · ') : '座標 ' + userLat.toFixed(5) + ', ' + userLng.toFixed(5);
+    })
+    .catch(() => {
+      addrMain.textContent = '地址取得失敗';
+      addrMain.classList.remove('loading');
+      addrSub.textContent = '座標 ' + userLat.toFixed(5) + ', ' + userLng.toFixed(5);
+    })
+    .finally(() => { addrFetching = false; });
+}
+
+// ---- Map mode: 車頭朝上 / 正北 ----
+function setFollowMode(on) {
+  followMode = on;
+  followBtn.classList.toggle('active', on);
+  northBtn.classList.toggle('active', !on);
+  if (on) {
+    if (lastHeading !== null && typeof map.setBearing === 'function') {
+      map.setBearing(lastHeading);
+    }
+  } else if (map && typeof map.setBearing === 'function') {
+    map.setBearing(0);
+  }
+}
+
+followBtn.addEventListener('click', () => setFollowMode(true));
+northBtn.addEventListener('click', () => setFollowMode(false));
 
 // ---- Haversine ----
 function haversine(lat1, lon1, lat2, lon2) {
