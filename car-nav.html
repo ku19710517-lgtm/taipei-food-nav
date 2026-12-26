@@ -56,7 +56,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;b
 .map-tool{background:rgba(15,25,35,.85);border:1px solid #2a3a4a;color:var(--tx);border-radius:10px;padding:8px 12px;font-size:12px;font-weight:600;cursor:pointer;backdrop-filter:blur(6px);display:flex;align-items:center;gap:6px}
 .map-tool.active{background:var(--acc);color:#0f1923;border-color:var(--acc)}
 .map-tool:active{opacity:.8}
-.car-arrow{width:26px;height:26px;position:relative}
+.car-arrow{width:26px;height:26px;position:relative;transition:transform .35s ease}
 .car-arrow svg{width:100%;height:100%;filter:drop-shadow(0 0 6px rgba(0,212,255,.9))}
 .address-bar{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid #2a3a4a;border-radius:14px;padding:12px 14px;margin-bottom:16px}
 .address-bar .ico{font-size:22px;flex:none}
@@ -184,6 +184,12 @@ let destMarker = null;
 let poiMarkers = [];
 let followMode = true;          // true = 車頭朝上, false = 正北
 let lastHeading = null;
+let smoothHeading = null;          // EMA-smoothed heading actually shown
+let headingSamples = [];            // [{lat,lng,t}] movement baseline buffer
+const HEADING_MIN_MOVE = 3;         // metres: below this we ignore movement
+const HEADING_BASE_MIN_AGE = 3000;  // ms: baseline point must be older than this
+const HEADING_ALPHA = 0.3;          // EMA factor for normal updates
+const HEADING_JUMP_MAX = 90;        // deg: bigger jump is treated as suspicious
 let lastAddrKey = '';
 let addrTimer = null;
 let addrFetching = false;
@@ -313,14 +319,17 @@ function onPosition(pos) {
 
   // Update map
   if (map) {
-    // Update or create user marker
+    // Update or create user marker (created ONCE with the arrow; never rebuilt).
     if (!userMarker) {
       userMarker = L.marker([userLat, userLng], {
         icon: L.divIcon({
           className: 'user-marker',
-          html: '<div style="width:20px;height:20px;background:#00d4ff;border-radius:50%;border:3px solid #fff;box-shadow:0 0 10px rgba(0,212,255,.8)"></div>',
-          iconSize: [20, 20],
-          iconAnchor: [10, 10]
+          html: '<div class="car-arrow" style="transform:rotate(0deg)"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">'
+            + '<circle cx="12" cy="12" r="11" fill="#00d4ff" fill-opacity="0.25" stroke="#00d4ff" stroke-width="1.5"/>'
+            + '<path d="M12 3 L18.5 20 L12 16.2 L5.5 20 Z" fill="#00d4ff" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/>'
+            + '</svg></div>',
+          iconSize: [26, 26],
+          iconAnchor: [13, 13]
         })
       }).addTo(map);
     } else {
@@ -341,21 +350,27 @@ function onPosition(pos) {
       accuracyCircle.setRadius(acc);
     }
     
-    // Derive heading from movement when the device does not provide one.
-    let hdg = (heading !== null && heading !== undefined) ? heading : null;
-    if (hdg === null && lastPos && lastPos.time) {
-      const dt = (Date.now() - lastPos.time) / 1000;
-      if (dt > 0 && dt < 10) {
-        const dLat = userLat - lastPos.lat;
-        const dLng = (userLng - lastPos.lng) * Math.cos(userLat * Math.PI / 180);
-        if (Math.abs(dLat) > 1e-6 || Math.abs(dLng) > 1e-6) {
-          hdg = (Math.atan2(dLng, dLat) * 180 / Math.PI + 360) % 360;
-        }
-      }
-    }
-    if (hdg !== null) {
-      lastHeading = hdg;
-      hdVal.textContent = Math.round(hdg) + '\u00b0';
+    // ---- Stable heading tracking ----
+    // 1) movement heading (ground truth of travel direction) from a >=3s baseline
+    const nowMs = Date.now();
+    const movHdg = movementHeading(userLat, userLng, nowMs);
+    // 2) device-reported heading (used when there is no usable movement)
+    const devHdg = (heading !== null && heading !== undefined && !isNaN(heading)) ? heading : null;
+    // 3) prefer movement when both exist and disagree badly (magnetic interference)
+    let target = movHdg;
+    if (target === null) target = devHdg;
+    else if (devHdg !== null && Math.abs(angleDiff(devHdg, target)) > 60) target = movHdg;
+    // 4) smooth (circular EMA, damped on suspicious jumps); null -> keep last direction
+    smoothTo(target);
+    // 5) record this fix as a future baseline candidate
+    headingSamples.push({ lat: userLat, lng: userLng, t: nowMs });
+    while (headingSamples.length && nowMs - headingSamples[0].t > 20000) headingSamples.shift();
+    if (smoothHeading !== null) {
+      lastHeading = smoothHeading;
+      hdVal.textContent = Math.round(smoothHeading) + '\u00b0';
+      headingVal.textContent = Math.round(smoothHeading) + '\u00b0';
+    } else if (devHdg !== null) {
+      headingVal.textContent = Math.round(devHdg) + '\u00b0';
     }
 
     // Keep the car in the centre of the screen (panTo keeps zoom + bearing).
@@ -373,18 +388,15 @@ function onPosition(pos) {
     }
 
     // Car arrow rotates to match heading direction.
+    // Do NOT rebuild the icon here: rotating the existing node avoids flicker and
+    // keeps the CSS transition intact.
     if (userMarker) {
-      userMarker.setLatLng([userLat, userLng]);
-      var arrowDeg = (lastHeading !== null) ? lastHeading : 0;
-      userMarker.setIcon(L.divIcon({
-        className: 'user-marker',
-        html: '<div class="car-arrow" style="transform:rotate(' + arrowDeg + 'deg)"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">'
-            + '<circle cx="12" cy="12" r="11" fill="#00d4ff" fill-opacity="0.25" stroke="#00d4ff" stroke-width="1.5"/>'
-            + '<path d="M12 3 L18.5 20 L12 16.2 L5.5 20 Z" fill="#00d4ff" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/>'
-            + '</svg></div>',
-        iconSize: [26, 26],
-        iconAnchor: [13, 13]
-      }));
+      var arrowDeg = (smoothHeading !== null) ? smoothHeading : (lastHeading !== null ? lastHeading : 0);
+      var el = userMarker.getElement && userMarker.getElement();
+      var arrowEl = el ? el.querySelector('.car-arrow') : null;
+      if (arrowEl) {
+        arrowEl.style.transform = 'rotate(' + arrowDeg + 'deg)';
+      }
     }
   }
 
@@ -484,6 +496,42 @@ function fetchAddress() {
       addrSub.textContent = '座標 ' + userLat.toFixed(5) + ', ' + userLng.toFixed(5);
     })
     .finally(() => { addrFetching = false; });
+}
+
+// ---- Heading helpers (stable tracking) ----
+function angleDiff(a, b) {
+  let d = (a - b) % 360;
+  if (d >= 180) d -= 360;
+  if (d < -180) d += 360;
+  return d;
+}
+
+function distMetres(aLat, aLng, bLat, bLng) {
+  const dLat = (bLat - aLat) * 111320;
+  const dLng = (bLng - aLng) * 111320 * Math.cos(aLat * Math.PI / 180);
+  return Math.sqrt(dLat * dLat + dLng * dLng);
+}
+
+// Movement heading from a baseline point that is at least HEADING_BASE_MIN_AGE old.
+function movementHeading(lat, lng, now) {
+  let base = null;
+  for (let i = headingSamples.length - 1; i >= 0; i--) {
+    if (now - headingSamples[i].t >= HEADING_BASE_MIN_AGE) { base = headingSamples[i]; break; }
+  }
+  if (!base) return null;
+  if (distMetres(base.lat, base.lng, lat, lng) < HEADING_MIN_MOVE) return null;
+  const dLat = lat - base.lat;
+  const dLng = (lng - base.lng) * Math.cos(lat * Math.PI / 180);
+  return (Math.atan2(dLng, dLat) * 180 / Math.PI + 360) % 360;
+}
+
+// Fold a new target heading into the smoothed value (circular EMA + jump damping).
+function smoothTo(target) {
+  if (target === null || target === undefined) return;
+  if (smoothHeading === null) { smoothHeading = target; return; }
+  const d = angleDiff(target, smoothHeading);
+  const k = (Math.abs(d) > HEADING_JUMP_MAX) ? 0.15 : HEADING_ALPHA;
+  smoothHeading = (smoothHeading + d * k + 360) % 360;
 }
 
 // ---- Map mode: follow position / free pan ----
