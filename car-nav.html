@@ -406,8 +406,9 @@ homeBtn.addEventListener('click', goHome);
 floatingNav.addEventListener('click', startNavigation);
 
 // ---- Init ----
-initMap();
-startGPS();
-</script>
+document.addEventListener('DOMContentLoaded', function() {
+  initMap();
+  startGPS();
+});</script>
 </body>
 </html>
