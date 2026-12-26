@@ -351,15 +351,23 @@ function onPosition(pos) {
     }
     
     // ---- Stable heading tracking ----
-    // 1) movement heading (ground truth of travel direction) from a >=3s baseline
     const nowMs = Date.now();
-    const movHdg = movementHeading(userLat, userLng, nowMs);
+    // GPS accuracy is the error radius: anything smaller than that is noise.
+    const gpsAcc = (typeof acc === 'number' && acc > 0) ? acc : 10;
+    const moving = (speed !== null && speed !== undefined && speed > 1.0); // > ~3.6 km/h
+    // Moving: be lenient (real travel clears the gate easily).
+    // Stationary: be strict, so parking jitter never rotates the arrow.
+    const minDist = Math.max(HEADING_MIN_MOVE, gpsAcc * (moving ? 0.3 : 0.9));
+    // 1) movement heading (ground truth of travel direction) from a >=3s baseline
+    const movHdg = movementHeading(userLat, userLng, nowMs, minDist);
     // 2) device-reported heading (used when there is no usable movement)
     const devHdg = (heading !== null && heading !== undefined && !isNaN(heading)) ? heading : null;
     // 3) prefer movement when both exist and disagree badly (magnetic interference)
     let target = movHdg;
     if (target === null) target = devHdg;
     else if (devHdg !== null && Math.abs(angleDiff(devHdg, target)) > 60) target = movHdg;
+    // 3b) parked and the device reports no heading -> hold the last known direction
+    if (!moving && devHdg === null) target = null;
     // 4) smooth (circular EMA, damped on suspicious jumps); null -> keep last direction
     smoothTo(target);
     // 5) record this fix as a future baseline candidate
@@ -513,13 +521,15 @@ function distMetres(aLat, aLng, bLat, bLng) {
 }
 
 // Movement heading from a baseline point that is at least HEADING_BASE_MIN_AGE old.
-function movementHeading(lat, lng, now) {
+// minDist must exceed the GPS error radius, otherwise parking noise spins the arrow.
+function movementHeading(lat, lng, now, minDist) {
   let base = null;
   for (let i = headingSamples.length - 1; i >= 0; i--) {
     if (now - headingSamples[i].t >= HEADING_BASE_MIN_AGE) { base = headingSamples[i]; break; }
   }
   if (!base) return null;
-  if (distMetres(base.lat, base.lng, lat, lng) < HEADING_MIN_MOVE) return null;
+  const need = (minDist === undefined || minDist === null) ? HEADING_MIN_MOVE : minDist;
+  if (distMetres(base.lat, base.lng, lat, lng) < need) return null;
   const dLat = lat - base.lat;
   const dLng = (lng - base.lng) * Math.cos(lat * Math.PI / 180);
   return (Math.atan2(dLng, dLat) * 180 / Math.PI + 360) % 360;
